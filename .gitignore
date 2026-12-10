@@ -1,0 +1,9 @@
+figure_S1/data/
+figure_S1/output/*
+!figure_S1/output/figure_S1.png
+!figure_S1/output/figure_S1.pdf
+!figure_S1/output/fit_summary.csv
+!figure_S1/output/calibration_fits.csv
+__pycache__/
+*.log
+.Rhistory

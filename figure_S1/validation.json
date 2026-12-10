@@ -1,0 +1,21 @@
+{
+  "scScale_commit": "426704f446f7b6e6306919a1f3edd8dbd79defcd",
+  "raw_replay_max_absolute_difference": {
+    "calibration.csv": 0.0,
+    "depths.csv": 0.0,
+    "spectrum_f0.10.csv": 0.0,
+    "spectrum_f0.35.csv": 0.0,
+    "spectrum_f1.00.csv": 0.0
+  },
+  "original_fit_max_absolute_difference": {
+    "U": 0.0,
+    "tau2": 1.9984014443252818e-15,
+    "upper": 1.021405182655144e-14,
+    "lower": 2.914335439641036e-16,
+    "K": 0.0,
+    "qq_rmse_log": 2.0018708912772354e-15,
+    "q_intercept_a": 6.039613253960852e-14,
+    "q_slope_b": 1.0061396160665481e-16,
+    "q_r_squared": 5.551115123125783e-16
+  }
+}

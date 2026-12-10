@@ -1,0 +1,40 @@
+{
+  "source": "https://zenodo.org/records/5139561",
+  "source_layer": "raw",
+  "sample": "H00067-Ha001E-PBGa",
+  "donor": "H00067",
+  "selection_rule": "Same healthy donor; fixed uniform 4,000-cell subset without replacement; no expression or cell-type selection",
+  "cell_subset_seed": 20261028,
+  "feature_selection_source": "figure_S1/genes.csv",
+  "n": 4000,
+  "p": 2000,
+  "n_rna_source_features": 20615,
+  "median_total_rna_UMI": 2823.5,
+  "channels": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7"
+  ],
+  "preprocessing": "All-RNA CP10K; log1p; reuse the original 2,000 genes selected in the full 11,717-cell analysis; fix genes and selected 4,000 cells across depths; center and divide by sample SD at each depth; no clipping, Seurat, Scanpy or batch correction",
+  "covariance_denominator": "n",
+  "q_calibration": "scScale fixed-reference definition: max(projected variance/tau2_fixed_residual - 1,0); residual variance after removing 10 fixed full-depth directions",
+  "rank_q": 10,
+  "rates": [
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.7,
+    0.85,
+    1.0
+  ],
+  "replicates_below_full": 3,
+  "full_depth_replicates": 1,
+  "seed": 20261027,
+  "umi_unit": "Median total RNA UMI/cell, before gene selection",
+  "zero_total_cells_removed": 0
+}
