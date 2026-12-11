@@ -48,7 +48,7 @@
     "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_parameters.csv": "b80857178ef7a2d77873b74a8aace9f8523e4c1647121c14704239d2b5db1679"
   },
   "exports": {
-    "02_scaling_law_fits/plot_data/07_empirical_umi_summary.csv": {
+    "data/02_07_empirical_umi_summary.csv": {
       "sha256": "eae30a1cc839174af47cff1ea11d96af7cdb43f590f26d186f2b595f3b9a859b",
       "rows": 14,
       "columns": [
@@ -57,7 +57,7 @@
         "I_sd"
       ]
     },
-    "02_scaling_law_fits/plot_data/07_umi_anchored_curve.csv": {
+    "data/02_07_umi_anchored_curve.csv": {
       "sha256": "463e191e59e2d99953069429ecb56d89b2d26db0a672203a054a2dccb6969d4f",
       "rows": 500,
       "columns": [
@@ -73,7 +73,7 @@
         "I_fitted"
       ]
     },
-    "02_scaling_law_fits/plot_data/07_umi_anchored_parameters.csv": {
+    "data/02_07_umi_anchored_parameters.csv": {
       "sha256": "54c730bad1d83c3f50affe16698f839b13d5404f49117fe4229a8f3f97d2b076",
       "rows": 5,
       "columns": [
@@ -86,7 +86,7 @@
         "convergence"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_clustering_mi_points.csv": {
+    "data/02_05_clustering_mi_points.csv": {
       "sha256": "aed168a30a68152d9cc69a6bdcf9eee924d500fead99e3cc33ece4ba0139d112",
       "rows": 34,
       "columns": [
@@ -109,7 +109,7 @@
         "r_eff"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_clustering_curve.csv": {
+    "data/02_05_clustering_curve.csv": {
       "sha256": "5b07c528010cba30dcba859eb672f6e60dc48f326dfe34287a7b1a315cf1029a",
       "rows": 500,
       "columns": [
@@ -126,7 +126,7 @@
         "task"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_clustering_parameters.csv": {
+    "data/02_05_clustering_parameters.csv": {
       "sha256": "6670d68edd6a608ed8b28d1ac5ca7e5048f86485991d646943c8028c834eca07",
       "rows": 5,
       "columns": [
@@ -140,7 +140,7 @@
         "convergence"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_pseudotime_mi_points.csv": {
+    "data/02_05_pseudotime_mi_points.csv": {
       "sha256": "c368e572c5b46f8c8355437aa86395a951078331f7884cb7b9ee7c07edc2b1fa",
       "rows": 34,
       "columns": [
@@ -165,7 +165,7 @@
         "r_eff"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_pseudotime_curve.csv": {
+    "data/02_05_pseudotime_curve.csv": {
       "sha256": "1d247993459972b048c549ae0dd2f23d2b89ac8df2d5231c70cfd2b5b379e265",
       "rows": 500,
       "columns": [
@@ -182,7 +182,7 @@
         "task"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_pseudotime_parameters.csv": {
+    "data/02_05_pseudotime_parameters.csv": {
       "sha256": "80b72c0b299120e19a8babe48f4912cf99db9a7fb59e790932d358941ac0d2b8",
       "rows": 5,
       "columns": [
@@ -196,7 +196,7 @@
         "convergence"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_network_mi_points.csv": {
+    "data/02_05_network_mi_points.csv": {
       "sha256": "f82f11677d204ce74d0a0d4b2a16d8ea7ad101f46973a02cb43d37dd95598daa",
       "rows": 34,
       "columns": [
@@ -219,7 +219,7 @@
         "r_eff"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_network_curve.csv": {
+    "data/02_05_network_curve.csv": {
       "sha256": "dcb5481274543e8ec21601c1262337e8a412750eeda7c8b318258bb1c9ad68a7",
       "rows": 500,
       "columns": [
@@ -236,7 +236,7 @@
         "task"
       ]
     },
-    "02_scaling_law_fits/plot_data/05_network_parameters.csv": {
+    "data/02_05_network_parameters.csv": {
       "sha256": "1da946d8dac5489c1dca58924f725034d2f95e2a807ff8880e997eed8026beb7",
       "rows": 5,
       "columns": [
@@ -250,7 +250,7 @@
         "convergence"
       ]
     },
-    "03_clustering_analysis/plot_data/coordinates.csv.gz": {
+    "data/03_coordinates.csv.gz": {
       "sha256": "6631cf3912d07adac44c12a2a9709968260e950df87afcfcb2d82439e2b8b2f2",
       "rows": 23472,
       "columns": [
@@ -263,7 +263,7 @@
         "umap_2_aligned"
       ]
     },
-    "03_clustering_analysis/plot_data/ari.csv": {
+    "data/03_ari.csv": {
       "sha256": "1eef76c78acb5c6e4d0338065ee0a50027340c5e707243aefba082828e0514d7",
       "rows": 12,
       "columns": [
@@ -275,7 +275,7 @@
         "n"
       ]
     },
-    "04_trajectory_analysis/plot_data/pseudotime.csv.gz": {
+    "data/04_pseudotime.csv.gz": {
       "sha256": "0d06b752ff17d487b959aa2dbafdbe54658218b68b9c9dea6c04517fbea6f21d",
       "rows": 5868,
       "columns": [
@@ -283,7 +283,7 @@
         "pseudotime"
       ]
     },
-    "04_trajectory_analysis/plot_data/centres.csv": {
+    "data/04_centres.csv": {
       "sha256": "10f5d8292d2f6a467e86af78334e44b3e5d8a328bb92851b958e8da084209e30",
       "rows": 48,
       "columns": [
@@ -296,7 +296,7 @@
         "is_root"
       ]
     },
-    "04_trajectory_analysis/plot_data/edges.csv": {
+    "data/04_edges.csv": {
       "sha256": "9ca60ea7d89d89bee52db15ae0d5aeea549d15731076331d195291c84fd8c5b1",
       "rows": 44,
       "columns": [
@@ -306,7 +306,7 @@
         "target"
       ]
     },
-    "04_trajectory_analysis/plot_data/spearman.csv": {
+    "data/04_spearman.csv": {
       "sha256": "81b8d40254269565621597359afd150bfe7144e973a5ac3b4588a5d9bca98ff5",
       "rows": 12,
       "columns": [
@@ -318,7 +318,7 @@
         "n"
       ]
     },
-    "05_network_analysis/plot_data/nodes.csv": {
+    "data/05_nodes.csv": {
       "sha256": "b900373b9f009e1315856f44143bc57b12d42943d841c3b77e30013a13fe5e1d",
       "rows": 100,
       "columns": [
@@ -329,7 +329,7 @@
         "network_y"
       ]
     },
-    "05_network_analysis/plot_data/edges.csv.gz": {
+    "data/05_edges.csv.gz": {
       "sha256": "9bbd195ab58fe1b479ca39844408c4bb38b947206242098eea496ff81f04d814",
       "rows": 2243,
       "columns": [
@@ -339,7 +339,7 @@
         "correlation"
       ]
     },
-    "05_network_analysis/plot_data/jaccard.csv": {
+    "data/05_jaccard.csv": {
       "sha256": "5f6bc91ffd4469019b61b32bbce9991821a780f10ea43f78b4234d7412fce5b2",
       "rows": 12,
       "columns": [
@@ -350,7 +350,7 @@
         "n"
       ]
     },
-    "06_deg_analysis/plot_data/detection.csv.gz": {
+    "data/06_detection.csv.gz": {
       "sha256": "e7e24e34c2c47eabbac22673e9d9674a6175ac952d6c98f69f6e266d9c444553",
       "rows": 91460,
       "columns": [
@@ -365,7 +365,7 @@
         "signed_detection_probability"
       ]
     },
-    "07_pathway_analysis/plot_data/detection.csv.gz": {
+    "data/07_detection.csv.gz": {
       "sha256": "83ce4e283dc4e239c1aff956ac34f67fa21aee37597b7b5e920746af2d12a6ef",
       "rows": 588,
       "columns": [
@@ -375,7 +375,7 @@
         "detection_probability"
       ]
     },
-    "07_pathway_analysis/plot_data/parameters.csv": {
+    "data/07_parameters.csv": {
       "sha256": "fc93d04389717dedf3472f96d2d6a3fdb1289d8c839b83dee2ea00b37e165595",
       "rows": 5,
       "columns": [
@@ -383,7 +383,7 @@
         "estimate"
       ]
     },
-    "08_additional_task_metrics/plot_data/05_all_metric_pearson_cards.csv": {
+    "data/08_05_all_metric_pearson_cards.csv": {
       "sha256": "149f2363d0a1178021abf728ecc99759d4467f37db853fee5c793598a7bc24db",
       "rows": 56,
       "columns": [
@@ -403,7 +403,7 @@
         "anchor"
       ]
     },
-    "08_additional_task_metrics/plot_data/05_all_metric_depth_series.csv.gz": {
+    "data/08_05_all_metric_depth_series.csv.gz": {
       "sha256": "e36ee8139fcd077032b6f5dd135091fc19ef70c14d604001e3fc2908639d14d8",
       "rows": 760,
       "columns": [
@@ -417,7 +417,7 @@
         "metric_value_oriented"
       ]
     },
-    "09_scvi_companion/plot_data/snapshot_depths.csv": {
+    "data/09_snapshot_depths.csv": {
       "sha256": "bb9d156c2389cdb0c7fb80241f8e852a4a4940d6ffaf07fb6bc202dd9ac07ec0",
       "rows": 4,
       "columns": [
@@ -438,7 +438,7 @@
         "global_recoverable_information_fraction_realized"
       ]
     },
-    "09_scvi_companion/plot_data/information.csv.gz": {
+    "data/09_information.csv.gz": {
       "sha256": "2fd5ac5b258381e699cea117c1cca4e86820c3bd5253015a63fcd211b04ab931",
       "rows": 408,
       "columns": [
@@ -449,7 +449,7 @@
         "I_empirical"
       ]
     },
-    "09_scvi_companion/plot_data/curves.csv": {
+    "data/09_curves.csv": {
       "sha256": "96f42b793eb367ae257c8bb33734e46d003382d8e77b35c410d76fe736c0d572",
       "rows": 2000,
       "columns": [
@@ -458,7 +458,7 @@
         "I_fitted"
       ]
     },
-    "09_scvi_companion/plot_data/coordinates.csv.gz": {
+    "data/09_coordinates.csv.gz": {
       "sha256": "a6364de3a6abb57652eae6697ed2c44123c766d2d8ddf596276b056051ad02c5",
       "rows": 23472,
       "columns": [
@@ -470,7 +470,7 @@
         "umap_2"
       ]
     },
-    "09_scvi_companion/plot_data/centres.csv": {
+    "data/09_centres.csv": {
       "sha256": "6886fc466edff359d7b7b73a5323c58777c45e702cdca6c4d1adc967dba640e1",
       "rows": 48,
       "columns": [
@@ -481,7 +481,7 @@
         "is_root"
       ]
     },
-    "09_scvi_companion/plot_data/edges.csv": {
+    "data/09_edges.csv": {
       "sha256": "c867b389b01865b0330b518cc46aace717fd5b553705fbc4bde274d699313e76",
       "rows": 44,
       "columns": [
@@ -490,7 +490,7 @@
         "target"
       ]
     },
-    "09_scvi_companion/plot_data/heatmap.csv.gz": {
+    "data/09_heatmap.csv.gz": {
       "sha256": "6402c50e5a7d5904cbb54165b998b0cd6e4ae938f69f2542515eba5cab3fb360",
       "rows": 2000,
       "columns": [
@@ -500,7 +500,7 @@
         "z_score"
       ]
     },
-    "09_scvi_companion/plot_data/network_nodes.csv": {
+    "data/09_network_nodes.csv": {
       "sha256": "f5d5c1184bef89c8a2a89f879f1748944d094c9daf65e21408fe9017346f66b0",
       "rows": 100,
       "columns": [
@@ -510,7 +510,7 @@
         "network_y"
       ]
     },
-    "09_scvi_companion/plot_data/network_edges.csv.gz": {
+    "data/09_network_edges.csv.gz": {
       "sha256": "29e22733a73abf0b16c5caed9817641f66e61dbee9931fc944e69b87214290ff",
       "rows": 13971,
       "columns": [
@@ -520,7 +520,7 @@
         "correlation"
       ]
     },
-    "09_scvi_companion/plot_data/densities.csv.gz": {
+    "data/09_densities.csv.gz": {
       "sha256": "216cd6ee22702daabafa0c31aa0293e2189c61f1a57bb6d839c8ec76b0a3e9f1",
       "rows": 7200,
       "columns": [

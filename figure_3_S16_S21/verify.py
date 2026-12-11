@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check compact plot data, retained analysis source, and the seven final PDFs."""
+"""Check compact plot data, retained analysis source, and the ten final PDFs."""
 import ast,csv,hashlib,json,re,sys
 from pathlib import Path
 import numpy as np
@@ -24,7 +24,7 @@ def main():
    for c in json.loads(p.read_text())['cells']:
     if c['cell_type']=='code':ast.parse(''.join(c['source']))
    n_nb+=1
- def read(stage,name):return pd.read_csv(next(root.glob(stage+'_*'))/'plot_data'/name)
+ def read(stage,name):return pd.read_csv(root/'data'/(stage+'_'+name))
  cards=read('08','05_all_metric_pearson_cards.csv');series=read('08','05_all_metric_depth_series.csv.gz')
  assert len(cards)==56 and cards.groupby('task_order').size().tolist()==[8,12,12,11,13]
  max_error=0
@@ -39,10 +39,10 @@ def main():
  q=read('02','05_pseudotime_parameters.csv').set_index('parameter').estimate
  c=read('02','05_pseudotime_curve.csv');points=read('02','05_pseudotime_mi_points.csv')
  ratio=float(q.I_infinity/np.interp(points.U.max(),c.U,c.I_fitted));assert 1.18<ratio<1.20
- expected={'Figure3.pdf'}|{f'FigureS{i}.pdf' for i in range(16,22)}
- actual={p.name for p in (root/'output').iterdir() if p.is_file()}
+ expected={f'Figure3{panel}.pdf' for panel in 'BCDE'}|{f'FigureS{i}.pdf' for i in range(16,22)}
+ actual={p.name for p in (root/'final').iterdir() if p.is_file()}
  assert actual==expected,(actual,expected)
- for name in expected:assert (root/'output'/name).read_bytes().startswith(b'%PDF-')
+ for name in expected:assert (root/'final'/name).read_bytes().startswith(b'%PDF-')
  for md in root.rglob('*.md'):
   for link in re.findall(r'\]\(([^)]+)\)',md.read_text()):
    if link=='validation.json' and '--report' in sys.argv:continue

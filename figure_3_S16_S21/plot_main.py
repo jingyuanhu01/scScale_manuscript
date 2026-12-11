@@ -84,4 +84,13 @@ def main(out,png=False):
   bounds=grid[r,0].get_position(fig);fig.text(.02,(bounds.y0+bounds.y1)/2,['Clustering','Trajectory','Coexpression\nnetwork'][r],rotation=90,ha='center',va='center',fontsize=12)
  ax=fig.add_axes([.12,.08,.32,.14]);cax=fig.add_axes([.45,.08,.008,.14]);deg(ax,cax);ax.text(-.20,1.06,'D',fontsize=17,fontweight='bold',transform=ax.transAxes)
  ax=fig.add_axes([.57,.08,.38,.14]);pathways(ax);ax.text(-.17,1.06,'E',fontsize=17,fontweight='bold',transform=ax.transAxes)
- save(fig,out,'Figure3',png)
+ from matplotlib.transforms import Bbox
+ out=Path(out);out.mkdir(parents=True,exist_ok=True)
+ fig.canvas.draw();tight=fig.get_tightbbox(fig.canvas.get_renderer()).padded(.1)
+ scale=tight.width/1500
+ boxes={'B':(350,0,1500,315),'C':(0,315,1500,1065),'D':(70,1068,780,1380),'E':(780,1068,1500,1445)}
+ for label,(x0,y0,x1,y1) in boxes.items():
+  box=Bbox.from_extents(tight.x0+x0*scale,max(tight.y0,tight.y1-y1*scale),min(tight.x1,tight.x0+x1*scale),tight.y1-y0*scale)
+  fig.savefig(out/f'Figure3{label}.pdf',bbox_inches=box)
+  if png:fig.savefig(out/f'Figure3{label}.png',bbox_inches=box,dpi=180)
+ plt.close(fig)

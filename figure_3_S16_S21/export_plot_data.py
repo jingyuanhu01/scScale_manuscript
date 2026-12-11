@@ -19,7 +19,7 @@ def read(p,**kw):
  p=Path(p);sources[str(p.relative_to(R))]=hashlib.sha256(p.read_bytes()).hexdigest()
  return pd.read_csv(p,**kw)
 def save(stage,name,frame):
- dest=HERE/stage/'plot_data'/name;dest.parent.mkdir(parents=True,exist_ok=True)
+ dest=HERE/'data'/(stage[:2]+'_'+name);dest.parent.mkdir(parents=True,exist_ok=True)
  frame.to_csv(dest,index=False,compression={'method':'gzip','mtime':0} if name.endswith('.gz') else None)
  exports[str(dest.relative_to(HERE))]={'sha256':hashlib.sha256(dest.read_bytes()).hexdigest(),'rows':len(frame),'columns':list(frame.columns)}
 s='02_scaling_law_fits'

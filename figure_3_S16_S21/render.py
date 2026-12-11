@@ -5,7 +5,7 @@ from pathlib import Path
 
 def main():
  p=argparse.ArgumentParser(description=__doc__)
- p.add_argument('--output-dir',type=Path,default=Path(__file__).resolve().parent/'output')
+ p.add_argument('--output-dir',type=Path,default=Path(__file__).resolve().parent/'final')
  p.add_argument('--png',action='store_true',help='Also write optional PNG review copies')
  p.add_argument('--figure',choices=['all','3','S16-S20','S21'],default='all')
  a=p.parse_args();root=Path(__file__).resolve().parent

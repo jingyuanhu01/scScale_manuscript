@@ -8,7 +8,6 @@ from matplotlib.lines import Line2D
 import numpy as np
 import pandas as pd
 ROOT=Path(__file__).resolve().parent
-STAGES={p.name[:2]:p for p in ROOT.iterdir() if p.is_dir() and p.name[:2].isdigit()}
 FRACTIONS=(.15,.5,.8,1.)
 SEED=20260819
 TYPES=('TN','TCM','TEM','TEMRA','nTreg')
@@ -17,7 +16,7 @@ COLORS=dict(zip(TYPES,[['#9ECAE1','#6BAED6','#3182BD','#08519C'],['#A1D99B','#74
 PALETTE={1:'#2563eb',2:'#7c3aed',3:'#d4a72c',4:'#0891b2'}
 MODULE_NAMES={1:'Cytotoxic effector',2:'Activation / differentiation',3:'CCR7 / interferon',4:'Growth / metabolism'}
 plt.rcParams.update({'font.family':'DejaVu Sans','pdf.fonttype':42,'axes.spines.top':False,'axes.spines.right':False,'font.size':9})
-def read(stage,name):return pd.read_csv(STAGES[stage]/'plot_data'/name)
+def read(stage,name):return pd.read_csv(ROOT/'data'/(stage+'_'+name))
 def clean(ax):
  ax.set_xticks([]);ax.set_yticks([])
  for sp in ax.spines.values():sp.set_visible(False)

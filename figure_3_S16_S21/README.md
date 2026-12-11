@@ -1,33 +1,40 @@
 # Figure 3 and S16–S21
 
-Generate **only the seven final figures** from compact saved plotting data:
+Generate **only the final panels and supplementary figures** from compact saved plotting data:
 
 ```sh
 python -m pip install -r figure_3_S16_S21/requirements.txt
 python figure_3_S16_S21/render.py
 ```
 
-The output is `output/Figure3.pdf` and `output/FigureS16.pdf` through `FigureS21.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16-S20`, or `--figure S21` to render a subset.
+The output is `final/Figure3B.pdf` through `Figure3E.pdf` and `final/FigureS16.pdf` through `FigureS21.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16-S20`, or `--figure S21` to render a subset.
 
-Figure 3 is assembled directly in code, including its schematic. Its panel layout is a reproducible reconstruction, not a pixel-identical copy of the manually typeset manuscript. The final rank-one pseudotime fit is used in panel B; the main network uses the saved 0.20 edge threshold. S21 preserves its separate 0.25 decoded-network threshold.
+Figure 3 panels B–E are exported separately for assembly with your manual panel A. The final rank-one pseudotime fit is used in panel B; the main network uses the saved 0.20 edge threshold. S21 preserves its separate 0.25 decoded-network threshold.
 
-## Full analysis code
+## Structure
 
-The nine stage folders also retain the original analysis code, as requested. Plot-only duplicates, alternative styling notebooks, diagnostics, and unrelated result exports have been removed. Shared helpers are stored once; the optional analysis-layout utility restores them to their original locations.
+```text
+figure_3_S16_S21/
+  analysis/       Full analysis scripts and configuration; numbered 01–09
+  data/           Compact saved plotting tables; same stage prefixes
+  final/          Figure3B–E.pdf and FigureS16–S21.pdf
+  render.py       Render final figures from saved data
+  plot_*.py       Shared plotting code
+```
 
-| Stage | Analysis source | Final figure |
-|---|---|---|
-| [01. Download data](01_download_data/README.md) | Downloads and matrix/cohort preparation | Shared inputs |
-| [02. Scaling law fits](02_scaling_law_fits/README.md) | Molecular views and scScale fits, including rank-one pseudotime | 3B |
-| [03. Clustering analysis](03_clustering_analysis/README.md) | Clustering representations, snapshots, separation, ARI | 3C; S16–S17 |
-| [04. Trajectory analysis](04_trajectory_analysis/README.md) | Native pseudotime and Slingshot snapshots | 3C; S19 |
-| [05. Network analysis](05_network_analysis/README.md) | Native network representations, snapshots, Jaccard | 3C; S20 |
-| [06. DEG analysis](06_deg_analysis/README.md) | Paired-donor limma-voom detection and marker analyses | 3D; S18 |
-| [07. Pathway analysis](07_pathway_analysis/README.md) | Pseudobulk edgeR/fgsea and recovery probabilities | 3E |
-| [08. Additional task-specific metrics](08_additional_task_metrics/README.md) | The 56 metrics underlying five supplements | S16–S20 |
-| [09. scVI companion](09_scvi_companion/README.md) | Preparation, training, extraction, evaluation, fitting | S21 |
+## Analysis order
 
-`code/` is the full-analysis source; `plot_data/` is the minimal saved input to the fast renderer. These are different routes. Recomputing the analyses from raw counts, especially scVI training, is not the timed fast path and may take substantially longer.
+01. Download data
+02. Scaling law fits
+03. Clustering analysis
+04. Trajectory analysis
+05. Network analysis
+06. DEG analysis
+07. Pathway analysis
+08. Additional task-specific metrics
+09. scVI companion
+
+All retained full-analysis code is in `analysis/`, with its stage number at the beginning of each filename. `ANALYSIS_SOURCES.tsv` maps each file to its original location. Use the restoration utility before running the original scripts, because their imports and paths follow that historical layout.
 
 The original scripts have historical paths and prerequisites. To inspect or adapt them in their original layout, use a **new** destination:
 
