@@ -988,7 +988,17 @@
       "positive": "green",
       "negative": "red"
     },
-    "recovery_metric_unchanged": true,
-    "recovery_table_sha256": "f865fbb7fcb1d303fab4138c3366e6eaf32278fd6f7b5109ecb0c2731f708637"
+    "recovery_table_sha256": "0cf5e0b7188a4de79ac3ac05e0d13b11f1d9db07d78041fa094c88fe42c9d712",
+    "display_threshold_affects_recovery": false
+  },
+  "network_recovery": {
+    "reference": "full-depth scGPT scaling view",
+    "reference_view_id": "umi_12_rep_01",
+    "genes": 1688,
+    "top_edges": 10000,
+    "ranking": "absolute correlation; pair identity without sign",
+    "full_depth_overlap": 1.0,
+    "other_recovery_metrics_unchanged": true,
+    "model_inference_rerun": false
   }
 }

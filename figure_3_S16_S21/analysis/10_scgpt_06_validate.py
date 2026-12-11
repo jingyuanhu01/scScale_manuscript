@@ -16,6 +16,7 @@ info=pd.read_csv(W/'information.csv');assert len(info)==136 and np.isfinite(info
 fits=json.loads((W/'fit_diagnostics.json').read_text());assert len(fits)==4 and all(f['status']=='fitted' for f in fits.values())
 curves=pd.read_csv(W/'curves.csv');assert curves.task.nunique()==4 and np.isfinite(curves.I_fitted).all()
 recovery=pd.read_csv(W/'recovery.csv');assert len(recovery)==36 and np.isfinite(recovery.value).all()
+network_recovery=recovery[recovery.metric=='top_edge_overlap_fraction'].sort_values('depth_index');assert network_recovery.iloc[-1].value==1.0 and network_recovery.value.between(0,1).all()
 meta=json.loads((W/'PLOT_DATA.json').read_text())
 for name,record in meta.items():
  p=W/'plot_data'/name;t=pd.read_csv(p);assert hashlib.sha256(p.read_bytes()).hexdigest()==record['sha256'] and len(t)==record['rows']

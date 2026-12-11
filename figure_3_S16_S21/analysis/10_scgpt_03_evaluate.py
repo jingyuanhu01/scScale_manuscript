@@ -1,4 +1,4 @@
-"""Original-reference metrics, shared-gene scVI check, and own-reference MI inputs."""
+"""Count-reference ARI/PT, full-depth scGPT network recovery, and own-reference MI."""
 import sys,json
 from pathlib import Path
 import numpy as np
@@ -10,6 +10,38 @@ ROOT=Path('/n/holylabs/rongma_lab/Lab/scaling_law');W=ROOT/'jingyuan/figure3_scg
 sys.path.insert(0,str(SOURCE/'code'))
 from common import original,norm,NATIVE,BASE
 
+def network_reference(native):
+ anchor=native[native.sampling_rate==1]
+ assert len(anchor)==1, 'Require one full-depth scaling view'
+ view_id=anchor.iloc[0].view_id
+ with np.load(STORE/'outputs/native'/view_id/'features.npz') as f:
+  genes=f['gene'];edges=f['edges'];assert np.isfinite(edges).all()
+  top=np.argpartition(abs(edges),-10000)[-10000:]
+ return view_id,genes,top
+
+def update_network_only():
+ views=pd.read_csv(W/'views.csv');native=views[(views.cohort=='native')&(views.design=='scaling')]
+ anchor,genes,top=network_reference(native)
+ for name in ['metrics_by_view.csv','recovery.csv']:
+  backup=W/(name.removesuffix('.csv')+'_count_reference.csv')
+  if not backup.exists():backup.write_bytes((W/name).read_bytes())
+ raw=pd.read_csv(W/'metrics_by_view.csv',float_precision='round_trip');mask=raw.metric=='top_edge_overlap_fraction';before=raw[~mask].copy()
+ for row in native.itertuples():
+  with np.load(STORE/'outputs/native'/row.view_id/'features.npz') as f:
+   assert np.array_equal(genes,f['gene']) and np.isfinite(f['edges']).all()
+   query_top=np.argpartition(abs(f['edges']),-10000)[-10000:]
+  raw.loc[mask&(raw.view_id==row.view_id),'value']=len(np.intersect1d(top,query_top))/10000
+ pd.testing.assert_frame_equal(before,raw[~mask]);assert raw.loc[mask&(raw.view_id==anchor),'value'].item()==1
+ summary=pd.read_csv(W/'recovery.csv',float_precision='round_trip');previous=summary[summary.metric!='top_edge_overlap_fraction'].copy()
+ grouped=raw[mask].groupby('depth_index').value.agg(['mean','std']).fillna(0)
+ for idx,row in summary[summary.metric=='top_edge_overlap_fraction'].iterrows():
+  summary.loc[idx,['value','thinning_sd']]=grouped.loc[row.depth_index,['mean','std']].to_numpy()
+ pd.testing.assert_frame_equal(previous,summary[summary.metric!='top_edge_overlap_fraction'])
+ raw.to_csv(W/'metrics_by_view.csv',index=False);summary.to_csv(W/'recovery.csv',index=False)
+ receipt=dict(reference='full-depth scGPT scaling view',reference_view_id=anchor,genes=len(genes),top_edges=10000,ranking='absolute correlation; pair identity without sign',full_depth_overlap=1.0,other_recovery_metrics_unchanged=True,model_inference_rerun=False)
+ (W/'NETWORK_REFERENCE.json').write_text(json.dumps(receipt,indent=2)+'\n')
+ print(summary[summary.metric=='top_edge_overlap_fraction'].to_string(index=False),flush=True)
+
 def main():
  views=pd.read_csv(W/'views.csv');native=views[(views.cohort=='native')&(views.design=='scaling')]
  ref=np.load(STORE/'outputs/native/molecular_reference/features.npz');genes=ref['gene'];allgenes=pd.read_csv(SOURCE/'inputs/native/genes.csv').gene;ix=pd.Index(allgenes).get_indexer(genes);assert (ix>=0).all()
@@ -19,11 +51,12 @@ def main():
  cl=pd.read_csv(NATIVE/'02_clustering_representations/02_cluster_assignments.csv.gz');cl=cl[cl.view_id=='molecular_reference'].cluster.to_numpy()
  pt=pd.read_csv(NATIVE/'03_pseudotime_representations/03_pseudotime_values.csv.gz');pt=pt[pt.view_id=='molecular_reference'].pseudotime.to_numpy()
  global_points=pd.read_csv(BASE/'03_metric_relationship/results/01_global_rna_information/01_global_rna_information_points.csv').set_index('view_id')
+ _,network_genes,network_top=network_reference(native);assert np.array_equal(genes,network_genes)
  rows=[];points=[];scvi=[]
  for row in native.itertuples():
   out=STORE/'outputs/native'/row.view_id;assert (out/'FEATURES_SUCCESS').exists();f=np.load(out/'features.npz');assert np.array_equal(genes,f['gene'])
   query_top=np.argpartition(abs(f['edges']),-10000)[-10000:]
-  values={'adjusted_rand_index':adjusted_rand_score(cl,f['clusters']),'pseudotime_spearman':spearmanr(pt,f['pseudotime']).statistic,'top_edge_overlap_fraction':len(np.intersect1d(top,query_top))/10000}
+  values={'adjusted_rand_index':adjusted_rand_score(cl,f['clusters']),'pseudotime_spearman':spearmanr(pt,f['pseudotime']).statistic,'top_edge_overlap_fraction':len(np.intersect1d(network_top,query_top))/10000}
   for metric,value in values.items():rows.append(dict(view_id=row.view_id,depth_index=row.depth_index,U=row.U,metric=metric,value=value,input_rna_information=float(global_points.loc[row.view_id,'I_empirical'])))
   for task,key in [('latent','latent'),('clustering','clustering'),('pseudotime','pseudotime_basis'),('network','network')]:
    points.append(dict(cohort='native',design='scaling',target='scgpt_reference',task=task,view_id=row.view_id,depth_index=row.depth_index,sampling_rate=row.sampling_rate,umi_replicate=row.umi_replicate,U=row.U,rank=f[key].shape[1],n_entities=len(f[key])))
@@ -34,4 +67,6 @@ def main():
  summary=pd.DataFrame(rows).groupby(['metric','depth_index']).agg(value=('value','mean'),thinning_sd=('value','std'),n_thinning=('value','count'),input_rna_information=('input_rna_information','mean'),U=('U','mean')).reset_index().fillna(0);summary.to_csv(W/'recovery.csv',index=False)
  assert len(summary)==36 and np.isfinite(summary.select_dtypes('number')).all().all()
  print('EVALUATED',len(rows),'metrics; shared native network genes',len(genes),flush=True)
-if __name__=='__main__':main()
+if __name__=='__main__':
+ if '--network-only' in sys.argv:update_network_only()
+ else:main()

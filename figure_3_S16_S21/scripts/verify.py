@@ -36,6 +36,8 @@ def main():
  deg=read('06','detection.csv.gz');genes=deg.drop_duplicates('gene');assert len(genes)==4573 and (genes.direction=='Up').sum()==1983
  for stage in ['04','09','10']:
   c=read(stage,'centres.csv');e=read(stage,'edges.csv');assert len(c)==48 and len(e)==44 and c.is_root.sum()==4
+ network_recovery=read('10','recovery.csv');network_recovery=network_recovery[network_recovery.metric=='top_edge_overlap_fraction'].sort_values('depth_index')
+ assert network_recovery.iloc[-1].value==1 and network_recovery.value.between(0,1).all()
  q=read('02','05_pseudotime_parameters.csv').set_index('parameter').estimate
  c=read('02','05_pseudotime_curve.csv');points=read('02','05_pseudotime_mi_points.csv')
  ratio=float(q.I_infinity/np.interp(points.U.max(),c.U,c.I_fitted));assert 1.18<ratio<1.20

@@ -61,6 +61,7 @@ def main(out,png=False,model_name='scVI',stage='09',stem='FigureS21'):
         for f in FRACTIONS:ax.axvline(f,color='#C5CBD3',ls=':',lw=.7,zorder=0)
         # Leave room between the metric axes and the neighboring snapshot.
         position=ax.get_position();ax.set_position([position.x0,position.y0+.035,position.width*.78,position.height-.07])
+        if row==3 and model_name=='scGPT':ax.set_title('Reference: full-depth\nscGPT',fontsize=8,pad=8)
         if row==1:ax.text(-.28,1.30,'B',fontsize=23,fontweight='bold',transform=ax.transAxes)
     for j,f in enumerate(FRACTIONS):
         ax=fig.add_subplot(outer[1,j+1]);umap(ax,frames[j],bounds,size=9.36)
