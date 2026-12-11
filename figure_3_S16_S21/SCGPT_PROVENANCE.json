@@ -1,0 +1,976 @@
+{
+  "mode": "frozen pretrained inference only; no training or fine-tuning",
+  "checkpoint": "/n/holylabs/rongma_lab/Lab/scaling_law/foundation_panelB_gpu_transfer_bundle/Application/Layer 1A/models/scgpt_human/best_model.pt",
+  "checkpoint_sha256": "6cb5d451ab5c4b33eb673adbe4fddc61d2389df1b89b7651a9fe2e557572b922",
+  "checkpoint_config": {
+    "data_source": "/scratch/ssd004/datasets/cellxgene/scb_strict/human",
+    "save_dir": "/scratch/ssd004/datasets/cellxgene/save/cellxgene_census_human-May23-08-36-2023",
+    "load_model": null,
+    "n_hvg": null,
+    "valid_size_or_ratio": 0.003,
+    "dist_backend": "nccl",
+    "grad_accu_steps": 1,
+    "pad_token": "<pad>",
+    "input_style": "binned",
+    "input_emb_style": "continuous",
+    "n_bins": 51,
+    "max_seq_len": 1200,
+    "training_tasks": "both",
+    "dist_url": "tcp://gpu188.cluster.local:53833",
+    "mask_ratio": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "trunc_by_sample": true,
+    "vocab_path": "/scratch/ssd004/datasets/cellxgene/scFormer/scformer/tokenizer/default_census_vocab.json",
+    "rank": 0,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "epochs": 6,
+    "lr": 0.0001,
+    "scheduler_interval": 100,
+    "scheduler_factor": 0.99,
+    "warmup_ratio_or_step": 10000.0,
+    "no_cls": true,
+    "no_cce": true,
+    "fp16": true,
+    "fast_transformer": true,
+    "nlayers": 12,
+    "nheads": 8,
+    "embsize": 512,
+    "d_hid": 512,
+    "dropout": 0.2,
+    "n_layers_cls": 3,
+    "log_interval": 9000,
+    "save_interval": 27000,
+    "mask_value": -1,
+    "pad_value": -2,
+    "USE_CLS": false,
+    "USE_CCE": false,
+    "MVC": true,
+    "USE_GENERATIVE_TRAINING": true,
+    "world_size": 16,
+    "distributed": true,
+    "local_rank": 0,
+    "gpu": 0
+  },
+  "n_views": 43,
+  "coverage": {
+    "native": {
+      "total": 2000,
+      "mapped": 1688,
+      "unmapped": [
+        "AL645728.1",
+        "AL691432.2",
+        "AL590822.2",
+        "AL139246.3",
+        "AL513320.1",
+        "AL121992.3",
+        "AL450998.2",
+        "BX284668.5",
+        "AL031280.1",
+        "AL020996.1",
+        "AL139260.1",
+        "AL033527.3",
+        "AL606760.2",
+        "AC099791.2",
+        "AL359504.2",
+        "AL356488.2",
+        "KIAA1324",
+        "AL355488.1",
+        "AL365361.1",
+        "AL358072.1",
+        "AL592494.3",
+        "AC246785.3",
+        "AC239799.2",
+        "AC245297.3",
+        "HIST2H2BE",
+        "AL450992.1",
+        "AL358472.2",
+        "AL590560.1",
+        "AL451050.2",
+        "AL353708.3",
+        "FAM129A",
+        "AL512306.3",
+        "AC092803.2",
+        "AL592148.3",
+        "AL355472.1",
+        "AL390728.6",
+        "AC231981.1",
+        "AC108488.1",
+        "AL121658.1",
+        "AC006369.1",
+        "AC015982.1",
+        "AC016727.1",
+        "AC009501.1",
+        "AC133644.2",
+        "AC062029.1",
+        "AC017002.3",
+        "AC091488.1",
+        "AC078883.3",
+        "PDE11A",
+        "AC009948.4",
+        "SSFA2",
+        "AC114760.2",
+        "AC020571.1",
+        "AC013264.1",
+        "AC009950.1",
+        "AC104667.2",
+        "AC026202.2",
+        "AC126118.1",
+        "AC099778.1",
+        "CYB561D2-1",
+        "AC006252.1",
+        "ATXN7-1",
+        "AC097634.1",
+        "AC128687.2",
+        "AC093010.2",
+        "AC083798.2",
+        "AC092903.2",
+        "AC108673.3",
+        "H1FX",
+        "C3orf58",
+        "AC108718.1",
+        "AC084036.1",
+        "AC078795.2",
+        "AC069213.1",
+        "AC147067.1",
+        "LINC002481",
+        "AC104825.1",
+        "AC068620.2",
+        "H2AFZ",
+        "AC104779.1",
+        "AC095055.1",
+        "AC097534.2",
+        "AC091891.2",
+        "MARCH6",
+        "AC026801.2",
+        "AC008875.1",
+        "AC025171.2",
+        "AC008914.1",
+        "AC146944.4",
+        "AC116337.3",
+        "AC008906.1",
+        "AC010226.1",
+        "AC008549.2",
+        "AC008608.2",
+        "MATR3-1",
+        "TMEM173",
+        "AC114939.1",
+        "AL357054.4",
+        "AL008729.1",
+        "HIST1H4C",
+        "HIST1H2AC",
+        "HIST1H3E",
+        "HIST1H2BI",
+        "HIST1H2AG",
+        "HIST1H2AH",
+        "HIST1H2BO",
+        "AL662890.1",
+        "AL645939.4",
+        "AL662844.4",
+        "AL645933.2",
+        "AL035587.1",
+        "AL355353.1",
+        "AL021368.2",
+        "AL365226.2",
+        "Z97989.1",
+        "AL357060.1",
+        "AL022069.1",
+        "AL159163.1",
+        "AC004951.1",
+        "AC254629.1",
+        "AC078846.1",
+        "AC083862.2",
+        "AC004918.1",
+        "AC093726.2",
+        "CXorf21",
+        "AL445472.1",
+        "AL683813.1",
+        "AC069185.1",
+        "AC037459.2",
+        "AC037459.3",
+        "AF106564.1",
+        "AC026979.2",
+        "AC027702.1",
+        "AC107952.2",
+        "AC022182.2",
+        "AF117829.1",
+        "AP003352.1",
+        "AP003469.4",
+        "AP002852.1",
+        "AC104958.2",
+        "AC107375.1",
+        "AC067930.1",
+        "AL136979.1",
+        "AL133410.1",
+        "AL356481.1",
+        "AL161785.3",
+        "AL136141.1",
+        "AL157938.2",
+        "BX649632.1",
+        "AP006284.1",
+        "AC090587.1",
+        "AC006299.1",
+        "RARRES3",
+        "PLA2G16",
+        "AP001157.1",
+        "ORAOV1",
+        "AP000487.1",
+        "AP000787.1",
+        "AP004609.3",
+        "AP003392.5",
+        "AP000977.1",
+        "AP000866.5",
+        "AP000866.1",
+        "AL161935.3",
+        "AL135791.1",
+        "AC022390.1",
+        "AL731563.3",
+        "AC022400.6",
+        "AL603756.1",
+        "AC005842.1",
+        "AC006064.2",
+        "AC008115.4",
+        "LRMP",
+        "AC092794.1",
+        "AC087239.1",
+        "AC022364.1",
+        "AC023157.3",
+        "KIAA1551",
+        "AC016957.2",
+        "AC024257.3",
+        "FAM19A2",
+        "AC020656.2",
+        "AC011611.4",
+        "AC025164.1",
+        "AC079174.2",
+        "AC007541.1",
+        "AC084018.2",
+        "WDR66",
+        "AC055713.1",
+        "AC127070.2",
+        "AL162377.1",
+        "AL138694.1",
+        "AL356019.2",
+        "AL136295.5",
+        "AL132639.2",
+        "AL627171.1",
+        "AL356020.1",
+        "AL157756.1",
+        "AL359220.1",
+        "AL136038.3",
+        "AL139022.1",
+        "AC005480.1",
+        "AL137779.2",
+        "AL137779.1",
+        "AL133367.1",
+        "AC068446.2",
+        "PWAR6",
+        "C15orf53",
+        "AC018362.1",
+        "AC023034.1",
+        "AL031709.1",
+        "AC108134.3",
+        "AC108134.2",
+        "AC004494.1",
+        "AC138969.1",
+        "AC092375.2",
+        "AC092119.2",
+        "AC008731.1",
+        "AC109449.1",
+        "AC106739.1",
+        "AC138904.3",
+        "AC133550.2",
+        "AC009133.3",
+        "AC120114.1",
+        "AC002310.1",
+        "AC026471.4",
+        "AC023813.3",
+        "AC007342.4",
+        "AC007342.5",
+        "AC027682.4",
+        "AC009120.4",
+        "AC009163.7",
+        "AC009148.1",
+        "AC009113.1",
+        "AC137932.1",
+        "AC005696.4",
+        "AC004771.4",
+        "AC040977.1",
+        "AC016876.3",
+        "AC005224.3",
+        "AC093484.3",
+        "AC093484.2",
+        "AC122129.1",
+        "AC107982.3",
+        "AC007952.7",
+        "AC005697.2",
+        "AC005726.1",
+        "AC104984.3",
+        "AC116407.2",
+        "AC005899.8",
+        "AC022916.1",
+        "AC022706.1",
+        "SLFN12L",
+        "AC009283.1",
+        "AC003102.1",
+        "AC138150.1",
+        "AC015912.3",
+        "AC005962.1",
+        "AC005332.4",
+        "AC097641.2",
+        "AC087645.2",
+        "AC087741.1",
+        "AC124319.2",
+        "AP001178.2",
+        "AC027449.1",
+        "AC023043.1",
+        "AC006305.1",
+        "AC036176.1",
+        "AC068473.5",
+        "AL035563.1",
+        "AL031663.3",
+        "AL117379.1",
+        "AC005944.1",
+        "AC010503.4",
+        "AC008752.2",
+        "C19orf66",
+        "AC024575.1",
+        "AC092069.1",
+        "AC008764.8",
+        "AC092279.1",
+        "AC008555.5",
+        "HKR1",
+        "AC016590.3",
+        "AC093227.1",
+        "AC243960.1",
+        "AC010616.1",
+        "AC010331.1",
+        "AC008403.3",
+        "AC011468.5",
+        "AC006115.1",
+        "AC005261.3",
+        "AC005261.1",
+        "AC012313.8",
+        "AP000552.1",
+        "AC245452.1",
+        "AL022323.3",
+        "AL022323.4",
+        "AL022323.1",
+        "AC003681.1",
+        "PIK3IP1-AS1",
+        "Z95114.2",
+        "H1F0",
+        "AL031846.2",
+        "Z82206.1",
+        "AL022238.2",
+        "AL021453.1",
+        "AL118516.1",
+        "AL022328.4",
+        "U62317.2",
+        "AF129408.1",
+        "AP001059.3",
+        "AP001062.1"
+      ]
+    },
+    "network": {
+      "total": 1437,
+      "mapped": 1373,
+      "unmapped": [
+        "AL139246.5",
+        "AL450998.2",
+        "FAM69A",
+        "KIAA1324",
+        "AL365361.1",
+        "FAM129A",
+        "AL355472.1",
+        "AL390728.6",
+        "AC074117.1",
+        "AC068491.3",
+        "AC017002.3",
+        "AC114760.2",
+        "AC020571.1",
+        "AC013264.1",
+        "AC007038.2",
+        "CYB561D2",
+        "AC093010.2",
+        "MARCH6",
+        "AC008549.2",
+        "TMEM173",
+        "HIST1H4C",
+        "AL121944.1",
+        "AL662844.4",
+        "C6orf48",
+        "AL021368.2",
+        "DOPEY1",
+        "AC005070.3",
+        "AC016831.1",
+        "KIAA1147",
+        "CXorf21",
+        "AC026979.2",
+        "AC090152.1",
+        "AL162231.1",
+        "AL606807.1",
+        "AL157938.3",
+        "AC132192.2",
+        "AP001160.1",
+        "RARRES3",
+        "PLA2G16",
+        "AL603756.1",
+        "AC074032.1",
+        "AL359220.1",
+        "WARS",
+        "AC087190.1",
+        "AC133550.2",
+        "AC009093.2",
+        "AC009133.1",
+        "C16orf58",
+        "AC092140.1",
+        "SGK494",
+        "AC116407.2",
+        "AC008105.3",
+        "AC004687.1",
+        "KIAA1468",
+        "AC012615.1",
+        "C19orf66",
+        "AC092069.1",
+        "AC020916.1",
+        "AC008764.8",
+        "KIAA0355",
+        "AC005261.1",
+        "AC245060.5",
+        "Z93930.2",
+        "AL022238.2"
+      ]
+    },
+    "fixed_network_panel": {
+      "total": 100,
+      "mapped": 97,
+      "unmapped": [
+        "AC017002.3",
+        "TMEM173",
+        "WARS"
+      ]
+    }
+  },
+  "scientific_contract": {
+    "input": "same scVI matrices, cells, depth design and references",
+    "embedding": "official nonzero-gene CLS, 51 bins, max length 1200, L2 normalized",
+    "network": "pretrained MVC predicted binned expression; mapped genes only, no invented values for OOV genes",
+    "metrics": [
+      "ARI",
+      "pseudotime Spearman",
+      "top-10000 edge overlap"
+    ],
+    "training": false,
+    "random_seed": 20260819,
+    "batch_size": 32,
+    "inference_dtype": "autocast float16, same as official embedding path",
+    "zero_mapped_cells": "3 cells across all43views retained as CLS-only inputs; no fabricated gene counts"
+  },
+  "scscale_revision": "bde8995fa3e4c7435eeb0fc828fdd0af275dd638",
+  "validation": {
+    "status": "passed",
+    "frozen_views": 43,
+    "model_training": false,
+    "checkpoint_unchanged": true,
+    "information_points": 136,
+    "scaling_fits": 4,
+    "plot_tables": 9,
+    "shared_native_network_genes": 1688,
+    "snapshot_network_genes": 97
+  },
+  "fit_diagnostics": {
+    "latent": {
+      "status": "fitted",
+      "rmse": 0.1359,
+      "convergence": 0,
+      "asymptote_at_upper_bound": false
+    },
+    "clustering": {
+      "status": "fitted",
+      "rmse": 0.0739,
+      "convergence": 0,
+      "asymptote_at_upper_bound": false
+    },
+    "pseudotime": {
+      "status": "fitted",
+      "rmse": 0.1494,
+      "convergence": 0,
+      "asymptote_at_upper_bound": false
+    },
+    "network": {
+      "status": "fitted",
+      "rmse": 0.9643,
+      "convergence": 0,
+      "asymptote_at_upper_bound": true
+    }
+  },
+  "legacy_estimator_check": [
+    {
+      "task": "clustering",
+      "stored_I_raw": "0.95359321390017",
+      "recomputed_I_raw": "0.95359321390017",
+      "requested_rank": "4",
+      "r_eff": "3",
+      "absolute_difference": "0"
+    },
+    {
+      "task": "pseudotime",
+      "stored_I_raw": "0.423219115813302",
+      "recomputed_I_raw": "0.423219115813302",
+      "requested_rank": "5",
+      "r_eff": "4",
+      "absolute_difference": "1.11022302462516e-16"
+    },
+    {
+      "task": "network",
+      "stored_I_raw": "3.03798902380699",
+      "recomputed_I_raw": "3.03798902380699",
+      "requested_rank": "8",
+      "r_eff": "7",
+      "absolute_difference": "0"
+    }
+  ],
+  "source_input_hashes": [
+    {
+      "index": 0,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "09af9605bb5192bb8d8f209bc67c52ecc897ec129d53bac1fccf791670c4b610"
+    },
+    {
+      "index": 1,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "4493d22bf4a7949e155bca93370b5051520e7898becedca7eae0864dc710b1be"
+    },
+    {
+      "index": 2,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 1,
+      "sha256": "949f6110813794f1a731d9afbf8e3a5b3fa813b3736be0f19338c39d795edc5e"
+    },
+    {
+      "index": 3,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "14b21ad31373eeeb84b1e933ae6705c6ce42ddbab2e8fff5b83e794080d53c32"
+    },
+    {
+      "index": 4,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "4f4fc76af1b2abeeee8d2635e2d6949fb41ae84efd535316cac2428f992050dc"
+    },
+    {
+      "index": 5,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "d1221eebc9fc4ca7b7303b87dfdba306c094a7234ef1d6206eb3ef31822ff594"
+    },
+    {
+      "index": 6,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "8e7faf54d1c539cd986e69e4b35815dd0822eceb06d68364656ad378703ae2ee"
+    },
+    {
+      "index": 7,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "ef35681dce251b8376fcb288d153f50e605b3d6ef292d4abcb2d04e9a0c2a395"
+    },
+    {
+      "index": 8,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "6a3fc58f67829a8061a35b04678e51870492a916d81de0648b11e5f76f3e9dd3"
+    },
+    {
+      "index": 9,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "915486e457998af1247f5597714142fddb37ce1f71a69685db71c7a646ce28cd"
+    },
+    {
+      "index": 10,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "93112caa6d6f82ffac8ad5d98076528498107f7e97d2a5cad3f3251d5a418a5d"
+    },
+    {
+      "index": 11,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "b7f440bb39d86078bbb03bf7b632485584dc57ac54790edd9197d923f30f64f0"
+    },
+    {
+      "index": 12,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "2a2548ff199cb66018e839497f52795b1c463ae5dea19b9ccb39d67b725184bc"
+    },
+    {
+      "index": 13,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "7eaa792f765156beee34a7e83963102c8ed167630493c9279fd8637cc26563c7"
+    },
+    {
+      "index": 14,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "7a8ed7ed60493763411012fba7592af84dddda9a92d4d6cc9722508a7d32b666"
+    },
+    {
+      "index": 15,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "61b36351d74f97709c0d9880fb4e8d3370ae273b7a609a51b399a4e165894751"
+    },
+    {
+      "index": 16,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "595c0e7bb8af923839884700455478f84072aefdef515eca5a15a329de46edfa"
+    },
+    {
+      "index": 17,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "5d4baca105d3ec495aef9704777fcffb3e92ca49d768b13cca7bd44105499071"
+    },
+    {
+      "index": 18,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "1cb5138a402e3e949c702b3eeeaa0823958b97c5e2b91e378a58b8c11016bc3b"
+    },
+    {
+      "index": 19,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "a81a9c4511ab1e33fa0e17b07cad7d62be4c8d04c0f74261be1e2249f9d7a3b2"
+    },
+    {
+      "index": 20,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "71c30c879cf88adc5dbee5c303db7922717ae82d424e2920a1753d5c379f272d"
+    },
+    {
+      "index": 21,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "1f631f0a6ae86852586a2e9dfa94cf27d11e631b661b5a92ffb6975139572492"
+    },
+    {
+      "index": 22,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "b8757172f542ecdf8a1e6484fb2fe5a420c91d9e26897e26ac00f067ac027964"
+    },
+    {
+      "index": 23,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "d12ed61ae16da56dcf48b16a7e109fccf125d21b38c81be6d25c2e85e860c9f7"
+    },
+    {
+      "index": 24,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "4d7f4864c424319b4eb2b0382b73093ada134aa7a212cb34c8e77c3506f96479"
+    },
+    {
+      "index": 25,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "605aea153298aa0149bae8230d390f1c2c28d14d1bbafbc674f8bc5167af3998"
+    },
+    {
+      "index": 26,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "e54c9b3c6a33248c2f1738fcf9bfbc4a2d1aabc0d51a792744ae8333c743e068"
+    },
+    {
+      "index": 27,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "4cea7f7c58c7f55d5993e72594260a313cca6c38b977b66cccc64143e7073df0"
+    },
+    {
+      "index": 28,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "5d73888b64265de3bb618a1199a94e7d08b5aba0ee1e1d23268252c83f4a4b16"
+    },
+    {
+      "index": 29,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "089bc4a371faee6156b69625ba6fe719dc51567f750ab5de0dcfea987b4ee4fd"
+    },
+    {
+      "index": 30,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "bb3821d6c11477a67927368ab83dae871ed4d72464e1b1b1c9fc7dbf050b483e"
+    },
+    {
+      "index": 31,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "0ff1962baff8e791b10a897628f6665bea77f50a6d8439d5ca2d9c642381f2b3"
+    },
+    {
+      "index": 32,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "0f989ee42a638612145d01946ad1c188fef7ea5fbaf1624afb653c4cebc50d38"
+    },
+    {
+      "index": 33,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "2335c7c5884e1dfa0f24c72e3743ac31511a13f3866887221e4814fb77129ada"
+    },
+    {
+      "index": 34,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "e6c5a9ff776b416c84aa977843328566df75418dfbc31b7d8b131d1313b00230"
+    },
+    {
+      "index": 35,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 1,
+      "sha256": "a684b80faceb5e980c1aeaf543a6bf58e457cb27bb598112222977880af87009"
+    },
+    {
+      "index": 36,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "92b6a98dc66804fc71e0fbb9a0eabdf4fcfc429d30568abb0755513ea91fdde4"
+    },
+    {
+      "index": 37,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "8f99714167f9cafeacc30233fc97dd679daf72c71714b5f4be6de1a5307986b7"
+    },
+    {
+      "index": 38,
+      "shape": [
+        5868,
+        2000
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "e6c5a9ff776b416c84aa977843328566df75418dfbc31b7d8b131d1313b00230"
+    },
+    {
+      "index": 39,
+      "shape": [
+        10000,
+        1437
+      ],
+      "zero_mapped_cells": 1,
+      "sha256": "7442d035c6bee8b4a6ef33f28577d2bc3704bde6a61e1f6a9b9c191cd92a820b"
+    },
+    {
+      "index": 40,
+      "shape": [
+        10000,
+        1437
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "fa166e8ca772279234d2093a303cc9931e4c09a62d2b62e4f9f9002632229199"
+    },
+    {
+      "index": 41,
+      "shape": [
+        10000,
+        1437
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "93eebc361ca7ce27226c4a50a00217f1a9feff0833ca3caed8192fd66a326e9e"
+    },
+    {
+      "index": 42,
+      "shape": [
+        10000,
+        1437
+      ],
+      "zero_mapped_cells": 0,
+      "sha256": "c11b7760d1968823befb3e4db4838f1a2dc82ec10f089d406f00bcc9b4ccdfef"
+    }
+  ],
+  "scvi_shared_gene_network_overlap": [
+    {
+      "depth_index": 1,
+      "value": 0.29255555555555557
+    },
+    {
+      "depth_index": 2,
+      "value": 0.3472111111111111
+    },
+    {
+      "depth_index": 3,
+      "value": 0.33736666666666665
+    },
+    {
+      "depth_index": 4,
+      "value": 0.33134444444444444
+    },
+    {
+      "depth_index": 5,
+      "value": 0.3347888888888889
+    },
+    {
+      "depth_index": 6,
+      "value": 0.3478222222222222
+    },
+    {
+      "depth_index": 7,
+      "value": 0.3159666666666667
+    },
+    {
+      "depth_index": 8,
+      "value": 0.3047888888888889
+    },
+    {
+      "depth_index": 9,
+      "value": 0.2859111111111111
+    },
+    {
+      "depth_index": 10,
+      "value": 0.2647111111111111
+    },
+    {
+      "depth_index": 11,
+      "value": 0.2278
+    },
+    {
+      "depth_index": 12,
+      "value": 0.2157
+    }
+  ]
+}

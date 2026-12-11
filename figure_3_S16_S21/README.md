@@ -7,7 +7,7 @@ python -m pip install -r figure_3_S16_S21/requirements.txt
 python figure_3_S16_S21/scripts/render.py
 ```
 
-The output is `final/Figure3B.pdf` through `Figure3E.pdf` and the consolidated `final/FigureS16.pdf` and scVI `final/FigureS21.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16`, or `--figure S21` to render a subset.
+The output is `final/Figure3B.pdf` through `Figure3E.pdf` and the consolidated `final/FigureS16.pdf` and scVI `final/FigureS21.pdf`, plus the pretrained scGPT comparison `final/FigureS21_scGPT.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16`, `--figure S21`, or `--figure scGPT` to render a subset.
 
 Figure 3 panels B–E are exported separately for assembly with your manual panel A. The final rank-one pseudotime fit is used in panel B; the main network uses the saved 0.20 edge threshold. S21 preserves its separate 0.25 decoded-network threshold.
 
@@ -15,9 +15,9 @@ Figure 3 panels B–E are exported separately for assembly with your manual pane
 
 ```text
 figure_3_S16_S21/
-  analysis/       Full analysis scripts and configuration; numbered 01–09
+  analysis/       Full analysis scripts and configuration; numbered 01–10
   data/           Compact saved plotting tables; same stage prefixes
-  final/          Figure3B–E.pdf, FigureS16.pdf, FigureS21.pdf
+  final/          Figure3B–E.pdf, FigureS16.pdf, FigureS21.pdf, FigureS21_scGPT.pdf
   scripts/        Rendering, export, restoration, and validation utilities
 ```
 
@@ -32,6 +32,7 @@ figure_3_S16_S21/
 07. Pathway analysis
 08. Additional task-specific metrics
 09. scVI companion
+10. Pretrained scGPT companion
 
 All retained full-analysis code is in `analysis/`, with its stage number at the beginning of each filename. `ANALYSIS_SOURCES.tsv` maps each file to its original location. Use the restoration utility before running the original scripts, because their imports and paths follow that historical layout.
 
@@ -49,7 +50,7 @@ This only copies code/configuration files and rewrites the historical root paths
 python figure_3_S16_S21/scripts/verify.py
 ```
 
-[ANALYSIS_SOURCES.tsv](ANALYSIS_SOURCES.tsv) records source paths, hashes and the small final-output changes. [PLOT_DATA.json](PLOT_DATA.json) records the source hashes and the 37 retained plotting tables. [render_receipt.json](render_receipt.json) gives the measured PDF-only rendering time; [validation.json](validation.json) gives package and figure checks. The full raw-data analyses were not rerun during minimization.
+[ANALYSIS_SOURCES.tsv](ANALYSIS_SOURCES.tsv) records source paths, hashes and the small final-output changes. [PLOT_DATA.json](PLOT_DATA.json) records the source hashes and the 46 retained plotting tables. [render_receipt.json](render_receipt.json) gives the measured PDF-only rendering time; [validation.json](validation.json) gives package and figure checks. The full raw-data analyses were not rerun during minimization.
 
 Only final PDFs are stored. Raw counts, intermediate matrices, model checkpoints, training exports, review plots, and duplicate PNGs remain outside the upload package. The previous larger bundle is archived outside the repository.
 
@@ -62,3 +63,11 @@ Figure S16 now replaces the former Figures S16–S20: five task rows and four me
 ## scVI companion layout
 
 S21 omits the workflow schematic and DEG/separation displays. The top row overlays global RNA information normalized to full depth (left axis) and scVI representation information in nats (right axis). The three task rows show clustering, trajectory, and decoded coexpression networks. Their recovery curves use saved ARI, pseudotime Spearman correlation, and top-10,000-edge overlap against the original count-based reference. Training seeds are averaged within each thinning replicate; error bars are the standard deviation across thinning replicates. The recovery x-axis uses the saved global RNA information divided by its value at the highest depth. These metrics are not evaluated against the scVI reference; network overlap is not Jaccard.
+
+## Pretrained scGPT comparison
+
+`final/FigureS21_scGPT.pdf` uses the same layout and metric definitions as the preserved scVI `FigureS21.pdf`. Render it with `python figure_3_S16_S21/scripts/render.py --figure scGPT`. Full inference/evaluation code has the `10_scgpt_` filename prefix in `analysis/`; compact display data has prefix `10_`.
+
+One official human scGPT checkpoint stays frozen across all 43 input views: no training or fine-tuning. Cell embeddings use official 51-bin nonzero-token input, CLS pooling, and L2 normalization. Latent information uses a 30-dimensional subspace of the 512-dimensional embeddings. The original count-based ARI and pseudotime targets are unchanged. Network overlap uses 1,688 shared native genes; snapshots retain 97 of the original 100 network genes. The scGPT MVC decoder predicts binned values rather than scVI count rates, so its networks use those predicted values directly. Three cells with no mapped counts retain CLS-only inputs. Display labels, depth views, MI estimator, scaling-fit settings, and network threshold are otherwise matched. Error bars reflect thinning replicates, not training seeds. The legacy scScale API is pinned to revision `bde8995fa3e4c7435eeb0fc828fdd0af275dd638` of https://github.com/ChesleaZ/scScale; `09_contract.R` checks its estimator against the original saved results before information fitting.
+
+[SCGPT_PROVENANCE.json](SCGPT_PROVENANCE.json) records the checkpoint hash, mapping exclusions, fixed inference configuration, input hashes, and completed validation. The source experiment also retains scVI network metrics recalculated on the shared gene set. The network-information asymptote reaches the configured fitting ceiling and is not identified over the observed depths; curves are shown only within that depth range. The pretrained model may have seen this public dataset during pretraining; this is a data-quality comparison, not an independent pretraining-data exclusion claim.

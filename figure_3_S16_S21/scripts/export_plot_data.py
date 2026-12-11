@@ -103,5 +103,9 @@ recovery=read(V/'03_metric_relationship/depth_summary.csv')
 recovery=recovery[(recovery.cohort=='native')&(recovery.design=='scaling')&(recovery.target=='original_reference')&recovery.metric.isin(['adjusted_rand_index','pseudotime_spearman','top_edge_overlap_fraction'])]
 assert len(recovery)==36
 save('09_scvi_companion','recovery.csv',recovery)
+# Frozen pretrained scGPT companion exports (computed separately; no training).
+scgpt=R/'jingyuan/figure3_scgpt_pretrained/plot_data'
+for name in ['snapshot_depths.csv','information.csv.gz','curves.csv','coordinates.csv.gz','centres.csv','edges.csv','network_nodes.csv','network_edges.csv.gz','recovery.csv']:
+ save('10_scgpt_companion',name,read(scgpt/name))
 (HERE/'PLOT_DATA.json').write_text(json.dumps({'sources':sources,'exports':exports,'source_root':str(R),'note':'Final display values only. No model training, information estimation, or scaling refit. scVI density curves and KMeans display centres extracted with original settings.'},indent=2)+'\n')
 print('Exported',len(exports),'final plotting tables')

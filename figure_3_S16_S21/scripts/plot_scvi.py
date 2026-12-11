@@ -3,22 +3,22 @@ import matplotlib as mpl
 from matplotlib.colors import Normalize
 from plot_style import *
 
-def main(out,png=False):
-    coords=read('09','coordinates.csv.gz');frames=[coords[coords.information_fraction==f] for f in FRACTIONS]
+def main(out,png=False,model_name='scVI',stage='09',stem='FigureS21'):
+    coords=read(stage,'coordinates.csv.gz');frames=[coords[coords.information_fraction==f] for f in FRACTIONS]
     umaps=[t[['umap_1','umap_2']].to_numpy() for t in frames];bounds=limits(frames)
     pt=read('04','pseudotime.csv.gz').set_index('cell_id').pseudotime;published=pt.loc[frames[0].cell_id].to_numpy()
-    centers=read('09','centres.csv');edges=read('09','edges.csv');trees=[]
+    centers=read(stage,'centres.csv');edges=read(stage,'edges.csv');trees=[]
     for f in FRACTIONS:
         c=centers[centers.information_fraction==f].sort_values('cluster_id');e=edges[edges.information_fraction==f]
         trees.append((c[['umap_1','umap_2']].to_numpy(),list(zip(e.source,e.target)),int(c.loc[c.is_root,'cluster_id'].iloc[0])))
-    panel=read('09','network_nodes.csv');net_edges=read('09','network_edges.csv.gz')
+    panel=read(stage,'network_nodes.csv');net_edges=read(stage,'network_edges.csv.gz')
     fig=plt.figure(figsize=(16,14));outer=fig.add_gridspec(4,6,width_ratios=[.82,1,1,1,1,.65],height_ratios=[1.05,1.25,1.25,1.25],hspace=.40,wspace=.035,left=.065,right=.98,top=.94,bottom=.045)
     top=outer[0,:].subgridspec(1,4,wspace=.65)
     global_curve=read('02','07_umi_anchored_curve.csv')
-    selected=read('09','snapshot_depths.csv');full=float(selected.iloc[-1].target_median_hvg_umi)
+    selected=read(stage,'snapshot_depths.csv');full=float(selected.iloc[-1].target_median_hvg_umi)
     global_y=global_curve.I_fitted.to_numpy();zero=np.interp(0,global_curve.U,global_y)
     anchor=np.interp(full,global_curve.U,global_y)
-    info=read('09','information.csv.gz');curves=read('09','curves.csv')
+    info=read(stage,'information.csv.gz');curves=read(stage,'curves.csv')
     tasks=[('clustering','Clustering information'),('pseudotime','Pseudotime information'),
            ('network','Network information'),('latent','Latent-subspace information (30D)')]
     for k,(task,title) in enumerate(tasks):
@@ -31,15 +31,15 @@ def main(out,png=False):
         for _,r in selected.iterrows():
             ax.axvline(r.target_median_hvg_umi,color='#C5CBD3',ls=':',lw=.7,zorder=0)
         right=ax.twinx();plot_information(right,info,curves,task,title)
-        right.set_ylabel('scVI information (nats)',color='#28748E',fontsize=9)
+        right.set_ylabel(f'{model_name} information (nats)',color='#28748E',fontsize=9)
         right.tick_params(axis='y',labelcolor='#28748E',labelsize=8)
         right.spines['right'].set_visible(True)
         right.spines['right'].set_color('#28748E');ax.spines['left'].set_color('#B2182B')
         if k==0:ax.text(-.22,1.12,'A',fontsize=23,fontweight='bold',transform=ax.transAxes)
     fig.legend(handles=[Line2D([],[],color='#B2182B',lw=1.8,label='Global RNA information (left axis)'),
-                        Line2D([],[],color='#28748E',marker='o',lw=1.3,label='scVI representation information (right axis)')],
+                        Line2D([],[],color='#28748E',marker='o',lw=1.3,label=f'{model_name} representation information (right axis)')],
                loc='upper center',bbox_to_anchor=(.52,.978),ncol=2,frameon=False,fontsize=10)
-    recovery=read('09','recovery.csv')
+    recovery=read(stage,'recovery.csv')
     for row,metric,label in [(1,'adjusted_rand_index','ARI'),(2,'pseudotime_spearman',r'Spearman $\rho$'),(3,'top_edge_overlap_fraction','Top-edge overlap')]:
         ax=fig.add_subplot(outer[row,0]);d=recovery[recovery.metric==metric].sort_values('depth_index')
         x=d.input_rna_information.to_numpy();x=x/x[-1]
@@ -67,9 +67,10 @@ def main(out,png=False):
         ax.text(.80,.76-i*.105,label,fontsize=9,va='center',transform=ax.transAxes)
     ax=fig.add_subplot(outer[2,5]);ax.axis('off');cax=ax.inset_axes([.28,.15,.10,.70]);fig.colorbar(mpl.cm.ScalarMappable(norm=Normalize(0,1),cmap='viridis'),cax=cax,ticks=[0,.5,1],label='Activation pseudotime')
     ax=fig.add_subplot(outer[3,5]);ax.axis('off');handles=[Line2D([],[],marker='o',lw=0,color=PALETTE[k],label=v) for k,v in MODULE_NAMES.items()];handles += [Line2D([],[],color='#2e8b57',label='Positive correlation'),Line2D([],[],color='#d1495b',label='Negative correlation')];ax.legend(handles=handles,loc='center left',fontsize=8,frameon=False)
-    fig.suptitle('Biological task recovery through scVI',fontsize=19,y=.995)
-    fig.text(.065,.014,'Snapshot columns: original input-RNA MI levels. Display: prespecified seed 0. Trajectory color: published activation pseudotime. Network: decoded coexpression.',fontsize=9)
-    save(fig,out,'FigureS21',png)
+    fig.suptitle(f'Biological task recovery through {model_name}',fontsize=19,y=.995)
+    display='prespecified seed 0' if model_name=='scVI' else 'frozen pretrained model; fixed layout seeds'
+    fig.text(.065,.014,f'Snapshot columns: original input-RNA MI levels. Display: {display}. Trajectory color: published activation pseudotime. Network: decoded coexpression.',fontsize=9)
+    save(fig,out,stem,png)
 
 def plot_information(ax,info,curves,task,title):
     d=info[info.task==task].groupby(['depth_index','view_id']).agg(U=('U','mean'),I=('I_empirical','mean')).reset_index();s=d.groupby('depth_index').agg(U=('U','mean'),I=('I','mean'),sd=('I','std')).fillna(0);ax.errorbar(s.U,s.I,yerr=s.sd,fmt='o',ms=3,color='#28748E',elinewidth=.8,capsize=2)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check compact plot data, retained analysis source, and the six final PDFs."""
+"""Check compact plot data, retained analysis source, and the seven final PDFs."""
 import ast,csv,hashlib,json,re,sys
 from pathlib import Path
 import numpy as np
@@ -34,13 +34,13 @@ def main():
  coords=read('03','coordinates.csv.gz');assert len(coords)==4*5868
  assert not coords[['cell_id','level_index']].duplicated().any()
  deg=read('06','detection.csv.gz');genes=deg.drop_duplicates('gene');assert len(genes)==4573 and (genes.direction=='Up').sum()==1983
- for stage in ['04','09']:
+ for stage in ['04','09','10']:
   c=read(stage,'centres.csv');e=read(stage,'edges.csv');assert len(c)==48 and len(e)==44 and c.is_root.sum()==4
  q=read('02','05_pseudotime_parameters.csv').set_index('parameter').estimate
  c=read('02','05_pseudotime_curve.csv');points=read('02','05_pseudotime_mi_points.csv')
  ratio=float(q.I_infinity/np.interp(points.U.max(),c.U,c.I_fitted));assert 1.18<ratio<1.20
- expected={f'Figure3{panel}.pdf' for panel in 'BCDE'}|{'FigureS16.pdf','FigureS21.pdf'}
- actual={p.name for p in (root/'final').iterdir() if p.is_file()}
+ expected={f'Figure3{panel}.pdf' for panel in 'BCDE'}|{'FigureS16.pdf','FigureS21.pdf','FigureS21_scGPT.pdf'}
+ actual={p.name for p in (root/'final').iterdir() if p.is_file() and not p.name.startswith('.')}
  assert actual==expected,(actual,expected)
  for name in expected:assert (root/'final'/name).read_bytes().startswith(b'%PDF-')
  for md in root.rglob('*.md'):

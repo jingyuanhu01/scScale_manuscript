@@ -46,7 +46,16 @@
     "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_mi_points.csv": "ab2ca13210b9568f8712369c19f5298f14ecc16e683a38b529d2b97a8aa6b502",
     "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_curve.csv": "f3ce32739ead9dba9ac1e4b2bdd48de263b883721778890aa33942bc07967156",
     "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_parameters.csv": "b80857178ef7a2d77873b74a8aace9f8523e4c1647121c14704239d2b5db1679",
-    "jingyuan/figure3_scvi/03_metric_relationship/depth_summary.csv": "db8d64f146e6dcf415a865702a191aee3e89f0ffa10be13db3a673635214b534"
+    "jingyuan/figure3_scvi/03_metric_relationship/depth_summary.csv": "db8d64f146e6dcf415a865702a191aee3e89f0ffa10be13db3a673635214b534",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/centres.csv": "11db4341ef18e8bc0d7cdf6383ceb0e2e4d5e6369d45152eedb6170a479f045d",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/coordinates.csv.gz": "b5222c437de8921b16c3c23d817c2fe9647f249cd3b96fc8d44b6823534410f7",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/curves.csv": "1afec3b5dadddf2db063489f9e444286fbe0f615be539898f701b340645c820a",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/edges.csv": "6cc017e032e8df13b5a1c3b47e922e50d133141f662fa821f167bd0614aa8f71",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/information.csv.gz": "eddc909cbb3b12bf3cc6c7a1a4df06cd04e28a0d227ec94a632db230b1a7ecff",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/network_edges.csv.gz": "3de4885fee22fef4afbdf4e3ac90c5e6696edf7a4fda76ae5282b241f4acf876",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/network_nodes.csv": "83cb023764ca0e075ec90565f76b15185a649d308a629cd85160b664b3cc8f8f",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/recovery.csv": "f865fbb7fcb1d303fab4138c3366e6eaf32278fd6f7b5109ecb0c2731f708637",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/snapshot_depths.csv": "bb9d156c2389cdb0c7fb80241f8e852a4a4940d6ffaf07fb6bc202dd9ac07ec0"
   },
   "exports": {
     "data/02_07_empirical_umi_summary.csv": {
@@ -548,6 +557,112 @@
         "n_thinning",
         "input_rna_information",
         "U"
+      ]
+    },
+    "data/10_centres.csv": {
+      "sha256": "11db4341ef18e8bc0d7cdf6383ceb0e2e4d5e6369d45152eedb6170a479f045d",
+      "rows": 48,
+      "columns": [
+        "information_fraction",
+        "cluster_id",
+        "umap_1",
+        "umap_2",
+        "is_root"
+      ]
+    },
+    "data/10_coordinates.csv.gz": {
+      "sha256": "b5222c437de8921b16c3c23d817c2fe9647f249cd3b96fc8d44b6823534410f7",
+      "rows": 23472,
+      "columns": [
+        "cell_id",
+        "Cell_type",
+        "Time_point",
+        "information_fraction",
+        "umap_1",
+        "umap_2"
+      ]
+    },
+    "data/10_curves.csv": {
+      "sha256": "1afec3b5dadddf2db063489f9e444286fbe0f615be539898f701b340645c820a",
+      "rows": 2000,
+      "columns": [
+        "task",
+        "U",
+        "I_fitted"
+      ]
+    },
+    "data/10_edges.csv": {
+      "sha256": "6cc017e032e8df13b5a1c3b47e922e50d133141f662fa821f167bd0614aa8f71",
+      "rows": 44,
+      "columns": [
+        "information_fraction",
+        "source",
+        "target"
+      ]
+    },
+    "data/10_information.csv.gz": {
+      "sha256": "eddc909cbb3b12bf3cc6c7a1a4df06cd04e28a0d227ec94a632db230b1a7ecff",
+      "rows": 136,
+      "columns": [
+        "task",
+        "depth_index",
+        "view_id",
+        "U",
+        "I_empirical"
+      ]
+    },
+    "data/10_network_edges.csv.gz": {
+      "sha256": "3de4885fee22fef4afbdf4e3ac90c5e6696edf7a4fda76ae5282b241f4acf876",
+      "rows": 10001,
+      "columns": [
+        "information_fraction",
+        "source_gene",
+        "target_gene",
+        "correlation"
+      ]
+    },
+    "data/10_network_nodes.csv": {
+      "sha256": "83cb023764ca0e075ec90565f76b15185a649d308a629cd85160b664b3cc8f8f",
+      "rows": 97,
+      "columns": [
+        "gene",
+        "module",
+        "network_x",
+        "network_y"
+      ]
+    },
+    "data/10_recovery.csv": {
+      "sha256": "f865fbb7fcb1d303fab4138c3366e6eaf32278fd6f7b5109ecb0c2731f708637",
+      "rows": 36,
+      "columns": [
+        "metric",
+        "depth_index",
+        "value",
+        "thinning_sd",
+        "n_thinning",
+        "input_rna_information",
+        "U"
+      ]
+    },
+    "data/10_snapshot_depths.csv": {
+      "sha256": "bb9d156c2389cdb0c7fb80241f8e852a4a4940d6ffaf07fb6bc202dd9ac07ec0",
+      "rows": 4,
+      "columns": [
+        "level_index",
+        "target_information_fraction_of_full_depth",
+        "target_global_rna_information",
+        "target_cell_type_mi",
+        "target_median_hvg_umi",
+        "sampling_rate_of_query_pool",
+        "seed",
+        "median_hvg_umi_realized",
+        "mean_hvg_umi_realized",
+        "zero_hvg_umi_cells",
+        "cell_type_mi_empirical",
+        "cell_type_mi_fitted_at_realized_umi",
+        "fitted_information_fraction_realized",
+        "global_rna_information_fitted_at_realized_umi",
+        "global_recoverable_information_fraction_realized"
       ]
     }
   },
