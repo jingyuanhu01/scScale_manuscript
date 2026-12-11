@@ -31,8 +31,6 @@ def main(out,png=False,model_name='scVI',stage='09',stem='FigureS21'):
         for _,r in selected.iterrows():
             ax.axvline(r.target_median_hvg_umi,color='#C5CBD3',ls=':',lw=.7,zorder=0)
         if k==0:ax.text(-.22,1.12,'A',fontsize=23,fontweight='bold',transform=ax.transAxes)
-    fig.legend(handles=[Line2D([],[],color='#28748E',marker='o',lw=1.3,label=f'{model_name} representation information')],
-               loc='upper center',bbox_to_anchor=(.52,.978),frameon=False,fontsize=10)
     recovery=read(stage,'recovery.csv')
     for row,metric,label in [(1,'adjusted_rand_index','ARI'),(2,'pseudotime_spearman',r'Spearman $\rho$'),(3,'top_edge_overlap_fraction','Top-edge overlap')]:
         ax=fig.add_subplot(outer[row,0]);d=recovery[recovery.metric==metric].sort_values('depth_index')
@@ -61,12 +59,8 @@ def main(out,png=False,model_name='scVI',stage='09',stem='FigureS21'):
         for k,t in enumerate(TIMES):ax.scatter(.10+k*.19,.76-i*.105,s=20,color=COLORS[label][TIMES.index(t)],transform=ax.transAxes)
         ax.text(.80,.76-i*.105,label,fontsize=9,va='center',transform=ax.transAxes)
     ax=fig.add_subplot(outer[2,5]);ax.axis('off');cax=ax.inset_axes([.28,.15,.10,.70]);fig.colorbar(mpl.cm.ScalarMappable(norm=Normalize(0,1),cmap='viridis'),cax=cax,ticks=[0,.5,1],label='Activation pseudotime')
-    ax=fig.add_subplot(outer[3,5]);ax.axis('off');handles=[Line2D([],[],marker='o',lw=0,color=PALETTE[k],label=v) for k,v in MODULE_NAMES.items()];handles += [Line2D([],[],color='#2e8b57',label='Positive correlation'),Line2D([],[],color='#d1495b',label='Negative correlation')];ax.legend(handles=handles,loc='center left',fontsize=8,frameon=False)
-    if network_cutoff is not None:
-        ax.text(.02,.12,f'All depths: |r| ≥ {network_cutoff:.2f}\nOpacity increases with |r|',transform=ax.transAxes,fontsize=8,va='top')
+    ax=fig.add_subplot(outer[3,5]);ax.axis('off');handles=[Line2D([],[],marker='o',lw=0,color=PALETTE[k],label=v) for k,v in MODULE_NAMES.items()];handles += [Line2D([],[],color='#2e8b57',label='Positive correlation'),Line2D([],[],color='#d1495b',label='Negative correlation')];ax.legend(handles=handles,loc='center left',fontsize=8,frameon=False,title=r'Edges: $|r| \geq 0.20$',title_fontsize=8)
     fig.suptitle(f'Biological task recovery through {model_name}',fontsize=19,y=.995)
-    display='prespecified seed 0' if model_name=='scVI' else 'frozen pretrained model; fixed layout seeds'
-    fig.text(.065,.014,f'Snapshot columns: original input-RNA MI levels. Display: {display}. Trajectory color: published activation pseudotime. Network: decoded coexpression.',fontsize=9)
     save(fig,out,stem,png)
 
 def plot_information(ax,info,curves,task,title):
