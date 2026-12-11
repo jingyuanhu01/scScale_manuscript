@@ -25,8 +25,7 @@ for(axis in c('umi','cell')) {
  for(task in c('ADT','ATAC','CellType','Stimulation')) {
   b<-z[z$target==task,]
   if(axis=='umi') {
-   f<-fitcall(b,'umi',level_col='rho',d=meta$method_rank$effective_dimension,
-     n_reference=meta$design$umi_n_reference,n_starts=30,
+   f<-fitcall(b,'umi',level_col='rho',n_starts=30,
      seed=20260822L+match(task,c('ADT','ATAC','Stimulation','CellType')),control=list(maxit=10000))
    record(f,b,axis,task,'U','rho')
   } else {

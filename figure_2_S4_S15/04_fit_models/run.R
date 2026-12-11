@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # 04 — Fit every Figure 2 and S4–S15 model from the bundled scores.
 suppressPackageStartupMessages(library(scScale))
-stopifnot(as.character(packageVersion('scScale'))=='0.1.1')
+stopifnot(as.character(packageVersion('scScale'))=='0.2.1')
 self<-sub('^--file=','',grep('^--file=',commandArgs(FALSE),value=TRUE)[1])
 w<-normalizePath(file.path(dirname(self),'..'))
 run<-function(script,...) {
@@ -20,4 +20,5 @@ for(kind in c('curves','points','scores','parameters')) {
 }
 for(i in seq_len(nrow(read.delim(file.path(w,'inputs/sensitivity/jobs.tsv')))))run('04_fit_models/supplementary/fit_sensitivity.R',as.character(i))
 run('04_fit_models/supplementary/finish.R')
+run('validation/verify_equations.R')
 cat('Completed 275 Figure 2 fits and 198 supplementary sensitivity fits.\n')

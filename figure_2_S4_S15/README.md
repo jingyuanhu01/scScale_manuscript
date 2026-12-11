@@ -21,7 +21,7 @@ Steps 02–03 include the original sampling and representation code, saved cell 
 
 ## Models
 
-UMI and cell number are fitted independently. Batch laws use scores calculated after participant-wise centering of the native RNA representations; ADT normalization is unchanged. Figure 2F retains the original fixed-batch cell-number observations.
+The manuscript Equations 2–4 are fitted independently using scScale 0.2.1: cell number and batch number have three parameters, while UMI has four including D. Batch laws use scores calculated after participant-wise centering of the native RNA representations; ADT normalization is unchanged. Figure 2F retains the original fixed-batch cell-number observations.
 
 S4–S12 reuse the Figure 2 fits. S13–S15 vary scoring dimension: PCA, scGPT, Geneformer and Autoencoder use 5/10/20/30/50; scVI uses 5/10. UMI/cell target ranks remain fixed; S15 varies RNA and ADT ranks together. No joint fit is used.
 
@@ -33,6 +33,6 @@ S4–S12 reuse the Figure 2 fits. S13–S15 vary scoring dimension: PCA, scGPT, 
 
 Step 05 verifies input checksums, 473 fitted-score comparisons, convergence, and the output inventory. It writes `validation/latest.json`. Figure 2A is a manually assembled schematic and is not generated here. Other manuscript figures retain their original pipelines.
 
-Points/error bars show means ± SD. UMI/cell plots mark the largest observed resource value and dash the upper extrapolation. Cell plots begin at 100 cells (Figure 2F: 500). Some Autoencoder UMI asymptotes reach the configured ceiling, and Diffusion maps can predict negative values below the measured cell range; these are limitations of extrapolation, not modified observations. Parameter-identifiability diagnostics are retained.
+Points/error bars show means ± SD. UMI/cell plots mark the largest observed resource value and dash the upper extrapolation. Cell plots begin at 100 cells (Figure 2F: 500). Extrapolated ceilings may be weakly identified, and predictions below the observed range can be negative. Shape-parameter boundary diagnostics are retained; empirical scores are unchanged.
 
-Tested with R 4.4.3, ggplot2 4.0.3, and the Python versions in `../requirements.txt`. The exact scScale commit is recorded in `scscale-version.txt`.
+Tested with R 4.4.1, ggplot2 4.0.3, and the Python versions in `../requirements.txt`. The exact scScale commit is recorded in `scscale-version.txt`.

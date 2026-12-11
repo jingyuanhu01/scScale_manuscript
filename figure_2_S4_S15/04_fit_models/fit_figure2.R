@@ -25,8 +25,7 @@ for(axis in c('umi','cell')) {
  for(task in c('ADT','ATAC','CellType','Stimulation')) {
   b<-z[z$target==task,]
   if(axis=='umi') {
-   f<-fitcall(b,'umi',level_col='rho',d=meta$method_rank$effective_dimension,
-     n_reference=meta$design$umi_n_reference,n_starts=30,
+   f<-fitcall(b,'umi',level_col='rho',n_starts=30,
      seed=20260822L+match(task,c('ADT','ATAC','Stimulation','CellType')),control=list(maxit=10000))
    record(f,b,axis,task,'U','rho')
   } else {
@@ -39,7 +38,7 @@ for(axis in c('umi','cell')) {
 b<-read.delim(file.path(w,'inputs/batch_main_before_after.tsv'));b<-b[b$method==m,]
 stopifnot(nrow(b)==110,all(is.finite(b$after_MI)),max(b$max_batch_mean_after)<1e-8)
 b$I_empirical<-b$after_MI
-f<-fitcall(b,'batch',x_col='n_participants',n_reference=10000,n_starts=24)
+f<-fitcall(b,'batch',x_col='n_participants')
 record(f,b,'batch','ADT','n_participants')
 # Figure 2F: original fixed-batch cell experiment, independently refitted by stratum.
 if(m=='pca') {

@@ -27,7 +27,7 @@ plot_grid<-function(cv,pts,methods,axis,number,sensitivity=FALSE) {
   geom_line(data=subset(cv,x<=observed_max),aes(x,I_fitted,color=color),linewidth=.45)+
   geom_line(data=subset(cv,x>=observed_max & axis!='batch'),aes(x,I_fitted,color=color),linetype='dashed',linewidth=.45,show.legend=FALSE)+
   geom_point(data=pts,aes(x,mean,color=color),size=.6,show.legend=FALSE)+
-  facet_wrap(~subplot,ncol=if(axis=='batch')5 else 4,scales='free_y',axes='all',axis.labels='all')+
+  facet_wrap(~subplot,labeller=labeller(subplot=label_wrap_gen(width=26)),ncol=if(axis=='batch')5 else 4,scales='free_y',axes='all',axis.labels='all')+
   labs(x=switch(axis,umi='Median RNA UMI',cell='Number of cells',batch='Number of batches'),y=NULL)+
   theme_classic(base_size=8,base_family='sans')+
   theme(strip.background=element_blank(),strip.text=element_text(size=7.5,margin=margin(b=5)),axis.line=element_line(linewidth=.3),axis.ticks=element_line(linewidth=.3),axis.ticks.length=grid::unit(1,'mm'),axis.text=element_text(size=6.5,color='#333333'),axis.title=element_text(size=8),panel.spacing=grid::unit(12,'pt'),plot.margin=margin(5,20,5,5),legend.position=if(sensitivity)'bottom' else 'none',legend.text=element_text(size=7),legend.title=element_text(size=7),legend.key.height=grid::unit(7,'pt'),legend.key.width=grid::unit(14,'pt'))

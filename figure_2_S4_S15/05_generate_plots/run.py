@@ -6,6 +6,7 @@ import sys
 w=Path(__file__).resolve().parents[1]
 for name in ['Figure2','Supplementary']:(w/'output'/name).mkdir(parents=True,exist_ok=True)
 for command in [
+ ['Rscript',w/'validation/verify_equations.R',w],
  ['Rscript',w/'05_generate_plots/prepare_panels.R',w],
  [sys.executable,w/'05_generate_plots/finalize_submission.py',w],
  ['Rscript',w/'05_generate_plots/supplementary.R',w],
