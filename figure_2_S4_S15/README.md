@@ -28,7 +28,7 @@ S4–S12 reuse the Figure 2 fits. S13–S15 vary scoring dimension: PCA, scGPT, 
 ## Outputs
 
 - `output/Figure2/`: plots B–H plus the separate H legend; 8 PNG/PDF pairs.
-- `output/Supplementary/`: S4–S15; 12 PNG/PDF pairs.
+- `output/Supplementary/`: S4–S15; 12 PNG/PDF pairs named to match the manuscript TeX (see [filename map](05_generate_plots/supplementary_filenames.tsv)).
 - `04_fit_models/results/` and `04_fit_models/supplementary/results/`: fitted models, coefficients and diagnostics.
 
 Step 05 verifies input checksums, 473 fitted-score comparisons, convergence, and the output inventory. It writes `validation/latest.json`. Figure 2A is a manually assembled schematic and is not generated here. Other manuscript figures retain their original pipelines.

@@ -82,124 +82,125 @@
       "bytes": 22862
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S10.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/neural_networks_cell.pdf",
       "sha256": "87f3793f21244619857b8ecee19b6e339e4a63c1ee7e05013d242e1a3de8aaea",
       "bytes": 108868
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S10.png",
+      "file": "figure_2_S4_S15/output/Supplementary/neural_networks_cell.png",
       "sha256": "35d57ee11bc91510e5ed1c9b61006bfd78bd2c895e474497e38e817bebad0791",
       "bytes": 602909
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S11.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/foundation_models_cell.pdf",
       "sha256": "c718192a6bd813714b53cd2a55b42aae90a19f1a17229ddf5a8de53ff6a4e6a3",
       "bytes": 136314
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S11.png",
+      "file": "figure_2_S4_S15/output/Supplementary/foundation_models_cell.png",
       "sha256": "d52dbf48938331c6d1bbbf4be005c1a77678967bda0edacc5d84cf77f1812d31",
       "bytes": 603647
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S12.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/batch_scaling.pdf",
       "sha256": "4b581454373ab99f6eaeead5a59802c6a2902f4d784e98a233faa7f1efc9cbb8",
       "bytes": 75194
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S12.png",
+      "file": "figure_2_S4_S15/output/Supplementary/batch_scaling.png",
       "sha256": "dea759523b879b56921a147c7db9fcba8452bea31a7296bfaa0e902a73ea3dad",
       "bytes": 445281
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S13.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/scoring_dimension_umi.pdf",
       "sha256": "7e299ea08a17d57a03bbc7c81f062b425f90f88cd5ec479e29c28c4498a6cd61",
       "bytes": 197282
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S13.png",
+      "file": "figure_2_S4_S15/output/Supplementary/scoring_dimension_umi.png",
       "sha256": "023fc57cf351fc3a04d8f7d17c433168c473626adb833344e32c146fda9adc65",
       "bytes": 506620
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S14.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/scoring_dimension_cell.pdf",
       "sha256": "dbbb8339bda1e7e86a581da08808f2ab9ed33fffed0876756dcc2140c0a5dc38",
       "bytes": 199561
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S14.png",
+      "file": "figure_2_S4_S15/output/Supplementary/scoring_dimension_cell.png",
       "sha256": "1fdb79dbd30f3285bd1493252dd762055b2c8ded630a757ef7a2e57c26b129bf",
       "bytes": 488762
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S15.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/scoring_dimension_batch.pdf",
       "sha256": "e5b8ebfdf9b6eb0205a780c535ba3be2ff1012e2af497348988bd0aa7f250e09",
       "bytes": 63985
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S15.png",
+      "file": "figure_2_S4_S15/output/Supplementary/scoring_dimension_batch.png",
       "sha256": "be7620d401267d89c997ac97d3312cfca3c4679ccd43d2e676261b1d62be3089",
       "bytes": 130615
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S4.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/linear_umi.pdf",
       "sha256": "a0bb16c8b574f5759391d16ff462ae7412a9c816807817aa83911a30b4b090bd",
       "bytes": 55754
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S4.png",
+      "file": "figure_2_S4_S15/output/Supplementary/linear_umi.png",
       "sha256": "99bbbd173e2187ab20dfe2717acc0bcc5c8935260f8d707d006add35ed240e4e",
       "bytes": 264528
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S5.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/manifold_umi.pdf",
       "sha256": "946ab6a50237666f10ee400c44776701472c5606e712682b2bea3dc447ca381e",
       "bytes": 61213
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S5.png",
+      "file": "figure_2_S4_S15/output/Supplementary/manifold_umi.png",
       "sha256": "a3acde6848524ddda7ec49c3b432f83b0b3e08bda26a3f7fecd1263d8da79982",
       "bytes": 280441
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S6.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/neural_networks_umi.pdf",
       "sha256": "d671f882589e64106cae11294918ef9a3e574de69dbd95ab4fa3f2d1922df552",
       "bytes": 110132
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S6.png",
+      "file": "figure_2_S4_S15/output/Supplementary/neural_networks_umi.png",
       "sha256": "08718a37e34e1430432a91329c5c4478da80e89d9f2a8630234cdc7dd9c4c8a7",
       "bytes": 533097
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S7.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/foundation_models_umi.pdf",
       "sha256": "90c14fd139c90f90c9f78ad043ff92a9efeac533a4adce38ef0a40819c017fa3",
       "bytes": 105274
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S7.png",
+      "file": "figure_2_S4_S15/output/Supplementary/foundation_models_umi.png",
       "sha256": "b06ba69dcd9062e243e6d425926fe908d44c4645afd9270ba9cfb0aa9c712cef",
       "bytes": 519404
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S8.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/linear_cell.pdf",
       "sha256": "7cdef0609268f7009c63852d7e64bb596ccd7ef23ebfad5a55a3e8e990e68c44",
       "bytes": 77472
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S8.png",
+      "file": "figure_2_S4_S15/output/Supplementary/linear_cell.png",
       "sha256": "b06a26896f6abc753e11e4aa1c1a6d6181002d73a1adea112c65132a1165bcc1",
       "bytes": 305578
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S9.pdf",
+      "file": "figure_2_S4_S15/output/Supplementary/manifold_cell.pdf",
       "sha256": "8d688cebeeaaad680f0dfd7773d72e1baf21f342f204c467f1b7441914665077",
       "bytes": 66192
     },
     {
-      "file": "figure_2_S4_S15/output/Supplementary/Figure_S9.png",
+      "file": "figure_2_S4_S15/output/Supplementary/manifold_cell.png",
       "sha256": "f4b0cfa4b9ff8d5c3438674dba1d0465806537947766880154257f4fd99f5d4d",
       "bytes": 291581
     }
-  ]
+  ],
+  "supplementary_filenames": "Match the manuscript TeX; renamed without modifying image/PDF bytes."
 }

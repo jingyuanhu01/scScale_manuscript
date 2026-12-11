@@ -45,51 +45,51 @@
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S10.png",
+      "file": "Supplementary/neural_networks_cell.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S11.png",
+      "file": "Supplementary/foundation_models_cell.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S12.png",
+      "file": "Supplementary/batch_scaling.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S13.png",
+      "file": "Supplementary/scoring_dimension_umi.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S14.png",
+      "file": "Supplementary/scoring_dimension_cell.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S15.png",
+      "file": "Supplementary/scoring_dimension_batch.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S4.png",
+      "file": "Supplementary/linear_umi.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S5.png",
+      "file": "Supplementary/manifold_umi.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S6.png",
+      "file": "Supplementary/neural_networks_umi.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S7.png",
+      "file": "Supplementary/foundation_models_umi.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S8.png",
+      "file": "Supplementary/linear_cell.png",
       "pixel_identical": true
     },
     {
-      "file": "Supplementary/Figure_S9.png",
+      "file": "Supplementary/manifold_cell.png",
       "pixel_identical": true
     }
   ],
