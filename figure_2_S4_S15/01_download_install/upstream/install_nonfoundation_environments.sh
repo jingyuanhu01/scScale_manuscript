@@ -36,7 +36,7 @@ case "${SETUP_TASK:?Set SETUP_TASK}" in
         export PATH="$prefix/bin:$PATH"
         "$prefix/bin/Rscript" -e 'if (!requireNamespace("scDHA", quietly=TRUE)) install.packages("scDHA", repos="https://cloud.r-project.org")'
         "$prefix/bin/Rscript" -e 'if (!torch::torch_is_installed()) torch::install_torch()'
-        "$prefix/bin/Rscript" -e 'stopifnot(requireNamespace("glmpca", quietly=TRUE), requireNamespace("zinbwave", quietly=TRUE), requireNamespace("NMF", quietly=TRUE), requireNamespace("scDHA", quietly=TRUE))'
+        "$prefix/bin/Rscript" -e 'stopifnot(requireNamespace("glmpca", quietly=TRUE), requireNamespace("NMF", quietly=TRUE), requireNamespace("scDHA", quietly=TRUE))'
         ;;
     2)
         prefix="$ENV_ROOT/concerto-dca-tf24"

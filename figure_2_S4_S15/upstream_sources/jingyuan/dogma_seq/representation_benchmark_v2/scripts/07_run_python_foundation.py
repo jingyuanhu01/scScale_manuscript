@@ -121,63 +121,9 @@ def run_nicheformer(prepared: ad.AnnData, batch_size: int) -> tuple[np.ndarray, 
     }
 
 
-def run_tahoe(prepared: ad.AnnData, batch_size: int) -> tuple[np.ndarray, dict]:
-    import torch
-    from omegaconf import OmegaConf as om
-    from safetensors.torch import load_file
-    import tahoe_x1.model.blocks as tahoe_blocks
-    from tahoe_x1.model.model import ComposerTX
-    from tahoe_x1.tasks.emb_extractor import get_batch_embeddings
-    from tahoe_x1.tokenizer import GeneVocab
-
-    checkpoint = CHECKPOINTS / "tahoe_x1_70m"
-    model_config = om.load(checkpoint / "model_config.yml")
-    collator_config = om.load(checkpoint / "collator_config.yml")
-    vocab = GeneVocab.from_file(checkpoint / "vocab.json")
-    # FlashAttention is only a computational kernel. The cluster build lacks
-    # that optional extension, so use PyTorch SDPA with identical frozen weights.
-    model_config["attn_config"]["attn_impl"] = "torch"
-    model_config["attn_config"]["use_attn_mask"] = True
-    # Tahoe's encoder unconditionally prepares FlashAttention unpadding
-    # metadata even when the configured attention implementation is PyTorch.
-    # The torch kernel does not consume this optional metadata, so bypass that
-    # helper rather than requiring a different compiled attention backend.
-    tahoe_blocks.gen_flash_attn_padding_info = lambda **_: None
-    model_config["do_mlm"] = False
-    model_config["return_gene_embeddings"] = False
-    model = ComposerTX(model_config=model_config, collator_config=collator_config)
-    model.load_state_dict(load_file(checkpoint / "model.safetensors"), strict=True)
-    model.cuda().eval()
-
-    gene_names = prepared.var["ensembl_id"].astype(str).to_numpy()
-    gene_ids = np.asarray([vocab[g] if g in vocab else -1 for g in gene_names])
-    keep = gene_ids >= 0
-    model_input = prepared[:, keep].copy()
-    latent = get_batch_embeddings(
-        model_input,
-        model.model,
-        vocab,
-        model_config,
-        collator_config,
-        gene_ids=gene_ids[keep],
-        batch_size=batch_size,
-        num_workers=4,
-        prefetch_factor=4,
-        max_length=1024,
-    )
-    return np.asarray(latent, dtype=np.float32), {
-        "checkpoint": str(checkpoint / "model.safetensors"),
-        "official_api": "tahoe_x1.tasks.emb_extractor.get_batch_embeddings",
-        "batch_size": batch_size,
-        "genes_matched": int(keep.sum()),
-        "sequence_length": 1024,
-        "attention_kernel": "torch SDPA (frozen weights; FlashAttention unavailable)",
-    }
-
-
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--method", required=True, choices=["cellplm", "nicheformer", "tahoe_x1"])
+    parser.add_argument("--method", required=True, choices=["cellplm", "nicheformer"])
     parser.add_argument("--manifest-index", required=True, type=int)
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--seed", type=int, default=DEFAULT_SEED)
@@ -195,8 +141,6 @@ def main() -> None:
         latent, native = run_cellplm(prepared, args.batch_size)
     elif args.method == "nicheformer":
         latent, native = run_nicheformer(prepared, args.batch_size)
-    else:
-        latent, native = run_tahoe(prepared, args.batch_size)
     elapsed = time.time() - started
     metadata = {
         **dict(prepared.uns["representation_preprocessing"]),

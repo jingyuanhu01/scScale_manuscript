@@ -19,16 +19,6 @@ if (method == "glmpca") {
                 ctl = list(maxIter = 500, minIter = 50, batch_size = 1000,
                            verbose = FALSE))
   latent <- fit$factors
-} else if (method == "zinbwave") {
-  suppressPackageStartupMessages(library(SingleCellExperiment))
-  suppressPackageStartupMessages(library(zinbwave))
-  counts <- as(t(x), "dgCMatrix")
-  sce <- SingleCellExperiment(assays = list(counts = counts))
-  # The ZINB-WaVE vignette recommends epsilon=1e12 for general-purpose
-  # representations and explicitly supports MulticoreParam for large fits.
-  fit <- zinbwave(sce, K = 50, epsilon = 1e12, observationalWeights = FALSE,
-                  BPPARAM = BiocParallel::MulticoreParam(workers = 8), verbose = FALSE)
-  latent <- reducedDim(fit, "zinbwave")
 } else if (method == "scdha") {
   suppressPackageStartupMessages(library(scDHA))
   fit <- scDHA(x, k = 50, sparse = TRUE, ncores = 8L, gen_fil = TRUE,

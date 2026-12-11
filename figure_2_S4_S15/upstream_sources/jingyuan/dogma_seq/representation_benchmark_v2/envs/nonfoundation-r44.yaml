@@ -5,7 +5,6 @@ channels:
 dependencies:
   - r-base=4.4
   - r-glmpca=0.2.0
-  - bioconductor-zinbwave=1.28.0
   - r-nmf
   - r-matrix
   - r-remotes

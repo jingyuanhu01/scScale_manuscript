@@ -33,4 +33,5 @@ if a.overwrite:
 launch_batch_sizes={'cellplm':32,'nicheformer':32,'state':64,'scprint2':16,'transcriptformer':32}
 if a.method in launch_batch_sizes and not any(x=='--batch-size' or x.startswith('--batch-size=') for x in extra):
     command+=['--batch-size',launch_batch_sizes[a.method]]
-invoke(command+extra,root,a.dry_run)
+env_updates={'CUDA_VISIBLE_DEVICES':'','TF_CPP_MIN_LOG_LEVEL':'2'} if a.method in ['dca','scscope','saucie','graph_sc','concerto'] else {}
+invoke(command+extra,root,a.dry_run,env_updates)

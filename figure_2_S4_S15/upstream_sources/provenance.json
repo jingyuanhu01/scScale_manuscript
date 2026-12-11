@@ -6,11 +6,6 @@
       "original_sha256": "d2d0fad4881e192fa0d7f0ff05cfb14c9df232ba64bb6ba1d360cdaea26f5508"
     },
     {
-      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/02_preprocess_method_input.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/02_preprocess_method_input.py",
-      "original_sha256": "3127a8b59cc32d05362bc619ee5b8e3eed8940889d8cbe729982fe7824fa8beb"
-    },
-    {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/03_run_representation.py",
       "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/03_run_representation.py",
       "original_sha256": "8b4e07cfb683f480d324531a926b56812676b092d5e4273ccc42b04ac4f280b0"
@@ -151,29 +146,9 @@
       "original_sha256": "c2e76400bebb400c617be21ef27b9ab09837efb85e44b50c1d8ca902da9591ec"
     },
     {
-      "source": "jingyuan/combat_batch_scaling/representation_pipeline/02c_scgpt.py",
-      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/02c_scgpt.py",
-      "original_sha256": "1478df08f5457db09bf0031583656f16b81f31c85cdcc3e3e4cfb172bd7d2ec8"
-    },
-    {
-      "source": "jingyuan/combat_batch_scaling/representation_pipeline/02d_geneformer.py",
-      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/02d_geneformer.py",
-      "original_sha256": "62dc12dd0bbd840c9e30b6951668ae75b213e66d8ff565f20376d20bd244c4a9"
-    },
-    {
-      "source": "jingyuan/combat_batch_scaling/representation_pipeline/02e_scimilarity.py",
-      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/02e_scimilarity.py",
-      "original_sha256": "5ac09253cc82dfe3533ed4e22057a73041047e800aeedf68ced87b18c860b52a"
-    },
-    {
       "source": "jingyuan/combat_batch_scaling/representation_pipeline/10_run_expanded_representation.py",
       "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/10_run_expanded_representation.py",
       "original_sha256": "7d05ca0065cbe6e3b1366752f4d3ba41d53d8a3f92e383f47e101e5cbe7c118d"
-    },
-    {
-      "source": "jingyuan/combat_batch_scaling/scripts/build_combat_manifests.py",
-      "path": "upstream_sources/jingyuan/combat_batch_scaling/scripts/build_combat_manifests.py",
-      "original_sha256": "f1e7f6776179651dd4db37048299fc2a3bca4d40e9b6f57bc782ab00f093931a"
     },
     {
       "source": "jingyuan/combat_batch_scaling/manifests/sample_manifest.tsv",
@@ -526,5 +501,6 @@
     "Unify legacy foundation checkpoint paths under the model store.",
     "Reuse the frozen Figure 2F participant plan."
   ],
-  "reran_representations": false
+  "reran_representations": false,
+  "minimal_publication": "Unused wrappers and non-manuscript Tahoe/ZINB-WaVE branches removed; retained encoder parameters unchanged."
 }

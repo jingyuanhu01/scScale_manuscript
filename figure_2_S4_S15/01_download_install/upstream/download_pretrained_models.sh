@@ -90,15 +90,6 @@ download_scprint2() {
         2b586c144cf9a1f638b4b3e803554ebf6ce389f81c5f34179288a970addfd822
 }
 
-download_tahoe_x1() {
-    local base=https://huggingface.co/tahoebio/Tahoe-x1/resolve/d218a580b9c2500ae9dfc8367a398545e6f017a8/70m-model
-    local out="$CHECKPOINT_ROOT/tahoe_x1_70m"
-    fetch "$base/model.safetensors" "$out/model.safetensors" ee1cdfa841066b9bce9c3705b112b17a2b459750d20696cbfedc6a3c397686c9 || return 1
-    fetch "$base/collator_config.yml" "$out/collator_config.yml" || return 1
-    fetch "$base/model_config.yml" "$out/model_config.yml" || return 1
-    fetch "$base/vocab.json" "$out/vocab.json" || return 1
-}
-
 download_transcriptformer() {
     local out="$CHECKPOINT_ROOT/transcriptformer"
     local archive="$out/tf_sapiens.tar.gz"

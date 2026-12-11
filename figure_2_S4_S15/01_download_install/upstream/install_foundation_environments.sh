@@ -43,18 +43,6 @@ case "${SETUP_TASK:?Set SETUP_TASK}" in
     "$prefix/bin/python" -m pip install --upgrade --editable "$SOURCE/transcriptformer"
     "$prefix/bin/python" -m pip install "zarr<3"
     ;;
-  4)
-    prefix="$ENV_ROOT/foundation-tahoe-x1-py311"
-    make_venv "$prefix"
-    # The package's [gpu] dependency forces a source build of FlashAttention.
-    # Inference uses the numerically equivalent PyTorch SDPA kernel instead, so
-    # install the runtime interfaces without that optional compiled extension.
-    # llm-foundry 0.17 still imports pkg_resources, removed in setuptools 81.
-    "$prefix/bin/python" -m pip install "setuptools<81" omegaconf safetensors "antlr4-python3-runtime==4.9.3" boto3 "mosaicml-streaming>=0.11,<0.12" py-cpuinfo psutil "mosaicml>=0.28,<0.29" datasets \
-      gitpython beautifulsoup4 accelerate einops mlflow onnx onnxruntime sentencepiece slack-sdk tenacity typer
-    "$prefix/bin/python" -m pip install "llm-foundry==0.17.1" --no-deps
-    "$prefix/bin/python" -m pip install --no-deps --editable "$SOURCE/tahoe_x1"
-    ;;
   5)
     prefix="$ENV_ROOT/foundation-cellplm-py311"
     make_venv "$prefix"

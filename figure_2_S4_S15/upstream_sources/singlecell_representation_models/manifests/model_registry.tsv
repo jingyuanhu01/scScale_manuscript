@@ -7,6 +7,5 @@ scFoundation	foundation	legacy-pinned	legacy-pinned	models.ckpt	ready_symlink	Ex
 STATE	foundation	9bbfe78a434a55205e4de834e1ea99f85f7a3add	5a9a80f44f7ce32ce57059933ef0d735d7c10ce5	SE-600M epoch16 checkpoint plus protein embeddings	ready_verified_upstream	Weights carry non-commercial terms
 scPRINT-2	foundation	9dbc57acb66ec45cf0a8676740473e0328887188	8e1ad1a1bc40c1fc2f4f1700fe27923eea9a2bed	small-v2.ckpt	ready_verified_upstream	Official v2 default; no v2-medium artifact is published
 TranscriptFormer	foundation	c943a89a4de9511a8ab1010715bf1cfa8827cc99	official-S3-tf_sapiens	tf_sapiens	ready_recorded_local	Official S3 artifact; archive hash computed locally
-Tahoe-X1	foundation	167cc19fce5888c7738b0f73f61cb4a8d3d1d457	d218a580b9c2500ae9dfc8367a398545e6f017a8	70m-model safetensors bundle	ready_verified_upstream	Avoid redundant pickle checkpoint
 CellPLM	foundation	b59ee7688b1bd2a745856a610248b46f15019a22	official-Dropbox-bundle	20231027_85M checkpoint and config	ready_recorded_local	Version used by official cell-embedding tutorial; extract only explicit model files from Dropbox archive
 Nicheformer	foundation	485cadbc5caa15119adfd54228f8a8af835fcabc	0ba4ba162f9ad3d6c8b713761954c31be2fa69ed	official theislab/Nicheformer safetensors bundle	ready_verified_upstream	Current official Hugging Face distribution; technology mean requirement to be audited

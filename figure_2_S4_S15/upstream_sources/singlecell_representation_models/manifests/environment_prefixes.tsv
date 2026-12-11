@@ -11,6 +11,5 @@ foundation-classic-py311	$SCSCALE_PROJECT/singlecell_representation_models/envir
 foundation-state-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-state-py311	STATE-SE600M
 foundation-scprint2-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-scprint2-py311	scPRINT-2
 foundation-transcriptformer-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-transcriptformer-py311	TranscriptFormer
-foundation-tahoe-x1-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-tahoe-x1-py311	Tahoe-X1
 foundation-cellplm-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-cellplm-py311	CellPLM
 foundation-nicheformer-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-nicheformer-py311	Nicheformer

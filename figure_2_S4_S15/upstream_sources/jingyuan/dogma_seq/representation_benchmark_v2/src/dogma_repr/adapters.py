@@ -38,7 +38,6 @@ ADAPTERS = {
     "ica": _spec("ica", "linear", "scaled_log1p_hvg_2000", "de_novo_per_matrix", "modern-scvi-py311", "Same standardized log-HVG input as PCA"),
     "nmf": _spec("nmf", "linear", "log1p_hvg_2000", "de_novo_per_matrix", "modern-scvi-py311", "Nonnegative library-normalized log1p 2k-HVG matrix"),
     "glmpca": _spec("glmpca", "count_factor", "raw_hvg_2000", "de_novo_per_matrix", "nonfoundation-r44", "Raw integer counts on count-derived 2k HVGs"),
-    "zinbwave": _spec("zinbwave", "count_factor", "raw_hvg_2000", "de_novo_per_matrix", "nonfoundation-r44", "Raw integer counts on count-derived 2k HVGs; cells with zero counts after method-specific HVG selection are excluded because the ZINB likelihood is undefined for them", allows_native_cell_filtering=True),
     # Manifold/geometry: all receive the same conventional PCA-50 input.
     "umap": _spec("umap", "manifold", "pca50_log1p_hvg_2000", "transductive_per_matrix", "modern-scvi-py311", "Standard log-HVG-scale-PCA50 input"),
     "tsne": _spec("tsne", "manifold", "pca50_log1p_hvg_2000", "transductive_per_matrix", "modern-scvi-py311", "Standard log-HVG-scale-PCA50 input"),
@@ -68,7 +67,6 @@ for method, environment in {
     "state": "foundation-state",
     "scprint2": "foundation-scprint2",
     "transcriptformer": "foundation-transcriptformer",
-    "tahoe_x1": "foundation-tahoe-x1",
     "cellplm": "foundation-cellplm",
     "nicheformer": "foundation-nicheformer",
 }.items():
@@ -159,7 +157,6 @@ def adapter_for_method(method: str) -> MethodAdapter:
         "diffmap": "diffusion_maps",
         "spectral": "spectral_embedding",
         "glm_pca": "glmpca",
-        "zinb_wave": "zinbwave",
         "t_sne": "tsne",
         "scprint_2": "scprint2",
         "scscope_cpu": "scscope",

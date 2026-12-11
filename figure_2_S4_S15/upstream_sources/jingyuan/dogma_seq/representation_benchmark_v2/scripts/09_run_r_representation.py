@@ -29,7 +29,7 @@ R_PREFIX = PROJECT / "singlecell_representation_models/environments/nonfoundatio
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--method", choices=["glmpca", "zinbwave", "scdha"], required=True)
+    parser.add_argument("--method", choices=["glmpca", "scdha"], required=True)
     parser.add_argument("--manifest-index", type=int, required=True)
     parser.add_argument("--seed", type=int, default=DEFAULT_SEED)
     parser.add_argument("--overwrite", action="store_true")
@@ -37,15 +37,6 @@ def main() -> None:
 
     row, prepared = adapter_for_method(args.method).prepare(args.manifest_index)
     fit_prepared = prepared
-    if args.method == "zinbwave":
-        # Eligibility is initially defined on all genes. A deeply thinned cell
-        # can nevertheless become all-zero after ZINB-WaVE's 2k-HVG selection,
-        # and the model explicitly rejects such samples. Retain the native,
-        # auditable subset instead of failing the complete matrix.
-        positive_after_hvg = np.asarray(prepared.X.sum(axis=1)).ravel() > 0
-        if not np.any(positive_after_hvg):
-            raise ValueError("ZINB-WaVE has no positive-count cells after HVG selection")
-        fit_prepared = prepared[positive_after_hvg].copy()
     output = representation_output_path(args.method, str(row["sample_id"]))
     if output.exists() and not args.overwrite:
         print(f"SKIP existing {output}")
@@ -78,7 +69,7 @@ def main() -> None:
         "python": platform.python_version(), "host": platform.node(),
         "slurm_job_id": os.environ.get("SLURM_JOB_ID", ""),
         "slurm_array_task_id": os.environ.get("SLURM_ARRAY_TASK_ID", ""),
-        "official_r_entry_point": {"glmpca": "glmpca::glmpca", "zinbwave": "zinbwave::zinbwave", "scdha": "scDHA::scDHA"}[args.method],
+        "official_r_entry_point": {"glmpca": "glmpca::glmpca", "scdha": "scDHA::scDHA"}[args.method],
     }
     saved = save_representation(output, latent, fit_prepared.obs_names.to_numpy(dtype=str), metadata)
     print(json.dumps({"status": "SUCCESS", "sample": row["sample_id"], **saved}, sort_keys=True))

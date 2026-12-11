@@ -17,9 +17,9 @@ def workspace(path):
             if dst.is_file() and dst.stat().st_size==src.stat().st_size and dst.stat().st_mtime_ns==src.stat().st_mtime_ns: continue
             dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dst)
     return root
-def invoke(command,root,dry_run=False):
+def invoke(command,root,dry_run=False,env_updates=None):
     command=[str(x) for x in command]
-    print(json.dumps({'workspace':str(root),'command':command,'execute':not dry_run}),flush=True)
+    print(json.dumps({'workspace':str(root),'command':command,'execute':not dry_run,'environment':env_updates or {}}),flush=True)
     if not dry_run:
-        env=os.environ.copy();env['SCSCALE_PROJECT']=str(root)
+        env=os.environ.copy();env['SCSCALE_PROJECT']=str(root);env.update(env_updates or {})
         subprocess.run(command,env=env,check=True)
