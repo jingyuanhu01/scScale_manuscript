@@ -1,0 +1,23 @@
+{
+  "network_reference": "full-depth scaling view of scVI, matched training seed",
+  "reference_views": {
+    "0": "umi_12_rep_01",
+    "1": "umi_12_rep_01",
+    "2": "umi_12_rep_01"
+  },
+  "top_edges": 10000,
+  "native_genes": 2000,
+  "snapshot_genes": 100,
+  "full_depth_overlap": 1,
+  "aggregation": "mean across training seeds within each thinning replicate; mean and sample SD across thinning replicates",
+  "display_cutoff": 0.2,
+  "opacity": "0.15 + 0.70 * clip((abs(r)-0.20)/0.80,0,1)",
+  "snapshot_edges": {
+    "0.15": 3845,
+    "0.5": 3803,
+    "0.8": 3749,
+    "1.0": 3730
+  },
+  "training_rerun": false,
+  "panel_A": "Model representation information only, single y-axis; no global-RNA overlay"
+}

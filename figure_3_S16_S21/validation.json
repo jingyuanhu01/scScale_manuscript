@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "analysis_sources": 103,
+  "analysis_sources": 104,
   "plot_tables": 46,
-  "python_sources_parsed": 78,
+  "python_sources_parsed": 79,
   "notebooks_parsed": 2,
   "final_pdfs": 7,
   "task_metrics": 56,

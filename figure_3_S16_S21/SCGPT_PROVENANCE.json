@@ -1000,5 +1000,6 @@
     "full_depth_overlap": 1.0,
     "other_recovery_metrics_unchanged": true,
     "model_inference_rerun": false
-  }
+  },
+  "panel_A": "Model representation information only, single y-axis; no global-RNA overlay"
 }

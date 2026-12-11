@@ -12,37 +12,27 @@ def main(out,png=False,model_name='scVI',stage='09',stem='FigureS21'):
         c=centers[centers.information_fraction==f].sort_values('cluster_id');e=edges[edges.information_fraction==f]
         trees.append((c[['umap_1','umap_2']].to_numpy(),list(zip(e.source,e.target)),int(c.loc[c.is_root,'cluster_id'].iloc[0])))
     panel=read(stage,'network_nodes.csv');net_edges=read(stage,'network_edges.csv.gz')
-    network_cutoff=None
-    if model_name=='scGPT':
-        network_cutoff=0.20
-        net_edges=net_edges[net_edges.correlation.abs()>=network_cutoff]
+    network_cutoff=0.20
+    net_edges=net_edges[net_edges.correlation.abs()>=network_cutoff]
     fig=plt.figure(figsize=(16,14));outer=fig.add_gridspec(4,6,width_ratios=[.82,1,1,1,1,.65],height_ratios=[1.05,1.25,1.25,1.25],hspace=.40,wspace=.035,left=.065,right=.98,top=.94,bottom=.045)
     top=outer[0,:].subgridspec(1,4,wspace=.65)
-    global_curve=read('02','07_umi_anchored_curve.csv')
     selected=read(stage,'snapshot_depths.csv');full=float(selected.iloc[-1].target_median_hvg_umi)
-    global_y=global_curve.I_fitted.to_numpy();zero=np.interp(0,global_curve.U,global_y)
-    anchor=np.interp(full,global_curve.U,global_y)
     info=read(stage,'information.csv.gz');curves=read(stage,'curves.csv')
     tasks=[('clustering','Clustering information'),('pseudotime','Pseudotime information'),
            ('network','Network information'),('latent','Latent-subspace information (30D)')]
     for k,(task,title) in enumerate(tasks):
         ax=fig.add_subplot(top[0,k])
-        ax.plot(global_curve.U,(global_y-zero)/(anchor-zero),color='#B2182B',lw=1.8)
-        ax.set(xlim=(0,full),ylim=(0,1.05),xlabel='Median HVG UMI / cell')
-        ax.set_ylabel(r'Global RNA information / $I^*$',color='#B2182B',fontsize=9)
-        ax.tick_params(axis='y',labelcolor='#B2182B',labelsize=8)
+        plot_information(ax,info,curves,task,title)
+        ax.set(xlim=(0,full),xlabel='Median HVG UMI / cell')
+        ax.set_ylabel(f'{model_name} information (nats)',color='#28748E',fontsize=9)
+        ax.tick_params(axis='y',labelcolor='#28748E',labelsize=8)
         ax.tick_params(axis='x',labelsize=8);ax.xaxis.label.set_size(9)
+        ax.spines['left'].set_color('#28748E')
         for _,r in selected.iterrows():
             ax.axvline(r.target_median_hvg_umi,color='#C5CBD3',ls=':',lw=.7,zorder=0)
-        right=ax.twinx();plot_information(right,info,curves,task,title)
-        right.set_ylabel(f'{model_name} information (nats)',color='#28748E',fontsize=9)
-        right.tick_params(axis='y',labelcolor='#28748E',labelsize=8)
-        right.spines['right'].set_visible(True)
-        right.spines['right'].set_color('#28748E');ax.spines['left'].set_color('#B2182B')
         if k==0:ax.text(-.22,1.12,'A',fontsize=23,fontweight='bold',transform=ax.transAxes)
-    fig.legend(handles=[Line2D([],[],color='#B2182B',lw=1.8,label='Global RNA information (left axis)'),
-                        Line2D([],[],color='#28748E',marker='o',lw=1.3,label=f'{model_name} representation information (right axis)')],
-               loc='upper center',bbox_to_anchor=(.52,.978),ncol=2,frameon=False,fontsize=10)
+    fig.legend(handles=[Line2D([],[],color='#28748E',marker='o',lw=1.3,label=f'{model_name} representation information')],
+               loc='upper center',bbox_to_anchor=(.52,.978),frameon=False,fontsize=10)
     recovery=read(stage,'recovery.csv')
     for row,metric,label in [(1,'adjusted_rand_index','ARI'),(2,'pseudotime_spearman',r'Spearman $\rho$'),(3,'top_edge_overlap_fraction','Top-edge overlap')]:
         ax=fig.add_subplot(outer[row,0]);d=recovery[recovery.metric==metric].sort_values('depth_index')
@@ -54,7 +44,7 @@ def main(out,png=False,model_name='scVI',stage='09',stem='FigureS21'):
         for f in FRACTIONS:ax.axvline(f,color='#C5CBD3',ls=':',lw=.7,zorder=0)
         # Leave room between the metric axes and the neighboring snapshot.
         position=ax.get_position();ax.set_position([position.x0,position.y0+.035,position.width*.78,position.height-.07])
-        if row==3 and model_name=='scGPT':ax.set_title('Reference: full-depth\nscGPT',fontsize=8,pad=8)
+        if row==3:ax.set_title(f'Reference: full-depth\n{model_name}',fontsize=8,pad=8)
         if row==1:ax.text(-.28,1.30,'B',fontsize=23,fontweight='bold',transform=ax.transAxes)
     for j,f in enumerate(FRACTIONS):
         ax=fig.add_subplot(outer[1,j+1]);umap(ax,frames[j],bounds,size=9.36)

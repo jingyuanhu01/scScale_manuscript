@@ -83,7 +83,7 @@ save(s,'heatmap.csv.gz',read(V/'02_mi_level_task_grid/heatmap_values.csv.gz'))
 panel=read(V/'inputs/network/frozen_network_nodes.csv');save(s,'network_nodes.csv',panel[['gene','module','network_x','network_y']])
 edges=[]
 for f in FRACTIONS:
- c=load_array(folder('network',f)/'panel_correlation.npy');a,b=np.triu_indices(len(c),1);keep=abs(c[a,b])>=.25
+ c=load_array(folder('network',f)/'panel_correlation.npy');a,b=np.triu_indices(len(c),1);keep=abs(c[a,b])>=.20
  for i,j in zip(a[keep],b[keep]):edges.append(dict(information_fraction=f,source_gene=panel.iloc[i].gene,target_gene=panel.iloc[j].gene,correlation=c[i,j]))
 save(s,'network_edges.csv.gz',pd.DataFrame(edges))
 # Cache the exact density curves, not 156k per-cell probe scores.
@@ -98,9 +98,10 @@ for f,table in zip(FRACTIONS,projections):
    if len(y)>20000:y=np.random.default_rng(SEED).choice(y,20000,replace=False)
    density.append(pd.DataFrame({'information_fraction':f,'pair':pair,'Cell_type':label,'x':x,'density':gaussian_kde(y)(x)}))
 save(s,'densities.csv.gz',pd.concat(density,ignore_index=True))
-# Three saved scVI recovery metrics against the original count-based reference.
-recovery=read(V/'03_metric_relationship/depth_summary.csv')
-recovery=recovery[(recovery.cohort=='native')&(recovery.design=='scaling')&(recovery.target=='original_reference')&recovery.metric.isin(['adjusted_rand_index','pseudotime_spearman','top_edge_overlap_fraction'])]
+# Saved scVI recovery: count-reference ARI/PT and own-full-depth network overlap.
+# Run analysis stage 09 / 13_companion_network.py after the original evaluation.
+recovery=read(V/'03_metric_relationship/companion_recovery.csv')
+recovery=recovery[(recovery.cohort=='native')&(recovery.design=='scaling')&recovery.metric.isin(['adjusted_rand_index','pseudotime_spearman','top_edge_overlap_fraction'])]
 assert len(recovery)==36
 save('09_scvi_companion','recovery.csv',recovery)
 # Frozen pretrained scGPT companion exports (computed separately; no training).
