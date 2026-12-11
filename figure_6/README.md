@@ -1,61 +1,60 @@
-# Figure 6: virtual-cell acquisition pipeline
+# Figure 6: minimal virtual-cell rebuild
 
-This package matches **CELL_Scaling_law-5.pdf**, Figure 6 (page 18), Methods (pages 41–43), and calibration Figure S21 (page 64). The main version uses **4,000 shared warm-up cells + 496,000 policy-selected cells = 500,000 added cells**. The later zero-warm-up experiment is a separate [variant](variants/no_warmup/README.md).
+One driver, `rebuild.py`, rebuilds the final manuscript protocol: **4,000 shared warm-up cells + 496,000 policy-selected cells**. Historical exploration is not on the execution path. The later zero-warm-up results remain under `variants/no_warmup/`.
 
-| Stage | Meaning | Inputs kept outside Git | Outputs |
-|---|---|---|---|
-| [01_model_fitting](01_model_fitting/README.md) | Fit the IMS acquisition law | 384 PRnet calibration trajectories across 12 calibration burn-ins | Frozen scaling, coverage and similarity coefficients; calibration diagnostics |
-| [02_pilot_burnin](02_pilot_burnin/README.md) | Train PRnet and STATE starting predictors | 153,338 treated cells from 4 lines × 36 drugs, controls and cached embeddings | Model + optimizer + RNG checkpoints; training diagnostics |
-| [03_online_training](03_online_training/README.md) | Shared warm-up, then online selection/training and evaluation | Fixed pilot checkpoints, 2,545 eligible pools, exact orders and held-out references | 24 runs: 2 models × 4 methods × 3 seeds; Figure 6 B–H |
+The three scientific stages are:
 
-Stage 1 fits the **acquisition law**, not the response predictor. It already has its own calibration burn-ins. Stages 1 and 2 provide distinct inputs to stage 3. No calibration coefficients are refitted during online acquisition.
+1. **Fit the acquisition law** from saved pilot-calibration measurements, then optimize the final IMS plan on the fixed action menu.
+2. **Pilot burn-in:** train PRnet or STATE on the fixed 153,338-cell pilot, using the recorded 100/428 stopping epochs.
+3. **Online training:** shared warm-up, then IMS (`iterative`), Random, BADGE or frozen ITERPERT, with seeds 0–2.
 
-## What is committed
+The fixed gene axis, condition identities, structural transform, action menu and measured calibration summaries are retained as experimental configuration/results. This rebuild deliberately does not repeat gene-panel exploration, condition searches, calibration trajectory simulations, model comparisons, CPU timing searches or plateau selection. It rebuilds the final experiment from those frozen choices and public Tahoe expression data. No private archive or Harvard login is required.
 
-Scientific code, configuration/provenance, saved figures and result summaries. Expression matrices, cell UID ledgers, model weights, data archives, caches and execution workspaces are ignored. `provenance/source_map.json` records the exact source and SHA-256 of staged historical code and results. The new download/workspace/replay helpers are clearly separate from those historical sources.
+## Commands
 
-The package was assembled from existing files. **No fitting, training, inference, or plotting rerun was performed for this cleanup.** Validation is static syntax, file hashes, configuration checks and matching manuscript numbers. New entry points have not been end-to-end executed.
-
-## Download and prepare
-
-Use Python 3.12. The recorded original environment is in [manifests/environment.json](manifests/environment.json); `requirements.txt` lists the direct dependencies. PyTorch 2.7.1 CPU or the original CUDA 12.6 build can be installed through the appropriate PyTorch index. The published driver uses CPU and never submits cluster jobs.
+Use Python 3.12 in a new environment. Install the appropriate CPU or CUDA build of PyTorch 2.7.1, then the remaining dependencies:
 
 ```sh
 cd figure_6
 python -m pip install -r requirements.txt
-# Anonymous download from Hugging Face, pinned to the original source revision.
-python scripts/download_data.py
-# Inspect the request without downloading ~317 GiB:
-python scripts/download_data.py --dry-run
-# Or download only the public metadata:
-python scripts/download_data.py --metadata-only
-# Static checks; no analysis runs:
-python scripts/check_package.py
+python rebuild.py verify
+
+# Public Tahoe and pinned public SE-600M inference assets; no login/token.
+python rebuild.py download --dry-run
+python rebuild.py download --cache /path/to/cache
+
+# Rebuild inputs. Run on a machine with enough RAM and disk for the public dataset.
+python rebuild.py prepare --cache /path/to/cache --work /path/to/rebuild
+
+# The three final stages:
+python rebuild.py fit --work /path/to/rebuild
+python rebuild.py burnin --work /path/to/rebuild --model PRnet
+python rebuild.py burnin --work /path/to/rebuild --model STATE
+python rebuild.py online --work /path/to/rebuild --model PRnet --method iterative --seed 0
 ```
 
-[Tahoe-100M is public](https://huggingface.co/datasets/tahoebio/Tahoe-100M). The downloader requires **no Harvard access, SSH configuration, Hugging Face login or token**. It explicitly disables token use. Repeating the command reuses the Hugging Face download cache. Data go under `.cache/public_tahoe/`, outside Git.
+Repeat `online` for the desired model, method and seed. All paths supplied above are user-owned output/cache directories. The scripts never submit jobs or request hardware. Training is explicit; invoking `verify`, `--help` or `download --dry-run` does not train anything.
 
-### Reproduction status
+Preparation can be split into `--phase metadata`, `extract`, `arrays`, and `encode`, in that order. Expression extraction resumes completed parts. `prepare --phase encode --device cuda` uses a GPU you have already allocated. The default encoder runs on CPU. `online --device cuda` preserves the original optional GPU adapter; the historical online runs used CPU for seeds 0–1 and GPU for seed 2. Choosing a different backend does not promise bitwise-identical results.
 
-The [preprocessing trace](preprocessing/README.md) now documents 15 stages, with 97 recovered Python source snapshots, historical audit receipts, exact seeds and input dependencies. [Remaining open items](preprocessing/OPEN_ITEMS.md) distinguish unresolved provenance from portability work.
+The full Tahoe source is approximately 317 GiB; SE inference assets add approximately 3 GiB. Extraction processes shards in 32 parts, then assembles a sparse count matrix in memory. This is a large-memory preprocessing job, not a laptop-sized example; its peak memory has not been benchmarked during this cleanup. Raw counts, cell ledgers, embeddings and checkpoints stay outside Git.
 
-The public download supplies the original raw dataset. The historical scientific scripts are preserved, but their preparation chain still references prior experiment intermediates: cell partitions and orders, normalized pools, control embeddings and calibration inputs. **A complete portable raw-Tahoe-to-training-input builder is not yet provided.** Therefore this package currently provides the code, saved results and public source downloader, not a verified end-to-end public reproduction pipeline. No scientific reruns were performed during packaging.
+## Outputs and storage
 
-### Optional recovery from locally available preserved artifacts
+The work directory contains `metadata/`, `raw/`, `data/`, `fit/`, `pilot/`, and `runs/`. `fit/PARAMETERS.json` feeds `fit/ITERATIVE_PLAN.csv`, which is consumed by online training. Pilot checkpoints feed the online model initialization. Frozen policy-similarity covariates remain those of the manuscript calibration; changing those inputs defines a new experiment.
 
-The following is a separate archival recovery facility, not a requirement for downloading Tahoe. `manifests/archives.json` records our preserved artifact checksums and original storage locations. If those two archives are already available locally, arrange them under `ARCHIVE_ROOT/shared4k/` and `ARCHIVE_ROOT/base/`, each with its `MANIFEST.json` and payload. No network transfer or authentication is performed by the workspace builder.
+Each online arm writes metric tables, milestone mean predictions, one overwritten resumable checkpoint, and a compact final `model.pt`. It does not retain every intermediate checkpoint or per-cell prediction. Add `--save-cells` only if the final per-cell predictions are needed. The published manuscript figures and tables remain unchanged under the three numbered result folders.
+
+[Figure6](03_online_training/results/Figure6_manuscript_18.pdf) · [Calibration figure](01_model_fitting/results/FigureS21_manuscript_64.pdf) · [Saved panel results](03_online_training/results/) · [Historical source trace](provenance/README.md)
+
+## Validation and boundaries
+
+This cleanup assembled and checked the code; it did **not** execute the full raw-data rebuild, fit, encoder inference, pilot training or online experiment. See `provenance/REBUILD_VALIDATION.json` for checks actually performed. Synthetic tests use invented cells and small allocation problems:
 
 ```sh
-python scripts/prepare_workspace.py --archive-root ARCHIVE_ROOT --work .work/reference --mode reference
-python scripts/run.py figures --work .work/reference --dry-run
+python -m unittest discover -s tests -v
 ```
 
-The builder verifies all archived payload hashes, resolves historical paths inside a new workspace, and overlays the published scientific code. Do not run historical scripts directly from their stage `code/` folders; they depend on the original layout. The `run.py` entry points for `fit`, `burnin`, `online` and `figures` operate only on this reconstructed archive workspace. They are not a public raw-data preparation workflow. Training entry points require a new workspace created with `--mode fresh`; no scheduler or GPU allocation is requested automatically.
+During a future rebuild, metadata preparation checks every evaluation split and every pilot split against hashes of the archived UID sets. A disagreement stops preparation. The inherited evaluation branch is now explicit and was reconciled against the saved final lists. The ordered 1,977-gene list is frozen; reproducing the original feasibility gene audit is not required. Original source snapshots and detours remain available in Git history and durable lab storage, rather than in the active scripts.
 
-## Results and interpretation
-
-[Manuscript Figure 6](03_online_training/results/Figure6_manuscript_18.pdf) · [Calibration Figure S21](01_model_fitting/results/FigureS21_manuscript_64.pdf) · [Panel source tables](03_online_training/results/).
-
-Panel B uses the fixed full 4,136-pair evaluation cohort described by this manuscript. It is not the later observed-only acquisition analysis. Panel G is the original Mann–Whitney DEG precision, not top-50 precision. Panel H is adaptation-heldout, control-conditioned evaluation; no claim of absence from upstream pretraining is made. Some calibration illustrations predate the final cumulative-8,000 fit and are retained as illustrations, not validation of the final frozen coefficients.
-
-Panel F matches the manuscript: PRnet IMS 129,000 versus Random 198,000 added cells; STATE IMS 44,000 versus Random 69,666.67. Figures and numbers were copied unchanged.
+The saved figures report the original runs. New numerical outputs are not silently substituted for them. Cross-version/backend bitwise equality, full clean-environment installation, and end-to-end reproduction have not been established by these static and synthetic checks. The online evaluator includes the historical Welch/top-50 diagnostics; the saved manuscript Panel G remains the original Mann–Whitney analysis and is not regenerated by these training commands.

@@ -1,0 +1,1 @@
+Frozen STATE source dependency from the original experiment, preserved by SHA-256 in SOURCE_SHA256.json. Upstream: https://github.com/ArcInstitute/state . This dependency is separate from the Figure6 pipeline; no pretrained weights are committed. The upstream LICENSE is included as STATE_LICENSE.

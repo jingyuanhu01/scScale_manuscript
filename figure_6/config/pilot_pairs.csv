@@ -1,0 +1,1201 @@
+pair_id,cell_name,cell_line,drug,pilot,role,source_group,line_index,drug_index,eligible,sample,plate,dose,unit
+0,A-172,CVCL_0131,(R)-Verapamil (hydrochloride),False,A,440,0,0,True,,,,
+1,A-172,CVCL_0131,Artesunate,False,A,441,0,1,True,,,,
+2,A-172,CVCL_0131,Chlorhexidine (diacetate),False,A,442,0,2,True,,,,
+3,A-172,CVCL_0131,Clonidine (hydrochloride),False,A,443,0,3,True,,,,
+4,A-172,CVCL_0131,Cloxacillin (sodium),False,A,444,0,4,True,,,,
+5,A-172,CVCL_0131,Gallic acid,False,A,445,0,5,True,,,,
+6,A-172,CVCL_0131,Gemfibrozil,False,A,446,0,6,True,,,,
+7,A-172,CVCL_0131,Hexylresorcinol,False,A,447,0,7,True,,,,
+8,A-172,CVCL_0131,Lipoic acid,False,A,448,0,8,True,,,,
+9,A-172,CVCL_0131,Neratinib (maleate),False,A,449,0,9,True,,,,
+10,A-172,CVCL_0131,Pasireotide (acetate),False,A,450,0,10,True,,,,
+11,A-172,CVCL_0131,Quinestrol,False,A,451,0,11,True,,,,
+12,A-172,CVCL_0131,Radotinib,False,A,452,0,12,True,,,,
+13,A-172,CVCL_0131,Retinoic acid,False,A,453,0,13,True,,,,
+14,A-172,CVCL_0131,Riluzole hydrochloride,False,A,454,0,14,True,,,,
+15,A-172,CVCL_0131,Temsirolimus,False,A,455,0,15,True,,,,
+16,A-172,CVCL_0131,Triamcinolone,False,A,456,0,16,True,,,,
+17,A-172,CVCL_0131,Triclosan,False,A,457,0,17,True,,,,
+18,A-172,CVCL_0131,Trimetrexate,False,A,458,0,18,True,,,,
+19,A-172,CVCL_0131,Tucidinostat,False,A,459,0,19,True,,,,
+20,A498,CVCL_1056,(R)-Verapamil (hydrochloride),True,A,460,1,0,True,,,,
+21,A498,CVCL_1056,Artesunate,True,A,461,1,1,True,,,,
+22,A498,CVCL_1056,Chlorhexidine (diacetate),False,A,462,1,2,True,,,,
+23,A498,CVCL_1056,Clonidine (hydrochloride),True,A,463,1,3,True,,,,
+24,A498,CVCL_1056,Cloxacillin (sodium),True,A,464,1,4,True,,,,
+25,A498,CVCL_1056,Gallic acid,True,A,465,1,5,True,,,,
+26,A498,CVCL_1056,Gemfibrozil,True,A,466,1,6,True,,,,
+27,A498,CVCL_1056,Hexylresorcinol,True,A,467,1,7,True,,,,
+28,A498,CVCL_1056,Lipoic acid,False,A,468,1,8,True,,,,
+29,A498,CVCL_1056,Neratinib (maleate),True,A,469,1,9,True,,,,
+30,A498,CVCL_1056,Pasireotide (acetate),True,A,470,1,10,True,,,,
+31,A498,CVCL_1056,Quinestrol,True,A,471,1,11,True,,,,
+32,A498,CVCL_1056,Radotinib,True,A,472,1,12,True,,,,
+33,A498,CVCL_1056,Retinoic acid,True,A,473,1,13,True,,,,
+34,A498,CVCL_1056,Riluzole hydrochloride,True,A,474,1,14,True,,,,
+35,A498,CVCL_1056,Temsirolimus,True,A,475,1,15,True,,,,
+36,A498,CVCL_1056,Triamcinolone,True,A,476,1,16,True,,,,
+37,A498,CVCL_1056,Triclosan,True,A,477,1,17,True,,,,
+38,A498,CVCL_1056,Trimetrexate,True,A,478,1,18,True,,,,
+39,A498,CVCL_1056,Tucidinostat,True,A,479,1,19,True,,,,
+40,A549,CVCL_0023,(R)-Verapamil (hydrochloride),False,A,480,2,0,True,,,,
+41,A549,CVCL_0023,Artesunate,False,A,481,2,1,True,,,,
+42,A549,CVCL_0023,Chlorhexidine (diacetate),False,A,482,2,2,True,,,,
+43,A549,CVCL_0023,Clonidine (hydrochloride),False,A,483,2,3,True,,,,
+44,A549,CVCL_0023,Cloxacillin (sodium),False,A,484,2,4,True,,,,
+45,A549,CVCL_0023,Gallic acid,False,A,485,2,5,True,,,,
+46,A549,CVCL_0023,Gemfibrozil,False,A,486,2,6,True,,,,
+47,A549,CVCL_0023,Hexylresorcinol,False,A,487,2,7,True,,,,
+48,A549,CVCL_0023,Lipoic acid,False,A,488,2,8,True,,,,
+49,A549,CVCL_0023,Neratinib (maleate),False,A,489,2,9,True,,,,
+50,A549,CVCL_0023,Pasireotide (acetate),False,A,490,2,10,True,,,,
+51,A549,CVCL_0023,Quinestrol,False,A,491,2,11,True,,,,
+52,A549,CVCL_0023,Radotinib,False,A,492,2,12,True,,,,
+53,A549,CVCL_0023,Retinoic acid,False,A,493,2,13,True,,,,
+54,A549,CVCL_0023,Riluzole hydrochloride,False,A,494,2,14,True,,,,
+55,A549,CVCL_0023,Temsirolimus,False,A,495,2,15,True,,,,
+56,A549,CVCL_0023,Triamcinolone,False,A,496,2,16,True,,,,
+57,A549,CVCL_0023,Triclosan,False,A,497,2,17,True,,,,
+58,A549,CVCL_0023,Trimetrexate,False,A,498,2,18,True,,,,
+59,A549,CVCL_0023,Tucidinostat,False,A,499,2,19,True,,,,
+60,AsPC-1,CVCL_0152,(R)-Verapamil (hydrochloride),False,A,500,3,0,True,,,,
+61,AsPC-1,CVCL_0152,Artesunate,False,A,501,3,1,True,,,,
+62,AsPC-1,CVCL_0152,Chlorhexidine (diacetate),False,A,502,3,2,True,,,,
+63,AsPC-1,CVCL_0152,Clonidine (hydrochloride),False,A,503,3,3,True,,,,
+64,AsPC-1,CVCL_0152,Cloxacillin (sodium),False,A,504,3,4,True,,,,
+65,AsPC-1,CVCL_0152,Gallic acid,False,A,505,3,5,True,,,,
+66,AsPC-1,CVCL_0152,Gemfibrozil,False,A,506,3,6,True,,,,
+67,AsPC-1,CVCL_0152,Hexylresorcinol,False,A,507,3,7,True,,,,
+68,AsPC-1,CVCL_0152,Lipoic acid,False,A,508,3,8,True,,,,
+69,AsPC-1,CVCL_0152,Neratinib (maleate),False,A,509,3,9,True,,,,
+70,AsPC-1,CVCL_0152,Pasireotide (acetate),False,A,510,3,10,True,,,,
+71,AsPC-1,CVCL_0152,Quinestrol,False,A,511,3,11,True,,,,
+72,AsPC-1,CVCL_0152,Radotinib,False,A,512,3,12,True,,,,
+73,AsPC-1,CVCL_0152,Retinoic acid,False,A,513,3,13,True,,,,
+74,AsPC-1,CVCL_0152,Riluzole hydrochloride,False,A,514,3,14,True,,,,
+75,AsPC-1,CVCL_0152,Temsirolimus,False,A,515,3,15,True,,,,
+76,AsPC-1,CVCL_0152,Triamcinolone,False,A,516,3,16,True,,,,
+77,AsPC-1,CVCL_0152,Triclosan,False,A,517,3,17,True,,,,
+78,AsPC-1,CVCL_0152,Trimetrexate,False,A,518,3,18,True,,,,
+79,AsPC-1,CVCL_0152,Tucidinostat,False,A,519,3,19,True,,,,
+80,C32,CVCL_1097,(R)-Verapamil (hydrochloride),True,A,520,4,0,True,,,,
+81,C32,CVCL_1097,Artesunate,True,A,521,4,1,True,,,,
+82,C32,CVCL_1097,Chlorhexidine (diacetate),False,A,522,4,2,True,,,,
+83,C32,CVCL_1097,Clonidine (hydrochloride),True,A,523,4,3,True,,,,
+84,C32,CVCL_1097,Cloxacillin (sodium),True,A,524,4,4,True,,,,
+85,C32,CVCL_1097,Gallic acid,True,A,525,4,5,True,,,,
+86,C32,CVCL_1097,Gemfibrozil,True,A,526,4,6,True,,,,
+87,C32,CVCL_1097,Hexylresorcinol,True,A,527,4,7,True,,,,
+88,C32,CVCL_1097,Lipoic acid,False,A,528,4,8,True,,,,
+89,C32,CVCL_1097,Neratinib (maleate),True,A,529,4,9,True,,,,
+90,C32,CVCL_1097,Pasireotide (acetate),True,A,530,4,10,True,,,,
+91,C32,CVCL_1097,Quinestrol,True,A,531,4,11,True,,,,
+92,C32,CVCL_1097,Radotinib,True,A,532,4,12,True,,,,
+93,C32,CVCL_1097,Retinoic acid,True,A,533,4,13,True,,,,
+94,C32,CVCL_1097,Riluzole hydrochloride,True,A,534,4,14,True,,,,
+95,C32,CVCL_1097,Temsirolimus,True,A,535,4,15,True,,,,
+96,C32,CVCL_1097,Triamcinolone,True,A,536,4,16,True,,,,
+97,C32,CVCL_1097,Triclosan,True,A,537,4,17,True,,,,
+98,C32,CVCL_1097,Trimetrexate,True,A,538,4,18,True,,,,
+99,C32,CVCL_1097,Tucidinostat,True,A,539,4,19,True,,,,
+100,CFPAC-1,CVCL_1119,(R)-Verapamil (hydrochloride),False,A,540,5,0,True,,,,
+101,CFPAC-1,CVCL_1119,Artesunate,False,A,541,5,1,True,,,,
+102,CFPAC-1,CVCL_1119,Chlorhexidine (diacetate),False,A,542,5,2,True,,,,
+103,CFPAC-1,CVCL_1119,Clonidine (hydrochloride),False,A,543,5,3,True,,,,
+104,CFPAC-1,CVCL_1119,Cloxacillin (sodium),False,A,544,5,4,True,,,,
+105,CFPAC-1,CVCL_1119,Gallic acid,False,A,545,5,5,True,,,,
+106,CFPAC-1,CVCL_1119,Gemfibrozil,False,A,546,5,6,True,,,,
+107,CFPAC-1,CVCL_1119,Hexylresorcinol,False,A,547,5,7,True,,,,
+108,CFPAC-1,CVCL_1119,Lipoic acid,False,A,548,5,8,True,,,,
+109,CFPAC-1,CVCL_1119,Neratinib (maleate),False,A,549,5,9,True,,,,
+110,CFPAC-1,CVCL_1119,Pasireotide (acetate),False,A,550,5,10,True,,,,
+111,CFPAC-1,CVCL_1119,Quinestrol,False,A,551,5,11,True,,,,
+112,CFPAC-1,CVCL_1119,Radotinib,False,A,552,5,12,True,,,,
+113,CFPAC-1,CVCL_1119,Retinoic acid,False,A,553,5,13,True,,,,
+114,CFPAC-1,CVCL_1119,Riluzole hydrochloride,False,A,554,5,14,True,,,,
+115,CFPAC-1,CVCL_1119,Temsirolimus,False,A,555,5,15,True,,,,
+116,CFPAC-1,CVCL_1119,Triamcinolone,False,A,556,5,16,True,,,,
+117,CFPAC-1,CVCL_1119,Triclosan,False,A,557,5,17,True,,,,
+118,CFPAC-1,CVCL_1119,Trimetrexate,False,A,558,5,18,True,,,,
+119,CFPAC-1,CVCL_1119,Tucidinostat,False,A,559,5,19,True,,,,
+120,HEC-1-A,CVCL_0293,(R)-Verapamil (hydrochloride),False,A,560,6,0,True,,,,
+121,HEC-1-A,CVCL_0293,Artesunate,False,A,561,6,1,True,,,,
+122,HEC-1-A,CVCL_0293,Chlorhexidine (diacetate),False,A,562,6,2,True,,,,
+123,HEC-1-A,CVCL_0293,Clonidine (hydrochloride),False,A,563,6,3,True,,,,
+124,HEC-1-A,CVCL_0293,Cloxacillin (sodium),False,A,564,6,4,True,,,,
+125,HEC-1-A,CVCL_0293,Gallic acid,False,A,565,6,5,True,,,,
+126,HEC-1-A,CVCL_0293,Gemfibrozil,False,A,566,6,6,True,,,,
+127,HEC-1-A,CVCL_0293,Hexylresorcinol,False,A,567,6,7,True,,,,
+128,HEC-1-A,CVCL_0293,Lipoic acid,False,A,568,6,8,True,,,,
+129,HEC-1-A,CVCL_0293,Neratinib (maleate),False,A,569,6,9,True,,,,
+130,HEC-1-A,CVCL_0293,Pasireotide (acetate),False,A,570,6,10,True,,,,
+131,HEC-1-A,CVCL_0293,Quinestrol,False,A,571,6,11,True,,,,
+132,HEC-1-A,CVCL_0293,Radotinib,False,A,572,6,12,True,,,,
+133,HEC-1-A,CVCL_0293,Retinoic acid,False,A,573,6,13,True,,,,
+134,HEC-1-A,CVCL_0293,Riluzole hydrochloride,False,A,574,6,14,True,,,,
+135,HEC-1-A,CVCL_0293,Temsirolimus,False,A,575,6,15,True,,,,
+136,HEC-1-A,CVCL_0293,Triamcinolone,False,A,576,6,16,True,,,,
+137,HEC-1-A,CVCL_0293,Triclosan,False,A,577,6,17,True,,,,
+138,HEC-1-A,CVCL_0293,Trimetrexate,False,A,578,6,18,True,,,,
+139,HEC-1-A,CVCL_0293,Tucidinostat,False,A,579,6,19,True,,,,
+140,HOP62,CVCL_1285,(R)-Verapamil (hydrochloride),False,A,580,7,0,True,,,,
+141,HOP62,CVCL_1285,Artesunate,False,A,581,7,1,True,,,,
+142,HOP62,CVCL_1285,Chlorhexidine (diacetate),False,A,582,7,2,True,,,,
+143,HOP62,CVCL_1285,Clonidine (hydrochloride),False,A,583,7,3,True,,,,
+144,HOP62,CVCL_1285,Cloxacillin (sodium),False,A,584,7,4,True,,,,
+145,HOP62,CVCL_1285,Gallic acid,False,A,585,7,5,True,,,,
+146,HOP62,CVCL_1285,Gemfibrozil,False,A,586,7,6,True,,,,
+147,HOP62,CVCL_1285,Hexylresorcinol,False,A,587,7,7,True,,,,
+148,HOP62,CVCL_1285,Lipoic acid,False,A,588,7,8,True,,,,
+149,HOP62,CVCL_1285,Neratinib (maleate),False,A,589,7,9,True,,,,
+150,HOP62,CVCL_1285,Pasireotide (acetate),False,A,590,7,10,True,,,,
+151,HOP62,CVCL_1285,Quinestrol,False,A,591,7,11,True,,,,
+152,HOP62,CVCL_1285,Radotinib,False,A,592,7,12,True,,,,
+153,HOP62,CVCL_1285,Retinoic acid,False,A,593,7,13,True,,,,
+154,HOP62,CVCL_1285,Riluzole hydrochloride,False,A,594,7,14,True,,,,
+155,HOP62,CVCL_1285,Temsirolimus,False,A,595,7,15,True,,,,
+156,HOP62,CVCL_1285,Triamcinolone,False,A,596,7,16,True,,,,
+157,HOP62,CVCL_1285,Triclosan,False,A,597,7,17,True,,,,
+158,HOP62,CVCL_1285,Trimetrexate,False,A,598,7,18,True,,,,
+159,HOP62,CVCL_1285,Tucidinostat,False,A,599,7,19,True,,,,
+160,J82,CVCL_0359,(R)-Verapamil (hydrochloride),True,A,600,8,0,True,,,,
+161,J82,CVCL_0359,Artesunate,True,A,601,8,1,True,,,,
+162,J82,CVCL_0359,Chlorhexidine (diacetate),False,A,602,8,2,True,,,,
+163,J82,CVCL_0359,Clonidine (hydrochloride),True,A,603,8,3,True,,,,
+164,J82,CVCL_0359,Cloxacillin (sodium),True,A,604,8,4,True,,,,
+165,J82,CVCL_0359,Gallic acid,True,A,605,8,5,True,,,,
+166,J82,CVCL_0359,Gemfibrozil,True,A,606,8,6,True,,,,
+167,J82,CVCL_0359,Hexylresorcinol,True,A,607,8,7,True,,,,
+168,J82,CVCL_0359,Lipoic acid,False,A,608,8,8,True,,,,
+169,J82,CVCL_0359,Neratinib (maleate),True,A,609,8,9,True,,,,
+170,J82,CVCL_0359,Pasireotide (acetate),True,A,610,8,10,True,,,,
+171,J82,CVCL_0359,Quinestrol,True,A,611,8,11,True,,,,
+172,J82,CVCL_0359,Radotinib,True,A,612,8,12,True,,,,
+173,J82,CVCL_0359,Retinoic acid,True,A,613,8,13,True,,,,
+174,J82,CVCL_0359,Riluzole hydrochloride,True,A,614,8,14,True,,,,
+175,J82,CVCL_0359,Temsirolimus,True,A,615,8,15,True,,,,
+176,J82,CVCL_0359,Triamcinolone,True,A,616,8,16,True,,,,
+177,J82,CVCL_0359,Triclosan,True,A,617,8,17,True,,,,
+178,J82,CVCL_0359,Trimetrexate,True,A,618,8,18,True,,,,
+179,J82,CVCL_0359,Tucidinostat,True,A,619,8,19,True,,,,
+180,KATO III,CVCL_0371,(R)-Verapamil (hydrochloride),False,A,620,9,0,True,,,,
+181,KATO III,CVCL_0371,Artesunate,False,A,621,9,1,True,,,,
+182,KATO III,CVCL_0371,Chlorhexidine (diacetate),False,A,622,9,2,True,,,,
+183,KATO III,CVCL_0371,Clonidine (hydrochloride),False,A,623,9,3,True,,,,
+184,KATO III,CVCL_0371,Cloxacillin (sodium),False,A,624,9,4,True,,,,
+185,KATO III,CVCL_0371,Gallic acid,False,A,625,9,5,True,,,,
+186,KATO III,CVCL_0371,Gemfibrozil,False,A,626,9,6,True,,,,
+187,KATO III,CVCL_0371,Hexylresorcinol,False,A,627,9,7,True,,,,
+188,KATO III,CVCL_0371,Lipoic acid,False,A,628,9,8,True,,,,
+189,KATO III,CVCL_0371,Neratinib (maleate),False,A,629,9,9,True,,,,
+190,KATO III,CVCL_0371,Pasireotide (acetate),False,A,630,9,10,True,,,,
+191,KATO III,CVCL_0371,Quinestrol,False,A,631,9,11,True,,,,
+192,KATO III,CVCL_0371,Radotinib,False,A,632,9,12,True,,,,
+193,KATO III,CVCL_0371,Retinoic acid,False,A,633,9,13,True,,,,
+194,KATO III,CVCL_0371,Riluzole hydrochloride,False,A,634,9,14,True,,,,
+195,KATO III,CVCL_0371,Temsirolimus,False,A,635,9,15,True,,,,
+196,KATO III,CVCL_0371,Triamcinolone,False,A,636,9,16,True,,,,
+197,KATO III,CVCL_0371,Triclosan,False,A,637,9,17,True,,,,
+198,KATO III,CVCL_0371,Trimetrexate,False,A,638,9,18,True,,,,
+199,KATO III,CVCL_0371,Tucidinostat,False,A,639,9,19,True,,,,
+200,LOX-IMVI,CVCL_1381,(R)-Verapamil (hydrochloride),False,A,640,10,0,True,,,,
+201,LOX-IMVI,CVCL_1381,Artesunate,False,A,641,10,1,True,,,,
+202,LOX-IMVI,CVCL_1381,Chlorhexidine (diacetate),False,A,642,10,2,True,,,,
+203,LOX-IMVI,CVCL_1381,Clonidine (hydrochloride),False,A,643,10,3,True,,,,
+204,LOX-IMVI,CVCL_1381,Cloxacillin (sodium),False,A,644,10,4,True,,,,
+205,LOX-IMVI,CVCL_1381,Gallic acid,False,A,645,10,5,True,,,,
+206,LOX-IMVI,CVCL_1381,Gemfibrozil,False,A,646,10,6,True,,,,
+207,LOX-IMVI,CVCL_1381,Hexylresorcinol,False,A,647,10,7,True,,,,
+208,LOX-IMVI,CVCL_1381,Lipoic acid,False,A,648,10,8,True,,,,
+209,LOX-IMVI,CVCL_1381,Neratinib (maleate),False,A,649,10,9,True,,,,
+210,LOX-IMVI,CVCL_1381,Pasireotide (acetate),False,A,650,10,10,True,,,,
+211,LOX-IMVI,CVCL_1381,Quinestrol,False,A,651,10,11,True,,,,
+212,LOX-IMVI,CVCL_1381,Radotinib,False,A,652,10,12,True,,,,
+213,LOX-IMVI,CVCL_1381,Retinoic acid,False,A,653,10,13,True,,,,
+214,LOX-IMVI,CVCL_1381,Riluzole hydrochloride,False,A,654,10,14,True,,,,
+215,LOX-IMVI,CVCL_1381,Temsirolimus,False,A,655,10,15,True,,,,
+216,LOX-IMVI,CVCL_1381,Triamcinolone,False,A,656,10,16,True,,,,
+217,LOX-IMVI,CVCL_1381,Triclosan,False,A,657,10,17,True,,,,
+218,LOX-IMVI,CVCL_1381,Trimetrexate,False,A,658,10,18,True,,,,
+219,LOX-IMVI,CVCL_1381,Tucidinostat,False,A,659,10,19,True,,,,
+220,LoVo,CVCL_0399,(R)-Verapamil (hydrochloride),False,A,660,11,0,True,,,,
+221,LoVo,CVCL_0399,Artesunate,False,A,661,11,1,True,,,,
+222,LoVo,CVCL_0399,Chlorhexidine (diacetate),False,A,662,11,2,True,,,,
+223,LoVo,CVCL_0399,Clonidine (hydrochloride),False,A,663,11,3,True,,,,
+224,LoVo,CVCL_0399,Cloxacillin (sodium),False,A,664,11,4,True,,,,
+225,LoVo,CVCL_0399,Gallic acid,False,A,665,11,5,True,,,,
+226,LoVo,CVCL_0399,Gemfibrozil,False,A,666,11,6,True,,,,
+227,LoVo,CVCL_0399,Hexylresorcinol,False,A,667,11,7,True,,,,
+228,LoVo,CVCL_0399,Lipoic acid,False,A,668,11,8,True,,,,
+229,LoVo,CVCL_0399,Neratinib (maleate),False,A,669,11,9,True,,,,
+230,LoVo,CVCL_0399,Pasireotide (acetate),False,A,670,11,10,True,,,,
+231,LoVo,CVCL_0399,Quinestrol,False,A,671,11,11,True,,,,
+232,LoVo,CVCL_0399,Radotinib,False,A,672,11,12,True,,,,
+233,LoVo,CVCL_0399,Retinoic acid,False,A,673,11,13,True,,,,
+234,LoVo,CVCL_0399,Riluzole hydrochloride,False,A,674,11,14,True,,,,
+235,LoVo,CVCL_0399,Temsirolimus,False,A,675,11,15,True,,,,
+236,LoVo,CVCL_0399,Triamcinolone,False,A,676,11,16,True,,,,
+237,LoVo,CVCL_0399,Triclosan,False,A,677,11,17,True,,,,
+238,LoVo,CVCL_0399,Trimetrexate,False,A,678,11,18,True,,,,
+239,LoVo,CVCL_0399,Tucidinostat,False,A,679,11,19,True,,,,
+240,NCI-H1573,CVCL_1478,(R)-Verapamil (hydrochloride),False,A,680,12,0,True,,,,
+241,NCI-H1573,CVCL_1478,Artesunate,False,A,681,12,1,True,,,,
+242,NCI-H1573,CVCL_1478,Chlorhexidine (diacetate),False,A,682,12,2,True,,,,
+243,NCI-H1573,CVCL_1478,Clonidine (hydrochloride),False,A,683,12,3,True,,,,
+244,NCI-H1573,CVCL_1478,Cloxacillin (sodium),False,A,684,12,4,True,,,,
+245,NCI-H1573,CVCL_1478,Gallic acid,False,A,685,12,5,True,,,,
+246,NCI-H1573,CVCL_1478,Gemfibrozil,False,A,686,12,6,True,,,,
+247,NCI-H1573,CVCL_1478,Hexylresorcinol,False,A,687,12,7,True,,,,
+248,NCI-H1573,CVCL_1478,Lipoic acid,False,A,688,12,8,True,,,,
+249,NCI-H1573,CVCL_1478,Neratinib (maleate),False,A,689,12,9,True,,,,
+250,NCI-H1573,CVCL_1478,Pasireotide (acetate),False,A,690,12,10,True,,,,
+251,NCI-H1573,CVCL_1478,Quinestrol,False,A,691,12,11,True,,,,
+252,NCI-H1573,CVCL_1478,Radotinib,False,A,692,12,12,True,,,,
+253,NCI-H1573,CVCL_1478,Retinoic acid,False,A,693,12,13,True,,,,
+254,NCI-H1573,CVCL_1478,Riluzole hydrochloride,False,A,694,12,14,True,,,,
+255,NCI-H1573,CVCL_1478,Temsirolimus,False,A,695,12,15,True,,,,
+256,NCI-H1573,CVCL_1478,Triamcinolone,False,A,696,12,16,True,,,,
+257,NCI-H1573,CVCL_1478,Triclosan,False,A,697,12,17,True,,,,
+258,NCI-H1573,CVCL_1478,Trimetrexate,False,A,698,12,18,True,,,,
+259,NCI-H1573,CVCL_1478,Tucidinostat,False,A,699,12,19,True,,,,
+260,NCI-H23,CVCL_1547,(R)-Verapamil (hydrochloride),False,A,700,13,0,True,,,,
+261,NCI-H23,CVCL_1547,Artesunate,False,A,701,13,1,True,,,,
+262,NCI-H23,CVCL_1547,Chlorhexidine (diacetate),False,A,702,13,2,True,,,,
+263,NCI-H23,CVCL_1547,Clonidine (hydrochloride),False,A,703,13,3,True,,,,
+264,NCI-H23,CVCL_1547,Cloxacillin (sodium),False,A,704,13,4,True,,,,
+265,NCI-H23,CVCL_1547,Gallic acid,False,A,705,13,5,True,,,,
+266,NCI-H23,CVCL_1547,Gemfibrozil,False,A,706,13,6,True,,,,
+267,NCI-H23,CVCL_1547,Hexylresorcinol,False,A,707,13,7,True,,,,
+268,NCI-H23,CVCL_1547,Lipoic acid,False,A,708,13,8,True,,,,
+269,NCI-H23,CVCL_1547,Neratinib (maleate),False,A,709,13,9,True,,,,
+270,NCI-H23,CVCL_1547,Pasireotide (acetate),False,A,710,13,10,True,,,,
+271,NCI-H23,CVCL_1547,Quinestrol,False,A,711,13,11,True,,,,
+272,NCI-H23,CVCL_1547,Radotinib,False,A,712,13,12,True,,,,
+273,NCI-H23,CVCL_1547,Retinoic acid,False,A,713,13,13,True,,,,
+274,NCI-H23,CVCL_1547,Riluzole hydrochloride,False,A,714,13,14,True,,,,
+275,NCI-H23,CVCL_1547,Temsirolimus,False,A,715,13,15,True,,,,
+276,NCI-H23,CVCL_1547,Triamcinolone,False,A,716,13,16,True,,,,
+277,NCI-H23,CVCL_1547,Triclosan,False,A,717,13,17,True,,,,
+278,NCI-H23,CVCL_1547,Trimetrexate,False,A,718,13,18,True,,,,
+279,NCI-H23,CVCL_1547,Tucidinostat,False,A,719,13,19,True,,,,
+280,NCI-H2347,CVCL_1550,(R)-Verapamil (hydrochloride),False,A,720,14,0,True,,,,
+281,NCI-H2347,CVCL_1550,Artesunate,False,A,721,14,1,True,,,,
+282,NCI-H2347,CVCL_1550,Chlorhexidine (diacetate),False,A,722,14,2,True,,,,
+283,NCI-H2347,CVCL_1550,Clonidine (hydrochloride),False,A,723,14,3,True,,,,
+284,NCI-H2347,CVCL_1550,Cloxacillin (sodium),False,A,724,14,4,True,,,,
+285,NCI-H2347,CVCL_1550,Gallic acid,False,A,725,14,5,True,,,,
+286,NCI-H2347,CVCL_1550,Gemfibrozil,False,A,726,14,6,True,,,,
+287,NCI-H2347,CVCL_1550,Hexylresorcinol,False,A,727,14,7,True,,,,
+288,NCI-H2347,CVCL_1550,Lipoic acid,False,A,728,14,8,True,,,,
+289,NCI-H2347,CVCL_1550,Neratinib (maleate),False,A,729,14,9,True,,,,
+290,NCI-H2347,CVCL_1550,Pasireotide (acetate),False,A,730,14,10,True,,,,
+291,NCI-H2347,CVCL_1550,Quinestrol,False,A,731,14,11,True,,,,
+292,NCI-H2347,CVCL_1550,Radotinib,False,A,732,14,12,True,,,,
+293,NCI-H2347,CVCL_1550,Retinoic acid,False,A,733,14,13,True,,,,
+294,NCI-H2347,CVCL_1550,Riluzole hydrochloride,False,A,734,14,14,True,,,,
+295,NCI-H2347,CVCL_1550,Temsirolimus,False,A,735,14,15,True,,,,
+296,NCI-H2347,CVCL_1550,Triamcinolone,False,A,736,14,16,True,,,,
+297,NCI-H2347,CVCL_1550,Triclosan,False,A,737,14,17,True,,,,
+298,NCI-H2347,CVCL_1550,Trimetrexate,False,A,738,14,18,True,,,,
+299,NCI-H2347,CVCL_1550,Tucidinostat,False,A,739,14,19,True,,,,
+300,NCI-H460,CVCL_0459,(R)-Verapamil (hydrochloride),False,A,740,15,0,True,,,,
+301,NCI-H460,CVCL_0459,Artesunate,False,A,741,15,1,True,,,,
+302,NCI-H460,CVCL_0459,Chlorhexidine (diacetate),False,A,742,15,2,True,,,,
+303,NCI-H460,CVCL_0459,Clonidine (hydrochloride),False,A,743,15,3,True,,,,
+304,NCI-H460,CVCL_0459,Cloxacillin (sodium),False,A,744,15,4,True,,,,
+305,NCI-H460,CVCL_0459,Gallic acid,False,A,745,15,5,True,,,,
+306,NCI-H460,CVCL_0459,Gemfibrozil,False,A,746,15,6,True,,,,
+307,NCI-H460,CVCL_0459,Hexylresorcinol,False,A,747,15,7,True,,,,
+308,NCI-H460,CVCL_0459,Lipoic acid,False,A,748,15,8,True,,,,
+309,NCI-H460,CVCL_0459,Neratinib (maleate),False,A,749,15,9,True,,,,
+310,NCI-H460,CVCL_0459,Pasireotide (acetate),False,A,750,15,10,True,,,,
+311,NCI-H460,CVCL_0459,Quinestrol,False,A,751,15,11,True,,,,
+312,NCI-H460,CVCL_0459,Radotinib,False,A,752,15,12,True,,,,
+313,NCI-H460,CVCL_0459,Retinoic acid,False,A,753,15,13,True,,,,
+314,NCI-H460,CVCL_0459,Riluzole hydrochloride,False,A,754,15,14,True,,,,
+315,NCI-H460,CVCL_0459,Temsirolimus,False,A,755,15,15,True,,,,
+316,NCI-H460,CVCL_0459,Triamcinolone,False,A,756,15,16,True,,,,
+317,NCI-H460,CVCL_0459,Triclosan,False,A,757,15,17,True,,,,
+318,NCI-H460,CVCL_0459,Trimetrexate,False,A,758,15,18,True,,,,
+319,NCI-H460,CVCL_0459,Tucidinostat,False,A,759,15,19,True,,,,
+320,PANC-1,CVCL_0480,(R)-Verapamil (hydrochloride),True,A,760,16,0,True,,,,
+321,PANC-1,CVCL_0480,Artesunate,True,A,761,16,1,True,,,,
+322,PANC-1,CVCL_0480,Chlorhexidine (diacetate),False,A,762,16,2,True,,,,
+323,PANC-1,CVCL_0480,Clonidine (hydrochloride),True,A,763,16,3,True,,,,
+324,PANC-1,CVCL_0480,Cloxacillin (sodium),True,A,764,16,4,True,,,,
+325,PANC-1,CVCL_0480,Gallic acid,True,A,765,16,5,True,,,,
+326,PANC-1,CVCL_0480,Gemfibrozil,True,A,766,16,6,True,,,,
+327,PANC-1,CVCL_0480,Hexylresorcinol,True,A,767,16,7,True,,,,
+328,PANC-1,CVCL_0480,Lipoic acid,False,A,768,16,8,True,,,,
+329,PANC-1,CVCL_0480,Neratinib (maleate),True,A,769,16,9,True,,,,
+330,PANC-1,CVCL_0480,Pasireotide (acetate),True,A,770,16,10,True,,,,
+331,PANC-1,CVCL_0480,Quinestrol,True,A,771,16,11,True,,,,
+332,PANC-1,CVCL_0480,Radotinib,True,A,772,16,12,True,,,,
+333,PANC-1,CVCL_0480,Retinoic acid,True,A,773,16,13,True,,,,
+334,PANC-1,CVCL_0480,Riluzole hydrochloride,True,A,774,16,14,True,,,,
+335,PANC-1,CVCL_0480,Temsirolimus,True,A,775,16,15,True,,,,
+336,PANC-1,CVCL_0480,Triamcinolone,True,A,776,16,16,True,,,,
+337,PANC-1,CVCL_0480,Triclosan,True,A,777,16,17,True,,,,
+338,PANC-1,CVCL_0480,Trimetrexate,True,A,778,16,18,True,,,,
+339,PANC-1,CVCL_0480,Tucidinostat,True,A,779,16,19,True,,,,
+340,RKO,CVCL_0504,(R)-Verapamil (hydrochloride),False,A,780,17,0,True,,,,
+341,RKO,CVCL_0504,Artesunate,False,A,781,17,1,True,,,,
+342,RKO,CVCL_0504,Chlorhexidine (diacetate),False,A,782,17,2,True,,,,
+343,RKO,CVCL_0504,Clonidine (hydrochloride),False,A,783,17,3,True,,,,
+344,RKO,CVCL_0504,Cloxacillin (sodium),False,A,784,17,4,True,,,,
+345,RKO,CVCL_0504,Gallic acid,False,A,785,17,5,True,,,,
+346,RKO,CVCL_0504,Gemfibrozil,False,A,786,17,6,True,,,,
+347,RKO,CVCL_0504,Hexylresorcinol,False,A,787,17,7,True,,,,
+348,RKO,CVCL_0504,Lipoic acid,False,A,788,17,8,True,,,,
+349,RKO,CVCL_0504,Neratinib (maleate),False,A,789,17,9,True,,,,
+350,RKO,CVCL_0504,Pasireotide (acetate),False,A,790,17,10,True,,,,
+351,RKO,CVCL_0504,Quinestrol,False,A,791,17,11,True,,,,
+352,RKO,CVCL_0504,Radotinib,False,A,792,17,12,True,,,,
+353,RKO,CVCL_0504,Retinoic acid,False,A,793,17,13,True,,,,
+354,RKO,CVCL_0504,Riluzole hydrochloride,False,A,794,17,14,True,,,,
+355,RKO,CVCL_0504,Temsirolimus,False,A,795,17,15,True,,,,
+356,RKO,CVCL_0504,Triamcinolone,False,A,796,17,16,True,,,,
+357,RKO,CVCL_0504,Triclosan,False,A,797,17,17,True,,,,
+358,RKO,CVCL_0504,Trimetrexate,False,A,798,17,18,True,,,,
+359,RKO,CVCL_0504,Tucidinostat,False,A,799,17,19,True,,,,
+360,SW1417,CVCL_1717,(R)-Verapamil (hydrochloride),False,A,800,18,0,True,,,,
+361,SW1417,CVCL_1717,Artesunate,False,A,801,18,1,True,,,,
+362,SW1417,CVCL_1717,Chlorhexidine (diacetate),False,A,802,18,2,True,,,,
+363,SW1417,CVCL_1717,Clonidine (hydrochloride),False,A,803,18,3,True,,,,
+364,SW1417,CVCL_1717,Cloxacillin (sodium),False,A,804,18,4,True,,,,
+365,SW1417,CVCL_1717,Gallic acid,False,A,805,18,5,True,,,,
+366,SW1417,CVCL_1717,Gemfibrozil,False,A,806,18,6,True,,,,
+367,SW1417,CVCL_1717,Hexylresorcinol,False,A,807,18,7,True,,,,
+368,SW1417,CVCL_1717,Lipoic acid,False,A,808,18,8,True,,,,
+369,SW1417,CVCL_1717,Neratinib (maleate),False,A,809,18,9,True,,,,
+370,SW1417,CVCL_1717,Pasireotide (acetate),False,A,810,18,10,True,,,,
+371,SW1417,CVCL_1717,Quinestrol,False,A,811,18,11,True,,,,
+372,SW1417,CVCL_1717,Radotinib,False,A,812,18,12,True,,,,
+373,SW1417,CVCL_1717,Retinoic acid,False,A,813,18,13,True,,,,
+374,SW1417,CVCL_1717,Riluzole hydrochloride,False,A,814,18,14,True,,,,
+375,SW1417,CVCL_1717,Temsirolimus,False,A,815,18,15,True,,,,
+376,SW1417,CVCL_1717,Triamcinolone,False,A,816,18,16,True,,,,
+377,SW1417,CVCL_1717,Triclosan,False,A,817,18,17,True,,,,
+378,SW1417,CVCL_1717,Trimetrexate,False,A,818,18,18,True,,,,
+379,SW1417,CVCL_1717,Tucidinostat,False,A,819,18,19,True,,,,
+380,SW480,CVCL_0546,(R)-Verapamil (hydrochloride),False,A,820,19,0,True,,,,
+381,SW480,CVCL_0546,Artesunate,False,A,821,19,1,True,,,,
+382,SW480,CVCL_0546,Chlorhexidine (diacetate),False,A,822,19,2,True,,,,
+383,SW480,CVCL_0546,Clonidine (hydrochloride),False,A,823,19,3,True,,,,
+384,SW480,CVCL_0546,Cloxacillin (sodium),False,A,824,19,4,True,,,,
+385,SW480,CVCL_0546,Gallic acid,False,A,825,19,5,True,,,,
+386,SW480,CVCL_0546,Gemfibrozil,False,A,826,19,6,True,,,,
+387,SW480,CVCL_0546,Hexylresorcinol,False,A,827,19,7,True,,,,
+388,SW480,CVCL_0546,Lipoic acid,False,A,828,19,8,True,,,,
+389,SW480,CVCL_0546,Neratinib (maleate),False,A,829,19,9,True,,,,
+390,SW480,CVCL_0546,Pasireotide (acetate),False,A,830,19,10,True,,,,
+391,SW480,CVCL_0546,Quinestrol,False,A,831,19,11,True,,,,
+392,SW480,CVCL_0546,Radotinib,False,A,832,19,12,True,,,,
+393,SW480,CVCL_0546,Retinoic acid,False,A,833,19,13,True,,,,
+394,SW480,CVCL_0546,Riluzole hydrochloride,False,A,834,19,14,True,,,,
+395,SW480,CVCL_0546,Temsirolimus,False,A,835,19,15,True,,,,
+396,SW480,CVCL_0546,Triamcinolone,False,A,836,19,16,True,,,,
+397,SW480,CVCL_0546,Triclosan,False,A,837,19,17,True,,,,
+398,SW480,CVCL_0546,Trimetrexate,False,A,838,19,18,True,,,,
+399,SW480,CVCL_0546,Tucidinostat,False,A,839,19,19,True,,,,
+400,A-172,CVCL_0131,Cysteamine (hydrochloride),False,A,5778,0,20,True,smp_1980,plate6,5.0,uM
+401,A498,CVCL_1056,Cysteamine (hydrochloride),True,A,5922,1,20,True,smp_1980,plate6,5.0,uM
+402,A549,CVCL_0023,Cysteamine (hydrochloride),False,A,6008,2,20,True,smp_1980,plate6,5.0,uM
+403,AsPC-1,CVCL_0152,Cysteamine (hydrochloride),False,A,6118,3,20,True,smp_1980,plate6,5.0,uM
+404,C32,CVCL_1097,Cysteamine (hydrochloride),True,A,6332,4,20,True,smp_1980,plate6,5.0,uM
+405,CFPAC-1,CVCL_1119,Cysteamine (hydrochloride),False,A,6413,5,20,True,smp_1980,plate6,5.0,uM
+406,HEC-1-A,CVCL_0293,Cysteamine (hydrochloride),False,A,6621,6,20,True,smp_1980,plate6,5.0,uM
+407,HOP62,CVCL_1285,Cysteamine (hydrochloride),False,A,6712,7,20,True,smp_1980,plate6,5.0,uM
+408,J82,CVCL_0359,Cysteamine (hydrochloride),True,A,7036,8,20,True,smp_1980,plate6,5.0,uM
+409,KATO III,CVCL_0371,Cysteamine (hydrochloride),False,A,7119,9,20,True,smp_1980,plate6,5.0,uM
+410,LOX-IMVI,CVCL_1381,Cysteamine (hydrochloride),False,A,7202,10,20,True,smp_1980,plate6,5.0,uM
+411,LoVo,CVCL_0399,Cysteamine (hydrochloride),False,A,7341,11,20,True,smp_1980,plate6,5.0,uM
+412,NCI-H1573,CVCL_1478,Cysteamine (hydrochloride),False,A,7476,12,20,True,smp_1980,plate6,5.0,uM
+413,NCI-H23,CVCL_1547,Cysteamine (hydrochloride),False,A,7689,13,20,True,smp_1980,plate6,5.0,uM
+414,NCI-H2347,CVCL_1550,Cysteamine (hydrochloride),False,A,7767,14,20,True,smp_1980,plate6,5.0,uM
+415,NCI-H460,CVCL_0459,Cysteamine (hydrochloride),False,A,7854,15,20,True,smp_1980,plate6,5.0,uM
+416,PANC-1,CVCL_0480,Cysteamine (hydrochloride),True,A,7946,16,20,True,smp_1980,plate6,5.0,uM
+417,RKO,CVCL_0504,Cysteamine (hydrochloride),False,A,8091,17,20,True,smp_1980,plate6,5.0,uM
+418,SW1417,CVCL_1717,Cysteamine (hydrochloride),False,A,8480,18,20,True,smp_1980,plate6,5.0,uM
+419,SW480,CVCL_0546,Cysteamine (hydrochloride),False,A,8588,19,20,True,smp_1980,plate6,5.0,uM
+420,A-172,CVCL_0131,Adenine,False,A,5758,0,21,True,smp_2062,plate6,5.0,uM
+421,A498,CVCL_1056,Adenine,True,A,5903,1,21,True,smp_2062,plate6,5.0,uM
+422,A549,CVCL_0023,Adenine,False,A,5987,2,21,True,smp_2062,plate6,5.0,uM
+423,AsPC-1,CVCL_0152,Adenine,False,A,6097,3,21,True,smp_2062,plate6,5.0,uM
+424,C32,CVCL_1097,Adenine,True,A,6312,4,21,True,smp_2062,plate6,5.0,uM
+425,CFPAC-1,CVCL_1119,Adenine,False,A,6393,5,21,True,smp_2062,plate6,5.0,uM
+426,HEC-1-A,CVCL_0293,Adenine,False,A,6600,6,21,True,smp_2062,plate6,5.0,uM
+427,HOP62,CVCL_1285,Adenine,False,A,6691,7,21,True,smp_2062,plate6,5.0,uM
+428,J82,CVCL_0359,Adenine,True,A,7016,8,21,True,smp_2062,plate6,5.0,uM
+429,KATO III,CVCL_0371,Adenine,False,A,7099,9,21,True,smp_2062,plate6,5.0,uM
+430,LOX-IMVI,CVCL_1381,Adenine,False,A,7182,10,21,True,smp_2062,plate6,5.0,uM
+431,LoVo,CVCL_0399,Adenine,False,A,7320,11,21,True,smp_2062,plate6,5.0,uM
+432,NCI-H1573,CVCL_1478,Adenine,False,A,7457,12,21,True,smp_2062,plate6,5.0,uM
+433,NCI-H23,CVCL_1547,Adenine,False,A,7671,13,21,True,smp_2062,plate6,5.0,uM
+434,NCI-H2347,CVCL_1550,Adenine,False,A,7747,14,21,True,smp_2062,plate6,5.0,uM
+435,NCI-H460,CVCL_0459,Adenine,False,A,7833,15,21,True,smp_2062,plate6,5.0,uM
+436,PANC-1,CVCL_0480,Adenine,True,A,7925,16,21,True,smp_2062,plate6,5.0,uM
+437,RKO,CVCL_0504,Adenine,False,A,8070,17,21,True,smp_2062,plate6,5.0,uM
+438,SW1417,CVCL_1717,Adenine,False,A,8462,18,21,True,smp_2062,plate6,5.0,uM
+439,SW480,CVCL_0546,Adenine,False,A,8566,19,21,True,smp_2062,plate6,5.0,uM
+440,A-172,CVCL_0131,Olanzapine,False,A,5805,0,22,True,smp_2042,plate6,5.0,uM
+441,A498,CVCL_1056,Olanzapine,True,A,5947,1,22,True,smp_2042,plate6,5.0,uM
+442,A549,CVCL_0023,Olanzapine,False,A,6035,2,22,True,smp_2042,plate6,5.0,uM
+443,AsPC-1,CVCL_0152,Olanzapine,False,A,6144,3,22,True,smp_2042,plate6,5.0,uM
+444,C32,CVCL_1097,Olanzapine,True,A,6356,4,22,True,smp_2042,plate6,5.0,uM
+445,CFPAC-1,CVCL_1119,Olanzapine,False,A,6438,5,22,True,smp_2042,plate6,5.0,uM
+446,HEC-1-A,CVCL_0293,Olanzapine,False,A,6649,6,22,True,smp_2042,plate6,5.0,uM
+447,HOP62,CVCL_1285,Olanzapine,False,A,6739,7,22,True,smp_2042,plate6,5.0,uM
+448,J82,CVCL_0359,Olanzapine,True,A,7061,8,22,True,smp_2042,plate6,5.0,uM
+449,KATO III,CVCL_0371,Olanzapine,False,A,7143,9,22,True,smp_2042,plate6,5.0,uM
+450,LOX-IMVI,CVCL_1381,Olanzapine,False,A,7225,10,22,True,smp_2042,plate6,5.0,uM
+451,LoVo,CVCL_0399,Olanzapine,False,A,7369,11,22,True,smp_2042,plate6,5.0,uM
+452,NCI-H1573,CVCL_1478,Olanzapine,False,A,7500,12,22,True,smp_2042,plate6,5.0,uM
+453,NCI-H23,CVCL_1547,Olanzapine,False,A,7710,13,22,True,smp_2042,plate6,5.0,uM
+454,NCI-H2347,CVCL_1550,Olanzapine,False,A,7792,14,22,True,smp_2042,plate6,5.0,uM
+455,NCI-H460,CVCL_0459,Olanzapine,False,A,7883,15,22,True,smp_2042,plate6,5.0,uM
+456,PANC-1,CVCL_0480,Olanzapine,True,A,7973,16,22,True,smp_2042,plate6,5.0,uM
+457,RKO,CVCL_0504,Olanzapine,False,A,8113,17,22,True,smp_2042,plate6,5.0,uM
+458,SW1417,CVCL_1717,Olanzapine,False,A,8504,18,22,True,smp_2042,plate6,5.0,uM
+459,SW480,CVCL_0546,Olanzapine,False,A,8617,19,22,True,smp_2042,plate6,5.0,uM
+460,A-172,CVCL_0131,Lenalidomide (hemihydrate),False,A,5797,0,23,True,smp_2020,plate6,5.0,uM
+461,A498,CVCL_1056,Lenalidomide (hemihydrate),True,A,5939,1,23,True,smp_2020,plate6,5.0,uM
+462,A549,CVCL_0023,Lenalidomide (hemihydrate),False,A,6027,2,23,True,smp_2020,plate6,5.0,uM
+463,AsPC-1,CVCL_0152,Lenalidomide (hemihydrate),False,A,6136,3,23,True,smp_2020,plate6,5.0,uM
+464,C32,CVCL_1097,Lenalidomide (hemihydrate),True,A,6349,4,23,True,smp_2020,plate6,5.0,uM
+465,CFPAC-1,CVCL_1119,Lenalidomide (hemihydrate),False,A,6431,5,23,True,smp_2020,plate6,5.0,uM
+466,HEC-1-A,CVCL_0293,Lenalidomide (hemihydrate),False,A,6640,6,23,True,smp_2020,plate6,5.0,uM
+467,HOP62,CVCL_1285,Lenalidomide (hemihydrate),False,A,6731,7,23,True,smp_2020,plate6,5.0,uM
+468,J82,CVCL_0359,Lenalidomide (hemihydrate),True,A,7053,8,23,True,smp_2020,plate6,5.0,uM
+469,KATO III,CVCL_0371,Lenalidomide (hemihydrate),False,A,7136,9,23,True,smp_2020,plate6,5.0,uM
+470,LOX-IMVI,CVCL_1381,Lenalidomide (hemihydrate),False,A,7217,10,23,True,smp_2020,plate6,5.0,uM
+471,LoVo,CVCL_0399,Lenalidomide (hemihydrate),False,A,7360,11,23,True,smp_2020,plate6,5.0,uM
+472,NCI-H1573,CVCL_1478,Lenalidomide (hemihydrate),False,A,7492,12,23,True,smp_2020,plate6,5.0,uM
+473,NCI-H23,CVCL_1547,Lenalidomide (hemihydrate),False,A,7703,13,23,True,smp_2020,plate6,5.0,uM
+474,NCI-H2347,CVCL_1550,Lenalidomide (hemihydrate),False,A,7784,14,23,True,smp_2020,plate6,5.0,uM
+475,NCI-H460,CVCL_0459,Lenalidomide (hemihydrate),False,A,7874,15,23,True,smp_2020,plate6,5.0,uM
+476,PANC-1,CVCL_0480,Lenalidomide (hemihydrate),True,A,7965,16,23,True,smp_2020,plate6,5.0,uM
+477,RKO,CVCL_0504,Lenalidomide (hemihydrate),False,A,8106,17,23,True,smp_2020,plate6,5.0,uM
+478,SW1417,CVCL_1717,Lenalidomide (hemihydrate),False,A,8497,18,23,True,smp_2020,plate6,5.0,uM
+479,SW480,CVCL_0546,Lenalidomide (hemihydrate),False,A,8608,19,23,True,smp_2020,plate6,5.0,uM
+480,A-172,CVCL_0131,Busulfan,False,A,5772,0,24,True,smp_2032,plate6,5.0,uM
+481,A498,CVCL_1056,Busulfan,True,A,5916,1,24,True,smp_2032,plate6,5.0,uM
+482,A549,CVCL_0023,Busulfan,False,A,6002,2,24,True,smp_2032,plate6,5.0,uM
+483,AsPC-1,CVCL_0152,Busulfan,False,A,6112,3,24,True,smp_2032,plate6,5.0,uM
+484,C32,CVCL_1097,Busulfan,True,A,6326,4,24,True,smp_2032,plate6,5.0,uM
+485,CFPAC-1,CVCL_1119,Busulfan,False,A,6407,5,24,True,smp_2032,plate6,5.0,uM
+486,HEC-1-A,CVCL_0293,Busulfan,False,A,6615,6,24,True,smp_2032,plate6,5.0,uM
+487,HOP62,CVCL_1285,Busulfan,False,A,6706,7,24,True,smp_2032,plate6,5.0,uM
+488,J82,CVCL_0359,Busulfan,True,A,7030,8,24,True,smp_2032,plate6,5.0,uM
+489,KATO III,CVCL_0371,Busulfan,False,A,7113,9,24,True,smp_2032,plate6,5.0,uM
+490,LOX-IMVI,CVCL_1381,Busulfan,False,A,7196,10,24,True,smp_2032,plate6,5.0,uM
+491,LoVo,CVCL_0399,Busulfan,False,A,7335,11,24,True,smp_2032,plate6,5.0,uM
+492,NCI-H1573,CVCL_1478,Busulfan,False,A,7470,12,24,True,smp_2032,plate6,5.0,uM
+493,NCI-H23,CVCL_1547,Busulfan,False,A,7683,13,24,True,smp_2032,plate6,5.0,uM
+494,NCI-H2347,CVCL_1550,Busulfan,False,A,7761,14,24,True,smp_2032,plate6,5.0,uM
+495,NCI-H460,CVCL_0459,Busulfan,False,A,7848,15,24,True,smp_2032,plate6,5.0,uM
+496,PANC-1,CVCL_0480,Busulfan,True,A,7940,16,24,True,smp_2032,plate6,5.0,uM
+497,RKO,CVCL_0504,Busulfan,False,A,8085,17,24,True,smp_2032,plate6,5.0,uM
+498,SW1417,CVCL_1717,Busulfan,False,A,8474,18,24,True,smp_2032,plate6,5.0,uM
+499,SW480,CVCL_0546,Busulfan,False,A,8581,19,24,True,smp_2032,plate6,5.0,uM
+500,A-172,CVCL_0131,Raltitrexed,False,A,5814,0,25,True,smp_1986,plate6,5.0,uM
+501,A498,CVCL_1056,Raltitrexed,True,A,5956,1,25,True,smp_1986,plate6,5.0,uM
+502,A549,CVCL_0023,Raltitrexed,False,A,6044,2,25,True,smp_1986,plate6,5.0,uM
+503,AsPC-1,CVCL_0152,Raltitrexed,False,A,6153,3,25,True,smp_1986,plate6,5.0,uM
+504,C32,CVCL_1097,Raltitrexed,True,A,6365,4,25,True,smp_1986,plate6,5.0,uM
+505,CFPAC-1,CVCL_1119,Raltitrexed,False,A,6446,5,25,True,smp_1986,plate6,5.0,uM
+506,HEC-1-A,CVCL_0293,Raltitrexed,False,A,6658,6,25,True,smp_1986,plate6,5.0,uM
+507,HOP62,CVCL_1285,Raltitrexed,False,A,6748,7,25,True,smp_1986,plate6,5.0,uM
+508,J82,CVCL_0359,Raltitrexed,True,A,7070,8,25,True,smp_1986,plate6,5.0,uM
+509,KATO III,CVCL_0371,Raltitrexed,False,A,7152,9,25,True,smp_1986,plate6,5.0,uM
+510,LOX-IMVI,CVCL_1381,Raltitrexed,False,A,7234,10,25,True,smp_1986,plate6,5.0,uM
+511,LoVo,CVCL_0399,Raltitrexed,False,A,7378,11,25,True,smp_1986,plate6,5.0,uM
+512,NCI-H1573,CVCL_1478,Raltitrexed,False,A,7508,12,25,True,smp_1986,plate6,5.0,uM
+513,NCI-H23,CVCL_1547,Raltitrexed,False,A,7719,13,25,True,smp_1986,plate6,5.0,uM
+514,NCI-H2347,CVCL_1550,Raltitrexed,False,A,7801,14,25,True,smp_1986,plate6,5.0,uM
+515,NCI-H460,CVCL_0459,Raltitrexed,False,A,7892,15,25,True,smp_1986,plate6,5.0,uM
+516,PANC-1,CVCL_0480,Raltitrexed,True,A,7982,16,25,True,smp_1986,plate6,5.0,uM
+517,RKO,CVCL_0504,Raltitrexed,False,A,8122,17,25,True,smp_1986,plate6,5.0,uM
+518,SW1417,CVCL_1717,Raltitrexed,False,A,8512,18,25,True,smp_1986,plate6,5.0,uM
+519,SW480,CVCL_0546,Raltitrexed,False,A,8626,19,25,True,smp_1986,plate6,5.0,uM
+520,A-172,CVCL_0131,S-Adenosyl-L-methionine (disulfate tosylate),False,A,5823,0,26,True,smp_2009,plate6,5.0,uM
+521,A498,CVCL_1056,S-Adenosyl-L-methionine (disulfate tosylate),True,A,5965,1,26,True,smp_2009,plate6,5.0,uM
+522,A549,CVCL_0023,S-Adenosyl-L-methionine (disulfate tosylate),False,A,6053,2,26,True,smp_2009,plate6,5.0,uM
+523,AsPC-1,CVCL_0152,S-Adenosyl-L-methionine (disulfate tosylate),False,A,6162,3,26,True,smp_2009,plate6,5.0,uM
+524,C32,CVCL_1097,S-Adenosyl-L-methionine (disulfate tosylate),True,A,6374,4,26,True,smp_2009,plate6,5.0,uM
+525,CFPAC-1,CVCL_1119,S-Adenosyl-L-methionine (disulfate tosylate),False,A,6455,5,26,True,smp_2009,plate6,5.0,uM
+526,HEC-1-A,CVCL_0293,S-Adenosyl-L-methionine (disulfate tosylate),False,A,6667,6,26,True,smp_2009,plate6,5.0,uM
+527,HOP62,CVCL_1285,S-Adenosyl-L-methionine (disulfate tosylate),False,A,6757,7,26,True,smp_2009,plate6,5.0,uM
+528,J82,CVCL_0359,S-Adenosyl-L-methionine (disulfate tosylate),True,A,7079,8,26,True,smp_2009,plate6,5.0,uM
+529,KATO III,CVCL_0371,S-Adenosyl-L-methionine (disulfate tosylate),False,A,7161,9,26,True,smp_2009,plate6,5.0,uM
+530,LOX-IMVI,CVCL_1381,S-Adenosyl-L-methionine (disulfate tosylate),False,A,7243,10,26,True,smp_2009,plate6,5.0,uM
+531,LoVo,CVCL_0399,S-Adenosyl-L-methionine (disulfate tosylate),False,A,7387,11,26,True,smp_2009,plate6,5.0,uM
+532,NCI-H1573,CVCL_1478,S-Adenosyl-L-methionine (disulfate tosylate),False,A,7517,12,26,True,smp_2009,plate6,5.0,uM
+533,NCI-H23,CVCL_1547,S-Adenosyl-L-methionine (disulfate tosylate),False,A,7728,13,26,True,smp_2009,plate6,5.0,uM
+534,NCI-H2347,CVCL_1550,S-Adenosyl-L-methionine (disulfate tosylate),False,A,7810,14,26,True,smp_2009,plate6,5.0,uM
+535,NCI-H460,CVCL_0459,S-Adenosyl-L-methionine (disulfate tosylate),False,A,7901,15,26,True,smp_2009,plate6,5.0,uM
+536,PANC-1,CVCL_0480,S-Adenosyl-L-methionine (disulfate tosylate),True,A,7991,16,26,True,smp_2009,plate6,5.0,uM
+537,RKO,CVCL_0504,S-Adenosyl-L-methionine (disulfate tosylate),False,A,8131,17,26,True,smp_2009,plate6,5.0,uM
+538,SW1417,CVCL_1717,S-Adenosyl-L-methionine (disulfate tosylate),False,A,8521,18,26,True,smp_2009,plate6,5.0,uM
+539,SW480,CVCL_0546,S-Adenosyl-L-methionine (disulfate tosylate),False,A,8635,19,26,True,smp_2009,plate6,5.0,uM
+540,A-172,CVCL_0131,Ciclopirox,False,A,5774,0,27,True,smp_2027,plate6,5.0,uM
+541,A498,CVCL_1056,Ciclopirox,True,A,5918,1,27,True,smp_2027,plate6,5.0,uM
+542,A549,CVCL_0023,Ciclopirox,False,A,6004,2,27,True,smp_2027,plate6,5.0,uM
+543,AsPC-1,CVCL_0152,Ciclopirox,False,A,6114,3,27,True,smp_2027,plate6,5.0,uM
+544,C32,CVCL_1097,Ciclopirox,True,A,6328,4,27,True,smp_2027,plate6,5.0,uM
+545,CFPAC-1,CVCL_1119,Ciclopirox,False,A,6409,5,27,True,smp_2027,plate6,5.0,uM
+546,HEC-1-A,CVCL_0293,Ciclopirox,False,A,6617,6,27,True,smp_2027,plate6,5.0,uM
+547,HOP62,CVCL_1285,Ciclopirox,False,A,6708,7,27,True,smp_2027,plate6,5.0,uM
+548,J82,CVCL_0359,Ciclopirox,True,A,7032,8,27,True,smp_2027,plate6,5.0,uM
+549,KATO III,CVCL_0371,Ciclopirox,False,A,7115,9,27,True,smp_2027,plate6,5.0,uM
+550,LOX-IMVI,CVCL_1381,Ciclopirox,False,A,7198,10,27,True,smp_2027,plate6,5.0,uM
+551,LoVo,CVCL_0399,Ciclopirox,False,A,7337,11,27,True,smp_2027,plate6,5.0,uM
+552,NCI-H1573,CVCL_1478,Ciclopirox,False,A,7472,12,27,True,smp_2027,plate6,5.0,uM
+553,NCI-H23,CVCL_1547,Ciclopirox,False,A,7685,13,27,True,smp_2027,plate6,5.0,uM
+554,NCI-H2347,CVCL_1550,Ciclopirox,False,A,7763,14,27,True,smp_2027,plate6,5.0,uM
+555,NCI-H460,CVCL_0459,Ciclopirox,False,A,7850,15,27,True,smp_2027,plate6,5.0,uM
+556,PANC-1,CVCL_0480,Ciclopirox,True,A,7942,16,27,True,smp_2027,plate6,5.0,uM
+557,RKO,CVCL_0504,Ciclopirox,False,A,8087,17,27,True,smp_2027,plate6,5.0,uM
+558,SW1417,CVCL_1717,Ciclopirox,False,A,8476,18,27,True,smp_2027,plate6,5.0,uM
+559,SW480,CVCL_0546,Ciclopirox,False,A,8584,19,27,True,smp_2027,plate6,5.0,uM
+560,A-172,CVCL_0131,Trifluridine,False,A,5837,0,28,True,smp_1977,plate6,5.0,uM
+561,A498,CVCL_1056,Trifluridine,True,A,5978,1,28,True,smp_1977,plate6,5.0,uM
+562,A549,CVCL_0023,Trifluridine,False,A,6067,2,28,True,smp_1977,plate6,5.0,uM
+563,AsPC-1,CVCL_0152,Trifluridine,False,A,6177,3,28,True,smp_1977,plate6,5.0,uM
+564,C32,CVCL_1097,Trifluridine,True,A,6387,4,28,True,smp_1977,plate6,5.0,uM
+565,CFPAC-1,CVCL_1119,Trifluridine,False,A,6467,5,28,True,smp_1977,plate6,5.0,uM
+566,HEC-1-A,CVCL_0293,Trifluridine,False,A,6682,6,28,True,smp_1977,plate6,5.0,uM
+567,HOP62,CVCL_1285,Trifluridine,False,A,6771,7,28,True,smp_1977,plate6,5.0,uM
+568,J82,CVCL_0359,Trifluridine,True,A,7093,8,28,True,smp_1977,plate6,5.0,uM
+569,KATO III,CVCL_0371,Trifluridine,False,A,7174,9,28,True,smp_1977,plate6,5.0,uM
+570,LOX-IMVI,CVCL_1381,Trifluridine,False,A,7257,10,28,True,smp_1977,plate6,5.0,uM
+571,LoVo,CVCL_0399,Trifluridine,False,A,7402,11,28,True,smp_1977,plate6,5.0,uM
+572,NCI-H1573,CVCL_1478,Trifluridine,False,A,7530,12,28,True,smp_1977,plate6,5.0,uM
+573,NCI-H23,CVCL_1547,Trifluridine,False,A,7740,13,28,True,smp_1977,plate6,5.0,uM
+574,NCI-H2347,CVCL_1550,Trifluridine,False,A,7824,14,28,True,smp_1977,plate6,5.0,uM
+575,NCI-H460,CVCL_0459,Trifluridine,False,A,7916,15,28,True,smp_1977,plate6,5.0,uM
+576,PANC-1,CVCL_0480,Trifluridine,True,A,8005,16,28,True,smp_1977,plate6,5.0,uM
+577,RKO,CVCL_0504,Trifluridine,False,A,8145,17,28,True,smp_1977,plate6,5.0,uM
+578,SW1417,CVCL_1717,Trifluridine,False,A,8533,18,28,True,smp_1977,plate6,5.0,uM
+579,SW480,CVCL_0546,Trifluridine,False,A,8650,19,28,True,smp_1977,plate6,5.0,uM
+580,A-172,CVCL_0131,Diammonium Glycyrrhizinate,False,A,5781,0,29,True,smp_1996,plate6,5.0,uM
+581,A498,CVCL_1056,Diammonium Glycyrrhizinate,True,A,5924,1,29,True,smp_1996,plate6,5.0,uM
+582,A549,CVCL_0023,Diammonium Glycyrrhizinate,False,A,6011,2,29,True,smp_1996,plate6,5.0,uM
+583,AsPC-1,CVCL_0152,Diammonium Glycyrrhizinate,False,A,6121,3,29,True,smp_1996,plate6,5.0,uM
+584,C32,CVCL_1097,Diammonium Glycyrrhizinate,True,A,6334,4,29,True,smp_1996,plate6,5.0,uM
+585,CFPAC-1,CVCL_1119,Diammonium Glycyrrhizinate,False,A,6415,5,29,True,smp_1996,plate6,5.0,uM
+586,HEC-1-A,CVCL_0293,Diammonium Glycyrrhizinate,False,A,6624,6,29,True,smp_1996,plate6,5.0,uM
+587,HOP62,CVCL_1285,Diammonium Glycyrrhizinate,False,A,6715,7,29,True,smp_1996,plate6,5.0,uM
+588,J82,CVCL_0359,Diammonium Glycyrrhizinate,True,A,7038,8,29,True,smp_1996,plate6,5.0,uM
+589,KATO III,CVCL_0371,Diammonium Glycyrrhizinate,False,A,7122,9,29,True,smp_1996,plate6,5.0,uM
+590,LOX-IMVI,CVCL_1381,Diammonium Glycyrrhizinate,False,A,7204,10,29,True,smp_1996,plate6,5.0,uM
+591,LoVo,CVCL_0399,Diammonium Glycyrrhizinate,False,A,7344,11,29,True,smp_1996,plate6,5.0,uM
+592,NCI-H1573,CVCL_1478,Diammonium Glycyrrhizinate,False,A,7478,12,29,True,smp_1996,plate6,5.0,uM
+593,NCI-H23,CVCL_1547,Diammonium Glycyrrhizinate,False,A,7690,13,29,True,smp_1996,plate6,5.0,uM
+594,NCI-H2347,CVCL_1550,Diammonium Glycyrrhizinate,False,A,7769,14,29,True,smp_1996,plate6,5.0,uM
+595,NCI-H460,CVCL_0459,Diammonium Glycyrrhizinate,False,A,7857,15,29,True,smp_1996,plate6,5.0,uM
+596,PANC-1,CVCL_0480,Diammonium Glycyrrhizinate,True,A,7949,16,29,True,smp_1996,plate6,5.0,uM
+597,RKO,CVCL_0504,Diammonium Glycyrrhizinate,False,A,8093,17,29,True,smp_1996,plate6,5.0,uM
+598,SW1417,CVCL_1717,Diammonium Glycyrrhizinate,False,A,8481,18,29,True,smp_1996,plate6,5.0,uM
+599,SW480,CVCL_0546,Diammonium Glycyrrhizinate,False,A,8591,19,29,True,smp_1996,plate6,5.0,uM
+600,A-172,CVCL_0131,Terfenadine,False,A,5830,0,30,True,smp_2006,plate6,5.0,uM
+601,A498,CVCL_1056,Terfenadine,True,A,5971,1,30,True,smp_2006,plate6,5.0,uM
+602,A549,CVCL_0023,Terfenadine,False,A,6060,2,30,True,smp_2006,plate6,5.0,uM
+603,AsPC-1,CVCL_0152,Terfenadine,False,A,6170,3,30,True,smp_2006,plate6,5.0,uM
+604,C32,CVCL_1097,Terfenadine,True,A,6380,4,30,True,smp_2006,plate6,5.0,uM
+605,CFPAC-1,CVCL_1119,Terfenadine,False,A,6461,5,30,True,smp_2006,plate6,5.0,uM
+606,HEC-1-A,CVCL_0293,Terfenadine,False,A,6675,6,30,True,smp_2006,plate6,5.0,uM
+607,HOP62,CVCL_1285,Terfenadine,False,A,6764,7,30,True,smp_2006,plate6,5.0,uM
+608,J82,CVCL_0359,Terfenadine,True,A,7086,8,30,True,smp_2006,plate6,5.0,uM
+609,KATO III,CVCL_0371,Terfenadine,False,A,7167,9,30,True,smp_2006,plate6,5.0,uM
+610,LOX-IMVI,CVCL_1381,Terfenadine,False,A,7250,10,30,True,smp_2006,plate6,5.0,uM
+611,LoVo,CVCL_0399,Terfenadine,False,A,7395,11,30,True,smp_2006,plate6,5.0,uM
+612,NCI-H1573,CVCL_1478,Terfenadine,False,A,7523,12,30,True,smp_2006,plate6,5.0,uM
+613,NCI-H23,CVCL_1547,Terfenadine,False,A,7734,13,30,True,smp_2006,plate6,5.0,uM
+614,NCI-H2347,CVCL_1550,Terfenadine,False,A,7817,14,30,True,smp_2006,plate6,5.0,uM
+615,NCI-H460,CVCL_0459,Terfenadine,False,A,7909,15,30,True,smp_2006,plate6,5.0,uM
+616,PANC-1,CVCL_0480,Terfenadine,True,A,7998,16,30,True,smp_2006,plate6,5.0,uM
+617,RKO,CVCL_0504,Terfenadine,False,A,8138,17,30,True,smp_2006,plate6,5.0,uM
+618,SW1417,CVCL_1717,Terfenadine,False,A,8527,18,30,True,smp_2006,plate6,5.0,uM
+619,SW480,CVCL_0546,Terfenadine,False,A,8643,19,30,True,smp_2006,plate6,5.0,uM
+620,A-172,CVCL_0131,Allantoin,False,A,5760,0,31,True,smp_2039,plate6,5.0,uM
+621,A498,CVCL_1056,Allantoin,True,A,5905,1,31,True,smp_2039,plate6,5.0,uM
+622,A549,CVCL_0023,Allantoin,False,A,5990,2,31,True,smp_2039,plate6,5.0,uM
+623,AsPC-1,CVCL_0152,Allantoin,False,A,6100,3,31,True,smp_2039,plate6,5.0,uM
+624,C32,CVCL_1097,Allantoin,True,A,6315,4,31,True,smp_2039,plate6,5.0,uM
+625,CFPAC-1,CVCL_1119,Allantoin,False,A,6396,5,31,True,smp_2039,plate6,5.0,uM
+626,HEC-1-A,CVCL_0293,Allantoin,False,A,6603,6,31,True,smp_2039,plate6,5.0,uM
+627,HOP62,CVCL_1285,Allantoin,False,A,6694,7,31,True,smp_2039,plate6,5.0,uM
+628,J82,CVCL_0359,Allantoin,True,A,7018,8,31,True,smp_2039,plate6,5.0,uM
+629,KATO III,CVCL_0371,Allantoin,False,A,7102,9,31,True,smp_2039,plate6,5.0,uM
+630,LOX-IMVI,CVCL_1381,Allantoin,False,A,7185,10,31,True,smp_2039,plate6,5.0,uM
+631,LoVo,CVCL_0399,Allantoin,False,A,7323,11,31,True,smp_2039,plate6,5.0,uM
+632,NCI-H1573,CVCL_1478,Allantoin,False,A,7459,12,31,True,smp_2039,plate6,5.0,uM
+633,NCI-H23,CVCL_1547,Allantoin,False,A,7673,13,31,True,smp_2039,plate6,5.0,uM
+634,NCI-H2347,CVCL_1550,Allantoin,False,A,7750,14,31,True,smp_2039,plate6,5.0,uM
+635,NCI-H460,CVCL_0459,Allantoin,False,A,7836,15,31,True,smp_2039,plate6,5.0,uM
+636,PANC-1,CVCL_0480,Allantoin,True,A,7928,16,31,True,smp_2039,plate6,5.0,uM
+637,RKO,CVCL_0504,Allantoin,False,A,8073,17,31,True,smp_2039,plate6,5.0,uM
+638,SW1417,CVCL_1717,Allantoin,False,A,8465,18,31,True,smp_2039,plate6,5.0,uM
+639,SW480,CVCL_0546,Allantoin,False,A,8569,19,31,True,smp_2039,plate6,5.0,uM
+640,A-172,CVCL_0131,Relugolix,False,A,5816,0,32,True,smp_2046,plate6,5.0,uM
+641,A498,CVCL_1056,Relugolix,True,A,5958,1,32,True,smp_2046,plate6,5.0,uM
+642,A549,CVCL_0023,Relugolix,False,A,6046,2,32,True,smp_2046,plate6,5.0,uM
+643,AsPC-1,CVCL_0152,Relugolix,False,A,6155,3,32,True,smp_2046,plate6,5.0,uM
+644,C32,CVCL_1097,Relugolix,True,A,6367,4,32,True,smp_2046,plate6,5.0,uM
+645,CFPAC-1,CVCL_1119,Relugolix,False,A,6448,5,32,True,smp_2046,plate6,5.0,uM
+646,HEC-1-A,CVCL_0293,Relugolix,False,A,6660,6,32,True,smp_2046,plate6,5.0,uM
+647,HOP62,CVCL_1285,Relugolix,False,A,6750,7,32,True,smp_2046,plate6,5.0,uM
+648,J82,CVCL_0359,Relugolix,True,A,7072,8,32,True,smp_2046,plate6,5.0,uM
+649,KATO III,CVCL_0371,Relugolix,False,A,7154,9,32,True,smp_2046,plate6,5.0,uM
+650,LOX-IMVI,CVCL_1381,Relugolix,False,A,7236,10,32,True,smp_2046,plate6,5.0,uM
+651,LoVo,CVCL_0399,Relugolix,False,A,7380,11,32,True,smp_2046,plate6,5.0,uM
+652,NCI-H1573,CVCL_1478,Relugolix,False,A,7510,12,32,True,smp_2046,plate6,5.0,uM
+653,NCI-H23,CVCL_1547,Relugolix,False,A,7721,13,32,True,smp_2046,plate6,5.0,uM
+654,NCI-H2347,CVCL_1550,Relugolix,False,A,7803,14,32,True,smp_2046,plate6,5.0,uM
+655,NCI-H460,CVCL_0459,Relugolix,False,A,7894,15,32,True,smp_2046,plate6,5.0,uM
+656,PANC-1,CVCL_0480,Relugolix,True,A,7984,16,32,True,smp_2046,plate6,5.0,uM
+657,RKO,CVCL_0504,Relugolix,False,A,8124,17,32,True,smp_2046,plate6,5.0,uM
+658,SW1417,CVCL_1717,Relugolix,False,A,8514,18,32,True,smp_2046,plate6,5.0,uM
+659,SW480,CVCL_0546,Relugolix,False,A,8628,19,32,True,smp_2046,plate6,5.0,uM
+660,A-172,CVCL_0131,Sinomenine,False,A,5826,0,33,True,smp_2053,plate6,5.0,uM
+661,A498,CVCL_1056,Sinomenine,True,A,5967,1,33,True,smp_2053,plate6,5.0,uM
+662,A549,CVCL_0023,Sinomenine,False,A,6056,2,33,True,smp_2053,plate6,5.0,uM
+663,AsPC-1,CVCL_0152,Sinomenine,False,A,6166,3,33,True,smp_2053,plate6,5.0,uM
+664,C32,CVCL_1097,Sinomenine,True,A,6376,4,33,True,smp_2053,plate6,5.0,uM
+665,CFPAC-1,CVCL_1119,Sinomenine,False,A,6457,5,33,True,smp_2053,plate6,5.0,uM
+666,HEC-1-A,CVCL_0293,Sinomenine,False,A,6671,6,33,True,smp_2053,plate6,5.0,uM
+667,HOP62,CVCL_1285,Sinomenine,False,A,6760,7,33,True,smp_2053,plate6,5.0,uM
+668,J82,CVCL_0359,Sinomenine,True,A,7082,8,33,True,smp_2053,plate6,5.0,uM
+669,KATO III,CVCL_0371,Sinomenine,False,A,7163,9,33,True,smp_2053,plate6,5.0,uM
+670,LOX-IMVI,CVCL_1381,Sinomenine,False,A,7246,10,33,True,smp_2053,plate6,5.0,uM
+671,LoVo,CVCL_0399,Sinomenine,False,A,7391,11,33,True,smp_2053,plate6,5.0,uM
+672,NCI-H1573,CVCL_1478,Sinomenine,False,A,7519,12,33,True,smp_2053,plate6,5.0,uM
+673,NCI-H23,CVCL_1547,Sinomenine,False,A,7730,13,33,True,smp_2053,plate6,5.0,uM
+674,NCI-H2347,CVCL_1550,Sinomenine,False,A,7813,14,33,True,smp_2053,plate6,5.0,uM
+675,NCI-H460,CVCL_0459,Sinomenine,False,A,7905,15,33,True,smp_2053,plate6,5.0,uM
+676,PANC-1,CVCL_0480,Sinomenine,True,A,7994,16,33,True,smp_2053,plate6,5.0,uM
+677,RKO,CVCL_0504,Sinomenine,False,A,8134,17,33,True,smp_2053,plate6,5.0,uM
+678,SW1417,CVCL_1717,Sinomenine,False,A,8523,18,33,True,smp_2053,plate6,5.0,uM
+679,SW480,CVCL_0546,Sinomenine,False,A,8639,19,33,True,smp_2053,plate6,5.0,uM
+680,A-172,CVCL_0131,Sulfisoxazole,False,A,5828,0,34,True,smp_2025,plate6,5.0,uM
+681,A498,CVCL_1056,Sulfisoxazole,True,A,5969,1,34,True,smp_2025,plate6,5.0,uM
+682,A549,CVCL_0023,Sulfisoxazole,False,A,6058,2,34,True,smp_2025,plate6,5.0,uM
+683,AsPC-1,CVCL_0152,Sulfisoxazole,False,A,6168,3,34,True,smp_2025,plate6,5.0,uM
+684,C32,CVCL_1097,Sulfisoxazole,True,A,6378,4,34,True,smp_2025,plate6,5.0,uM
+685,CFPAC-1,CVCL_1119,Sulfisoxazole,False,A,6459,5,34,True,smp_2025,plate6,5.0,uM
+686,HEC-1-A,CVCL_0293,Sulfisoxazole,False,A,6673,6,34,True,smp_2025,plate6,5.0,uM
+687,HOP62,CVCL_1285,Sulfisoxazole,False,A,6762,7,34,True,smp_2025,plate6,5.0,uM
+688,J82,CVCL_0359,Sulfisoxazole,True,A,7084,8,34,True,smp_2025,plate6,5.0,uM
+689,KATO III,CVCL_0371,Sulfisoxazole,False,A,7165,9,34,True,smp_2025,plate6,5.0,uM
+690,LOX-IMVI,CVCL_1381,Sulfisoxazole,False,A,7248,10,34,True,smp_2025,plate6,5.0,uM
+691,LoVo,CVCL_0399,Sulfisoxazole,False,A,7393,11,34,True,smp_2025,plate6,5.0,uM
+692,NCI-H1573,CVCL_1478,Sulfisoxazole,False,A,7521,12,34,True,smp_2025,plate6,5.0,uM
+693,NCI-H23,CVCL_1547,Sulfisoxazole,False,A,7732,13,34,True,smp_2025,plate6,5.0,uM
+694,NCI-H2347,CVCL_1550,Sulfisoxazole,False,A,7815,14,34,True,smp_2025,plate6,5.0,uM
+695,NCI-H460,CVCL_0459,Sulfisoxazole,False,A,7907,15,34,True,smp_2025,plate6,5.0,uM
+696,PANC-1,CVCL_0480,Sulfisoxazole,True,A,7996,16,34,True,smp_2025,plate6,5.0,uM
+697,RKO,CVCL_0504,Sulfisoxazole,False,A,8136,17,34,True,smp_2025,plate6,5.0,uM
+698,SW1417,CVCL_1717,Sulfisoxazole,False,A,8525,18,34,True,smp_2025,plate6,5.0,uM
+699,SW480,CVCL_0546,Sulfisoxazole,False,A,8641,19,34,True,smp_2025,plate6,5.0,uM
+700,A-172,CVCL_0131,Pyridoxine (hydrochloride),False,A,5811,0,35,True,smp_2059,plate6,5.0,uM
+701,A498,CVCL_1056,Pyridoxine (hydrochloride),True,A,5953,1,35,True,smp_2059,plate6,5.0,uM
+702,A549,CVCL_0023,Pyridoxine (hydrochloride),False,A,6041,2,35,True,smp_2059,plate6,5.0,uM
+703,AsPC-1,CVCL_0152,Pyridoxine (hydrochloride),False,A,6150,3,35,True,smp_2059,plate6,5.0,uM
+704,C32,CVCL_1097,Pyridoxine (hydrochloride),True,A,6362,4,35,True,smp_2059,plate6,5.0,uM
+705,CFPAC-1,CVCL_1119,Pyridoxine (hydrochloride),False,A,6443,5,35,True,smp_2059,plate6,5.0,uM
+706,HEC-1-A,CVCL_0293,Pyridoxine (hydrochloride),False,A,6655,6,35,True,smp_2059,plate6,5.0,uM
+707,HOP62,CVCL_1285,Pyridoxine (hydrochloride),False,A,6745,7,35,True,smp_2059,plate6,5.0,uM
+708,J82,CVCL_0359,Pyridoxine (hydrochloride),True,A,7067,8,35,True,smp_2059,plate6,5.0,uM
+709,KATO III,CVCL_0371,Pyridoxine (hydrochloride),False,A,7149,9,35,True,smp_2059,plate6,5.0,uM
+710,LOX-IMVI,CVCL_1381,Pyridoxine (hydrochloride),False,A,7231,10,35,True,smp_2059,plate6,5.0,uM
+711,LoVo,CVCL_0399,Pyridoxine (hydrochloride),False,A,7375,11,35,True,smp_2059,plate6,5.0,uM
+712,NCI-H1573,CVCL_1478,Pyridoxine (hydrochloride),False,A,7505,12,35,True,smp_2059,plate6,5.0,uM
+713,NCI-H23,CVCL_1547,Pyridoxine (hydrochloride),False,A,7716,13,35,True,smp_2059,plate6,5.0,uM
+714,NCI-H2347,CVCL_1550,Pyridoxine (hydrochloride),False,A,7798,14,35,True,smp_2059,plate6,5.0,uM
+715,NCI-H460,CVCL_0459,Pyridoxine (hydrochloride),False,A,7889,15,35,True,smp_2059,plate6,5.0,uM
+716,PANC-1,CVCL_0480,Pyridoxine (hydrochloride),True,A,7979,16,35,True,smp_2059,plate6,5.0,uM
+717,RKO,CVCL_0504,Pyridoxine (hydrochloride),False,A,8119,17,35,True,smp_2059,plate6,5.0,uM
+718,SW1417,CVCL_1717,Pyridoxine (hydrochloride),False,A,8509,18,35,True,smp_2059,plate6,5.0,uM
+719,SW480,CVCL_0546,Pyridoxine (hydrochloride),False,A,8623,19,35,True,smp_2059,plate6,5.0,uM
+720,A-172,CVCL_0131,Anethole trithione,False,A,5763,0,36,True,smp_2066,plate6,5.0,uM
+721,A498,CVCL_1056,Anethole trithione,True,A,5907,1,36,True,smp_2066,plate6,5.0,uM
+722,A549,CVCL_0023,Anethole trithione,False,A,5993,2,36,True,smp_2066,plate6,5.0,uM
+723,AsPC-1,CVCL_0152,Anethole trithione,False,A,6103,3,36,True,smp_2066,plate6,5.0,uM
+724,C32,CVCL_1097,Anethole trithione,True,A,6317,4,36,True,smp_2066,plate6,5.0,uM
+725,CFPAC-1,CVCL_1119,Anethole trithione,False,A,6398,5,36,True,smp_2066,plate6,5.0,uM
+726,HEC-1-A,CVCL_0293,Anethole trithione,False,A,6606,6,36,True,smp_2066,plate6,5.0,uM
+727,HOP62,CVCL_1285,Anethole trithione,False,A,6697,7,36,True,smp_2066,plate6,5.0,uM
+728,J82,CVCL_0359,Anethole trithione,True,A,7021,8,36,True,smp_2066,plate6,5.0,uM
+729,KATO III,CVCL_0371,Anethole trithione,False,A,7104,9,36,True,smp_2066,plate6,5.0,uM
+730,LOX-IMVI,CVCL_1381,Anethole trithione,False,A,7187,10,36,True,smp_2066,plate6,5.0,uM
+731,LoVo,CVCL_0399,Anethole trithione,False,A,7326,11,36,True,smp_2066,plate6,5.0,uM
+732,NCI-H1573,CVCL_1478,Anethole trithione,False,A,7461,12,36,True,smp_2066,plate6,5.0,uM
+733,NCI-H23,CVCL_1547,Anethole trithione,False,A,7674,13,36,True,smp_2066,plate6,5.0,uM
+734,NCI-H2347,CVCL_1550,Anethole trithione,False,A,7752,14,36,True,smp_2066,plate6,5.0,uM
+735,NCI-H460,CVCL_0459,Anethole trithione,False,A,7839,15,36,True,smp_2066,plate6,5.0,uM
+736,PANC-1,CVCL_0480,Anethole trithione,True,A,7931,16,36,True,smp_2066,plate6,5.0,uM
+737,RKO,CVCL_0504,Anethole trithione,False,A,8076,17,36,True,smp_2066,plate6,5.0,uM
+738,SW1417,CVCL_1717,Anethole trithione,False,A,8467,18,36,True,smp_2066,plate6,5.0,uM
+739,SW480,CVCL_0546,Anethole trithione,False,A,8572,19,36,True,smp_2066,plate6,5.0,uM
+740,A-172,CVCL_0131,Ritonavir,False,A,5821,0,37,True,smp_2022,plate6,5.0,uM
+741,A498,CVCL_1056,Ritonavir,True,A,5963,1,37,True,smp_2022,plate6,5.0,uM
+742,A549,CVCL_0023,Ritonavir,False,A,6051,2,37,True,smp_2022,plate6,5.0,uM
+743,AsPC-1,CVCL_0152,Ritonavir,False,A,6160,3,37,True,smp_2022,plate6,5.0,uM
+744,C32,CVCL_1097,Ritonavir,True,A,6372,4,37,True,smp_2022,plate6,5.0,uM
+745,CFPAC-1,CVCL_1119,Ritonavir,False,A,6453,5,37,True,smp_2022,plate6,5.0,uM
+746,HEC-1-A,CVCL_0293,Ritonavir,False,A,6665,6,37,True,smp_2022,plate6,5.0,uM
+747,HOP62,CVCL_1285,Ritonavir,False,A,6755,7,37,True,smp_2022,plate6,5.0,uM
+748,J82,CVCL_0359,Ritonavir,True,A,7077,8,37,True,smp_2022,plate6,5.0,uM
+749,KATO III,CVCL_0371,Ritonavir,False,A,7159,9,37,True,smp_2022,plate6,5.0,uM
+750,LOX-IMVI,CVCL_1381,Ritonavir,False,A,7241,10,37,True,smp_2022,plate6,5.0,uM
+751,LoVo,CVCL_0399,Ritonavir,False,A,7385,11,37,True,smp_2022,plate6,5.0,uM
+752,NCI-H1573,CVCL_1478,Ritonavir,False,A,7515,12,37,True,smp_2022,plate6,5.0,uM
+753,NCI-H23,CVCL_1547,Ritonavir,False,A,7726,13,37,True,smp_2022,plate6,5.0,uM
+754,NCI-H2347,CVCL_1550,Ritonavir,False,A,7808,14,37,True,smp_2022,plate6,5.0,uM
+755,NCI-H460,CVCL_0459,Ritonavir,False,A,7899,15,37,True,smp_2022,plate6,5.0,uM
+756,PANC-1,CVCL_0480,Ritonavir,True,A,7989,16,37,True,smp_2022,plate6,5.0,uM
+757,RKO,CVCL_0504,Ritonavir,False,A,8129,17,37,True,smp_2022,plate6,5.0,uM
+758,SW1417,CVCL_1717,Ritonavir,False,A,8519,18,37,True,smp_2022,plate6,5.0,uM
+759,SW480,CVCL_0546,Ritonavir,False,A,8633,19,37,True,smp_2022,plate6,5.0,uM
+760,A-172,CVCL_0131,8-Hydroxyquinoline,False,A,5756,0,38,True,smp_1975,plate6,5.0,uM
+761,A498,CVCL_1056,8-Hydroxyquinoline,False,A,5901,1,38,True,smp_1975,plate6,5.0,uM
+762,A549,CVCL_0023,8-Hydroxyquinoline,False,A,5985,2,38,True,smp_1975,plate6,5.0,uM
+763,AsPC-1,CVCL_0152,8-Hydroxyquinoline,False,A,6095,3,38,True,smp_1975,plate6,5.0,uM
+764,C32,CVCL_1097,8-Hydroxyquinoline,False,A,6311,4,38,True,smp_1975,plate6,5.0,uM
+765,CFPAC-1,CVCL_1119,8-Hydroxyquinoline,False,A,6392,5,38,True,smp_1975,plate6,5.0,uM
+766,HEC-1-A,CVCL_0293,8-Hydroxyquinoline,False,A,6598,6,38,True,smp_1975,plate6,5.0,uM
+767,HOP62,CVCL_1285,8-Hydroxyquinoline,False,A,6689,7,38,True,smp_1975,plate6,5.0,uM
+768,J82,CVCL_0359,8-Hydroxyquinoline,False,A,7014,8,38,True,smp_1975,plate6,5.0,uM
+769,KATO III,CVCL_0371,8-Hydroxyquinoline,False,A,7098,9,38,True,smp_1975,plate6,5.0,uM
+770,LOX-IMVI,CVCL_1381,8-Hydroxyquinoline,False,A,7180,10,38,True,smp_1975,plate6,5.0,uM
+771,LoVo,CVCL_0399,8-Hydroxyquinoline,False,A,7318,11,38,True,smp_1975,plate6,5.0,uM
+772,NCI-H1573,CVCL_1478,8-Hydroxyquinoline,False,A,7456,12,38,True,smp_1975,plate6,5.0,uM
+773,NCI-H23,CVCL_1547,8-Hydroxyquinoline,False,A,7670,13,38,True,smp_1975,plate6,5.0,uM
+774,NCI-H2347,CVCL_1550,8-Hydroxyquinoline,False,A,7745,14,38,True,smp_1975,plate6,5.0,uM
+775,NCI-H460,CVCL_0459,8-Hydroxyquinoline,False,A,7831,15,38,True,smp_1975,plate6,5.0,uM
+776,PANC-1,CVCL_0480,8-Hydroxyquinoline,False,A,7923,16,38,True,smp_1975,plate6,5.0,uM
+777,RKO,CVCL_0504,8-Hydroxyquinoline,False,A,8068,17,38,True,smp_1975,plate6,5.0,uM
+778,SW1417,CVCL_1717,8-Hydroxyquinoline,False,A,8461,18,38,True,smp_1975,plate6,5.0,uM
+779,SW480,CVCL_0546,8-Hydroxyquinoline,False,A,8564,19,38,True,smp_1975,plate6,5.0,uM
+780,A-172,CVCL_0131,Tofacitinib,False,A,5832,0,39,True,smp_2001,plate6,5.0,uM
+781,A498,CVCL_1056,Tofacitinib,False,A,5973,1,39,True,smp_2001,plate6,5.0,uM
+782,A549,CVCL_0023,Tofacitinib,False,A,6062,2,39,True,smp_2001,plate6,5.0,uM
+783,AsPC-1,CVCL_0152,Tofacitinib,False,A,6172,3,39,True,smp_2001,plate6,5.0,uM
+784,C32,CVCL_1097,Tofacitinib,False,A,6382,4,39,True,smp_2001,plate6,5.0,uM
+785,CFPAC-1,CVCL_1119,Tofacitinib,False,A,6462,5,39,True,smp_2001,plate6,5.0,uM
+786,HEC-1-A,CVCL_0293,Tofacitinib,False,A,6677,6,39,True,smp_2001,plate6,5.0,uM
+787,HOP62,CVCL_1285,Tofacitinib,False,A,6766,7,39,True,smp_2001,plate6,5.0,uM
+788,J82,CVCL_0359,Tofacitinib,False,A,7088,8,39,True,smp_2001,plate6,5.0,uM
+789,KATO III,CVCL_0371,Tofacitinib,False,A,7169,9,39,True,smp_2001,plate6,5.0,uM
+790,LOX-IMVI,CVCL_1381,Tofacitinib,False,A,7252,10,39,True,smp_2001,plate6,5.0,uM
+791,LoVo,CVCL_0399,Tofacitinib,False,A,7397,11,39,True,smp_2001,plate6,5.0,uM
+792,NCI-H1573,CVCL_1478,Tofacitinib,False,A,7525,12,39,True,smp_2001,plate6,5.0,uM
+793,NCI-H23,CVCL_1547,Tofacitinib,False,A,7735,13,39,True,smp_2001,plate6,5.0,uM
+794,NCI-H2347,CVCL_1550,Tofacitinib,False,A,7819,14,39,True,smp_2001,plate6,5.0,uM
+795,NCI-H460,CVCL_0459,Tofacitinib,False,A,7911,15,39,True,smp_2001,plate6,5.0,uM
+796,PANC-1,CVCL_0480,Tofacitinib,False,A,8000,16,39,True,smp_2001,plate6,5.0,uM
+797,RKO,CVCL_0504,Tofacitinib,False,A,8140,17,39,True,smp_2001,plate6,5.0,uM
+798,SW1417,CVCL_1717,Tofacitinib,False,A,8528,18,39,True,smp_2001,plate6,5.0,uM
+799,SW480,CVCL_0546,Tofacitinib,False,A,8645,19,39,True,smp_2001,plate6,5.0,uM
+800,A-172,CVCL_0131,Furosemide,False,A,5786,0,40,True,smp_1987,plate6,5.0,uM
+801,A498,CVCL_1056,Furosemide,False,A,5929,1,40,True,smp_1987,plate6,5.0,uM
+802,A549,CVCL_0023,Furosemide,False,A,6016,2,40,True,smp_1987,plate6,5.0,uM
+803,AsPC-1,CVCL_0152,Furosemide,False,A,6126,3,40,True,smp_1987,plate6,5.0,uM
+804,C32,CVCL_1097,Furosemide,False,A,6338,4,40,True,smp_1987,plate6,5.0,uM
+805,CFPAC-1,CVCL_1119,Furosemide,False,A,6420,5,40,True,smp_1987,plate6,5.0,uM
+806,HEC-1-A,CVCL_0293,Furosemide,False,A,6629,6,40,True,smp_1987,plate6,5.0,uM
+807,HOP62,CVCL_1285,Furosemide,False,A,6720,7,40,True,smp_1987,plate6,5.0,uM
+808,J82,CVCL_0359,Furosemide,False,A,7043,8,40,True,smp_1987,plate6,5.0,uM
+809,KATO III,CVCL_0371,Furosemide,False,A,7126,9,40,True,smp_1987,plate6,5.0,uM
+810,LOX-IMVI,CVCL_1381,Furosemide,False,A,7208,10,40,True,smp_1987,plate6,5.0,uM
+811,LoVo,CVCL_0399,Furosemide,False,A,7349,11,40,True,smp_1987,plate6,5.0,uM
+812,NCI-H1573,CVCL_1478,Furosemide,False,A,7482,12,40,True,smp_1987,plate6,5.0,uM
+813,NCI-H23,CVCL_1547,Furosemide,False,A,7694,13,40,True,smp_1987,plate6,5.0,uM
+814,NCI-H2347,CVCL_1550,Furosemide,False,A,7774,14,40,True,smp_1987,plate6,5.0,uM
+815,NCI-H460,CVCL_0459,Furosemide,False,A,7862,15,40,True,smp_1987,plate6,5.0,uM
+816,PANC-1,CVCL_0480,Furosemide,False,A,7954,16,40,True,smp_1987,plate6,5.0,uM
+817,RKO,CVCL_0504,Furosemide,False,A,8097,17,40,True,smp_1987,plate6,5.0,uM
+818,SW1417,CVCL_1717,Furosemide,False,A,8486,18,40,True,smp_1987,plate6,5.0,uM
+819,SW480,CVCL_0546,Furosemide,False,A,8596,19,40,True,smp_1987,plate6,5.0,uM
+820,A-172,CVCL_0131,Berberine (chloride hydrate),False,A,5769,0,41,True,smp_2050,plate6,5.0,uM
+821,A498,CVCL_1056,Berberine (chloride hydrate),False,A,5913,1,41,True,smp_2050,plate6,5.0,uM
+822,A549,CVCL_0023,Berberine (chloride hydrate),False,A,5999,2,41,True,smp_2050,plate6,5.0,uM
+823,AsPC-1,CVCL_0152,Berberine (chloride hydrate),False,A,6109,3,41,True,smp_2050,plate6,5.0,uM
+824,C32,CVCL_1097,Berberine (chloride hydrate),False,A,6323,4,41,True,smp_2050,plate6,5.0,uM
+825,CFPAC-1,CVCL_1119,Berberine (chloride hydrate),False,A,6404,5,41,True,smp_2050,plate6,5.0,uM
+826,HEC-1-A,CVCL_0293,Berberine (chloride hydrate),False,A,6612,6,41,True,smp_2050,plate6,5.0,uM
+827,HOP62,CVCL_1285,Berberine (chloride hydrate),False,A,6703,7,41,True,smp_2050,plate6,5.0,uM
+828,J82,CVCL_0359,Berberine (chloride hydrate),False,A,7027,8,41,True,smp_2050,plate6,5.0,uM
+829,KATO III,CVCL_0371,Berberine (chloride hydrate),False,A,7110,9,41,True,smp_2050,plate6,5.0,uM
+830,LOX-IMVI,CVCL_1381,Berberine (chloride hydrate),False,A,7193,10,41,True,smp_2050,plate6,5.0,uM
+831,LoVo,CVCL_0399,Berberine (chloride hydrate),False,A,7332,11,41,True,smp_2050,plate6,5.0,uM
+832,NCI-H1573,CVCL_1478,Berberine (chloride hydrate),False,A,7467,12,41,True,smp_2050,plate6,5.0,uM
+833,NCI-H23,CVCL_1547,Berberine (chloride hydrate),False,A,7680,13,41,True,smp_2050,plate6,5.0,uM
+834,NCI-H2347,CVCL_1550,Berberine (chloride hydrate),False,A,7758,14,41,True,smp_2050,plate6,5.0,uM
+835,NCI-H460,CVCL_0459,Berberine (chloride hydrate),False,A,7845,15,41,True,smp_2050,plate6,5.0,uM
+836,PANC-1,CVCL_0480,Berberine (chloride hydrate),False,A,7937,16,41,True,smp_2050,plate6,5.0,uM
+837,RKO,CVCL_0504,Berberine (chloride hydrate),False,A,8082,17,41,True,smp_2050,plate6,5.0,uM
+838,SW1417,CVCL_1717,Berberine (chloride hydrate),False,A,8472,18,41,True,smp_2050,plate6,5.0,uM
+839,SW480,CVCL_0546,Berberine (chloride hydrate),False,A,8578,19,41,True,smp_2050,plate6,5.0,uM
+840,A-172,CVCL_0131,Norepinephrine (hydrochloride),False,A,5804,0,42,True,smp_2026,plate6,5.0,uM
+841,A498,CVCL_1056,Norepinephrine (hydrochloride),False,A,5946,1,42,True,smp_2026,plate6,5.0,uM
+842,A549,CVCL_0023,Norepinephrine (hydrochloride),False,A,6034,2,42,True,smp_2026,plate6,5.0,uM
+843,AsPC-1,CVCL_0152,Norepinephrine (hydrochloride),False,A,6143,3,42,True,smp_2026,plate6,5.0,uM
+844,C32,CVCL_1097,Norepinephrine (hydrochloride),False,A,6355,4,42,True,smp_2026,plate6,5.0,uM
+845,CFPAC-1,CVCL_1119,Norepinephrine (hydrochloride),False,A,6437,5,42,True,smp_2026,plate6,5.0,uM
+846,HEC-1-A,CVCL_0293,Norepinephrine (hydrochloride),False,A,6648,6,42,True,smp_2026,plate6,5.0,uM
+847,HOP62,CVCL_1285,Norepinephrine (hydrochloride),False,A,6738,7,42,True,smp_2026,plate6,5.0,uM
+848,J82,CVCL_0359,Norepinephrine (hydrochloride),False,A,7060,8,42,True,smp_2026,plate6,5.0,uM
+849,KATO III,CVCL_0371,Norepinephrine (hydrochloride),False,A,7142,9,42,True,smp_2026,plate6,5.0,uM
+850,LOX-IMVI,CVCL_1381,Norepinephrine (hydrochloride),False,A,7224,10,42,True,smp_2026,plate6,5.0,uM
+851,LoVo,CVCL_0399,Norepinephrine (hydrochloride),False,A,7368,11,42,True,smp_2026,plate6,5.0,uM
+852,NCI-H1573,CVCL_1478,Norepinephrine (hydrochloride),False,A,7499,12,42,True,smp_2026,plate6,5.0,uM
+853,NCI-H23,CVCL_1547,Norepinephrine (hydrochloride),False,A,7709,13,42,True,smp_2026,plate6,5.0,uM
+854,NCI-H2347,CVCL_1550,Norepinephrine (hydrochloride),False,A,7791,14,42,True,smp_2026,plate6,5.0,uM
+855,NCI-H460,CVCL_0459,Norepinephrine (hydrochloride),False,A,7882,15,42,True,smp_2026,plate6,5.0,uM
+856,PANC-1,CVCL_0480,Norepinephrine (hydrochloride),False,A,7972,16,42,True,smp_2026,plate6,5.0,uM
+857,RKO,CVCL_0504,Norepinephrine (hydrochloride),False,A,8112,17,42,True,smp_2026,plate6,5.0,uM
+858,SW1417,CVCL_1717,Norepinephrine (hydrochloride),False,A,8503,18,42,True,smp_2026,plate6,5.0,uM
+859,SW480,CVCL_0546,Norepinephrine (hydrochloride),False,A,8616,19,42,True,smp_2026,plate6,5.0,uM
+860,A-172,CVCL_0131,L-Thyroxine (sodium salt pentahydrate),False,A,5796,0,43,True,smp_1997,plate6,5.0,uM
+861,A498,CVCL_1056,L-Thyroxine (sodium salt pentahydrate),False,A,5938,1,43,True,smp_1997,plate6,5.0,uM
+862,A549,CVCL_0023,L-Thyroxine (sodium salt pentahydrate),False,A,6026,2,43,True,smp_1997,plate6,5.0,uM
+863,AsPC-1,CVCL_0152,L-Thyroxine (sodium salt pentahydrate),False,A,6135,3,43,True,smp_1997,plate6,5.0,uM
+864,C32,CVCL_1097,L-Thyroxine (sodium salt pentahydrate),False,A,6348,4,43,True,smp_1997,plate6,5.0,uM
+865,CFPAC-1,CVCL_1119,L-Thyroxine (sodium salt pentahydrate),False,A,6430,5,43,True,smp_1997,plate6,5.0,uM
+866,HEC-1-A,CVCL_0293,L-Thyroxine (sodium salt pentahydrate),False,A,6639,6,43,True,smp_1997,plate6,5.0,uM
+867,HOP62,CVCL_1285,L-Thyroxine (sodium salt pentahydrate),False,A,6730,7,43,True,smp_1997,plate6,5.0,uM
+868,J82,CVCL_0359,L-Thyroxine (sodium salt pentahydrate),False,A,7052,8,43,True,smp_1997,plate6,5.0,uM
+869,KATO III,CVCL_0371,L-Thyroxine (sodium salt pentahydrate),False,A,7135,9,43,True,smp_1997,plate6,5.0,uM
+870,LOX-IMVI,CVCL_1381,L-Thyroxine (sodium salt pentahydrate),False,A,7216,10,43,True,smp_1997,plate6,5.0,uM
+871,LoVo,CVCL_0399,L-Thyroxine (sodium salt pentahydrate),False,A,7359,11,43,True,smp_1997,plate6,5.0,uM
+872,NCI-H1573,CVCL_1478,L-Thyroxine (sodium salt pentahydrate),False,A,7491,12,43,True,smp_1997,plate6,5.0,uM
+873,NCI-H23,CVCL_1547,L-Thyroxine (sodium salt pentahydrate),False,A,7702,13,43,True,smp_1997,plate6,5.0,uM
+874,NCI-H2347,CVCL_1550,L-Thyroxine (sodium salt pentahydrate),False,A,7783,14,43,True,smp_1997,plate6,5.0,uM
+875,NCI-H460,CVCL_0459,L-Thyroxine (sodium salt pentahydrate),False,A,7872,15,43,True,smp_1997,plate6,5.0,uM
+876,PANC-1,CVCL_0480,L-Thyroxine (sodium salt pentahydrate),False,A,7964,16,43,True,smp_1997,plate6,5.0,uM
+877,RKO,CVCL_0504,L-Thyroxine (sodium salt pentahydrate),False,A,8105,17,43,True,smp_1997,plate6,5.0,uM
+878,SW1417,CVCL_1717,L-Thyroxine (sodium salt pentahydrate),False,A,8496,18,43,True,smp_1997,plate6,5.0,uM
+879,SW480,CVCL_0546,L-Thyroxine (sodium salt pentahydrate),False,A,8606,19,43,True,smp_1997,plate6,5.0,uM
+880,A-172,CVCL_0131,Clotrimazole,False,A,5776,0,44,True,smp_1988,plate6,5.0,uM
+881,A498,CVCL_1056,Clotrimazole,False,A,5920,1,44,True,smp_1988,plate6,5.0,uM
+882,A549,CVCL_0023,Clotrimazole,False,A,6006,2,44,True,smp_1988,plate6,5.0,uM
+883,AsPC-1,CVCL_0152,Clotrimazole,False,A,6116,3,44,True,smp_1988,plate6,5.0,uM
+884,C32,CVCL_1097,Clotrimazole,False,A,6330,4,44,True,smp_1988,plate6,5.0,uM
+885,CFPAC-1,CVCL_1119,Clotrimazole,False,A,6411,5,44,True,smp_1988,plate6,5.0,uM
+886,HEC-1-A,CVCL_0293,Clotrimazole,False,A,6619,6,44,True,smp_1988,plate6,5.0,uM
+887,HOP62,CVCL_1285,Clotrimazole,False,A,6710,7,44,True,smp_1988,plate6,5.0,uM
+888,J82,CVCL_0359,Clotrimazole,False,A,7034,8,44,True,smp_1988,plate6,5.0,uM
+889,KATO III,CVCL_0371,Clotrimazole,False,A,7117,9,44,True,smp_1988,plate6,5.0,uM
+890,LOX-IMVI,CVCL_1381,Clotrimazole,False,A,7200,10,44,True,smp_1988,plate6,5.0,uM
+891,LoVo,CVCL_0399,Clotrimazole,False,A,7339,11,44,True,smp_1988,plate6,5.0,uM
+892,NCI-H1573,CVCL_1478,Clotrimazole,False,A,7474,12,44,True,smp_1988,plate6,5.0,uM
+893,NCI-H23,CVCL_1547,Clotrimazole,False,A,7687,13,44,True,smp_1988,plate6,5.0,uM
+894,NCI-H2347,CVCL_1550,Clotrimazole,False,A,7765,14,44,True,smp_1988,plate6,5.0,uM
+895,NCI-H460,CVCL_0459,Clotrimazole,False,A,7852,15,44,True,smp_1988,plate6,5.0,uM
+896,PANC-1,CVCL_0480,Clotrimazole,False,A,7944,16,44,True,smp_1988,plate6,5.0,uM
+897,RKO,CVCL_0504,Clotrimazole,False,A,8089,17,44,True,smp_1988,plate6,5.0,uM
+898,SW1417,CVCL_1717,Clotrimazole,False,A,8478,18,44,True,smp_1988,plate6,5.0,uM
+899,SW480,CVCL_0546,Clotrimazole,False,A,8586,19,44,True,smp_1988,plate6,5.0,uM
+900,A-172,CVCL_0131,Rimonabant,False,A,5820,0,45,True,smp_2043,plate6,5.0,uM
+901,A498,CVCL_1056,Rimonabant,False,A,5962,1,45,True,smp_2043,plate6,5.0,uM
+902,A549,CVCL_0023,Rimonabant,False,A,6050,2,45,True,smp_2043,plate6,5.0,uM
+903,AsPC-1,CVCL_0152,Rimonabant,False,A,6159,3,45,True,smp_2043,plate6,5.0,uM
+904,C32,CVCL_1097,Rimonabant,False,A,6371,4,45,True,smp_2043,plate6,5.0,uM
+905,CFPAC-1,CVCL_1119,Rimonabant,False,A,6452,5,45,True,smp_2043,plate6,5.0,uM
+906,HEC-1-A,CVCL_0293,Rimonabant,False,A,6664,6,45,True,smp_2043,plate6,5.0,uM
+907,HOP62,CVCL_1285,Rimonabant,False,A,6754,7,45,True,smp_2043,plate6,5.0,uM
+908,J82,CVCL_0359,Rimonabant,False,A,7076,8,45,True,smp_2043,plate6,5.0,uM
+909,KATO III,CVCL_0371,Rimonabant,False,A,7158,9,45,True,smp_2043,plate6,5.0,uM
+910,LOX-IMVI,CVCL_1381,Rimonabant,False,A,7240,10,45,True,smp_2043,plate6,5.0,uM
+911,LoVo,CVCL_0399,Rimonabant,False,A,7384,11,45,True,smp_2043,plate6,5.0,uM
+912,NCI-H1573,CVCL_1478,Rimonabant,False,A,7514,12,45,True,smp_2043,plate6,5.0,uM
+913,NCI-H23,CVCL_1547,Rimonabant,False,A,7725,13,45,True,smp_2043,plate6,5.0,uM
+914,NCI-H2347,CVCL_1550,Rimonabant,False,A,7807,14,45,True,smp_2043,plate6,5.0,uM
+915,NCI-H460,CVCL_0459,Rimonabant,False,A,7898,15,45,True,smp_2043,plate6,5.0,uM
+916,PANC-1,CVCL_0480,Rimonabant,False,A,7988,16,45,True,smp_2043,plate6,5.0,uM
+917,RKO,CVCL_0504,Rimonabant,False,A,8128,17,45,True,smp_2043,plate6,5.0,uM
+918,SW1417,CVCL_1717,Rimonabant,False,A,8518,18,45,True,smp_2043,plate6,5.0,uM
+919,SW480,CVCL_0546,Rimonabant,False,A,8632,19,45,True,smp_2043,plate6,5.0,uM
+920,A-172,CVCL_0131,Balsalazide (sodium hydrate),False,A,5767,0,46,True,smp_2056,plate6,5.0,uM
+921,A498,CVCL_1056,Balsalazide (sodium hydrate),False,A,5911,1,46,True,smp_2056,plate6,5.0,uM
+922,A549,CVCL_0023,Balsalazide (sodium hydrate),False,A,5997,2,46,True,smp_2056,plate6,5.0,uM
+923,AsPC-1,CVCL_0152,Balsalazide (sodium hydrate),False,A,6107,3,46,True,smp_2056,plate6,5.0,uM
+924,C32,CVCL_1097,Balsalazide (sodium hydrate),False,A,6321,4,46,True,smp_2056,plate6,5.0,uM
+925,CFPAC-1,CVCL_1119,Balsalazide (sodium hydrate),False,A,6402,5,46,True,smp_2056,plate6,5.0,uM
+926,HEC-1-A,CVCL_0293,Balsalazide (sodium hydrate),False,A,6610,6,46,True,smp_2056,plate6,5.0,uM
+927,HOP62,CVCL_1285,Balsalazide (sodium hydrate),False,A,6701,7,46,True,smp_2056,plate6,5.0,uM
+928,J82,CVCL_0359,Balsalazide (sodium hydrate),False,A,7025,8,46,True,smp_2056,plate6,5.0,uM
+929,KATO III,CVCL_0371,Balsalazide (sodium hydrate),False,A,7108,9,46,True,smp_2056,plate6,5.0,uM
+930,LOX-IMVI,CVCL_1381,Balsalazide (sodium hydrate),False,A,7191,10,46,True,smp_2056,plate6,5.0,uM
+931,LoVo,CVCL_0399,Balsalazide (sodium hydrate),False,A,7330,11,46,True,smp_2056,plate6,5.0,uM
+932,NCI-H1573,CVCL_1478,Balsalazide (sodium hydrate),False,A,7465,12,46,True,smp_2056,plate6,5.0,uM
+933,NCI-H23,CVCL_1547,Balsalazide (sodium hydrate),False,A,7678,13,46,True,smp_2056,plate6,5.0,uM
+934,NCI-H2347,CVCL_1550,Balsalazide (sodium hydrate),False,A,7756,14,46,True,smp_2056,plate6,5.0,uM
+935,NCI-H460,CVCL_0459,Balsalazide (sodium hydrate),False,A,7843,15,46,True,smp_2056,plate6,5.0,uM
+936,PANC-1,CVCL_0480,Balsalazide (sodium hydrate),False,A,7935,16,46,True,smp_2056,plate6,5.0,uM
+937,RKO,CVCL_0504,Balsalazide (sodium hydrate),False,A,8080,17,46,True,smp_2056,plate6,5.0,uM
+938,SW1417,CVCL_1717,Balsalazide (sodium hydrate),False,A,8470,18,46,True,smp_2056,plate6,5.0,uM
+939,SW480,CVCL_0546,Balsalazide (sodium hydrate),False,A,8576,19,46,True,smp_2056,plate6,5.0,uM
+940,A-172,CVCL_0131,Fluvoxamine (maleate),False,A,5784,0,47,True,smp_2008,plate6,5.0,uM
+941,A498,CVCL_1056,Fluvoxamine (maleate),False,A,5927,1,47,True,smp_2008,plate6,5.0,uM
+942,A549,CVCL_0023,Fluvoxamine (maleate),False,A,6014,2,47,True,smp_2008,plate6,5.0,uM
+943,AsPC-1,CVCL_0152,Fluvoxamine (maleate),False,A,6124,3,47,True,smp_2008,plate6,5.0,uM
+944,C32,CVCL_1097,Fluvoxamine (maleate),False,A,6336,4,47,True,smp_2008,plate6,5.0,uM
+945,CFPAC-1,CVCL_1119,Fluvoxamine (maleate),False,A,6418,5,47,True,smp_2008,plate6,5.0,uM
+946,HEC-1-A,CVCL_0293,Fluvoxamine (maleate),False,A,6627,6,47,True,smp_2008,plate6,5.0,uM
+947,HOP62,CVCL_1285,Fluvoxamine (maleate),False,A,6718,7,47,True,smp_2008,plate6,5.0,uM
+948,J82,CVCL_0359,Fluvoxamine (maleate),False,A,7041,8,47,True,smp_2008,plate6,5.0,uM
+949,KATO III,CVCL_0371,Fluvoxamine (maleate),False,A,7124,9,47,True,smp_2008,plate6,5.0,uM
+950,LOX-IMVI,CVCL_1381,Fluvoxamine (maleate),False,A,7206,10,47,True,smp_2008,plate6,5.0,uM
+951,LoVo,CVCL_0399,Fluvoxamine (maleate),False,A,7347,11,47,True,smp_2008,plate6,5.0,uM
+952,NCI-H1573,CVCL_1478,Fluvoxamine (maleate),False,A,7480,12,47,True,smp_2008,plate6,5.0,uM
+953,NCI-H23,CVCL_1547,Fluvoxamine (maleate),False,A,7692,13,47,True,smp_2008,plate6,5.0,uM
+954,NCI-H2347,CVCL_1550,Fluvoxamine (maleate),False,A,7772,14,47,True,smp_2008,plate6,5.0,uM
+955,NCI-H460,CVCL_0459,Fluvoxamine (maleate),False,A,7860,15,47,True,smp_2008,plate6,5.0,uM
+956,PANC-1,CVCL_0480,Fluvoxamine (maleate),False,A,7952,16,47,True,smp_2008,plate6,5.0,uM
+957,RKO,CVCL_0504,Fluvoxamine (maleate),False,A,8095,17,47,True,smp_2008,plate6,5.0,uM
+958,SW1417,CVCL_1717,Fluvoxamine (maleate),False,A,8484,18,47,True,smp_2008,plate6,5.0,uM
+959,SW480,CVCL_0546,Fluvoxamine (maleate),False,A,8594,19,47,True,smp_2008,plate6,5.0,uM
+960,A-172,CVCL_0131,Fusidic acid,False,A,5787,0,48,True,smp_2055,plate6,5.0,uM
+961,A498,CVCL_1056,Fusidic acid,False,A,5930,1,48,True,smp_2055,plate6,5.0,uM
+962,A549,CVCL_0023,Fusidic acid,False,A,6017,2,48,True,smp_2055,plate6,5.0,uM
+963,AsPC-1,CVCL_0152,Fusidic acid,False,A,6127,3,48,True,smp_2055,plate6,5.0,uM
+964,C32,CVCL_1097,Fusidic acid,False,A,6339,4,48,True,smp_2055,plate6,5.0,uM
+965,CFPAC-1,CVCL_1119,Fusidic acid,False,A,6421,5,48,True,smp_2055,plate6,5.0,uM
+966,HEC-1-A,CVCL_0293,Fusidic acid,False,A,6630,6,48,True,smp_2055,plate6,5.0,uM
+967,HOP62,CVCL_1285,Fusidic acid,False,A,6721,7,48,True,smp_2055,plate6,5.0,uM
+968,J82,CVCL_0359,Fusidic acid,False,A,7044,8,48,True,smp_2055,plate6,5.0,uM
+969,KATO III,CVCL_0371,Fusidic acid,False,A,7127,9,48,True,smp_2055,plate6,5.0,uM
+970,LOX-IMVI,CVCL_1381,Fusidic acid,False,A,7209,10,48,True,smp_2055,plate6,5.0,uM
+971,LoVo,CVCL_0399,Fusidic acid,False,A,7350,11,48,True,smp_2055,plate6,5.0,uM
+972,NCI-H1573,CVCL_1478,Fusidic acid,False,A,7483,12,48,True,smp_2055,plate6,5.0,uM
+973,NCI-H23,CVCL_1547,Fusidic acid,False,A,7695,13,48,True,smp_2055,plate6,5.0,uM
+974,NCI-H2347,CVCL_1550,Fusidic acid,False,A,7775,14,48,True,smp_2055,plate6,5.0,uM
+975,NCI-H460,CVCL_0459,Fusidic acid,False,A,7863,15,48,True,smp_2055,plate6,5.0,uM
+976,PANC-1,CVCL_0480,Fusidic acid,False,A,7955,16,48,True,smp_2055,plate6,5.0,uM
+977,RKO,CVCL_0504,Fusidic acid,False,A,8098,17,48,True,smp_2055,plate6,5.0,uM
+978,SW1417,CVCL_1717,Fusidic acid,False,A,8487,18,48,True,smp_2055,plate6,5.0,uM
+979,SW480,CVCL_0546,Fusidic acid,False,A,8597,19,48,True,smp_2055,plate6,5.0,uM
+980,A-172,CVCL_0131,Ropivacaine (hydrochloride monohydrate),False,A,5822,0,49,True,smp_1998,plate6,5.0,uM
+981,A498,CVCL_1056,Ropivacaine (hydrochloride monohydrate),False,A,5964,1,49,True,smp_1998,plate6,5.0,uM
+982,A549,CVCL_0023,Ropivacaine (hydrochloride monohydrate),False,A,6052,2,49,True,smp_1998,plate6,5.0,uM
+983,AsPC-1,CVCL_0152,Ropivacaine (hydrochloride monohydrate),False,A,6161,3,49,True,smp_1998,plate6,5.0,uM
+984,C32,CVCL_1097,Ropivacaine (hydrochloride monohydrate),False,A,6373,4,49,True,smp_1998,plate6,5.0,uM
+985,CFPAC-1,CVCL_1119,Ropivacaine (hydrochloride monohydrate),False,A,6454,5,49,True,smp_1998,plate6,5.0,uM
+986,HEC-1-A,CVCL_0293,Ropivacaine (hydrochloride monohydrate),False,A,6666,6,49,True,smp_1998,plate6,5.0,uM
+987,HOP62,CVCL_1285,Ropivacaine (hydrochloride monohydrate),False,A,6756,7,49,True,smp_1998,plate6,5.0,uM
+988,J82,CVCL_0359,Ropivacaine (hydrochloride monohydrate),False,A,7078,8,49,True,smp_1998,plate6,5.0,uM
+989,KATO III,CVCL_0371,Ropivacaine (hydrochloride monohydrate),False,A,7160,9,49,True,smp_1998,plate6,5.0,uM
+990,LOX-IMVI,CVCL_1381,Ropivacaine (hydrochloride monohydrate),False,A,7242,10,49,True,smp_1998,plate6,5.0,uM
+991,LoVo,CVCL_0399,Ropivacaine (hydrochloride monohydrate),False,A,7386,11,49,True,smp_1998,plate6,5.0,uM
+992,NCI-H1573,CVCL_1478,Ropivacaine (hydrochloride monohydrate),False,A,7516,12,49,True,smp_1998,plate6,5.0,uM
+993,NCI-H23,CVCL_1547,Ropivacaine (hydrochloride monohydrate),False,A,7727,13,49,True,smp_1998,plate6,5.0,uM
+994,NCI-H2347,CVCL_1550,Ropivacaine (hydrochloride monohydrate),False,A,7809,14,49,True,smp_1998,plate6,5.0,uM
+995,NCI-H460,CVCL_0459,Ropivacaine (hydrochloride monohydrate),False,A,7900,15,49,True,smp_1998,plate6,5.0,uM
+996,PANC-1,CVCL_0480,Ropivacaine (hydrochloride monohydrate),False,A,7990,16,49,True,smp_1998,plate6,5.0,uM
+997,RKO,CVCL_0504,Ropivacaine (hydrochloride monohydrate),False,A,8130,17,49,True,smp_1998,plate6,5.0,uM
+998,SW1417,CVCL_1717,Ropivacaine (hydrochloride monohydrate),False,A,8520,18,49,True,smp_1998,plate6,5.0,uM
+999,SW480,CVCL_0546,Ropivacaine (hydrochloride monohydrate),False,A,8634,19,49,True,smp_1998,plate6,5.0,uM
+1000,A-172,CVCL_0131,Berbamine,False,A,5768,0,50,True,smp_1978,plate6,5.0,uM
+1001,A498,CVCL_1056,Berbamine,False,A,5912,1,50,True,smp_1978,plate6,5.0,uM
+1002,A549,CVCL_0023,Berbamine,False,A,5998,2,50,True,smp_1978,plate6,5.0,uM
+1003,AsPC-1,CVCL_0152,Berbamine,False,A,6108,3,50,True,smp_1978,plate6,5.0,uM
+1004,C32,CVCL_1097,Berbamine,False,A,6322,4,50,True,smp_1978,plate6,5.0,uM
+1005,CFPAC-1,CVCL_1119,Berbamine,False,A,6403,5,50,True,smp_1978,plate6,5.0,uM
+1006,HEC-1-A,CVCL_0293,Berbamine,False,A,6611,6,50,True,smp_1978,plate6,5.0,uM
+1007,HOP62,CVCL_1285,Berbamine,False,A,6702,7,50,True,smp_1978,plate6,5.0,uM
+1008,J82,CVCL_0359,Berbamine,False,A,7026,8,50,True,smp_1978,plate6,5.0,uM
+1009,KATO III,CVCL_0371,Berbamine,False,A,7109,9,50,True,smp_1978,plate6,5.0,uM
+1010,LOX-IMVI,CVCL_1381,Berbamine,False,A,7192,10,50,True,smp_1978,plate6,5.0,uM
+1011,LoVo,CVCL_0399,Berbamine,False,A,7331,11,50,True,smp_1978,plate6,5.0,uM
+1012,NCI-H1573,CVCL_1478,Berbamine,False,A,7466,12,50,True,smp_1978,plate6,5.0,uM
+1013,NCI-H23,CVCL_1547,Berbamine,False,A,7679,13,50,True,smp_1978,plate6,5.0,uM
+1014,NCI-H2347,CVCL_1550,Berbamine,False,A,7757,14,50,True,smp_1978,plate6,5.0,uM
+1015,NCI-H460,CVCL_0459,Berbamine,False,A,7844,15,50,True,smp_1978,plate6,5.0,uM
+1016,PANC-1,CVCL_0480,Berbamine,False,A,7936,16,50,True,smp_1978,plate6,5.0,uM
+1017,RKO,CVCL_0504,Berbamine,False,A,8081,17,50,True,smp_1978,plate6,5.0,uM
+1018,SW1417,CVCL_1717,Berbamine,False,A,8471,18,50,True,smp_1978,plate6,5.0,uM
+1019,SW480,CVCL_0546,Berbamine,False,A,8577,19,50,True,smp_1978,plate6,5.0,uM
+1020,A-172,CVCL_0131,Bergenin,False,A,5770,0,51,True,smp_2038,plate6,5.0,uM
+1021,A498,CVCL_1056,Bergenin,False,A,5914,1,51,True,smp_2038,plate6,5.0,uM
+1022,A549,CVCL_0023,Bergenin,False,A,6000,2,51,True,smp_2038,plate6,5.0,uM
+1023,AsPC-1,CVCL_0152,Bergenin,False,A,6110,3,51,True,smp_2038,plate6,5.0,uM
+1024,C32,CVCL_1097,Bergenin,False,A,6324,4,51,True,smp_2038,plate6,5.0,uM
+1025,CFPAC-1,CVCL_1119,Bergenin,False,A,6405,5,51,True,smp_2038,plate6,5.0,uM
+1026,HEC-1-A,CVCL_0293,Bergenin,False,A,6613,6,51,True,smp_2038,plate6,5.0,uM
+1027,HOP62,CVCL_1285,Bergenin,False,A,6704,7,51,True,smp_2038,plate6,5.0,uM
+1028,J82,CVCL_0359,Bergenin,False,A,7028,8,51,True,smp_2038,plate6,5.0,uM
+1029,KATO III,CVCL_0371,Bergenin,False,A,7111,9,51,True,smp_2038,plate6,5.0,uM
+1030,LOX-IMVI,CVCL_1381,Bergenin,False,A,7194,10,51,True,smp_2038,plate6,5.0,uM
+1031,LoVo,CVCL_0399,Bergenin,False,A,7333,11,51,True,smp_2038,plate6,5.0,uM
+1032,NCI-H1573,CVCL_1478,Bergenin,False,A,7468,12,51,True,smp_2038,plate6,5.0,uM
+1033,NCI-H23,CVCL_1547,Bergenin,False,A,7681,13,51,True,smp_2038,plate6,5.0,uM
+1034,NCI-H2347,CVCL_1550,Bergenin,False,A,7759,14,51,True,smp_2038,plate6,5.0,uM
+1035,NCI-H460,CVCL_0459,Bergenin,False,A,7846,15,51,True,smp_2038,plate6,5.0,uM
+1036,PANC-1,CVCL_0480,Bergenin,False,A,7938,16,51,True,smp_2038,plate6,5.0,uM
+1037,RKO,CVCL_0504,Bergenin,False,A,8083,17,51,True,smp_2038,plate6,5.0,uM
+1038,SW1417,CVCL_1717,Bergenin,False,A,8473,18,51,True,smp_2038,plate6,5.0,uM
+1039,SW480,CVCL_0546,Bergenin,False,A,8579,19,51,True,smp_2038,plate6,5.0,uM
+1040,A-172,CVCL_0131,Megestrol,False,A,5802,0,52,True,smp_1995,plate6,5.0,uM
+1041,A498,CVCL_1056,Megestrol,False,A,5944,1,52,True,smp_1995,plate6,5.0,uM
+1042,A549,CVCL_0023,Megestrol,False,A,6032,2,52,True,smp_1995,plate6,5.0,uM
+1043,AsPC-1,CVCL_0152,Megestrol,False,A,6140,3,52,True,smp_1995,plate6,5.0,uM
+1044,C32,CVCL_1097,Megestrol,False,A,6353,4,52,True,smp_1995,plate6,5.0,uM
+1045,CFPAC-1,CVCL_1119,Megestrol,False,A,6435,5,52,True,smp_1995,plate6,5.0,uM
+1046,HEC-1-A,CVCL_0293,Megestrol,False,A,6645,6,52,True,smp_1995,plate6,5.0,uM
+1047,HOP62,CVCL_1285,Megestrol,False,A,6736,7,52,True,smp_1995,plate6,5.0,uM
+1048,J82,CVCL_0359,Megestrol,False,A,7058,8,52,True,smp_1995,plate6,5.0,uM
+1049,KATO III,CVCL_0371,Megestrol,False,A,7140,9,52,True,smp_1995,plate6,5.0,uM
+1050,LOX-IMVI,CVCL_1381,Megestrol,False,A,7222,10,52,True,smp_1995,plate6,5.0,uM
+1051,LoVo,CVCL_0399,Megestrol,False,A,7365,11,52,True,smp_1995,plate6,5.0,uM
+1052,NCI-H1573,CVCL_1478,Megestrol,False,A,7496,12,52,True,smp_1995,plate6,5.0,uM
+1053,NCI-H23,CVCL_1547,Megestrol,False,A,7707,13,52,True,smp_1995,plate6,5.0,uM
+1054,NCI-H2347,CVCL_1550,Megestrol,False,A,7789,14,52,True,smp_1995,plate6,5.0,uM
+1055,NCI-H460,CVCL_0459,Megestrol,False,A,7879,15,52,True,smp_1995,plate6,5.0,uM
+1056,PANC-1,CVCL_0480,Megestrol,False,A,7970,16,52,True,smp_1995,plate6,5.0,uM
+1057,RKO,CVCL_0504,Megestrol,False,A,8110,17,52,True,smp_1995,plate6,5.0,uM
+1058,SW1417,CVCL_1717,Megestrol,False,A,8501,18,52,True,smp_1995,plate6,5.0,uM
+1059,SW480,CVCL_0546,Megestrol,False,A,8613,19,52,True,smp_1995,plate6,5.0,uM
+1060,A-172,CVCL_0131,Resveratrol,False,A,5817,0,53,True,smp_2012,plate6,5.0,uM
+1061,A498,CVCL_1056,Resveratrol,False,A,5959,1,53,True,smp_2012,plate6,5.0,uM
+1062,A549,CVCL_0023,Resveratrol,False,A,6047,2,53,True,smp_2012,plate6,5.0,uM
+1063,AsPC-1,CVCL_0152,Resveratrol,False,A,6156,3,53,True,smp_2012,plate6,5.0,uM
+1064,C32,CVCL_1097,Resveratrol,False,A,6368,4,53,True,smp_2012,plate6,5.0,uM
+1065,CFPAC-1,CVCL_1119,Resveratrol,False,A,6449,5,53,True,smp_2012,plate6,5.0,uM
+1066,HEC-1-A,CVCL_0293,Resveratrol,False,A,6661,6,53,True,smp_2012,plate6,5.0,uM
+1067,HOP62,CVCL_1285,Resveratrol,False,A,6751,7,53,True,smp_2012,plate6,5.0,uM
+1068,J82,CVCL_0359,Resveratrol,False,A,7073,8,53,True,smp_2012,plate6,5.0,uM
+1069,KATO III,CVCL_0371,Resveratrol,False,A,7155,9,53,True,smp_2012,plate6,5.0,uM
+1070,LOX-IMVI,CVCL_1381,Resveratrol,False,A,7237,10,53,True,smp_2012,plate6,5.0,uM
+1071,LoVo,CVCL_0399,Resveratrol,False,A,7381,11,53,True,smp_2012,plate6,5.0,uM
+1072,NCI-H1573,CVCL_1478,Resveratrol,False,A,7511,12,53,True,smp_2012,plate6,5.0,uM
+1073,NCI-H23,CVCL_1547,Resveratrol,False,A,7722,13,53,True,smp_2012,plate6,5.0,uM
+1074,NCI-H2347,CVCL_1550,Resveratrol,False,A,7804,14,53,True,smp_2012,plate6,5.0,uM
+1075,NCI-H460,CVCL_0459,Resveratrol,False,A,7895,15,53,True,smp_2012,plate6,5.0,uM
+1076,PANC-1,CVCL_0480,Resveratrol,False,A,7985,16,53,True,smp_2012,plate6,5.0,uM
+1077,RKO,CVCL_0504,Resveratrol,False,A,8125,17,53,True,smp_2012,plate6,5.0,uM
+1078,SW1417,CVCL_1717,Resveratrol,False,A,8515,18,53,True,smp_2012,plate6,5.0,uM
+1079,SW480,CVCL_0546,Resveratrol,False,A,8629,19,53,True,smp_2012,plate6,5.0,uM
+1080,A-172,CVCL_0131,Baicalin,False,A,5766,0,54,True,smp_2049,plate6,5.0,uM
+1081,A498,CVCL_1056,Baicalin,False,A,5910,1,54,True,smp_2049,plate6,5.0,uM
+1082,A549,CVCL_0023,Baicalin,False,A,5996,2,54,True,smp_2049,plate6,5.0,uM
+1083,AsPC-1,CVCL_0152,Baicalin,False,A,6106,3,54,True,smp_2049,plate6,5.0,uM
+1084,C32,CVCL_1097,Baicalin,False,A,6320,4,54,True,smp_2049,plate6,5.0,uM
+1085,CFPAC-1,CVCL_1119,Baicalin,False,A,6401,5,54,True,smp_2049,plate6,5.0,uM
+1086,HEC-1-A,CVCL_0293,Baicalin,False,A,6609,6,54,True,smp_2049,plate6,5.0,uM
+1087,HOP62,CVCL_1285,Baicalin,False,A,6700,7,54,True,smp_2049,plate6,5.0,uM
+1088,J82,CVCL_0359,Baicalin,False,A,7024,8,54,True,smp_2049,plate6,5.0,uM
+1089,KATO III,CVCL_0371,Baicalin,False,A,7107,9,54,True,smp_2049,plate6,5.0,uM
+1090,LOX-IMVI,CVCL_1381,Baicalin,False,A,7190,10,54,True,smp_2049,plate6,5.0,uM
+1091,LoVo,CVCL_0399,Baicalin,False,A,7329,11,54,True,smp_2049,plate6,5.0,uM
+1092,NCI-H1573,CVCL_1478,Baicalin,False,A,7464,12,54,True,smp_2049,plate6,5.0,uM
+1093,NCI-H23,CVCL_1547,Baicalin,False,A,7677,13,54,True,smp_2049,plate6,5.0,uM
+1094,NCI-H2347,CVCL_1550,Baicalin,False,A,7755,14,54,True,smp_2049,plate6,5.0,uM
+1095,NCI-H460,CVCL_0459,Baicalin,False,A,7842,15,54,True,smp_2049,plate6,5.0,uM
+1096,PANC-1,CVCL_0480,Baicalin,False,A,7934,16,54,True,smp_2049,plate6,5.0,uM
+1097,RKO,CVCL_0504,Baicalin,False,A,8079,17,54,True,smp_2049,plate6,5.0,uM
+1098,SW1417,CVCL_1717,Baicalin,False,A,8469,18,54,True,smp_2049,plate6,5.0,uM
+1099,SW480,CVCL_0546,Baicalin,False,A,8575,19,54,True,smp_2049,plate6,5.0,uM
+1100,A-172,CVCL_0131,Lumateperone (tosylate),False,A,5800,0,55,True,smp_2045,plate6,5.0,uM
+1101,A498,CVCL_1056,Lumateperone (tosylate),False,A,5942,1,55,True,smp_2045,plate6,5.0,uM
+1102,A549,CVCL_0023,Lumateperone (tosylate),False,A,6030,2,55,True,smp_2045,plate6,5.0,uM
+1103,AsPC-1,CVCL_0152,Lumateperone (tosylate),False,A,6138,3,55,True,smp_2045,plate6,5.0,uM
+1104,C32,CVCL_1097,Lumateperone (tosylate),False,A,6351,4,55,True,smp_2045,plate6,5.0,uM
+1105,CFPAC-1,CVCL_1119,Lumateperone (tosylate),False,A,6433,5,55,True,smp_2045,plate6,5.0,uM
+1106,HEC-1-A,CVCL_0293,Lumateperone (tosylate),False,A,6643,6,55,True,smp_2045,plate6,5.0,uM
+1107,HOP62,CVCL_1285,Lumateperone (tosylate),False,A,6734,7,55,True,smp_2045,plate6,5.0,uM
+1108,J82,CVCL_0359,Lumateperone (tosylate),False,A,7056,8,55,True,smp_2045,plate6,5.0,uM
+1109,KATO III,CVCL_0371,Lumateperone (tosylate),False,A,7138,9,55,True,smp_2045,plate6,5.0,uM
+1110,LOX-IMVI,CVCL_1381,Lumateperone (tosylate),False,A,7220,10,55,True,smp_2045,plate6,5.0,uM
+1111,LoVo,CVCL_0399,Lumateperone (tosylate),False,A,7363,11,55,True,smp_2045,plate6,5.0,uM
+1112,NCI-H1573,CVCL_1478,Lumateperone (tosylate),False,A,7494,12,55,True,smp_2045,plate6,5.0,uM
+1113,NCI-H23,CVCL_1547,Lumateperone (tosylate),False,A,7705,13,55,True,smp_2045,plate6,5.0,uM
+1114,NCI-H2347,CVCL_1550,Lumateperone (tosylate),False,A,7787,14,55,True,smp_2045,plate6,5.0,uM
+1115,NCI-H460,CVCL_0459,Lumateperone (tosylate),False,A,7877,15,55,True,smp_2045,plate6,5.0,uM
+1116,PANC-1,CVCL_0480,Lumateperone (tosylate),False,A,7968,16,55,True,smp_2045,plate6,5.0,uM
+1117,RKO,CVCL_0504,Lumateperone (tosylate),False,A,8108,17,55,True,smp_2045,plate6,5.0,uM
+1118,SW1417,CVCL_1717,Lumateperone (tosylate),False,A,8499,18,55,True,smp_2045,plate6,5.0,uM
+1119,SW480,CVCL_0546,Lumateperone (tosylate),False,A,8611,19,55,True,smp_2045,plate6,5.0,uM
+1120,A-172,CVCL_0131,Aliskiren,False,A,5759,0,56,True,smp_2007,plate6,5.0,uM
+1121,A498,CVCL_1056,Aliskiren,False,A,5904,1,56,True,smp_2007,plate6,5.0,uM
+1122,A549,CVCL_0023,Aliskiren,False,A,5989,2,56,True,smp_2007,plate6,5.0,uM
+1123,AsPC-1,CVCL_0152,Aliskiren,False,A,6099,3,56,True,smp_2007,plate6,5.0,uM
+1124,C32,CVCL_1097,Aliskiren,False,A,6314,4,56,True,smp_2007,plate6,5.0,uM
+1125,CFPAC-1,CVCL_1119,Aliskiren,False,A,6395,5,56,True,smp_2007,plate6,5.0,uM
+1126,HEC-1-A,CVCL_0293,Aliskiren,False,A,6602,6,56,True,smp_2007,plate6,5.0,uM
+1127,HOP62,CVCL_1285,Aliskiren,False,A,6693,7,56,True,smp_2007,plate6,5.0,uM
+1128,J82,CVCL_0359,Aliskiren,False,A,7017,8,56,True,smp_2007,plate6,5.0,uM
+1129,KATO III,CVCL_0371,Aliskiren,False,A,7101,9,56,True,smp_2007,plate6,5.0,uM
+1130,LOX-IMVI,CVCL_1381,Aliskiren,False,A,7184,10,56,True,smp_2007,plate6,5.0,uM
+1131,LoVo,CVCL_0399,Aliskiren,False,A,7322,11,56,True,smp_2007,plate6,5.0,uM
+1132,NCI-H1573,CVCL_1478,Aliskiren,False,A,7458,12,56,True,smp_2007,plate6,5.0,uM
+1133,NCI-H23,CVCL_1547,Aliskiren,False,A,7672,13,56,True,smp_2007,plate6,5.0,uM
+1134,NCI-H2347,CVCL_1550,Aliskiren,False,A,7749,14,56,True,smp_2007,plate6,5.0,uM
+1135,NCI-H460,CVCL_0459,Aliskiren,False,A,7835,15,56,True,smp_2007,plate6,5.0,uM
+1136,PANC-1,CVCL_0480,Aliskiren,False,A,7927,16,56,True,smp_2007,plate6,5.0,uM
+1137,RKO,CVCL_0504,Aliskiren,False,A,8072,17,56,True,smp_2007,plate6,5.0,uM
+1138,SW1417,CVCL_1717,Aliskiren,False,A,8464,18,56,True,smp_2007,plate6,5.0,uM
+1139,SW480,CVCL_0546,Aliskiren,False,A,8568,19,56,True,smp_2007,plate6,5.0,uM
+1140,A-172,CVCL_0131,Goserelin (acetate),False,A,5791,0,57,True,smp_2054,plate6,5.0,uM
+1141,A498,CVCL_1056,Goserelin (acetate),False,A,5934,1,57,True,smp_2054,plate6,5.0,uM
+1142,A549,CVCL_0023,Goserelin (acetate),False,A,6021,2,57,True,smp_2054,plate6,5.0,uM
+1143,AsPC-1,CVCL_0152,Goserelin (acetate),False,A,6131,3,57,True,smp_2054,plate6,5.0,uM
+1144,C32,CVCL_1097,Goserelin (acetate),False,A,6343,4,57,True,smp_2054,plate6,5.0,uM
+1145,CFPAC-1,CVCL_1119,Goserelin (acetate),False,A,6425,5,57,True,smp_2054,plate6,5.0,uM
+1146,HEC-1-A,CVCL_0293,Goserelin (acetate),False,A,6634,6,57,True,smp_2054,plate6,5.0,uM
+1147,HOP62,CVCL_1285,Goserelin (acetate),False,A,6725,7,57,True,smp_2054,plate6,5.0,uM
+1148,J82,CVCL_0359,Goserelin (acetate),False,A,7048,8,57,True,smp_2054,plate6,5.0,uM
+1149,KATO III,CVCL_0371,Goserelin (acetate),False,A,7131,9,57,True,smp_2054,plate6,5.0,uM
+1150,LOX-IMVI,CVCL_1381,Goserelin (acetate),False,A,7213,10,57,True,smp_2054,plate6,5.0,uM
+1151,LoVo,CVCL_0399,Goserelin (acetate),False,A,7354,11,57,True,smp_2054,plate6,5.0,uM
+1152,NCI-H1573,CVCL_1478,Goserelin (acetate),False,A,7487,12,57,True,smp_2054,plate6,5.0,uM
+1153,NCI-H23,CVCL_1547,Goserelin (acetate),False,A,7699,13,57,True,smp_2054,plate6,5.0,uM
+1154,NCI-H2347,CVCL_1550,Goserelin (acetate),False,A,7779,14,57,True,smp_2054,plate6,5.0,uM
+1155,NCI-H460,CVCL_0459,Goserelin (acetate),False,A,7867,15,57,True,smp_2054,plate6,5.0,uM
+1156,PANC-1,CVCL_0480,Goserelin (acetate),False,A,7959,16,57,True,smp_2054,plate6,5.0,uM
+1157,RKO,CVCL_0504,Goserelin (acetate),False,A,8102,17,57,True,smp_2054,plate6,5.0,uM
+1158,SW1417,CVCL_1717,Goserelin (acetate),False,A,8491,18,57,True,smp_2054,plate6,5.0,uM
+1159,SW480,CVCL_0546,Goserelin (acetate),False,A,8601,19,57,True,smp_2054,plate6,5.0,uM
+1160,A-172,CVCL_0131,Elagolix sodium,False,A,5783,0,58,True,smp_2011,plate6,5.0,uM
+1161,A498,CVCL_1056,Elagolix sodium,False,A,5926,1,58,True,smp_2011,plate6,5.0,uM
+1162,A549,CVCL_0023,Elagolix sodium,False,A,6013,2,58,True,smp_2011,plate6,5.0,uM
+1163,AsPC-1,CVCL_0152,Elagolix sodium,False,A,6123,3,58,True,smp_2011,plate6,5.0,uM
+1164,C32,CVCL_1097,Elagolix sodium,False,A,6335,4,58,True,smp_2011,plate6,5.0,uM
+1165,CFPAC-1,CVCL_1119,Elagolix sodium,False,A,6417,5,58,True,smp_2011,plate6,5.0,uM
+1166,HEC-1-A,CVCL_0293,Elagolix sodium,False,A,6626,6,58,True,smp_2011,plate6,5.0,uM
+1167,HOP62,CVCL_1285,Elagolix sodium,False,A,6717,7,58,True,smp_2011,plate6,5.0,uM
+1168,J82,CVCL_0359,Elagolix sodium,False,A,7040,8,58,True,smp_2011,plate6,5.0,uM
+1169,KATO III,CVCL_0371,Elagolix sodium,False,A,7123,9,58,True,smp_2011,plate6,5.0,uM
+1170,LOX-IMVI,CVCL_1381,Elagolix sodium,False,A,7205,10,58,True,smp_2011,plate6,5.0,uM
+1171,LoVo,CVCL_0399,Elagolix sodium,False,A,7346,11,58,True,smp_2011,plate6,5.0,uM
+1172,NCI-H1573,CVCL_1478,Elagolix sodium,False,A,7479,12,58,True,smp_2011,plate6,5.0,uM
+1173,NCI-H23,CVCL_1547,Elagolix sodium,False,A,7691,13,58,True,smp_2011,plate6,5.0,uM
+1174,NCI-H2347,CVCL_1550,Elagolix sodium,False,A,7771,14,58,True,smp_2011,plate6,5.0,uM
+1175,NCI-H460,CVCL_0459,Elagolix sodium,False,A,7859,15,58,True,smp_2011,plate6,5.0,uM
+1176,PANC-1,CVCL_0480,Elagolix sodium,False,A,7951,16,58,True,smp_2011,plate6,5.0,uM
+1177,RKO,CVCL_0504,Elagolix sodium,False,A,8094,17,58,True,smp_2011,plate6,5.0,uM
+1178,SW1417,CVCL_1717,Elagolix sodium,False,A,8483,18,58,True,smp_2011,plate6,5.0,uM
+1179,SW480,CVCL_0546,Elagolix sodium,False,A,8593,19,58,True,smp_2011,plate6,5.0,uM
+1180,A-172,CVCL_0131,Sodium Salicylate,False,A,5827,0,59,True,smp_1989,plate6,5.0,uM
+1181,A498,CVCL_1056,Sodium Salicylate,False,A,5968,1,59,True,smp_1989,plate6,5.0,uM
+1182,A549,CVCL_0023,Sodium Salicylate,False,A,6057,2,59,True,smp_1989,plate6,5.0,uM
+1183,AsPC-1,CVCL_0152,Sodium Salicylate,False,A,6167,3,59,True,smp_1989,plate6,5.0,uM
+1184,C32,CVCL_1097,Sodium Salicylate,False,A,6377,4,59,True,smp_1989,plate6,5.0,uM
+1185,CFPAC-1,CVCL_1119,Sodium Salicylate,False,A,6458,5,59,True,smp_1989,plate6,5.0,uM
+1186,HEC-1-A,CVCL_0293,Sodium Salicylate,False,A,6672,6,59,True,smp_1989,plate6,5.0,uM
+1187,HOP62,CVCL_1285,Sodium Salicylate,False,A,6761,7,59,True,smp_1989,plate6,5.0,uM
+1188,J82,CVCL_0359,Sodium Salicylate,False,A,7083,8,59,True,smp_1989,plate6,5.0,uM
+1189,KATO III,CVCL_0371,Sodium Salicylate,False,A,7164,9,59,True,smp_1989,plate6,5.0,uM
+1190,LOX-IMVI,CVCL_1381,Sodium Salicylate,False,A,7247,10,59,True,smp_1989,plate6,5.0,uM
+1191,LoVo,CVCL_0399,Sodium Salicylate,False,A,7392,11,59,True,smp_1989,plate6,5.0,uM
+1192,NCI-H1573,CVCL_1478,Sodium Salicylate,False,A,7520,12,59,True,smp_1989,plate6,5.0,uM
+1193,NCI-H23,CVCL_1547,Sodium Salicylate,False,A,7731,13,59,True,smp_1989,plate6,5.0,uM
+1194,NCI-H2347,CVCL_1550,Sodium Salicylate,False,A,7814,14,59,True,smp_1989,plate6,5.0,uM
+1195,NCI-H460,CVCL_0459,Sodium Salicylate,False,A,7906,15,59,True,smp_1989,plate6,5.0,uM
+1196,PANC-1,CVCL_0480,Sodium Salicylate,False,A,7995,16,59,True,smp_1989,plate6,5.0,uM
+1197,RKO,CVCL_0504,Sodium Salicylate,False,A,8135,17,59,True,smp_1989,plate6,5.0,uM
+1198,SW1417,CVCL_1717,Sodium Salicylate,False,A,8524,18,59,True,smp_1989,plate6,5.0,uM
+1199,SW480,CVCL_0546,Sodium Salicylate,False,A,8640,19,59,True,smp_1989,plate6,5.0,uM

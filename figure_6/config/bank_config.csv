@@ -1,0 +1,845 @@
+group_id,kind,plate,cell_name,cell_line,drug,rho
+123,control,plate6,A-172,CVCL_0131,DMSO_TF,0.3640334910811795
+124,control,plate6,A-427,CVCL_1055,DMSO_TF,0.2554931016862545
+125,control,plate6,A498,CVCL_1056,DMSO_TF,0.2790957298353335
+126,control,plate6,A549,CVCL_0023,DMSO_TF,0.5252100840336135
+127,control,plate6,AN3 CA,CVCL_0028,DMSO_TF,0.6868131868131868
+128,control,plate6,AsPC-1,CVCL_0152,DMSO_TF,0.6718172657037286
+129,control,plate6,BT-474,CVCL_0179,DMSO_TF,0.3412969283276451
+130,control,plate6,C-33 A,CVCL_1094,DMSO_TF,0.5424464334147003
+131,control,plate6,C32,CVCL_1097,DMSO_TF,0.5343307507347048
+132,control,plate6,CFPAC-1,CVCL_1119,DMSO_TF,0.4309416074121956
+133,control,plate6,COLO 205,CVCL_0218,DMSO_TF,0.5858230814294083
+134,control,plate6,H4,CVCL_1239,DMSO_TF,0.5145356315924878
+135,control,plate6,HCT15,CVCL_0292,DMSO_TF,0.6887052341597796
+136,control,plate6,HEC-1-A,CVCL_0293,DMSO_TF,0.3557452863749555
+137,control,plate6,HOP62,CVCL_1285,DMSO_TF,0.4763038818766373
+138,control,plate6,HS-578T,CVCL_0332,DMSO_TF,0.3713330857779428
+139,control,plate6,HT-29,CVCL_0320,DMSO_TF,0.407000407000407
+140,control,plate6,HepG2/C3A,CVCL_1098,DMSO_TF,0.5812263876780006
+141,control,plate6,Hs 766T,CVCL_0334,DMSO_TF,0.5859947260474656
+142,control,plate6,J82,CVCL_0359,DMSO_TF,0.3804451207913258
+143,control,plate6,KATO III,CVCL_0371,DMSO_TF,0.4651162790697674
+144,control,plate6,LOX-IMVI,CVCL_1381,DMSO_TF,0.4374453193350831
+145,control,plate6,LS 180,CVCL_0397,DMSO_TF,0.3862495171881035
+146,control,plate6,LoVo,CVCL_0399,DMSO_TF,0.5232862375719518
+147,control,plate6,MIA PaCa-2,CVCL_0428,DMSO_TF,0.4043671653861706
+148,control,plate6,NCI-H1573,CVCL_1478,DMSO_TF,0.4909180166912125
+149,control,plate6,NCI-H1792,CVCL_1495,DMSO_TF,0.4598758335249482
+150,control,plate6,NCI-H2030,CVCL_1517,DMSO_TF,0.2744990392533626
+151,control,plate6,NCI-H23,CVCL_1547,DMSO_TF,0.4099200655872105
+152,control,plate6,NCI-H2347,CVCL_1550,DMSO_TF,0.2861639719559307
+153,control,plate6,NCI-H460,CVCL_0459,DMSO_TF,0.5427408412483039
+154,control,plate6,PANC-1,CVCL_0480,DMSO_TF,0.3278688524590163
+155,control,plate6,Panc 03.27,CVCL_1635,DMSO_TF,0.4179728317659352
+156,control,plate6,RKO,CVCL_0504,DMSO_TF,0.5847953216374269
+157,control,plate6,RPMI-7951,CVCL_1666,DMSO_TF,0.6464124111182935
+158,control,plate6,SHP-77,CVCL_1693,DMSO_TF,0.6506180871828237
+159,control,plate6,SK-MEL-2,CVCL_0069,DMSO_TF,0.475511174512601
+160,control,plate6,SNU-1,CVCL_0099,DMSO_TF,0.5768676088837612
+161,control,plate6,SNU-423,CVCL_0366,DMSO_TF,0.336870473303015
+162,control,plate6,SW 900,CVCL_1731,DMSO_TF,0.5243838489774515
+163,control,plate6,SW1417,CVCL_1717,DMSO_TF,0.3969829297340214
+164,control,plate6,SW48,CVCL_1724,DMSO_TF,0.552791597567717
+165,control,plate6,SW480,CVCL_0546,DMSO_TF,0.5688282138794084
+166,control,plate6,hTERT-HPNE,CVCL_C466,DMSO_TF,0.6414368184733804
+5756,treated,plate6,A-172,CVCL_0131,8-Hydroxyquinoline,0.3620564808110065
+5758,treated,plate6,A-172,CVCL_0131,Adenine,0.2689979825151311
+5759,treated,plate6,A-172,CVCL_0131,Aliskiren,0.3107520198881293
+5760,treated,plate6,A-172,CVCL_0131,Allantoin,0.4650081376424087
+5763,treated,plate6,A-172,CVCL_0131,Anethole trithione,0.2247191011235955
+5766,treated,plate6,A-172,CVCL_0131,Baicalin,0.3166059838530948
+5767,treated,plate6,A-172,CVCL_0131,Balsalazide (sodium hydrate),0.2486325211337643
+5768,treated,plate6,A-172,CVCL_0131,Berbamine,0.4352557127312296
+5769,treated,plate6,A-172,CVCL_0131,Berberine (chloride hydrate),0.280386933968877
+5770,treated,plate6,A-172,CVCL_0131,Bergenin,0.4112687641373637
+5772,treated,plate6,A-172,CVCL_0131,Busulfan,0.4375410194705754
+5774,treated,plate6,A-172,CVCL_0131,Ciclopirox,0.5089058524173028
+5776,treated,plate6,A-172,CVCL_0131,Clotrimazole,0.317208564631245
+5778,treated,plate6,A-172,CVCL_0131,Cysteamine (hydrochloride),0.3472222222222222
+5781,treated,plate6,A-172,CVCL_0131,Diammonium Glycyrrhizinate,0.3711263685284839
+5783,treated,plate6,A-172,CVCL_0131,Elagolix sodium,0.4233700254022015
+5784,treated,plate6,A-172,CVCL_0131,Fluvoxamine (maleate),0.3708511032820322
+5786,treated,plate6,A-172,CVCL_0131,Furosemide,0.3640334910811795
+5787,treated,plate6,A-172,CVCL_0131,Fusidic acid,0.3151095005514416
+5791,treated,plate6,A-172,CVCL_0131,Goserelin (acetate),0.2554278416347382
+5796,treated,plate6,A-172,CVCL_0131,L-Thyroxine (sodium salt pentahydrate),0.4016870857601928
+5797,treated,plate6,A-172,CVCL_0131,Lenalidomide (hemihydrate),0.4841442749939482
+5800,treated,plate6,A-172,CVCL_0131,Lumateperone (tosylate),0.2895613146083683
+5802,treated,plate6,A-172,CVCL_0131,Megestrol,0.2948547840188707
+5804,treated,plate6,A-172,CVCL_0131,Norepinephrine (hydrochloride),0.490075961774075
+5805,treated,plate6,A-172,CVCL_0131,Olanzapine,0.337154416722859
+5811,treated,plate6,A-172,CVCL_0131,Pyridoxine (hydrochloride),0.2630194634402946
+5814,treated,plate6,A-172,CVCL_0131,Raltitrexed,0.2873150409423933
+5816,treated,plate6,A-172,CVCL_0131,Relugolix,0.2504696305572949
+5817,treated,plate6,A-172,CVCL_0131,Resveratrol,0.4426737494466578
+5820,treated,plate6,A-172,CVCL_0131,Rimonabant,0.2890173410404624
+5821,treated,plate6,A-172,CVCL_0131,Ritonavir,0.5534034311012729
+5822,treated,plate6,A-172,CVCL_0131,Ropivacaine (hydrochloride monohydrate),0.4662004662004662
+5823,treated,plate6,A-172,CVCL_0131,S-Adenosyl-L-methionine (disulfate tosylate),0.3575259206292456
+5826,treated,plate6,A-172,CVCL_0131,Sinomenine,0.3359086328518643
+5827,treated,plate6,A-172,CVCL_0131,Sodium Salicylate,0.3501400560224089
+5828,treated,plate6,A-172,CVCL_0131,Sulfisoxazole,0.4259850905218317
+5830,treated,plate6,A-172,CVCL_0131,Terfenadine,0.4468275245755138
+5832,treated,plate6,A-172,CVCL_0131,Tofacitinib,0.4720320981826764
+5837,treated,plate6,A-172,CVCL_0131,Trifluridine,0.4547521600727603
+5901,treated,plate6,A498,CVCL_1056,8-Hydroxyquinoline,0.2643404705260375
+5903,treated,plate6,A498,CVCL_1056,Adenine,0.2046035805626598
+5904,treated,plate6,A498,CVCL_1056,Aliskiren,0.238095238095238
+5905,treated,plate6,A498,CVCL_1056,Allantoin,0.3486750348675035
+5907,treated,plate6,A498,CVCL_1056,Anethole trithione,0.1766004415011037
+5910,treated,plate6,A498,CVCL_1056,Baicalin,0.2537427048972342
+5911,treated,plate6,A498,CVCL_1056,Balsalazide (sodium hydrate),0.1945146858587823
+5912,treated,plate6,A498,CVCL_1056,Berbamine,0.3219575016097875
+5913,treated,plate6,A498,CVCL_1056,Berberine (chloride hydrate),0.2241398632746834
+5914,treated,plate6,A498,CVCL_1056,Bergenin,0.3057169061449098
+5916,treated,plate6,A498,CVCL_1056,Busulfan,0.3245699448231093
+5918,treated,plate6,A498,CVCL_1056,Ciclopirox,0.388123423248593
+5920,treated,plate6,A498,CVCL_1056,Clotrimazole,0.2491590880777376
+5922,treated,plate6,A498,CVCL_1056,Cysteamine (hydrochloride),0.2594370216629913
+5924,treated,plate6,A498,CVCL_1056,Diammonium Glycyrrhizinate,0.3078817733990148
+5926,treated,plate6,A498,CVCL_1056,Elagolix sodium,0.3386960203217612
+5927,treated,plate6,A498,CVCL_1056,Fluvoxamine (maleate),0.275558004960044
+5929,treated,plate6,A498,CVCL_1056,Furosemide,0.2593360995850622
+5930,treated,plate6,A498,CVCL_1056,Fusidic acid,0.2449179524859172
+5934,treated,plate6,A498,CVCL_1056,Goserelin (acetate),0.199541055572184
+5938,treated,plate6,A498,CVCL_1056,L-Thyroxine (sodium salt pentahydrate),0.2949852507374631
+5939,treated,plate6,A498,CVCL_1056,Lenalidomide (hemihydrate),0.3572066440435792
+5942,treated,plate6,A498,CVCL_1056,Lumateperone (tosylate),0.2317765673890369
+5944,treated,plate6,A498,CVCL_1056,Megestrol,0.2413418607457463
+5946,treated,plate6,A498,CVCL_1056,Norepinephrine (hydrochloride),0.3798670465337132
+5947,treated,plate6,A498,CVCL_1056,Olanzapine,0.2642007926023778
+5953,treated,plate6,A498,CVCL_1056,Pyridoxine (hydrochloride),0.2034381039568711
+5956,treated,plate6,A498,CVCL_1056,Raltitrexed,0.2131741632914091
+5958,treated,plate6,A498,CVCL_1056,Relugolix,0.1985308715505261
+5959,treated,plate6,A498,CVCL_1056,Resveratrol,0.3404834865509022
+5962,treated,plate6,A498,CVCL_1056,Rimonabant,0.2268602540834845
+5963,treated,plate6,A498,CVCL_1056,Ritonavir,0.4171881518564873
+5964,treated,plate6,A498,CVCL_1056,Ropivacaine (hydrochloride monohydrate),0.354924578527063
+5965,treated,plate6,A498,CVCL_1056,S-Adenosyl-L-methionine (disulfate tosylate),0.2622606871230002
+5967,treated,plate6,A498,CVCL_1056,Sinomenine,0.274273176083379
+5968,treated,plate6,A498,CVCL_1056,Sodium Salicylate,0.2918429884722019
+5969,treated,plate6,A498,CVCL_1056,Sulfisoxazole,0.339097999321804
+5971,treated,plate6,A498,CVCL_1056,Terfenadine,0.336870473303015
+5973,treated,plate6,A498,CVCL_1056,Tofacitinib,0.3619909502262443
+5978,treated,plate6,A498,CVCL_1056,Trifluridine,0.3419972640218878
+5985,treated,plate6,A549,CVCL_0023,8-Hydroxyquinoline,0.5249343832020997
+5987,treated,plate6,A549,CVCL_0023,Adenine,0.3729256013425321
+5989,treated,plate6,A549,CVCL_0023,Aliskiren,0.4714757190004714
+5990,treated,plate6,A549,CVCL_0023,Allantoin,0.6499837504062398
+5993,treated,plate6,A549,CVCL_0023,Anethole trithione,0.3202562049639711
+5996,treated,plate6,A549,CVCL_0023,Baicalin,0.4564125969876768
+5997,treated,plate6,A549,CVCL_0023,Balsalazide (sodium hydrate),0.3531696980399081
+5998,treated,plate6,A549,CVCL_0023,Berbamine,0.6020469596628537
+5999,treated,plate6,A549,CVCL_0023,Berberine (chloride hydrate),0.4290924694271615
+6000,treated,plate6,A549,CVCL_0023,Bergenin,0.6018657839301835
+6002,treated,plate6,A549,CVCL_0023,Busulfan,0.6313131313131313
+6004,treated,plate6,A549,CVCL_0023,Ciclopirox,0.66711140760507
+6006,treated,plate6,A549,CVCL_0023,Clotrimazole,0.4615739672282483
+6008,treated,plate6,A549,CVCL_0023,Cysteamine (hydrochloride),0.517196793379881
+6011,treated,plate6,A549,CVCL_0023,Diammonium Glycyrrhizinate,0.5446623093681917
+6013,treated,plate6,A549,CVCL_0023,Elagolix sodium,0.5943536404160475
+6014,treated,plate6,A549,CVCL_0023,Fluvoxamine (maleate),0.5339028296849974
+6016,treated,plate6,A549,CVCL_0023,Furosemide,0.5465974309920744
+6017,treated,plate6,A549,CVCL_0023,Fusidic acid,0.4423800044238
+6021,treated,plate6,A549,CVCL_0023,Goserelin (acetate),0.36003600360036
+6026,treated,plate6,A549,CVCL_0023,L-Thyroxine (sodium salt pentahydrate),0.5422993492407809
+6027,treated,plate6,A549,CVCL_0023,Lenalidomide (hemihydrate),0.6635700066357001
+6030,treated,plate6,A549,CVCL_0023,Lumateperone (tosylate),0.4042037186742118
+6032,treated,plate6,A549,CVCL_0023,Megestrol,0.4266211604095563
+6034,treated,plate6,A549,CVCL_0023,Norepinephrine (hydrochloride),0.6738544474393531
+6035,treated,plate6,A549,CVCL_0023,Olanzapine,0.4689331770222743
+6041,treated,plate6,A549,CVCL_0023,Pyridoxine (hydrochloride),0.37516413430876
+6044,treated,plate6,A549,CVCL_0023,Raltitrexed,0.4117768169652048
+6046,treated,plate6,A549,CVCL_0023,Relugolix,0.3610760064993681
+6047,treated,plate6,A549,CVCL_0023,Resveratrol,0.5875440658049353
+6050,treated,plate6,A549,CVCL_0023,Rimonabant,0.4372540445999126
+6051,treated,plate6,A549,CVCL_0023,Ritonavir,0.7390983000739099
+6052,treated,plate6,A549,CVCL_0023,Ropivacaine (hydrochloride monohydrate),0.6637902422834384
+6053,treated,plate6,A549,CVCL_0023,S-Adenosyl-L-methionine (disulfate tosylate),0.501002004008016
+6056,treated,plate6,A549,CVCL_0023,Sinomenine,0.4724781478856603
+6057,treated,plate6,A549,CVCL_0023,Sodium Salicylate,0.5268703898840885
+6058,treated,plate6,A549,CVCL_0023,Sulfisoxazole,0.5813953488372093
+6060,treated,plate6,A549,CVCL_0023,Terfenadine,0.6049606775559588
+6062,treated,plate6,A549,CVCL_0023,Tofacitinib,0.6624710168930109
+6067,treated,plate6,A549,CVCL_0023,Trifluridine,0.6058770069675856
+6095,treated,plate6,AsPC-1,CVCL_0152,8-Hydroxyquinoline,0.6514657980456026
+6097,treated,plate6,AsPC-1,CVCL_0152,Adenine,0.5126890540886953
+6099,treated,plate6,AsPC-1,CVCL_0152,Aliskiren,0.5772005772005772
+6100,treated,plate6,AsPC-1,CVCL_0152,Allantoin,0.7396449704142012
+6103,treated,plate6,AsPC-1,CVCL_0152,Anethole trithione,0.4363001745200698
+6106,treated,plate6,AsPC-1,CVCL_0152,Baicalin,0.6527415143603134
+6107,treated,plate6,AsPC-1,CVCL_0152,Balsalazide (sodium hydrate),0.4907975460122699
+6108,treated,plate6,AsPC-1,CVCL_0152,Berbamine,0.7304601899196493
+6109,treated,plate6,AsPC-1,CVCL_0152,Berberine (chloride hydrate),0.5743825387708213
+6110,treated,plate6,AsPC-1,CVCL_0152,Bergenin,0.7404664938911514
+6112,treated,plate6,AsPC-1,CVCL_0152,Busulfan,0.6578947368421053
+6114,treated,plate6,AsPC-1,CVCL_0152,Ciclopirox,0.7518796992481203
+6116,treated,plate6,AsPC-1,CVCL_0152,Clotrimazole,0.6367398917542184
+6118,treated,plate6,AsPC-1,CVCL_0152,Cysteamine (hydrochloride),0.6501950585175552
+6121,treated,plate6,AsPC-1,CVCL_0152,Diammonium Glycyrrhizinate,0.651890482398957
+6123,treated,plate6,AsPC-1,CVCL_0152,Elagolix sodium,0.6711409395973155
+6124,treated,plate6,AsPC-1,CVCL_0152,Fluvoxamine (maleate),0.6211180124223602
+6126,treated,plate6,AsPC-1,CVCL_0152,Furosemide,0.6896551724137931
+6127,treated,plate6,AsPC-1,CVCL_0152,Fusidic acid,0.6108735491753207
+6131,treated,plate6,AsPC-1,CVCL_0152,Goserelin (acetate),0.4975124378109453
+6135,treated,plate6,AsPC-1,CVCL_0152,L-Thyroxine (sodium salt pentahydrate),0.6426735218508998
+6136,treated,plate6,AsPC-1,CVCL_0152,Lenalidomide (hemihydrate),0.7267441860465116
+6138,treated,plate6,AsPC-1,CVCL_0152,Lumateperone (tosylate),0.5366246310705661
+6140,treated,plate6,AsPC-1,CVCL_0152,Megestrol,0.6045949214026602
+6143,treated,plate6,AsPC-1,CVCL_0152,Norepinephrine (hydrochloride),0.7069635913750442
+6144,treated,plate6,AsPC-1,CVCL_0152,Olanzapine,0.5844535359438925
+6150,treated,plate6,AsPC-1,CVCL_0152,Pyridoxine (hydrochloride),0.5254860746190226
+6153,treated,plate6,AsPC-1,CVCL_0152,Raltitrexed,0.5411255411255411
+6155,treated,plate6,AsPC-1,CVCL_0152,Relugolix,0.5023863350916855
+6156,treated,plate6,AsPC-1,CVCL_0152,Resveratrol,0.7342143906020558
+6159,treated,plate6,AsPC-1,CVCL_0152,Rimonabant,0.5376344086021505
+6160,treated,plate6,AsPC-1,CVCL_0152,Ritonavir,0.7212405337179949
+6161,treated,plate6,AsPC-1,CVCL_0152,Ropivacaine (hydrochloride monohydrate),0.6763611768684478
+6162,treated,plate6,AsPC-1,CVCL_0152,S-Adenosyl-L-methionine (disulfate tosylate),0.6148170919151552
+6166,treated,plate6,AsPC-1,CVCL_0152,Sinomenine,0.6040471156750227
+6167,treated,plate6,AsPC-1,CVCL_0152,Sodium Salicylate,0.667779632721202
+6168,treated,plate6,AsPC-1,CVCL_0152,Sulfisoxazole,0.7283321194464676
+6170,treated,plate6,AsPC-1,CVCL_0152,Terfenadine,0.7251631617113851
+6172,treated,plate6,AsPC-1,CVCL_0152,Tofacitinib,0.7550018875047187
+6177,treated,plate6,AsPC-1,CVCL_0152,Trifluridine,0.7636502481863306
+6311,treated,plate6,C32,CVCL_1097,8-Hydroxyquinoline,0.580046403712297
+6312,treated,plate6,C32,CVCL_1097,Adenine,0.4269854824935952
+6314,treated,plate6,C32,CVCL_1097,Aliskiren,0.526592943654555
+6315,treated,plate6,C32,CVCL_1097,Allantoin,0.7173601147776184
+6317,treated,plate6,C32,CVCL_1097,Anethole trithione,0.3471017007983339
+6320,treated,plate6,C32,CVCL_1097,Baicalin,0.4948045522018802
+6321,treated,plate6,C32,CVCL_1097,Balsalazide (sodium hydrate),0.3932363350373574
+6322,treated,plate6,C32,CVCL_1097,Berbamine,0.7102272727272727
+6323,treated,plate6,C32,CVCL_1097,Berberine (chloride hydrate),0.453617600362894
+6324,treated,plate6,C32,CVCL_1097,Bergenin,0.64
+6326,treated,plate6,C32,CVCL_1097,Busulfan,0.6397952655150352
+6328,treated,plate6,C32,CVCL_1097,Ciclopirox,0.7024938531787847
+6330,treated,plate6,C32,CVCL_1097,Clotrimazole,0.5324813631522897
+6332,treated,plate6,C32,CVCL_1097,Cysteamine (hydrochloride),0.572573718866304
+6334,treated,plate6,C32,CVCL_1097,Diammonium Glycyrrhizinate,0.5681818181818182
+6335,treated,plate6,C32,CVCL_1097,Elagolix sodium,0.6209251785159888
+6336,treated,plate6,C32,CVCL_1097,Fluvoxamine (maleate),0.594883997620464
+6338,treated,plate6,C32,CVCL_1097,Furosemide,0.5834305717619603
+6339,treated,plate6,C32,CVCL_1097,Fusidic acid,0.5059448520111308
+6343,treated,plate6,C32,CVCL_1097,Goserelin (acetate),0.4065040650406504
+6348,treated,plate6,C32,CVCL_1097,L-Thyroxine (sodium salt pentahydrate),0.574052812858783
+6349,treated,plate6,C32,CVCL_1097,Lenalidomide (hemihydrate),0.7426661715558857
+6351,treated,plate6,C32,CVCL_1097,Lumateperone (tosylate),0.4730368968779564
+6353,treated,plate6,C32,CVCL_1097,Megestrol,0.4700352526439483
+6355,treated,plate6,C32,CVCL_1097,Norepinephrine (hydrochloride),0.6870491240123668
+6356,treated,plate6,C32,CVCL_1097,Olanzapine,0.510073960724305
+6362,treated,plate6,C32,CVCL_1097,Pyridoxine (hydrochloride),0.4366812227074236
+6365,treated,plate6,C32,CVCL_1097,Raltitrexed,0.4718093890068412
+6367,treated,plate6,C32,CVCL_1097,Relugolix,0.4004004004004004
+6368,treated,plate6,C32,CVCL_1097,Resveratrol,0.657030223390276
+6371,treated,plate6,C32,CVCL_1097,Rimonabant,0.4780114722753346
+6372,treated,plate6,C32,CVCL_1097,Ritonavir,0.7530120481927711
+6373,treated,plate6,C32,CVCL_1097,Ropivacaine (hydrochloride monohydrate),0.6693440428380187
+6374,treated,plate6,C32,CVCL_1097,S-Adenosyl-L-methionine (disulfate tosylate),0.5515719801434087
+6376,treated,plate6,C32,CVCL_1097,Sinomenine,0.5154639175257731
+6377,treated,plate6,C32,CVCL_1097,Sodium Salicylate,0.5686664771111744
+6378,treated,plate6,C32,CVCL_1097,Sulfisoxazole,0.6426735218508998
+6380,treated,plate6,C32,CVCL_1097,Terfenadine,0.6743088334457181
+6382,treated,plate6,C32,CVCL_1097,Tofacitinib,0.7251631617113851
+6387,treated,plate6,C32,CVCL_1097,Trifluridine,0.7104795737122558
+6392,treated,plate6,CFPAC-1,CVCL_1119,8-Hydroxyquinoline,0.4360148245040331
+6393,treated,plate6,CFPAC-1,CVCL_1119,Adenine,0.3229974160206718
+6395,treated,plate6,CFPAC-1,CVCL_1119,Aliskiren,0.3539823008849557
+6396,treated,plate6,CFPAC-1,CVCL_1119,Allantoin,0.5586592178770949
+6398,treated,plate6,CFPAC-1,CVCL_1119,Anethole trithione,0.2566735112936344
+6401,treated,plate6,CFPAC-1,CVCL_1119,Baicalin,0.4038772213247172
+6402,treated,plate6,CFPAC-1,CVCL_1119,Balsalazide (sodium hydrate),0.2959455460195324
+6403,treated,plate6,CFPAC-1,CVCL_1119,Berbamine,0.495049504950495
+6404,treated,plate6,CFPAC-1,CVCL_1119,Berberine (chloride hydrate),0.3475842891901286
+6405,treated,plate6,CFPAC-1,CVCL_1119,Bergenin,0.4898359049718344
+6407,treated,plate6,CFPAC-1,CVCL_1119,Busulfan,0.4722550177095632
+6409,treated,plate6,CFPAC-1,CVCL_1119,Ciclopirox,0.6004202942059441
+6411,treated,plate6,CFPAC-1,CVCL_1119,Clotrimazole,0.4147656574035669
+6413,treated,plate6,CFPAC-1,CVCL_1119,Cysteamine (hydrochloride),0.4116920543433511
+6415,treated,plate6,CFPAC-1,CVCL_1119,Diammonium Glycyrrhizinate,0.4553734061930783
+6417,treated,plate6,CFPAC-1,CVCL_1119,Elagolix sodium,0.4918839153959665
+6418,treated,plate6,CFPAC-1,CVCL_1119,Fluvoxamine (maleate),0.4080799836768006
+6420,treated,plate6,CFPAC-1,CVCL_1119,Furosemide,0.4370629370629371
+6421,treated,plate6,CFPAC-1,CVCL_1119,Fusidic acid,0.3610108303249097
+6425,treated,plate6,CFPAC-1,CVCL_1119,Goserelin (acetate),0.2848191398461976
+6430,treated,plate6,CFPAC-1,CVCL_1119,L-Thyroxine (sodium salt pentahydrate),0.4554771122751082
+6431,treated,plate6,CFPAC-1,CVCL_1119,Lenalidomide (hemihydrate),0.5268703898840885
+6433,treated,plate6,CFPAC-1,CVCL_1119,Lumateperone (tosylate),0.3329448976194439
+6435,treated,plate6,CFPAC-1,CVCL_1119,Megestrol,0.3639672429481346
+6437,treated,plate6,CFPAC-1,CVCL_1119,Norepinephrine (hydrochloride),0.5748778384593274
+6438,treated,plate6,CFPAC-1,CVCL_1119,Olanzapine,0.3953350464518679
+6443,treated,plate6,CFPAC-1,CVCL_1119,Pyridoxine (hydrochloride),0.3179650238473768
+6446,treated,plate6,CFPAC-1,CVCL_1119,Raltitrexed,0.3277613897082924
+6448,treated,plate6,CFPAC-1,CVCL_1119,Relugolix,0.2885586495455201
+6449,treated,plate6,CFPAC-1,CVCL_1119,Resveratrol,0.5221932114882507
+6452,treated,plate6,CFPAC-1,CVCL_1119,Rimonabant,0.3383522246658771
+6453,treated,plate6,CFPAC-1,CVCL_1119,Ritonavir,0.6226650062266501
+6454,treated,plate6,CFPAC-1,CVCL_1119,Ropivacaine (hydrochloride monohydrate),0.5033979360684622
+6455,treated,plate6,CFPAC-1,CVCL_1119,S-Adenosyl-L-methionine (disulfate tosylate),0.4170141784820684
+6457,treated,plate6,CFPAC-1,CVCL_1119,Sinomenine,0.4021717273275689
+6458,treated,plate6,CFPAC-1,CVCL_1119,Sodium Salicylate,0.463284688441047
+6459,treated,plate6,CFPAC-1,CVCL_1119,Sulfisoxazole,0.5226025607525477
+6461,treated,plate6,CFPAC-1,CVCL_1119,Terfenadine,0.4847309743092584
+6462,treated,plate6,CFPAC-1,CVCL_1119,Tofacitinib,0.554016620498615
+6467,treated,plate6,CFPAC-1,CVCL_1119,Trifluridine,0.5737234652897304
+6598,treated,plate6,HEC-1-A,CVCL_0293,8-Hydroxyquinoline,0.5253480430785396
+6600,treated,plate6,HEC-1-A,CVCL_0293,Adenine,0.3272786777941417
+6602,treated,plate6,HEC-1-A,CVCL_0293,Aliskiren,0.4403346543372963
+6603,treated,plate6,HEC-1-A,CVCL_0293,Allantoin,0.474158368895211
+6606,treated,plate6,HEC-1-A,CVCL_0293,Anethole trithione,0.2830856334041047
+6609,treated,plate6,HEC-1-A,CVCL_0293,Baicalin,0.4617871161394597
+6610,treated,plate6,HEC-1-A,CVCL_0293,Balsalazide (sodium hydrate),0.3238341968911917
+6611,treated,plate6,HEC-1-A,CVCL_0293,Berbamine,0.5155968032998195
+6612,treated,plate6,HEC-1-A,CVCL_0293,Berberine (chloride hydrate),0.385579332947754
+6613,treated,plate6,HEC-1-A,CVCL_0293,Bergenin,0.585480093676815
+6615,treated,plate6,HEC-1-A,CVCL_0293,Busulfan,0.4126263668248401
+6617,treated,plate6,HEC-1-A,CVCL_0293,Ciclopirox,0.5846243788365975
+6619,treated,plate6,HEC-1-A,CVCL_0293,Clotrimazole,0.4830917874396135
+6621,treated,plate6,HEC-1-A,CVCL_0293,Cysteamine (hydrochloride),0.4387889425186485
+6624,treated,plate6,HEC-1-A,CVCL_0293,Diammonium Glycyrrhizinate,0.3753753753753753
+6626,treated,plate6,HEC-1-A,CVCL_0293,Elagolix sodium,0.5421523448088913
+6627,treated,plate6,HEC-1-A,CVCL_0293,Fluvoxamine (maleate),0.4319654427645788
+6629,treated,plate6,HEC-1-A,CVCL_0293,Furosemide,0.513874614594039
+6630,treated,plate6,HEC-1-A,CVCL_0293,Fusidic acid,0.4054327995134806
+6634,treated,plate6,HEC-1-A,CVCL_0293,Goserelin (acetate),0.3076449776957391
+6639,treated,plate6,HEC-1-A,CVCL_0293,L-Thyroxine (sodium salt pentahydrate),0.4095842719639566
+6640,treated,plate6,HEC-1-A,CVCL_0293,Lenalidomide (hemihydrate),0.4972650422675286
+6643,treated,plate6,HEC-1-A,CVCL_0293,Lumateperone (tosylate),0.3029843963035903
+6645,treated,plate6,HEC-1-A,CVCL_0293,Megestrol,0.411522633744856
+6648,treated,plate6,HEC-1-A,CVCL_0293,Norepinephrine (hydrochloride),0.5517241379310345
+6649,treated,plate6,HEC-1-A,CVCL_0293,Olanzapine,0.3884249368809477
+6655,treated,plate6,HEC-1-A,CVCL_0293,Pyridoxine (hydrochloride),0.3336113427856547
+6658,treated,plate6,HEC-1-A,CVCL_0293,Raltitrexed,0.334448160535117
+6660,treated,plate6,HEC-1-A,CVCL_0293,Relugolix,0.299356383774884
+6661,treated,plate6,HEC-1-A,CVCL_0293,Resveratrol,0.5798782255726298
+6664,treated,plate6,HEC-1-A,CVCL_0293,Rimonabant,0.3652300949598246
+6665,treated,plate6,HEC-1-A,CVCL_0293,Ritonavir,0.5458515283842795
+6666,treated,plate6,HEC-1-A,CVCL_0293,Ropivacaine (hydrochloride monohydrate),0.4570383912248629
+6667,treated,plate6,HEC-1-A,CVCL_0293,S-Adenosyl-L-methionine (disulfate tosylate),0.4229223937407486
+6671,treated,plate6,HEC-1-A,CVCL_0293,Sinomenine,0.4226542688081149
+6672,treated,plate6,HEC-1-A,CVCL_0293,Sodium Salicylate,0.4781257470714798
+6673,treated,plate6,HEC-1-A,CVCL_0293,Sulfisoxazole,0.522466039707419
+6675,treated,plate6,HEC-1-A,CVCL_0293,Terfenadine,0.5030181086519114
+6677,treated,plate6,HEC-1-A,CVCL_0293,Tofacitinib,0.6271558482282847
+6682,treated,plate6,HEC-1-A,CVCL_0293,Trifluridine,0.5936479667557139
+6689,treated,plate6,HOP62,CVCL_1285,8-Hydroxyquinoline,0.4645760743321719
+6691,treated,plate6,HOP62,CVCL_1285,Adenine,0.3463203463203463
+6693,treated,plate6,HOP62,CVCL_1285,Aliskiren,0.4423800044238
+6694,treated,plate6,HOP62,CVCL_1285,Allantoin,0.5932957579353307
+6697,treated,plate6,HOP62,CVCL_1285,Anethole trithione,0.2942907592701589
+6700,treated,plate6,HOP62,CVCL_1285,Baicalin,0.4317789291882556
+6701,treated,plate6,HOP62,CVCL_1285,Balsalazide (sodium hydrate),0.328893274132544
+6702,treated,plate6,HOP62,CVCL_1285,Berbamine,0.5656108597285068
+6703,treated,plate6,HOP62,CVCL_1285,Berberine (chloride hydrate),0.3701647233018693
+6704,treated,plate6,HOP62,CVCL_1285,Bergenin,0.5405405405405406
+6706,treated,plate6,HOP62,CVCL_1285,Busulfan,0.5196154845414394
+6708,treated,plate6,HOP62,CVCL_1285,Ciclopirox,0.6416426050689766
+6710,treated,plate6,HOP62,CVCL_1285,Clotrimazole,0.4281738385784628
+6712,treated,plate6,HOP62,CVCL_1285,Cysteamine (hydrochloride),0.4459308807134894
+6715,treated,plate6,HOP62,CVCL_1285,Diammonium Glycyrrhizinate,0.5082592121982211
+6717,treated,plate6,HOP62,CVCL_1285,Elagolix sodium,0.5452562704471101
+6718,treated,plate6,HOP62,CVCL_1285,Fluvoxamine (maleate),0.5069708491761724
+6720,treated,plate6,HOP62,CVCL_1285,Furosemide,0.4750593824228028
+6721,treated,plate6,HOP62,CVCL_1285,Fusidic acid,0.4021717273275689
+6725,treated,plate6,HOP62,CVCL_1285,Goserelin (acetate),0.3291639236339697
+6730,treated,plate6,HOP62,CVCL_1285,L-Thyroxine (sodium salt pentahydrate),0.5291005291005291
+6731,treated,plate6,HOP62,CVCL_1285,Lenalidomide (hemihydrate),0.6186204763377667
+6734,treated,plate6,HOP62,CVCL_1285,Lumateperone (tosylate),0.395882818685669
+6736,treated,plate6,HOP62,CVCL_1285,Megestrol,0.4133085348212441
+6738,treated,plate6,HOP62,CVCL_1285,Norepinephrine (hydrochloride),0.6459948320413437
+6739,treated,plate6,HOP62,CVCL_1285,Olanzapine,0.4268943436499466
+6745,treated,plate6,HOP62,CVCL_1285,Pyridoxine (hydrochloride),0.3335000833750208
+6748,treated,plate6,HOP62,CVCL_1285,Raltitrexed,0.3663003663003663
+6750,treated,plate6,HOP62,CVCL_1285,Relugolix,0.3331667499583541
+6751,treated,plate6,HOP62,CVCL_1285,Resveratrol,0.5932957579353307
+6754,treated,plate6,HOP62,CVCL_1285,Rimonabant,0.3730647267300876
+6755,treated,plate6,HOP62,CVCL_1285,Ritonavir,0.66711140760507
+6756,treated,plate6,HOP62,CVCL_1285,Ropivacaine (hydrochloride monohydrate),0.6007810153199159
+6757,treated,plate6,HOP62,CVCL_1285,S-Adenosyl-L-methionine (disulfate tosylate),0.4973887092762994
+6760,treated,plate6,HOP62,CVCL_1285,Sinomenine,0.4429678848283499
+6761,treated,plate6,HOP62,CVCL_1285,Sodium Salicylate,0.4829751267809707
+6762,treated,plate6,HOP62,CVCL_1285,Sulfisoxazole,0.5812263876780006
+6764,treated,plate6,HOP62,CVCL_1285,Terfenadine,0.588754783632617
+6766,treated,plate6,HOP62,CVCL_1285,Tofacitinib,0.5815644082582146
+6771,treated,plate6,HOP62,CVCL_1285,Trifluridine,0.5772005772005772
+7014,treated,plate6,J82,CVCL_0359,8-Hydroxyquinoline,0.3874467260751646
+7016,treated,plate6,J82,CVCL_0359,Adenine,0.3049710277523635
+7017,treated,plate6,J82,CVCL_0359,Aliskiren,0.3409478349812478
+7018,treated,plate6,J82,CVCL_0359,Allantoin,0.5257623554153522
+7021,treated,plate6,J82,CVCL_0359,Anethole trithione,0.2454288869799975
+7024,treated,plate6,J82,CVCL_0359,Baicalin,0.3463803255975061
+7025,treated,plate6,J82,CVCL_0359,Balsalazide (sodium hydrate),0.2728512960436562
+7026,treated,plate6,J82,CVCL_0359,Berbamine,0.4462293618920125
+7027,treated,plate6,J82,CVCL_0359,Berberine (chloride hydrate),0.3232062055591467
+7028,treated,plate6,J82,CVCL_0359,Bergenin,0.4675081813931744
+7030,treated,plate6,J82,CVCL_0359,Busulfan,0.473260766682442
+7032,treated,plate6,J82,CVCL_0359,Ciclopirox,0.5629045876723895
+7034,treated,plate6,J82,CVCL_0359,Clotrimazole,0.3464403256539061
+7036,treated,plate6,J82,CVCL_0359,Cysteamine (hydrochloride),0.3601008282319049
+7038,treated,plate6,J82,CVCL_0359,Diammonium Glycyrrhizinate,0.4283572499464553
+7040,treated,plate6,J82,CVCL_0359,Elagolix sodium,0.4488330341113106
+7041,treated,plate6,J82,CVCL_0359,Fluvoxamine (maleate),0.3829950210647261
+7043,treated,plate6,J82,CVCL_0359,Furosemide,0.3813882532418001
+7044,treated,plate6,J82,CVCL_0359,Fusidic acid,0.3342245989304813
+7048,treated,plate6,J82,CVCL_0359,Goserelin (acetate),0.2737850787132101
+7052,treated,plate6,J82,CVCL_0359,L-Thyroxine (sodium salt pentahydrate),0.4118616144975288
+7053,treated,plate6,J82,CVCL_0359,Lenalidomide (hemihydrate),0.5267316302343956
+7056,treated,plate6,J82,CVCL_0359,Lumateperone (tosylate),0.3203588018580811
+7058,treated,plate6,J82,CVCL_0359,Megestrol,0.3247807729782397
+7060,treated,plate6,J82,CVCL_0359,Norepinephrine (hydrochloride),0.5512679162072768
+7061,treated,plate6,J82,CVCL_0359,Olanzapine,0.3654302941713868
+7067,treated,plate6,J82,CVCL_0359,Pyridoxine (hydrochloride),0.2801120448179272
+7070,treated,plate6,J82,CVCL_0359,Raltitrexed,0.3112356053532524
+7072,treated,plate6,J82,CVCL_0359,Relugolix,0.2767400027674
+7073,treated,plate6,J82,CVCL_0359,Resveratrol,0.4721435316336166
+7076,treated,plate6,J82,CVCL_0359,Rimonabant,0.3150102378327296
+7077,treated,plate6,J82,CVCL_0359,Ritonavir,0.594000594000594
+7078,treated,plate6,J82,CVCL_0359,Ropivacaine (hydrochloride monohydrate),0.5031446540880503
+7079,treated,plate6,J82,CVCL_0359,S-Adenosyl-L-methionine (disulfate tosylate),0.3933136676499508
+7082,treated,plate6,J82,CVCL_0359,Sinomenine,0.3741814780168381
+7083,treated,plate6,J82,CVCL_0359,Sodium Salicylate,0.406669377795852
+7084,treated,plate6,J82,CVCL_0359,Sulfisoxazole,0.4575611988103409
+7086,treated,plate6,J82,CVCL_0359,Terfenadine,0.4805382027871215
+7088,treated,plate6,J82,CVCL_0359,Tofacitinib,0.5142710208279764
+7093,treated,plate6,J82,CVCL_0359,Trifluridine,0.4699248120300752
+7098,treated,plate6,KATO III,CVCL_0371,8-Hydroxyquinoline,0.4885197850512945
+7099,treated,plate6,KATO III,CVCL_0371,Adenine,0.3414717432132491
+7101,treated,plate6,KATO III,CVCL_0371,Aliskiren,0.4061738424045491
+7102,treated,plate6,KATO III,CVCL_0371,Allantoin,0.6163328197226502
+7104,treated,plate6,KATO III,CVCL_0371,Anethole trithione,0.2793296089385474
+7107,treated,plate6,KATO III,CVCL_0371,Baicalin,0.4579803068468056
+7108,treated,plate6,KATO III,CVCL_0371,Balsalazide (sodium hydrate),0.3342804613070366
+7109,treated,plate6,KATO III,CVCL_0371,Berbamine,0.5802146794313896
+7110,treated,plate6,KATO III,CVCL_0371,Berberine (chloride hydrate),0.4039587962027873
+7111,treated,plate6,KATO III,CVCL_0371,Bergenin,0.5396654074473827
+7113,treated,plate6,KATO III,CVCL_0371,Busulfan,0.5264543300868649
+7115,treated,plate6,KATO III,CVCL_0371,Ciclopirox,0.6195786864931846
+7117,treated,plate6,KATO III,CVCL_0371,Clotrimazole,0.4567252797442338
+7119,treated,plate6,KATO III,CVCL_0371,Cysteamine (hydrochloride),0.4426737494466578
+7122,treated,plate6,KATO III,CVCL_0371,Diammonium Glycyrrhizinate,0.5053057099545225
+7123,treated,plate6,KATO III,CVCL_0371,Elagolix sodium,0.5272871078302136
+7124,treated,plate6,KATO III,CVCL_0371,Fluvoxamine (maleate),0.4898359049718344
+7126,treated,plate6,KATO III,CVCL_0371,Furosemide,0.4790419161676646
+7127,treated,plate6,KATO III,CVCL_0371,Fusidic acid,0.4194630872483221
+7131,treated,plate6,KATO III,CVCL_0371,Goserelin (acetate),0.3443526170798898
+7135,treated,plate6,KATO III,CVCL_0371,L-Thyroxine (sodium salt pentahydrate),0.4944375772558714
+7136,treated,plate6,KATO III,CVCL_0371,Lenalidomide (hemihydrate),0.6238303181534622
+7138,treated,plate6,KATO III,CVCL_0371,Lumateperone (tosylate),0.3812428516965307
+7140,treated,plate6,KATO III,CVCL_0371,Megestrol,0.3913128546272745
+7142,treated,plate6,KATO III,CVCL_0371,Norepinephrine (hydrochloride),0.6140620202640467
+7143,treated,plate6,KATO III,CVCL_0371,Olanzapine,0.4378283712784588
+7149,treated,plate6,KATO III,CVCL_0371,Pyridoxine (hydrochloride),0.3450060376056581
+7152,treated,plate6,KATO III,CVCL_0371,Raltitrexed,0.3597122302158273
+7154,treated,plate6,KATO III,CVCL_0371,Relugolix,0.3281916639317361
+7155,treated,plate6,KATO III,CVCL_0371,Resveratrol,0.5567928730512249
+7158,treated,plate6,KATO III,CVCL_0371,Rimonabant,0.3850596842510589
+7159,treated,plate6,KATO III,CVCL_0371,Ritonavir,0.6675567423230975
+7160,treated,plate6,KATO III,CVCL_0371,Ropivacaine (hydrochloride monohydrate),0.547945205479452
+7161,treated,plate6,KATO III,CVCL_0371,S-Adenosyl-L-methionine (disulfate tosylate),0.4645760743321719
+7163,treated,plate6,KATO III,CVCL_0371,Sinomenine,0.4327131112072696
+7164,treated,plate6,KATO III,CVCL_0371,Sodium Salicylate,0.4976362279173923
+7165,treated,plate6,KATO III,CVCL_0371,Sulfisoxazole,0.559753708368318
+7167,treated,plate6,KATO III,CVCL_0371,Terfenadine,0.5605381165919282
+7169,treated,plate6,KATO III,CVCL_0371,Tofacitinib,0.6056935190793459
+7174,treated,plate6,KATO III,CVCL_0371,Trifluridine,0.5747126436781609
+7180,treated,plate6,LOX-IMVI,CVCL_1381,8-Hydroxyquinoline,0.4597701149425287
+7182,treated,plate6,LOX-IMVI,CVCL_1381,Adenine,0.3296522169111587
+7184,treated,plate6,LOX-IMVI,CVCL_1381,Aliskiren,0.39032006245121
+7185,treated,plate6,LOX-IMVI,CVCL_1381,Allantoin,0.5851375073142189
+7187,treated,plate6,LOX-IMVI,CVCL_1381,Anethole trithione,0.2619515389652914
+7190,treated,plate6,LOX-IMVI,CVCL_1381,Baicalin,0.3990422984836392
+7191,treated,plate6,LOX-IMVI,CVCL_1381,Balsalazide (sodium hydrate),0.3061380682687892
+7192,treated,plate6,LOX-IMVI,CVCL_1381,Berbamine,0.5386479935362241
+7193,treated,plate6,LOX-IMVI,CVCL_1381,Berberine (chloride hydrate),0.3678499172337686
+7194,treated,plate6,LOX-IMVI,CVCL_1381,Bergenin,0.5157297576070139
+7196,treated,plate6,LOX-IMVI,CVCL_1381,Busulfan,0.5420054200542005
+7198,treated,plate6,LOX-IMVI,CVCL_1381,Ciclopirox,0.6470397929472662
+7200,treated,plate6,LOX-IMVI,CVCL_1381,Clotrimazole,0.4107619634421852
+7202,treated,plate6,LOX-IMVI,CVCL_1381,Cysteamine (hydrochloride),0.4436557231588287
+7204,treated,plate6,LOX-IMVI,CVCL_1381,Diammonium Glycyrrhizinate,0.4688232536333802
+7205,treated,plate6,LOX-IMVI,CVCL_1381,Elagolix sodium,0.51440329218107
+7206,treated,plate6,LOX-IMVI,CVCL_1381,Fluvoxamine (maleate),0.4226542688081149
+7208,treated,plate6,LOX-IMVI,CVCL_1381,Furosemide,0.449236298292902
+7209,treated,plate6,LOX-IMVI,CVCL_1381,Fusidic acid,0.3776435045317221
+7213,treated,plate6,LOX-IMVI,CVCL_1381,Goserelin (acetate),0.3098853424233034
+7216,treated,plate6,LOX-IMVI,CVCL_1381,L-Thyroxine (sodium salt pentahydrate),0.461361014994233
+7217,treated,plate6,LOX-IMVI,CVCL_1381,Lenalidomide (hemihydrate),0.5878894767783657
+7220,treated,plate6,LOX-IMVI,CVCL_1381,Lumateperone (tosylate),0.3513703443429374
+7222,treated,plate6,LOX-IMVI,CVCL_1381,Megestrol,0.3586800573888092
+7224,treated,plate6,LOX-IMVI,CVCL_1381,Norepinephrine (hydrochloride),0.6157635467980296
+7225,treated,plate6,LOX-IMVI,CVCL_1381,Olanzapine,0.4039587962027873
+7231,treated,plate6,LOX-IMVI,CVCL_1381,Pyridoxine (hydrochloride),0.3404834865509022
+7234,treated,plate6,LOX-IMVI,CVCL_1381,Raltitrexed,0.35486160397445
+7236,treated,plate6,LOX-IMVI,CVCL_1381,Relugolix,0.3033980582524271
+7237,treated,plate6,LOX-IMVI,CVCL_1381,Resveratrol,0.5458515283842795
+7240,treated,plate6,LOX-IMVI,CVCL_1381,Rimonabant,0.3709198813056379
+7241,treated,plate6,LOX-IMVI,CVCL_1381,Ritonavir,0.6435006435006435
+7242,treated,plate6,LOX-IMVI,CVCL_1381,Ropivacaine (hydrochloride monohydrate),0.5457025920873124
+7243,treated,plate6,LOX-IMVI,CVCL_1381,S-Adenosyl-L-methionine (disulfate tosylate),0.4332755632582322
+7246,treated,plate6,LOX-IMVI,CVCL_1381,Sinomenine,0.4095842719639566
+7247,treated,plate6,LOX-IMVI,CVCL_1381,Sodium Salicylate,0.4687133817670494
+7248,treated,plate6,LOX-IMVI,CVCL_1381,Sulfisoxazole,0.5307855626326964
+7250,treated,plate6,LOX-IMVI,CVCL_1381,Terfenadine,0.5298013245033113
+7252,treated,plate6,LOX-IMVI,CVCL_1381,Tofacitinib,0.580046403712297
+7257,treated,plate6,LOX-IMVI,CVCL_1381,Trifluridine,0.5367686527106817
+7318,treated,plate6,LoVo,CVCL_0399,8-Hydroxyquinoline,0.5730659025787965
+7320,treated,plate6,LoVo,CVCL_0399,Adenine,0.4105933073290905
+7322,treated,plate6,LoVo,CVCL_0399,Aliskiren,0.4965243296921549
+7323,treated,plate6,LoVo,CVCL_0399,Allantoin,0.5934718100890207
+7326,treated,plate6,LoVo,CVCL_0399,Anethole trithione,0.3425244048638465
+7329,treated,plate6,LoVo,CVCL_0399,Baicalin,0.5421523448088913
+7330,treated,plate6,LoVo,CVCL_0399,Balsalazide (sodium hydrate),0.3696857670979667
+7331,treated,plate6,LoVo,CVCL_0399,Berbamine,0.6064281382656155
+7332,treated,plate6,LoVo,CVCL_0399,Berberine (chloride hydrate),0.4287245444801715
+7333,treated,plate6,LoVo,CVCL_0399,Bergenin,0.6220839813374806
+7335,treated,plate6,LoVo,CVCL_0399,Busulfan,0.5115089514066496
+7337,treated,plate6,LoVo,CVCL_0399,Ciclopirox,0.6422607578676943
+7339,treated,plate6,LoVo,CVCL_0399,Clotrimazole,0.5614823133071308
+7341,treated,plate6,LoVo,CVCL_0399,Cysteamine (hydrochloride),0.5341880341880342
+7344,treated,plate6,LoVo,CVCL_0399,Diammonium Glycyrrhizinate,0.5406866720735334
+7346,treated,plate6,LoVo,CVCL_0399,Elagolix sodium,0.5932957579353307
+7347,treated,plate6,LoVo,CVCL_0399,Fluvoxamine (maleate),0.5660911406736484
+7349,treated,plate6,LoVo,CVCL_0399,Furosemide,0.6205398696866273
+7350,treated,plate6,LoVo,CVCL_0399,Fusidic acid,0.4934616333580064
+7354,treated,plate6,LoVo,CVCL_0399,Goserelin (acetate),0.3838034926117827
+7359,treated,plate6,LoVo,CVCL_0399,L-Thyroxine (sodium salt pentahydrate),0.5027652086475616
+7360,treated,plate6,LoVo,CVCL_0399,Lenalidomide (hemihydrate),0.5841121495327103
+7363,treated,plate6,LoVo,CVCL_0399,Lumateperone (tosylate),0.4331817197314273
+7365,treated,plate6,LoVo,CVCL_0399,Megestrol,0.4782400765184122
+7368,treated,plate6,LoVo,CVCL_0399,Norepinephrine (hydrochloride),0.6073489219556635
+7369,treated,plate6,LoVo,CVCL_0399,Olanzapine,0.447527411053927
+7375,treated,plate6,LoVo,CVCL_0399,Pyridoxine (hydrochloride),0.4604051565377532
+7378,treated,plate6,LoVo,CVCL_0399,Raltitrexed,0.4375410194705754
+7380,treated,plate6,LoVo,CVCL_0399,Relugolix,0.3861003861003861
+7381,treated,plate6,LoVo,CVCL_0399,Resveratrol,0.6329113924050633
+7384,treated,plate6,LoVo,CVCL_0399,Rimonabant,0.4379242391066345
+7385,treated,plate6,LoVo,CVCL_0399,Ritonavir,0.5844535359438925
+7386,treated,plate6,LoVo,CVCL_0399,Ropivacaine (hydrochloride monohydrate),0.5941770647653001
+7387,treated,plate6,LoVo,CVCL_0399,S-Adenosyl-L-methionine (disulfate tosylate),0.5489980785067252
+7391,treated,plate6,LoVo,CVCL_0399,Sinomenine,0.4968944099378882
+7392,treated,plate6,LoVo,CVCL_0399,Sodium Salicylate,0.544069640914037
+7393,treated,plate6,LoVo,CVCL_0399,Sulfisoxazole,0.62402496099844
+7395,treated,plate6,LoVo,CVCL_0399,Terfenadine,0.6329113924050633
+7397,treated,plate6,LoVo,CVCL_0399,Tofacitinib,0.6495615459564794
+7402,treated,plate6,LoVo,CVCL_0399,Trifluridine,0.6611570247933884
+7456,treated,plate6,NCI-H1573,CVCL_1478,8-Hydroxyquinoline,0.5323396326856534
+7457,treated,plate6,NCI-H1573,CVCL_1478,Adenine,0.4014452027298273
+7458,treated,plate6,NCI-H1573,CVCL_1478,Aliskiren,0.4928536224741252
+7459,treated,plate6,NCI-H1573,CVCL_1478,Allantoin,0.5709391949757351
+7461,treated,plate6,NCI-H1573,CVCL_1478,Anethole trithione,0.3329448976194439
+7464,treated,plate6,NCI-H1573,CVCL_1478,Baicalin,0.5252100840336135
+7465,treated,plate6,NCI-H1573,CVCL_1478,Balsalazide (sodium hydrate),0.3903962521959789
+7466,treated,plate6,NCI-H1573,CVCL_1478,Berbamine,0.5566379070414695
+7467,treated,plate6,NCI-H1573,CVCL_1478,Berberine (chloride hydrate),0.4873294346978557
+7468,treated,plate6,NCI-H1573,CVCL_1478,Bergenin,0.6283380458686774
+7470,treated,plate6,NCI-H1573,CVCL_1478,Busulfan,0.4876859302609119
+7472,treated,plate6,NCI-H1573,CVCL_1478,Ciclopirox,0.5903187721369539
+7474,treated,plate6,NCI-H1573,CVCL_1478,Clotrimazole,0.4943153732081067
+7476,treated,plate6,NCI-H1573,CVCL_1478,Cysteamine (hydrochloride),0.5215123859191656
+7478,treated,plate6,NCI-H1573,CVCL_1478,Diammonium Glycyrrhizinate,0.473260766682442
+7479,treated,plate6,NCI-H1573,CVCL_1478,Elagolix sodium,0.5640157924421884
+7480,treated,plate6,NCI-H1573,CVCL_1478,Fluvoxamine (maleate),0.496031746031746
+7482,treated,plate6,NCI-H1573,CVCL_1478,Furosemide,0.5457025920873124
+7483,treated,plate6,NCI-H1573,CVCL_1478,Fusidic acid,0.4461298237787196
+7487,treated,plate6,NCI-H1573,CVCL_1478,Goserelin (acetate),0.3949447077409163
+7491,treated,plate6,NCI-H1573,CVCL_1478,L-Thyroxine (sodium salt pentahydrate),0.4720320981826764
+7492,treated,plate6,NCI-H1573,CVCL_1478,Lenalidomide (hemihydrate),0.546000546000546
+7494,treated,plate6,NCI-H1573,CVCL_1478,Lumateperone (tosylate),0.4046125834513453
+7496,treated,plate6,NCI-H1573,CVCL_1478,Megestrol,0.4284490145672665
+7499,treated,plate6,NCI-H1573,CVCL_1478,Norepinephrine (hydrochloride),0.6144393241167435
+7500,treated,plate6,NCI-H1573,CVCL_1478,Olanzapine,0.4416961130742049
+7505,treated,plate6,NCI-H1573,CVCL_1478,Pyridoxine (hydrochloride),0.4072490327835471
+7508,treated,plate6,NCI-H1573,CVCL_1478,Raltitrexed,0.3976143141153082
+7510,treated,plate6,NCI-H1573,CVCL_1478,Relugolix,0.3738317757009345
+7511,treated,plate6,NCI-H1573,CVCL_1478,Resveratrol,0.6315124723713293
+7514,treated,plate6,NCI-H1573,CVCL_1478,Rimonabant,0.4031445273130417
+7515,treated,plate6,NCI-H1573,CVCL_1478,Ritonavir,0.5521811154058531
+7516,treated,plate6,NCI-H1573,CVCL_1478,Ropivacaine (hydrochloride monohydrate),0.5223295899712719
+7517,treated,plate6,NCI-H1573,CVCL_1478,S-Adenosyl-L-methionine (disulfate tosylate),0.4946821667078901
+7519,treated,plate6,NCI-H1573,CVCL_1478,Sinomenine,0.4782400765184122
+7520,treated,plate6,NCI-H1573,CVCL_1478,Sodium Salicylate,0.5518763796909493
+7521,treated,plate6,NCI-H1573,CVCL_1478,Sulfisoxazole,0.5752085130859936
+7523,treated,plate6,NCI-H1573,CVCL_1478,Terfenadine,0.5636978579481398
+7525,treated,plate6,NCI-H1573,CVCL_1478,Tofacitinib,0.6236357966947302
+7530,treated,plate6,NCI-H1573,CVCL_1478,Trifluridine,0.6105006105006106
+7670,treated,plate6,NCI-H23,CVCL_1547,8-Hydroxyquinoline,0.4386926957666154
+7671,treated,plate6,NCI-H23,CVCL_1547,Adenine,0.3110419906687403
+7672,treated,plate6,NCI-H23,CVCL_1547,Aliskiren,0.3766478342749529
+7673,treated,plate6,NCI-H23,CVCL_1547,Allantoin,0.5403944879762227
+7674,treated,plate6,NCI-H23,CVCL_1547,Anethole trithione,0.2560491614389963
+7677,treated,plate6,NCI-H23,CVCL_1547,Baicalin,0.3785011355034065
+7678,treated,plate6,NCI-H23,CVCL_1547,Balsalazide (sodium hydrate),0.285673475217826
+7679,treated,plate6,NCI-H23,CVCL_1547,Berbamine,0.5235602094240838
+7680,treated,plate6,NCI-H23,CVCL_1547,Berberine (chloride hydrate),0.3461405330564209
+7681,treated,plate6,NCI-H23,CVCL_1547,Bergenin,0.5031446540880503
+7683,treated,plate6,NCI-H23,CVCL_1547,Busulfan,0.5107252298263534
+7685,treated,plate6,NCI-H23,CVCL_1547,Ciclopirox,0.5891016200294551
+7687,treated,plate6,NCI-H23,CVCL_1547,Clotrimazole,0.388123423248593
+7689,treated,plate6,NCI-H23,CVCL_1547,Cysteamine (hydrochloride),0.4138216428719222
+7690,treated,plate6,NCI-H23,CVCL_1547,Diammonium Glycyrrhizinate,0.4378283712784588
+7691,treated,plate6,NCI-H23,CVCL_1547,Elagolix sodium,0.4734848484848485
+7692,treated,plate6,NCI-H23,CVCL_1547,Fluvoxamine (maleate),0.411522633744856
+7694,treated,plate6,NCI-H23,CVCL_1547,Furosemide,0.449236298292902
+7695,treated,plate6,NCI-H23,CVCL_1547,Fusidic acid,0.3544842254519674
+7699,treated,plate6,NCI-H23,CVCL_1547,Goserelin (acetate),0.2895613146083683
+7702,treated,plate6,NCI-H23,CVCL_1547,L-Thyroxine (sodium salt pentahydrate),0.4163197335553705
+7703,treated,plate6,NCI-H23,CVCL_1547,Lenalidomide (hemihydrate),0.5633802816901409
+7705,treated,plate6,NCI-H23,CVCL_1547,Lumateperone (tosylate),0.334001336005344
+7707,treated,plate6,NCI-H23,CVCL_1547,Megestrol,0.354295837023915
+7709,treated,plate6,NCI-H23,CVCL_1547,Norepinephrine (hydrochloride),0.5699629524080935
+7710,treated,plate6,NCI-H23,CVCL_1547,Olanzapine,0.3945551390806865
+7716,treated,plate6,NCI-H23,CVCL_1547,Pyridoxine (hydrochloride),0.3082139004469101
+7719,treated,plate6,NCI-H23,CVCL_1547,Raltitrexed,0.3216468317787069
+7721,treated,plate6,NCI-H23,CVCL_1547,Relugolix,0.27968116347364
+7722,treated,plate6,NCI-H23,CVCL_1547,Resveratrol,0.5278437582475587
+7725,treated,plate6,NCI-H23,CVCL_1547,Rimonabant,0.3345600535296085
+7726,treated,plate6,NCI-H23,CVCL_1547,Ritonavir,0.613685179502915
+7727,treated,plate6,NCI-H23,CVCL_1547,Ropivacaine (hydrochloride monohydrate),0.5425935973955507
+7728,treated,plate6,NCI-H23,CVCL_1547,S-Adenosyl-L-methionine (disulfate tosylate),0.3955696202531645
+7730,treated,plate6,NCI-H23,CVCL_1547,Sinomenine,0.3839508542906508
+7731,treated,plate6,NCI-H23,CVCL_1547,Sodium Salicylate,0.45004500450045
+7732,treated,plate6,NCI-H23,CVCL_1547,Sulfisoxazole,0.5064573309698658
+7734,treated,plate6,NCI-H23,CVCL_1547,Terfenadine,0.5170630816959669
+7735,treated,plate6,NCI-H23,CVCL_1547,Tofacitinib,0.5668934240362812
+7740,treated,plate6,NCI-H23,CVCL_1547,Trifluridine,0.4946821667078901
+7745,treated,plate6,NCI-H2347,CVCL_1550,8-Hydroxyquinoline,0.3050640634533252
+7747,treated,plate6,NCI-H2347,CVCL_1550,Adenine,0.2041858090862685
+7749,treated,plate6,NCI-H2347,CVCL_1550,Aliskiren,0.228076177443266
+7750,treated,plate6,NCI-H2347,CVCL_1550,Allantoin,0.3342804613070366
+7752,treated,plate6,NCI-H2347,CVCL_1550,Anethole trithione,0.1630789302022178
+7755,treated,plate6,NCI-H2347,CVCL_1550,Baicalin,0.2682403433476394
+7756,treated,plate6,NCI-H2347,CVCL_1550,Balsalazide (sodium hydrate),0.1944012441679626
+7757,treated,plate6,NCI-H2347,CVCL_1550,Berbamine,0.3155071777882947
+7758,treated,plate6,NCI-H2347,CVCL_1550,Berberine (chloride hydrate),0.2332633543270352
+7759,treated,plate6,NCI-H2347,CVCL_1550,Bergenin,0.3189792663476874
+7761,treated,plate6,NCI-H2347,CVCL_1550,Busulfan,0.2852253280091272
+7763,treated,plate6,NCI-H2347,CVCL_1550,Ciclopirox,0.3811701924909472
+7765,treated,plate6,NCI-H2347,CVCL_1550,Clotrimazole,0.2495944090852365
+7767,treated,plate6,NCI-H2347,CVCL_1550,Cysteamine (hydrochloride),0.2591344908007256
+7769,treated,plate6,NCI-H2347,CVCL_1550,Diammonium Glycyrrhizinate,0.2859593937660852
+7771,treated,plate6,NCI-H2347,CVCL_1550,Elagolix sodium,0.3282455276546857
+7772,treated,plate6,NCI-H2347,CVCL_1550,Fluvoxamine (maleate),0.2711864406779661
+7774,treated,plate6,NCI-H2347,CVCL_1550,Furosemide,0.3098373353989155
+7775,treated,plate6,NCI-H2347,CVCL_1550,Fusidic acid,0.2398081534772182
+7779,treated,plate6,NCI-H2347,CVCL_1550,Goserelin (acetate),0.1930688290375518
+7783,treated,plate6,NCI-H2347,CVCL_1550,L-Thyroxine (sodium salt pentahydrate),0.2846164792941511
+7784,treated,plate6,NCI-H2347,CVCL_1550,Lenalidomide (hemihydrate),0.3403096818104475
+7787,treated,plate6,NCI-H2347,CVCL_1550,Lumateperone (tosylate),0.21767522855899
+7789,treated,plate6,NCI-H2347,CVCL_1550,Megestrol,0.2446183953033268
+7791,treated,plate6,NCI-H2347,CVCL_1550,Norepinephrine (hydrochloride),0.3473428273706148
+7792,treated,plate6,NCI-H2347,CVCL_1550,Olanzapine,0.2281021897810219
+7798,treated,plate6,NCI-H2347,CVCL_1550,Pyridoxine (hydrochloride),0.2083116342047703
+7801,treated,plate6,NCI-H2347,CVCL_1550,Raltitrexed,0.2071465561885033
+7803,treated,plate6,NCI-H2347,CVCL_1550,Relugolix,0.1899154876080144
+7804,treated,plate6,NCI-H2347,CVCL_1550,Resveratrol,0.3314550878355983
+7807,treated,plate6,NCI-H2347,CVCL_1550,Rimonabant,0.2028809089064719
+7808,treated,plate6,NCI-H2347,CVCL_1550,Ritonavir,0.3785727806170736
+7809,treated,plate6,NCI-H2347,CVCL_1550,Ropivacaine (hydrochloride monohydrate),0.3305238803503553
+7810,treated,plate6,NCI-H2347,CVCL_1550,S-Adenosyl-L-methionine (disulfate tosylate),0.250501002004008
+7813,treated,plate6,NCI-H2347,CVCL_1550,Sinomenine,0.2471882338400692
+7814,treated,plate6,NCI-H2347,CVCL_1550,Sodium Salicylate,0.2913752913752914
+7815,treated,plate6,NCI-H2347,CVCL_1550,Sulfisoxazole,0.3179650238473768
+7817,treated,plate6,NCI-H2347,CVCL_1550,Terfenadine,0.3133322888923703
+7819,treated,plate6,NCI-H2347,CVCL_1550,Tofacitinib,0.3575259206292456
+7824,treated,plate6,NCI-H2347,CVCL_1550,Trifluridine,0.3698224852071006
+7831,treated,plate6,NCI-H460,CVCL_0459,8-Hydroxyquinoline,0.6140620202640467
+7833,treated,plate6,NCI-H460,CVCL_0459,Adenine,0.4555808656036446
+7835,treated,plate6,NCI-H460,CVCL_0459,Aliskiren,0.5067139599695971
+7836,treated,plate6,NCI-H460,CVCL_0459,Allantoin,0.7803355442840422
+7839,treated,plate6,NCI-H460,CVCL_0459,Anethole trithione,0.3813155386081983
+7842,treated,plate6,NCI-H460,CVCL_0459,Baicalin,0.5212405525149857
+7843,treated,plate6,NCI-H460,CVCL_0459,Balsalazide (sodium hydrate),0.4099200655872105
+7844,treated,plate6,NCI-H460,CVCL_0459,Berbamine,0.6865774116031582
+7845,treated,plate6,NCI-H460,CVCL_0459,Berberine (chloride hydrate),0.4795013186286262
+7846,treated,plate6,NCI-H460,CVCL_0459,Bergenin,0.6934812760055479
+7848,treated,plate6,NCI-H460,CVCL_0459,Busulfan,0.6784260515603799
+7850,treated,plate6,NCI-H460,CVCL_0459,Ciclopirox,0.8054772452678212
+7852,treated,plate6,NCI-H460,CVCL_0459,Clotrimazole,0.5374899220639613
+7854,treated,plate6,NCI-H460,CVCL_0459,Cysteamine (hydrochloride),0.5873715124816447
+7857,treated,plate6,NCI-H460,CVCL_0459,Diammonium Glycyrrhizinate,0.6197706848466068
+7859,treated,plate6,NCI-H460,CVCL_0459,Elagolix sodium,0.6693440428380187
+7860,treated,plate6,NCI-H460,CVCL_0459,Fluvoxamine (maleate),0.5995203836930456
+7862,treated,plate6,NCI-H460,CVCL_0459,Furosemide,0.613685179502915
+7863,treated,plate6,NCI-H460,CVCL_0459,Fusidic acid,0.5271481286241434
+7867,treated,plate6,NCI-H460,CVCL_0459,Goserelin (acetate),0.4272591326639607
+7872,treated,plate6,NCI-H460,CVCL_0459,L-Thyroxine (sodium salt pentahydrate),0.6205398696866273
+7874,treated,plate6,NCI-H460,CVCL_0459,Lenalidomide (hemihydrate),0.7656967840735069
+7877,treated,plate6,NCI-H460,CVCL_0459,Lumateperone (tosylate),0.4976362279173923
+7879,treated,plate6,NCI-H460,CVCL_0459,Megestrol,0.4948045522018802
+7882,treated,plate6,NCI-H460,CVCL_0459,Norepinephrine (hydrochloride),0.7515971439308531
+7883,treated,plate6,NCI-H460,CVCL_0459,Olanzapine,0.5586592178770949
+7889,treated,plate6,NCI-H460,CVCL_0459,Pyridoxine (hydrochloride),0.4417936823503424
+7892,treated,plate6,NCI-H460,CVCL_0459,Raltitrexed,0.4697040864255519
+7894,treated,plate6,NCI-H460,CVCL_0459,Relugolix,0.4085801838610827
+7895,treated,plate6,NCI-H460,CVCL_0459,Resveratrol,0.6765899864682002
+7898,treated,plate6,NCI-H460,CVCL_0459,Rimonabant,0.4885197850512945
+7899,treated,plate6,NCI-H460,CVCL_0459,Ritonavir,0.8173273395995097
+7900,treated,plate6,NCI-H460,CVCL_0459,Ropivacaine (hydrochloride monohydrate),0.7380073800738007
+7901,treated,plate6,NCI-H460,CVCL_0459,S-Adenosyl-L-methionine (disulfate tosylate),0.5877167205406993
+7905,treated,plate6,NCI-H460,CVCL_0459,Sinomenine,0.5555555555555556
+7906,treated,plate6,NCI-H460,CVCL_0459,Sodium Salicylate,0.6103143118706134
+7907,treated,plate6,NCI-H460,CVCL_0459,Sulfisoxazole,0.7069635913750442
+7909,treated,plate6,NCI-H460,CVCL_0459,Terfenadine,0.6946856547412296
+7911,treated,plate6,NCI-H460,CVCL_0459,Tofacitinib,0.7296607077708865
+7916,treated,plate6,NCI-H460,CVCL_0459,Trifluridine,0.7000350017500875
+7923,treated,plate6,PANC-1,CVCL_0480,8-Hydroxyquinoline,0.328893274132544
+7925,treated,plate6,PANC-1,CVCL_0480,Adenine,0.2522386177323748
+7927,treated,plate6,PANC-1,CVCL_0480,Aliskiren,0.2827254735651682
+7928,treated,plate6,PANC-1,CVCL_0480,Allantoin,0.4149377593360996
+7931,treated,plate6,PANC-1,CVCL_0480,Anethole trithione,0.1945336056803812
+7934,treated,plate6,PANC-1,CVCL_0480,Baicalin,0.3052037234854265
+7935,treated,plate6,PANC-1,CVCL_0480,Balsalazide (sodium hydrate),0.2219263204616067
+7936,treated,plate6,PANC-1,CVCL_0480,Berbamine,0.3708511032820322
+7937,treated,plate6,PANC-1,CVCL_0480,Berberine (chloride hydrate),0.2896032435563278
+7938,treated,plate6,PANC-1,CVCL_0480,Bergenin,0.374251497005988
+7940,treated,plate6,PANC-1,CVCL_0480,Busulfan,0.3350644999162339
+7942,treated,plate6,PANC-1,CVCL_0480,Ciclopirox,0.4694835680751174
+7944,treated,plate6,PANC-1,CVCL_0480,Clotrimazole,0.3208727739451307
+7946,treated,plate6,PANC-1,CVCL_0480,Cysteamine (hydrochloride),0.3208727739451307
+7949,treated,plate6,PANC-1,CVCL_0480,Diammonium Glycyrrhizinate,0.3234152652005174
+7951,treated,plate6,PANC-1,CVCL_0480,Elagolix sodium,0.3930817610062893
+7952,treated,plate6,PANC-1,CVCL_0480,Fluvoxamine (maleate),0.3069838833461243
+7954,treated,plate6,PANC-1,CVCL_0480,Furosemide,0.339328130302002
+7955,treated,plate6,PANC-1,CVCL_0480,Fusidic acid,0.2880599164626242
+7959,treated,plate6,PANC-1,CVCL_0480,Goserelin (acetate),0.2347417840375587
+7964,treated,plate6,PANC-1,CVCL_0480,L-Thyroxine (sodium salt pentahydrate),0.324728040266277
+7965,treated,plate6,PANC-1,CVCL_0480,Lenalidomide (hemihydrate),0.4097520999795124
+7968,treated,plate6,PANC-1,CVCL_0480,Lumateperone (tosylate),0.2589667227761232
+7970,treated,plate6,PANC-1,CVCL_0480,Megestrol,0.2765486725663716
+7972,treated,plate6,PANC-1,CVCL_0480,Norepinephrine (hydrochloride),0.4231908590774439
+7973,treated,plate6,PANC-1,CVCL_0480,Olanzapine,0.2725538293813028
+7979,treated,plate6,PANC-1,CVCL_0480,Pyridoxine (hydrochloride),0.2463661000246366
+7982,treated,plate6,PANC-1,CVCL_0480,Raltitrexed,0.2413127413127413
+7984,treated,plate6,PANC-1,CVCL_0480,Relugolix,0.2339454907006667
+7985,treated,plate6,PANC-1,CVCL_0480,Resveratrol,0.4105090311986863
+7988,treated,plate6,PANC-1,CVCL_0480,Rimonabant,0.2563116749967961
+7989,treated,plate6,PANC-1,CVCL_0480,Ritonavir,0.46072333563695
+7990,treated,plate6,PANC-1,CVCL_0480,Ropivacaine (hydrochloride monohydrate),0.3770028275212064
+7991,treated,plate6,PANC-1,CVCL_0480,S-Adenosyl-L-methionine (disulfate tosylate),0.3135779241141423
+7994,treated,plate6,PANC-1,CVCL_0480,Sinomenine,0.3091667954861647
+7995,treated,plate6,PANC-1,CVCL_0480,Sodium Salicylate,0.3400782179901377
+7996,treated,plate6,PANC-1,CVCL_0480,Sulfisoxazole,0.3981684252438782
+7998,treated,plate6,PANC-1,CVCL_0480,Terfenadine,0.3676470588235294
+8000,treated,plate6,PANC-1,CVCL_0480,Tofacitinib,0.4430660168365086
+8005,treated,plate6,PANC-1,CVCL_0480,Trifluridine,0.4015257980325236
+8068,treated,plate6,RKO,CVCL_0504,8-Hydroxyquinoline,0.5922416345869115
+8070,treated,plate6,RKO,CVCL_0504,Adenine,0.4538234626730202
+8072,treated,plate6,RKO,CVCL_0504,Aliskiren,0.5077430820005078
+8073,treated,plate6,RKO,CVCL_0504,Allantoin,0.774593338497289
+8076,treated,plate6,RKO,CVCL_0504,Anethole trithione,0.36003600360036
+8079,treated,plate6,RKO,CVCL_0504,Baicalin,0.5505092210294522
+8080,treated,plate6,RKO,CVCL_0504,Balsalazide (sodium hydrate),0.4167534903104813
+8081,treated,plate6,RKO,CVCL_0504,Berbamine,0.6779661016949152
+8082,treated,plate6,RKO,CVCL_0504,Berberine (chloride hydrate),0.5134788189987163
+8083,treated,plate6,RKO,CVCL_0504,Bergenin,0.7173601147776184
+8085,treated,plate6,RKO,CVCL_0504,Busulfan,0.7515971439308531
+8087,treated,plate6,RKO,CVCL_0504,Ciclopirox,0.8061265618702136
+8089,treated,plate6,RKO,CVCL_0504,Clotrimazole,0.5632216277105041
+8091,treated,plate6,RKO,CVCL_0504,Cysteamine (hydrochloride),0.5906674542232723
+8093,treated,plate6,RKO,CVCL_0504,Diammonium Glycyrrhizinate,0.6470397929472662
+8094,treated,plate6,RKO,CVCL_0504,Elagolix sodium,0.6903693476009665
+8095,treated,plate6,RKO,CVCL_0504,Fluvoxamine (maleate),0.5747126436781609
+8097,treated,plate6,RKO,CVCL_0504,Furosemide,0.6349206349206349
+8098,treated,plate6,RKO,CVCL_0504,Fusidic acid,0.5173305742369374
+8102,treated,plate6,RKO,CVCL_0504,Goserelin (acetate),0.4224757076468103
+8105,treated,plate6,RKO,CVCL_0504,L-Thyroxine (sodium salt pentahydrate),0.6248047485160887
+8106,treated,plate6,RKO,CVCL_0504,Lenalidomide (hemihydrate),0.7927070947284979
+8108,treated,plate6,RKO,CVCL_0504,Lumateperone (tosylate),0.5026388539834129
+8110,treated,plate6,RKO,CVCL_0504,Megestrol,0.5051780752715332
+8112,treated,plate6,RKO,CVCL_0504,Norepinephrine (hydrochloride),0.7952286282306164
+8113,treated,plate6,RKO,CVCL_0504,Olanzapine,0.5778676683039584
+8119,treated,plate6,RKO,CVCL_0504,Pyridoxine (hydrochloride),0.4363001745200698
+8122,treated,plate6,RKO,CVCL_0504,Raltitrexed,0.4484304932735426
+8124,treated,plate6,RKO,CVCL_0504,Relugolix,0.4187604690117253
+8125,treated,plate6,RKO,CVCL_0504,Resveratrol,0.7238508867173362
+8128,treated,plate6,RKO,CVCL_0504,Rimonabant,0.5282620179609087
+8129,treated,plate6,RKO,CVCL_0504,Ritonavir,0.8485362749257531
+8130,treated,plate6,RKO,CVCL_0504,Ropivacaine (hydrochloride monohydrate),0.7399186089530152
+8131,treated,plate6,RKO,CVCL_0504,S-Adenosyl-L-methionine (disulfate tosylate),0.5920663114268798
+8134,treated,plate6,RKO,CVCL_0504,Sinomenine,0.5474952094169176
+8135,treated,plate6,RKO,CVCL_0504,Sodium Salicylate,0.6391818472355385
+8136,treated,plate6,RKO,CVCL_0504,Sulfisoxazole,0.7204610951008645
+8138,treated,plate6,RKO,CVCL_0504,Terfenadine,0.7183908045977011
+8140,treated,plate6,RKO,CVCL_0504,Tofacitinib,0.7760962359332557
+8145,treated,plate6,RKO,CVCL_0504,Trifluridine,0.6988120195667366
+8461,treated,plate6,SW1417,CVCL_1717,8-Hydroxyquinoline,0.4215851602023608
+8462,treated,plate6,SW1417,CVCL_1717,Adenine,0.294594196494329
+8464,treated,plate6,SW1417,CVCL_1717,Aliskiren,0.3709886848451122
+8465,treated,plate6,SW1417,CVCL_1717,Allantoin,0.4875670404680643
+8467,treated,plate6,SW1417,CVCL_1717,Anethole trithione,0.2450079627587896
+8469,treated,plate6,SW1417,CVCL_1717,Baicalin,0.3829950210647261
+8470,treated,plate6,SW1417,CVCL_1717,Balsalazide (sodium hydrate),0.2973535533749628
+8471,treated,plate6,SW1417,CVCL_1717,Berbamine,0.4595588235294117
+8472,treated,plate6,SW1417,CVCL_1717,Berberine (chloride hydrate),0.3410641200545702
+8473,treated,plate6,SW1417,CVCL_1717,Bergenin,0.461361014994233
+8474,treated,plate6,SW1417,CVCL_1717,Busulfan,0.4333694474539545
+8476,treated,plate6,SW1417,CVCL_1717,Ciclopirox,0.5486968449931413
+8478,treated,plate6,SW1417,CVCL_1717,Clotrimazole,0.3944773175542406
+8480,treated,plate6,SW1417,CVCL_1717,Cysteamine (hydrochloride),0.3727865796831314
+8481,treated,plate6,SW1417,CVCL_1717,Diammonium Glycyrrhizinate,0.4185851820845542
+8483,treated,plate6,SW1417,CVCL_1717,Elagolix sodium,0.4572473708276177
+8484,treated,plate6,SW1417,CVCL_1717,Fluvoxamine (maleate),0.4146796599626788
+8486,treated,plate6,SW1417,CVCL_1717,Furosemide,0.4515692029803567
+8487,treated,plate6,SW1417,CVCL_1717,Fusidic acid,0.3444119166523162
+8491,treated,plate6,SW1417,CVCL_1717,Goserelin (acetate),0.2988643156007173
+8496,treated,plate6,SW1417,CVCL_1717,L-Thyroxine (sodium salt pentahydrate),0.4246284501061571
+8497,treated,plate6,SW1417,CVCL_1717,Lenalidomide (hemihydrate),0.5184033177812338
+8499,treated,plate6,SW1417,CVCL_1717,Lumateperone (tosylate),0.3114294612270321
+8501,treated,plate6,SW1417,CVCL_1717,Megestrol,0.3618599601954044
+8503,treated,plate6,SW1417,CVCL_1717,Norepinephrine (hydrochloride),0.4982561036372696
+8504,treated,plate6,SW1417,CVCL_1717,Olanzapine,0.3502626970227671
+8509,treated,plate6,SW1417,CVCL_1717,Pyridoxine (hydrochloride),0.3018412315122246
+8512,treated,plate6,SW1417,CVCL_1717,Raltitrexed,0.3112356053532524
+8514,treated,plate6,SW1417,CVCL_1717,Relugolix,0.2789011295495747
+8515,treated,plate6,SW1417,CVCL_1717,Resveratrol,0.501002004008016
+8518,treated,plate6,SW1417,CVCL_1717,Rimonabant,0.3170074496750674
+8519,treated,plate6,SW1417,CVCL_1717,Ritonavir,0.5561735261401557
+8520,treated,plate6,SW1417,CVCL_1717,Ropivacaine (hydrochloride monohydrate),0.4842615012106537
+8521,treated,plate6,SW1417,CVCL_1717,S-Adenosyl-L-methionine (disulfate tosylate),0.3942440370589394
+8523,treated,plate6,SW1417,CVCL_1717,Sinomenine,0.3842459173871277
+8524,treated,plate6,SW1417,CVCL_1717,Sodium Salicylate,0.4084967320261438
+8525,treated,plate6,SW1417,CVCL_1717,Sulfisoxazole,0.4788125448886761
+8527,treated,plate6,SW1417,CVCL_1717,Terfenadine,0.4778972520908005
+8528,treated,plate6,SW1417,CVCL_1717,Tofacitinib,0.5282620179609087
+8533,treated,plate6,SW1417,CVCL_1717,Trifluridine,0.5154639175257731
+8564,treated,plate6,SW480,CVCL_0546,8-Hydroxyquinoline,0.5836008170411439
+8566,treated,plate6,SW480,CVCL_0546,Adenine,0.4524886877828054
+8568,treated,plate6,SW480,CVCL_0546,Aliskiren,0.5163955589981926
+8569,treated,plate6,SW480,CVCL_0546,Allantoin,0.675219446320054
+8572,treated,plate6,SW480,CVCL_0546,Anethole trithione,0.3678499172337686
+8575,treated,plate6,SW480,CVCL_0546,Baicalin,0.5194805194805194
+8576,treated,plate6,SW480,CVCL_0546,Balsalazide (sodium hydrate),0.419639110365086
+8577,treated,plate6,SW480,CVCL_0546,Berbamine,0.657030223390276
+8578,treated,plate6,SW480,CVCL_0546,Berberine (chloride hydrate),0.4750593824228028
+8579,treated,plate6,SW480,CVCL_0546,Bergenin,0.6533812479581836
+8581,treated,plate6,SW480,CVCL_0546,Busulfan,0.6550933508024893
+8584,treated,plate6,SW480,CVCL_0546,Ciclopirox,0.7087172218284904
+8586,treated,plate6,SW480,CVCL_0546,Clotrimazole,0.5261773217574323
+8588,treated,plate6,SW480,CVCL_0546,Cysteamine (hydrochloride),0.572573718866304
+8591,treated,plate6,SW480,CVCL_0546,Diammonium Glycyrrhizinate,0.578368999421631
+8593,treated,plate6,SW480,CVCL_0546,Elagolix sodium,0.6297229219143576
+8594,treated,plate6,SW480,CVCL_0546,Fluvoxamine (maleate),0.5825808330905913
+8596,treated,plate6,SW480,CVCL_0546,Furosemide,0.609570252971655
+8597,treated,plate6,SW480,CVCL_0546,Fusidic acid,0.5122950819672131
+8601,treated,plate6,SW480,CVCL_0546,Goserelin (acetate),0.4184100418410041
+8606,treated,plate6,SW480,CVCL_0546,L-Thyroxine (sodium salt pentahydrate),0.6035003017501509
+8608,treated,plate6,SW480,CVCL_0546,Lenalidomide (hemihydrate),0.7342143906020558
+8611,treated,plate6,SW480,CVCL_0546,Lumateperone (tosylate),0.4662004662004662
+8613,treated,plate6,SW480,CVCL_0546,Megestrol,0.4956629491945477
+8616,treated,plate6,SW480,CVCL_0546,Norepinephrine (hydrochloride),0.7262164124909223
+8617,treated,plate6,SW480,CVCL_0546,Olanzapine,0.5403944879762227
+8623,treated,plate6,SW480,CVCL_0546,Pyridoxine (hydrochloride),0.4282655246252677
+8626,treated,plate6,SW480,CVCL_0546,Raltitrexed,0.3967466772465781
+8628,treated,plate6,SW480,CVCL_0546,Relugolix,0.4214963119072708
+8629,treated,plate6,SW480,CVCL_0546,Resveratrol,0.6854009595613434
+8632,treated,plate6,SW480,CVCL_0546,Rimonabant,0.4895960832313341
+8633,treated,plate6,SW480,CVCL_0546,Ritonavir,0.7710100231303006
+8634,treated,plate6,SW480,CVCL_0546,Ropivacaine (hydrochloride monohydrate),0.7034822370735139
+8635,treated,plate6,SW480,CVCL_0546,S-Adenosyl-L-methionine (disulfate tosylate),0.5788712011577424
+8639,treated,plate6,SW480,CVCL_0546,Sinomenine,0.5436259853220984
+8640,treated,plate6,SW480,CVCL_0546,Sodium Salicylate,0.6047777441790142
+8641,treated,plate6,SW480,CVCL_0546,Sulfisoxazole,0.675219446320054
+8643,treated,plate6,SW480,CVCL_0546,Terfenadine,0.6684491978609626
+8645,treated,plate6,SW480,CVCL_0546,Tofacitinib,0.7082152974504249
+8650,treated,plate6,SW480,CVCL_0546,Trifluridine,0.649772579597141

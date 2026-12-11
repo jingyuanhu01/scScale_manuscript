@@ -1,0 +1,881 @@
+plate,sample,cell_name,cell_line,drug,kind,group_id
+plate6,smp_1976,A-172,CVCL_0131,Chlorhexidine (diacetate),treated,442
+plate6,smp_1976,A498,CVCL_1056,Chlorhexidine (diacetate),treated,462
+plate6,smp_1976,A549,CVCL_0023,Chlorhexidine (diacetate),treated,482
+plate6,smp_1976,AsPC-1,CVCL_0152,Chlorhexidine (diacetate),treated,502
+plate6,smp_1976,C32,CVCL_1097,Chlorhexidine (diacetate),treated,522
+plate6,smp_1976,CFPAC-1,CVCL_1119,Chlorhexidine (diacetate),treated,542
+plate6,smp_1976,HEC-1-A,CVCL_0293,Chlorhexidine (diacetate),treated,562
+plate6,smp_1976,HOP62,CVCL_1285,Chlorhexidine (diacetate),treated,582
+plate6,smp_1976,J82,CVCL_0359,Chlorhexidine (diacetate),treated,602
+plate6,smp_1976,KATO III,CVCL_0371,Chlorhexidine (diacetate),treated,622
+plate6,smp_1976,LOX-IMVI,CVCL_1381,Chlorhexidine (diacetate),treated,642
+plate6,smp_1976,LoVo,CVCL_0399,Chlorhexidine (diacetate),treated,662
+plate6,smp_1976,NCI-H1573,CVCL_1478,Chlorhexidine (diacetate),treated,682
+plate6,smp_1976,NCI-H23,CVCL_1547,Chlorhexidine (diacetate),treated,702
+plate6,smp_1976,NCI-H2347,CVCL_1550,Chlorhexidine (diacetate),treated,722
+plate6,smp_1976,NCI-H460,CVCL_0459,Chlorhexidine (diacetate),treated,742
+plate6,smp_1976,PANC-1,CVCL_0480,Chlorhexidine (diacetate),treated,762
+plate6,smp_1976,RKO,CVCL_0504,Chlorhexidine (diacetate),treated,782
+plate6,smp_1976,SW1417,CVCL_1717,Chlorhexidine (diacetate),treated,802
+plate6,smp_1976,SW480,CVCL_0546,Chlorhexidine (diacetate),treated,822
+plate6,smp_1979,A-172,CVCL_0131,Retinoic acid,treated,453
+plate6,smp_1979,A498,CVCL_1056,Retinoic acid,treated,473
+plate6,smp_1979,A549,CVCL_0023,Retinoic acid,treated,493
+plate6,smp_1979,AsPC-1,CVCL_0152,Retinoic acid,treated,513
+plate6,smp_1979,C32,CVCL_1097,Retinoic acid,treated,533
+plate6,smp_1979,CFPAC-1,CVCL_1119,Retinoic acid,treated,553
+plate6,smp_1979,HEC-1-A,CVCL_0293,Retinoic acid,treated,573
+plate6,smp_1979,HOP62,CVCL_1285,Retinoic acid,treated,593
+plate6,smp_1979,J82,CVCL_0359,Retinoic acid,treated,613
+plate6,smp_1979,KATO III,CVCL_0371,Retinoic acid,treated,633
+plate6,smp_1979,LOX-IMVI,CVCL_1381,Retinoic acid,treated,653
+plate6,smp_1979,LoVo,CVCL_0399,Retinoic acid,treated,673
+plate6,smp_1979,NCI-H1573,CVCL_1478,Retinoic acid,treated,693
+plate6,smp_1979,NCI-H23,CVCL_1547,Retinoic acid,treated,713
+plate6,smp_1979,NCI-H2347,CVCL_1550,Retinoic acid,treated,733
+plate6,smp_1979,NCI-H460,CVCL_0459,Retinoic acid,treated,753
+plate6,smp_1979,PANC-1,CVCL_0480,Retinoic acid,treated,773
+plate6,smp_1979,RKO,CVCL_0504,Retinoic acid,treated,793
+plate6,smp_1979,SW1417,CVCL_1717,Retinoic acid,treated,813
+plate6,smp_1979,SW480,CVCL_0546,Retinoic acid,treated,833
+plate6,smp_1982,A-172,CVCL_0131,Pasireotide (acetate),treated,450
+plate6,smp_1982,A498,CVCL_1056,Pasireotide (acetate),treated,470
+plate6,smp_1982,A549,CVCL_0023,Pasireotide (acetate),treated,490
+plate6,smp_1982,AsPC-1,CVCL_0152,Pasireotide (acetate),treated,510
+plate6,smp_1982,C32,CVCL_1097,Pasireotide (acetate),treated,530
+plate6,smp_1982,CFPAC-1,CVCL_1119,Pasireotide (acetate),treated,550
+plate6,smp_1982,HEC-1-A,CVCL_0293,Pasireotide (acetate),treated,570
+plate6,smp_1982,HOP62,CVCL_1285,Pasireotide (acetate),treated,590
+plate6,smp_1982,J82,CVCL_0359,Pasireotide (acetate),treated,610
+plate6,smp_1982,KATO III,CVCL_0371,Pasireotide (acetate),treated,630
+plate6,smp_1982,LOX-IMVI,CVCL_1381,Pasireotide (acetate),treated,650
+plate6,smp_1982,LoVo,CVCL_0399,Pasireotide (acetate),treated,670
+plate6,smp_1982,NCI-H1573,CVCL_1478,Pasireotide (acetate),treated,690
+plate6,smp_1982,NCI-H23,CVCL_1547,Pasireotide (acetate),treated,710
+plate6,smp_1982,NCI-H2347,CVCL_1550,Pasireotide (acetate),treated,730
+plate6,smp_1982,NCI-H460,CVCL_0459,Pasireotide (acetate),treated,750
+plate6,smp_1982,PANC-1,CVCL_0480,Pasireotide (acetate),treated,770
+plate6,smp_1982,RKO,CVCL_0504,Pasireotide (acetate),treated,790
+plate6,smp_1982,SW1417,CVCL_1717,Pasireotide (acetate),treated,810
+plate6,smp_1982,SW480,CVCL_0546,Pasireotide (acetate),treated,830
+plate6,smp_1983,A-172,CVCL_0131,Riluzole hydrochloride,treated,454
+plate6,smp_1983,A498,CVCL_1056,Riluzole hydrochloride,treated,474
+plate6,smp_1983,A549,CVCL_0023,Riluzole hydrochloride,treated,494
+plate6,smp_1983,AsPC-1,CVCL_0152,Riluzole hydrochloride,treated,514
+plate6,smp_1983,C32,CVCL_1097,Riluzole hydrochloride,treated,534
+plate6,smp_1983,CFPAC-1,CVCL_1119,Riluzole hydrochloride,treated,554
+plate6,smp_1983,HEC-1-A,CVCL_0293,Riluzole hydrochloride,treated,574
+plate6,smp_1983,HOP62,CVCL_1285,Riluzole hydrochloride,treated,594
+plate6,smp_1983,J82,CVCL_0359,Riluzole hydrochloride,treated,614
+plate6,smp_1983,KATO III,CVCL_0371,Riluzole hydrochloride,treated,634
+plate6,smp_1983,LOX-IMVI,CVCL_1381,Riluzole hydrochloride,treated,654
+plate6,smp_1983,LoVo,CVCL_0399,Riluzole hydrochloride,treated,674
+plate6,smp_1983,NCI-H1573,CVCL_1478,Riluzole hydrochloride,treated,694
+plate6,smp_1983,NCI-H23,CVCL_1547,Riluzole hydrochloride,treated,714
+plate6,smp_1983,NCI-H2347,CVCL_1550,Riluzole hydrochloride,treated,734
+plate6,smp_1983,NCI-H460,CVCL_0459,Riluzole hydrochloride,treated,754
+plate6,smp_1983,PANC-1,CVCL_0480,Riluzole hydrochloride,treated,774
+plate6,smp_1983,RKO,CVCL_0504,Riluzole hydrochloride,treated,794
+plate6,smp_1983,SW1417,CVCL_1717,Riluzole hydrochloride,treated,814
+plate6,smp_1983,SW480,CVCL_0546,Riluzole hydrochloride,treated,834
+plate6,smp_1991,A-172,CVCL_0131,(R)-Verapamil (hydrochloride),treated,440
+plate6,smp_1991,A498,CVCL_1056,(R)-Verapamil (hydrochloride),treated,460
+plate6,smp_1991,A549,CVCL_0023,(R)-Verapamil (hydrochloride),treated,480
+plate6,smp_1991,AsPC-1,CVCL_0152,(R)-Verapamil (hydrochloride),treated,500
+plate6,smp_1991,C32,CVCL_1097,(R)-Verapamil (hydrochloride),treated,520
+plate6,smp_1991,CFPAC-1,CVCL_1119,(R)-Verapamil (hydrochloride),treated,540
+plate6,smp_1991,HEC-1-A,CVCL_0293,(R)-Verapamil (hydrochloride),treated,560
+plate6,smp_1991,HOP62,CVCL_1285,(R)-Verapamil (hydrochloride),treated,580
+plate6,smp_1991,J82,CVCL_0359,(R)-Verapamil (hydrochloride),treated,600
+plate6,smp_1991,KATO III,CVCL_0371,(R)-Verapamil (hydrochloride),treated,620
+plate6,smp_1991,LOX-IMVI,CVCL_1381,(R)-Verapamil (hydrochloride),treated,640
+plate6,smp_1991,LoVo,CVCL_0399,(R)-Verapamil (hydrochloride),treated,660
+plate6,smp_1991,NCI-H1573,CVCL_1478,(R)-Verapamil (hydrochloride),treated,680
+plate6,smp_1991,NCI-H23,CVCL_1547,(R)-Verapamil (hydrochloride),treated,700
+plate6,smp_1991,NCI-H2347,CVCL_1550,(R)-Verapamil (hydrochloride),treated,720
+plate6,smp_1991,NCI-H460,CVCL_0459,(R)-Verapamil (hydrochloride),treated,740
+plate6,smp_1991,PANC-1,CVCL_0480,(R)-Verapamil (hydrochloride),treated,760
+plate6,smp_1991,RKO,CVCL_0504,(R)-Verapamil (hydrochloride),treated,780
+plate6,smp_1991,SW1417,CVCL_1717,(R)-Verapamil (hydrochloride),treated,800
+plate6,smp_1991,SW480,CVCL_0546,(R)-Verapamil (hydrochloride),treated,820
+plate6,smp_1994,A-172,CVCL_0131,Temsirolimus,treated,455
+plate6,smp_1994,A498,CVCL_1056,Temsirolimus,treated,475
+plate6,smp_1994,A549,CVCL_0023,Temsirolimus,treated,495
+plate6,smp_1994,AsPC-1,CVCL_0152,Temsirolimus,treated,515
+plate6,smp_1994,C32,CVCL_1097,Temsirolimus,treated,535
+plate6,smp_1994,CFPAC-1,CVCL_1119,Temsirolimus,treated,555
+plate6,smp_1994,HEC-1-A,CVCL_0293,Temsirolimus,treated,575
+plate6,smp_1994,HOP62,CVCL_1285,Temsirolimus,treated,595
+plate6,smp_1994,J82,CVCL_0359,Temsirolimus,treated,615
+plate6,smp_1994,KATO III,CVCL_0371,Temsirolimus,treated,635
+plate6,smp_1994,LOX-IMVI,CVCL_1381,Temsirolimus,treated,655
+plate6,smp_1994,LoVo,CVCL_0399,Temsirolimus,treated,675
+plate6,smp_1994,NCI-H1573,CVCL_1478,Temsirolimus,treated,695
+plate6,smp_1994,NCI-H23,CVCL_1547,Temsirolimus,treated,715
+plate6,smp_1994,NCI-H2347,CVCL_1550,Temsirolimus,treated,735
+plate6,smp_1994,NCI-H460,CVCL_0459,Temsirolimus,treated,755
+plate6,smp_1994,PANC-1,CVCL_0480,Temsirolimus,treated,775
+plate6,smp_1994,RKO,CVCL_0504,Temsirolimus,treated,795
+plate6,smp_1994,SW1417,CVCL_1717,Temsirolimus,treated,815
+plate6,smp_1994,SW480,CVCL_0546,Temsirolimus,treated,835
+plate6,smp_2000,A-172,CVCL_0131,Quinestrol,treated,451
+plate6,smp_2000,A498,CVCL_1056,Quinestrol,treated,471
+plate6,smp_2000,A549,CVCL_0023,Quinestrol,treated,491
+plate6,smp_2000,AsPC-1,CVCL_0152,Quinestrol,treated,511
+plate6,smp_2000,C32,CVCL_1097,Quinestrol,treated,531
+plate6,smp_2000,CFPAC-1,CVCL_1119,Quinestrol,treated,551
+plate6,smp_2000,HEC-1-A,CVCL_0293,Quinestrol,treated,571
+plate6,smp_2000,HOP62,CVCL_1285,Quinestrol,treated,591
+plate6,smp_2000,J82,CVCL_0359,Quinestrol,treated,611
+plate6,smp_2000,KATO III,CVCL_0371,Quinestrol,treated,631
+plate6,smp_2000,LOX-IMVI,CVCL_1381,Quinestrol,treated,651
+plate6,smp_2000,LoVo,CVCL_0399,Quinestrol,treated,671
+plate6,smp_2000,NCI-H1573,CVCL_1478,Quinestrol,treated,691
+plate6,smp_2000,NCI-H23,CVCL_1547,Quinestrol,treated,711
+plate6,smp_2000,NCI-H2347,CVCL_1550,Quinestrol,treated,731
+plate6,smp_2000,NCI-H460,CVCL_0459,Quinestrol,treated,751
+plate6,smp_2000,PANC-1,CVCL_0480,Quinestrol,treated,771
+plate6,smp_2000,RKO,CVCL_0504,Quinestrol,treated,791
+plate6,smp_2000,SW1417,CVCL_1717,Quinestrol,treated,811
+plate6,smp_2000,SW480,CVCL_0546,Quinestrol,treated,831
+plate6,smp_2002,A-172,CVCL_0131,Trimetrexate,treated,458
+plate6,smp_2002,A498,CVCL_1056,Trimetrexate,treated,478
+plate6,smp_2002,A549,CVCL_0023,Trimetrexate,treated,498
+plate6,smp_2002,AsPC-1,CVCL_0152,Trimetrexate,treated,518
+plate6,smp_2002,C32,CVCL_1097,Trimetrexate,treated,538
+plate6,smp_2002,CFPAC-1,CVCL_1119,Trimetrexate,treated,558
+plate6,smp_2002,HEC-1-A,CVCL_0293,Trimetrexate,treated,578
+plate6,smp_2002,HOP62,CVCL_1285,Trimetrexate,treated,598
+plate6,smp_2002,J82,CVCL_0359,Trimetrexate,treated,618
+plate6,smp_2002,KATO III,CVCL_0371,Trimetrexate,treated,638
+plate6,smp_2002,LOX-IMVI,CVCL_1381,Trimetrexate,treated,658
+plate6,smp_2002,LoVo,CVCL_0399,Trimetrexate,treated,678
+plate6,smp_2002,NCI-H1573,CVCL_1478,Trimetrexate,treated,698
+plate6,smp_2002,NCI-H23,CVCL_1547,Trimetrexate,treated,718
+plate6,smp_2002,NCI-H2347,CVCL_1550,Trimetrexate,treated,738
+plate6,smp_2002,NCI-H460,CVCL_0459,Trimetrexate,treated,758
+plate6,smp_2002,PANC-1,CVCL_0480,Trimetrexate,treated,778
+plate6,smp_2002,RKO,CVCL_0504,Trimetrexate,treated,798
+plate6,smp_2002,SW1417,CVCL_1717,Trimetrexate,treated,818
+plate6,smp_2002,SW480,CVCL_0546,Trimetrexate,treated,838
+plate6,smp_2003,A-172,CVCL_0131,Gemfibrozil,treated,446
+plate6,smp_2003,A498,CVCL_1056,Gemfibrozil,treated,466
+plate6,smp_2003,A549,CVCL_0023,Gemfibrozil,treated,486
+plate6,smp_2003,AsPC-1,CVCL_0152,Gemfibrozil,treated,506
+plate6,smp_2003,C32,CVCL_1097,Gemfibrozil,treated,526
+plate6,smp_2003,CFPAC-1,CVCL_1119,Gemfibrozil,treated,546
+plate6,smp_2003,HEC-1-A,CVCL_0293,Gemfibrozil,treated,566
+plate6,smp_2003,HOP62,CVCL_1285,Gemfibrozil,treated,586
+plate6,smp_2003,J82,CVCL_0359,Gemfibrozil,treated,606
+plate6,smp_2003,KATO III,CVCL_0371,Gemfibrozil,treated,626
+plate6,smp_2003,LOX-IMVI,CVCL_1381,Gemfibrozil,treated,646
+plate6,smp_2003,LoVo,CVCL_0399,Gemfibrozil,treated,666
+plate6,smp_2003,NCI-H1573,CVCL_1478,Gemfibrozil,treated,686
+plate6,smp_2003,NCI-H23,CVCL_1547,Gemfibrozil,treated,706
+plate6,smp_2003,NCI-H2347,CVCL_1550,Gemfibrozil,treated,726
+plate6,smp_2003,NCI-H460,CVCL_0459,Gemfibrozil,treated,746
+plate6,smp_2003,PANC-1,CVCL_0480,Gemfibrozil,treated,766
+plate6,smp_2003,RKO,CVCL_0504,Gemfibrozil,treated,786
+plate6,smp_2003,SW1417,CVCL_1717,Gemfibrozil,treated,806
+plate6,smp_2003,SW480,CVCL_0546,Gemfibrozil,treated,826
+plate6,smp_2034,A-172,CVCL_0131,Radotinib,treated,452
+plate6,smp_2034,A498,CVCL_1056,Radotinib,treated,472
+plate6,smp_2034,A549,CVCL_0023,Radotinib,treated,492
+plate6,smp_2034,AsPC-1,CVCL_0152,Radotinib,treated,512
+plate6,smp_2034,C32,CVCL_1097,Radotinib,treated,532
+plate6,smp_2034,CFPAC-1,CVCL_1119,Radotinib,treated,552
+plate6,smp_2034,HEC-1-A,CVCL_0293,Radotinib,treated,572
+plate6,smp_2034,HOP62,CVCL_1285,Radotinib,treated,592
+plate6,smp_2034,J82,CVCL_0359,Radotinib,treated,612
+plate6,smp_2034,KATO III,CVCL_0371,Radotinib,treated,632
+plate6,smp_2034,LOX-IMVI,CVCL_1381,Radotinib,treated,652
+plate6,smp_2034,LoVo,CVCL_0399,Radotinib,treated,672
+plate6,smp_2034,NCI-H1573,CVCL_1478,Radotinib,treated,692
+plate6,smp_2034,NCI-H23,CVCL_1547,Radotinib,treated,712
+plate6,smp_2034,NCI-H2347,CVCL_1550,Radotinib,treated,732
+plate6,smp_2034,NCI-H460,CVCL_0459,Radotinib,treated,752
+plate6,smp_2034,PANC-1,CVCL_0480,Radotinib,treated,772
+plate6,smp_2034,RKO,CVCL_0504,Radotinib,treated,792
+plate6,smp_2034,SW1417,CVCL_1717,Radotinib,treated,812
+plate6,smp_2034,SW480,CVCL_0546,Radotinib,treated,832
+plate6,smp_2036,A-172,CVCL_0131,Triclosan,treated,457
+plate6,smp_2036,A498,CVCL_1056,Triclosan,treated,477
+plate6,smp_2036,A549,CVCL_0023,Triclosan,treated,497
+plate6,smp_2036,AsPC-1,CVCL_0152,Triclosan,treated,517
+plate6,smp_2036,C32,CVCL_1097,Triclosan,treated,537
+plate6,smp_2036,CFPAC-1,CVCL_1119,Triclosan,treated,557
+plate6,smp_2036,HEC-1-A,CVCL_0293,Triclosan,treated,577
+plate6,smp_2036,HOP62,CVCL_1285,Triclosan,treated,597
+plate6,smp_2036,J82,CVCL_0359,Triclosan,treated,617
+plate6,smp_2036,KATO III,CVCL_0371,Triclosan,treated,637
+plate6,smp_2036,LOX-IMVI,CVCL_1381,Triclosan,treated,657
+plate6,smp_2036,LoVo,CVCL_0399,Triclosan,treated,677
+plate6,smp_2036,NCI-H1573,CVCL_1478,Triclosan,treated,697
+plate6,smp_2036,NCI-H23,CVCL_1547,Triclosan,treated,717
+plate6,smp_2036,NCI-H2347,CVCL_1550,Triclosan,treated,737
+plate6,smp_2036,NCI-H460,CVCL_0459,Triclosan,treated,757
+plate6,smp_2036,PANC-1,CVCL_0480,Triclosan,treated,777
+plate6,smp_2036,RKO,CVCL_0504,Triclosan,treated,797
+plate6,smp_2036,SW1417,CVCL_1717,Triclosan,treated,817
+plate6,smp_2036,SW480,CVCL_0546,Triclosan,treated,837
+plate6,smp_2037,A-172,CVCL_0131,Tucidinostat,treated,459
+plate6,smp_2037,A498,CVCL_1056,Tucidinostat,treated,479
+plate6,smp_2037,A549,CVCL_0023,Tucidinostat,treated,499
+plate6,smp_2037,AsPC-1,CVCL_0152,Tucidinostat,treated,519
+plate6,smp_2037,C32,CVCL_1097,Tucidinostat,treated,539
+plate6,smp_2037,CFPAC-1,CVCL_1119,Tucidinostat,treated,559
+plate6,smp_2037,HEC-1-A,CVCL_0293,Tucidinostat,treated,579
+plate6,smp_2037,HOP62,CVCL_1285,Tucidinostat,treated,599
+plate6,smp_2037,J82,CVCL_0359,Tucidinostat,treated,619
+plate6,smp_2037,KATO III,CVCL_0371,Tucidinostat,treated,639
+plate6,smp_2037,LOX-IMVI,CVCL_1381,Tucidinostat,treated,659
+plate6,smp_2037,LoVo,CVCL_0399,Tucidinostat,treated,679
+plate6,smp_2037,NCI-H1573,CVCL_1478,Tucidinostat,treated,699
+plate6,smp_2037,NCI-H23,CVCL_1547,Tucidinostat,treated,719
+plate6,smp_2037,NCI-H2347,CVCL_1550,Tucidinostat,treated,739
+plate6,smp_2037,NCI-H460,CVCL_0459,Tucidinostat,treated,759
+plate6,smp_2037,PANC-1,CVCL_0480,Tucidinostat,treated,779
+plate6,smp_2037,RKO,CVCL_0504,Tucidinostat,treated,799
+plate6,smp_2037,SW1417,CVCL_1717,Tucidinostat,treated,819
+plate6,smp_2037,SW480,CVCL_0546,Tucidinostat,treated,839
+plate6,smp_2041,A-172,CVCL_0131,Triamcinolone,treated,456
+plate6,smp_2041,A498,CVCL_1056,Triamcinolone,treated,476
+plate6,smp_2041,A549,CVCL_0023,Triamcinolone,treated,496
+plate6,smp_2041,AsPC-1,CVCL_0152,Triamcinolone,treated,516
+plate6,smp_2041,C32,CVCL_1097,Triamcinolone,treated,536
+plate6,smp_2041,CFPAC-1,CVCL_1119,Triamcinolone,treated,556
+plate6,smp_2041,HEC-1-A,CVCL_0293,Triamcinolone,treated,576
+plate6,smp_2041,HOP62,CVCL_1285,Triamcinolone,treated,596
+plate6,smp_2041,J82,CVCL_0359,Triamcinolone,treated,616
+plate6,smp_2041,KATO III,CVCL_0371,Triamcinolone,treated,636
+plate6,smp_2041,LOX-IMVI,CVCL_1381,Triamcinolone,treated,656
+plate6,smp_2041,LoVo,CVCL_0399,Triamcinolone,treated,676
+plate6,smp_2041,NCI-H1573,CVCL_1478,Triamcinolone,treated,696
+plate6,smp_2041,NCI-H23,CVCL_1547,Triamcinolone,treated,716
+plate6,smp_2041,NCI-H2347,CVCL_1550,Triamcinolone,treated,736
+plate6,smp_2041,NCI-H460,CVCL_0459,Triamcinolone,treated,756
+plate6,smp_2041,PANC-1,CVCL_0480,Triamcinolone,treated,776
+plate6,smp_2041,RKO,CVCL_0504,Triamcinolone,treated,796
+plate6,smp_2041,SW1417,CVCL_1717,Triamcinolone,treated,816
+plate6,smp_2041,SW480,CVCL_0546,Triamcinolone,treated,836
+plate6,smp_2048,A-172,CVCL_0131,Hexylresorcinol,treated,447
+plate6,smp_2048,A498,CVCL_1056,Hexylresorcinol,treated,467
+plate6,smp_2048,A549,CVCL_0023,Hexylresorcinol,treated,487
+plate6,smp_2048,AsPC-1,CVCL_0152,Hexylresorcinol,treated,507
+plate6,smp_2048,C32,CVCL_1097,Hexylresorcinol,treated,527
+plate6,smp_2048,CFPAC-1,CVCL_1119,Hexylresorcinol,treated,547
+plate6,smp_2048,HEC-1-A,CVCL_0293,Hexylresorcinol,treated,567
+plate6,smp_2048,HOP62,CVCL_1285,Hexylresorcinol,treated,587
+plate6,smp_2048,J82,CVCL_0359,Hexylresorcinol,treated,607
+plate6,smp_2048,KATO III,CVCL_0371,Hexylresorcinol,treated,627
+plate6,smp_2048,LOX-IMVI,CVCL_1381,Hexylresorcinol,treated,647
+plate6,smp_2048,LoVo,CVCL_0399,Hexylresorcinol,treated,667
+plate6,smp_2048,NCI-H1573,CVCL_1478,Hexylresorcinol,treated,687
+plate6,smp_2048,NCI-H23,CVCL_1547,Hexylresorcinol,treated,707
+plate6,smp_2048,NCI-H2347,CVCL_1550,Hexylresorcinol,treated,727
+plate6,smp_2048,NCI-H460,CVCL_0459,Hexylresorcinol,treated,747
+plate6,smp_2048,PANC-1,CVCL_0480,Hexylresorcinol,treated,767
+plate6,smp_2048,RKO,CVCL_0504,Hexylresorcinol,treated,787
+plate6,smp_2048,SW1417,CVCL_1717,Hexylresorcinol,treated,807
+plate6,smp_2048,SW480,CVCL_0546,Hexylresorcinol,treated,827
+plate6,smp_2052,A-172,CVCL_0131,Neratinib (maleate),treated,449
+plate6,smp_2052,A498,CVCL_1056,Neratinib (maleate),treated,469
+plate6,smp_2052,A549,CVCL_0023,Neratinib (maleate),treated,489
+plate6,smp_2052,AsPC-1,CVCL_0152,Neratinib (maleate),treated,509
+plate6,smp_2052,C32,CVCL_1097,Neratinib (maleate),treated,529
+plate6,smp_2052,CFPAC-1,CVCL_1119,Neratinib (maleate),treated,549
+plate6,smp_2052,HEC-1-A,CVCL_0293,Neratinib (maleate),treated,569
+plate6,smp_2052,HOP62,CVCL_1285,Neratinib (maleate),treated,589
+plate6,smp_2052,J82,CVCL_0359,Neratinib (maleate),treated,609
+plate6,smp_2052,KATO III,CVCL_0371,Neratinib (maleate),treated,629
+plate6,smp_2052,LOX-IMVI,CVCL_1381,Neratinib (maleate),treated,649
+plate6,smp_2052,LoVo,CVCL_0399,Neratinib (maleate),treated,669
+plate6,smp_2052,NCI-H1573,CVCL_1478,Neratinib (maleate),treated,689
+plate6,smp_2052,NCI-H23,CVCL_1547,Neratinib (maleate),treated,709
+plate6,smp_2052,NCI-H2347,CVCL_1550,Neratinib (maleate),treated,729
+plate6,smp_2052,NCI-H460,CVCL_0459,Neratinib (maleate),treated,749
+plate6,smp_2052,PANC-1,CVCL_0480,Neratinib (maleate),treated,769
+plate6,smp_2052,RKO,CVCL_0504,Neratinib (maleate),treated,789
+plate6,smp_2052,SW1417,CVCL_1717,Neratinib (maleate),treated,809
+plate6,smp_2052,SW480,CVCL_0546,Neratinib (maleate),treated,829
+plate6,smp_2057,A-172,CVCL_0131,Cloxacillin (sodium),treated,444
+plate6,smp_2057,A498,CVCL_1056,Cloxacillin (sodium),treated,464
+plate6,smp_2057,A549,CVCL_0023,Cloxacillin (sodium),treated,484
+plate6,smp_2057,AsPC-1,CVCL_0152,Cloxacillin (sodium),treated,504
+plate6,smp_2057,C32,CVCL_1097,Cloxacillin (sodium),treated,524
+plate6,smp_2057,CFPAC-1,CVCL_1119,Cloxacillin (sodium),treated,544
+plate6,smp_2057,HEC-1-A,CVCL_0293,Cloxacillin (sodium),treated,564
+plate6,smp_2057,HOP62,CVCL_1285,Cloxacillin (sodium),treated,584
+plate6,smp_2057,J82,CVCL_0359,Cloxacillin (sodium),treated,604
+plate6,smp_2057,KATO III,CVCL_0371,Cloxacillin (sodium),treated,624
+plate6,smp_2057,LOX-IMVI,CVCL_1381,Cloxacillin (sodium),treated,644
+plate6,smp_2057,LoVo,CVCL_0399,Cloxacillin (sodium),treated,664
+plate6,smp_2057,NCI-H1573,CVCL_1478,Cloxacillin (sodium),treated,684
+plate6,smp_2057,NCI-H23,CVCL_1547,Cloxacillin (sodium),treated,704
+plate6,smp_2057,NCI-H2347,CVCL_1550,Cloxacillin (sodium),treated,724
+plate6,smp_2057,NCI-H460,CVCL_0459,Cloxacillin (sodium),treated,744
+plate6,smp_2057,PANC-1,CVCL_0480,Cloxacillin (sodium),treated,764
+plate6,smp_2057,RKO,CVCL_0504,Cloxacillin (sodium),treated,784
+plate6,smp_2057,SW1417,CVCL_1717,Cloxacillin (sodium),treated,804
+plate6,smp_2057,SW480,CVCL_0546,Cloxacillin (sodium),treated,824
+plate6,smp_2058,A-172,CVCL_0131,Artesunate,treated,441
+plate6,smp_2058,A498,CVCL_1056,Artesunate,treated,461
+plate6,smp_2058,A549,CVCL_0023,Artesunate,treated,481
+plate6,smp_2058,AsPC-1,CVCL_0152,Artesunate,treated,501
+plate6,smp_2058,C32,CVCL_1097,Artesunate,treated,521
+plate6,smp_2058,CFPAC-1,CVCL_1119,Artesunate,treated,541
+plate6,smp_2058,HEC-1-A,CVCL_0293,Artesunate,treated,561
+plate6,smp_2058,HOP62,CVCL_1285,Artesunate,treated,581
+plate6,smp_2058,J82,CVCL_0359,Artesunate,treated,601
+plate6,smp_2058,KATO III,CVCL_0371,Artesunate,treated,621
+plate6,smp_2058,LOX-IMVI,CVCL_1381,Artesunate,treated,641
+plate6,smp_2058,LoVo,CVCL_0399,Artesunate,treated,661
+plate6,smp_2058,NCI-H1573,CVCL_1478,Artesunate,treated,681
+plate6,smp_2058,NCI-H23,CVCL_1547,Artesunate,treated,701
+plate6,smp_2058,NCI-H2347,CVCL_1550,Artesunate,treated,721
+plate6,smp_2058,NCI-H460,CVCL_0459,Artesunate,treated,741
+plate6,smp_2058,PANC-1,CVCL_0480,Artesunate,treated,761
+plate6,smp_2058,RKO,CVCL_0504,Artesunate,treated,781
+plate6,smp_2058,SW1417,CVCL_1717,Artesunate,treated,801
+plate6,smp_2058,SW480,CVCL_0546,Artesunate,treated,821
+plate6,smp_2063,A-172,CVCL_0131,Gallic acid,treated,445
+plate6,smp_2063,A498,CVCL_1056,Gallic acid,treated,465
+plate6,smp_2063,A549,CVCL_0023,Gallic acid,treated,485
+plate6,smp_2063,AsPC-1,CVCL_0152,Gallic acid,treated,505
+plate6,smp_2063,C32,CVCL_1097,Gallic acid,treated,525
+plate6,smp_2063,CFPAC-1,CVCL_1119,Gallic acid,treated,545
+plate6,smp_2063,HEC-1-A,CVCL_0293,Gallic acid,treated,565
+plate6,smp_2063,HOP62,CVCL_1285,Gallic acid,treated,585
+plate6,smp_2063,J82,CVCL_0359,Gallic acid,treated,605
+plate6,smp_2063,KATO III,CVCL_0371,Gallic acid,treated,625
+plate6,smp_2063,LOX-IMVI,CVCL_1381,Gallic acid,treated,645
+plate6,smp_2063,LoVo,CVCL_0399,Gallic acid,treated,665
+plate6,smp_2063,NCI-H1573,CVCL_1478,Gallic acid,treated,685
+plate6,smp_2063,NCI-H23,CVCL_1547,Gallic acid,treated,705
+plate6,smp_2063,NCI-H2347,CVCL_1550,Gallic acid,treated,725
+plate6,smp_2063,NCI-H460,CVCL_0459,Gallic acid,treated,745
+plate6,smp_2063,PANC-1,CVCL_0480,Gallic acid,treated,765
+plate6,smp_2063,RKO,CVCL_0504,Gallic acid,treated,785
+plate6,smp_2063,SW1417,CVCL_1717,Gallic acid,treated,805
+plate6,smp_2063,SW480,CVCL_0546,Gallic acid,treated,825
+plate6,smp_2064,A-172,CVCL_0131,Lipoic acid,treated,448
+plate6,smp_2064,A498,CVCL_1056,Lipoic acid,treated,468
+plate6,smp_2064,A549,CVCL_0023,Lipoic acid,treated,488
+plate6,smp_2064,AsPC-1,CVCL_0152,Lipoic acid,treated,508
+plate6,smp_2064,C32,CVCL_1097,Lipoic acid,treated,528
+plate6,smp_2064,CFPAC-1,CVCL_1119,Lipoic acid,treated,548
+plate6,smp_2064,HEC-1-A,CVCL_0293,Lipoic acid,treated,568
+plate6,smp_2064,HOP62,CVCL_1285,Lipoic acid,treated,588
+plate6,smp_2064,J82,CVCL_0359,Lipoic acid,treated,608
+plate6,smp_2064,KATO III,CVCL_0371,Lipoic acid,treated,628
+plate6,smp_2064,LOX-IMVI,CVCL_1381,Lipoic acid,treated,648
+plate6,smp_2064,LoVo,CVCL_0399,Lipoic acid,treated,668
+plate6,smp_2064,NCI-H1573,CVCL_1478,Lipoic acid,treated,688
+plate6,smp_2064,NCI-H23,CVCL_1547,Lipoic acid,treated,708
+plate6,smp_2064,NCI-H2347,CVCL_1550,Lipoic acid,treated,728
+plate6,smp_2064,NCI-H460,CVCL_0459,Lipoic acid,treated,748
+plate6,smp_2064,PANC-1,CVCL_0480,Lipoic acid,treated,768
+plate6,smp_2064,RKO,CVCL_0504,Lipoic acid,treated,788
+plate6,smp_2064,SW1417,CVCL_1717,Lipoic acid,treated,808
+plate6,smp_2064,SW480,CVCL_0546,Lipoic acid,treated,828
+plate6,smp_2067,A-172,CVCL_0131,Clonidine (hydrochloride),treated,443
+plate6,smp_2067,A498,CVCL_1056,Clonidine (hydrochloride),treated,463
+plate6,smp_2067,A549,CVCL_0023,Clonidine (hydrochloride),treated,483
+plate6,smp_2067,AsPC-1,CVCL_0152,Clonidine (hydrochloride),treated,503
+plate6,smp_2067,C32,CVCL_1097,Clonidine (hydrochloride),treated,523
+plate6,smp_2067,CFPAC-1,CVCL_1119,Clonidine (hydrochloride),treated,543
+plate6,smp_2067,HEC-1-A,CVCL_0293,Clonidine (hydrochloride),treated,563
+plate6,smp_2067,HOP62,CVCL_1285,Clonidine (hydrochloride),treated,583
+plate6,smp_2067,J82,CVCL_0359,Clonidine (hydrochloride),treated,603
+plate6,smp_2067,KATO III,CVCL_0371,Clonidine (hydrochloride),treated,623
+plate6,smp_2067,LOX-IMVI,CVCL_1381,Clonidine (hydrochloride),treated,643
+plate6,smp_2067,LoVo,CVCL_0399,Clonidine (hydrochloride),treated,663
+plate6,smp_2067,NCI-H1573,CVCL_1478,Clonidine (hydrochloride),treated,683
+plate6,smp_2067,NCI-H23,CVCL_1547,Clonidine (hydrochloride),treated,703
+plate6,smp_2067,NCI-H2347,CVCL_1550,Clonidine (hydrochloride),treated,723
+plate6,smp_2067,NCI-H460,CVCL_0459,Clonidine (hydrochloride),treated,743
+plate6,smp_2067,PANC-1,CVCL_0480,Clonidine (hydrochloride),treated,763
+plate6,smp_2067,RKO,CVCL_0504,Clonidine (hydrochloride),treated,783
+plate6,smp_2067,SW1417,CVCL_1717,Clonidine (hydrochloride),treated,803
+plate6,smp_2067,SW480,CVCL_0546,Clonidine (hydrochloride),treated,823
+plate14,smp_2744,A-172,CVCL_0131,Chlorhexidine (diacetate),treated,22
+plate14,smp_2744,A498,CVCL_1056,Chlorhexidine (diacetate),treated,42
+plate14,smp_2744,A549,CVCL_0023,Chlorhexidine (diacetate),treated,62
+plate14,smp_2744,AsPC-1,CVCL_0152,Chlorhexidine (diacetate),treated,82
+plate14,smp_2744,C32,CVCL_1097,Chlorhexidine (diacetate),treated,102
+plate14,smp_2744,CFPAC-1,CVCL_1119,Chlorhexidine (diacetate),treated,122
+plate14,smp_2744,HEC-1-A,CVCL_0293,Chlorhexidine (diacetate),treated,142
+plate14,smp_2744,HOP62,CVCL_1285,Chlorhexidine (diacetate),treated,162
+plate14,smp_2744,J82,CVCL_0359,Chlorhexidine (diacetate),treated,182
+plate14,smp_2744,KATO III,CVCL_0371,Chlorhexidine (diacetate),treated,202
+plate14,smp_2744,LOX-IMVI,CVCL_1381,Chlorhexidine (diacetate),treated,222
+plate14,smp_2744,LoVo,CVCL_0399,Chlorhexidine (diacetate),treated,242
+plate14,smp_2744,NCI-H1573,CVCL_1478,Chlorhexidine (diacetate),treated,262
+plate14,smp_2744,NCI-H23,CVCL_1547,Chlorhexidine (diacetate),treated,282
+plate14,smp_2744,NCI-H2347,CVCL_1550,Chlorhexidine (diacetate),treated,302
+plate14,smp_2744,NCI-H460,CVCL_0459,Chlorhexidine (diacetate),treated,322
+plate14,smp_2744,PANC-1,CVCL_0480,Chlorhexidine (diacetate),treated,342
+plate14,smp_2744,RKO,CVCL_0504,Chlorhexidine (diacetate),treated,362
+plate14,smp_2744,SW1417,CVCL_1717,Chlorhexidine (diacetate),treated,382
+plate14,smp_2744,SW480,CVCL_0546,Chlorhexidine (diacetate),treated,402
+plate14,smp_2747,A-172,CVCL_0131,Retinoic acid,treated,33
+plate14,smp_2747,A498,CVCL_1056,Retinoic acid,treated,53
+plate14,smp_2747,A549,CVCL_0023,Retinoic acid,treated,73
+plate14,smp_2747,AsPC-1,CVCL_0152,Retinoic acid,treated,93
+plate14,smp_2747,C32,CVCL_1097,Retinoic acid,treated,113
+plate14,smp_2747,CFPAC-1,CVCL_1119,Retinoic acid,treated,133
+plate14,smp_2747,HEC-1-A,CVCL_0293,Retinoic acid,treated,153
+plate14,smp_2747,HOP62,CVCL_1285,Retinoic acid,treated,173
+plate14,smp_2747,J82,CVCL_0359,Retinoic acid,treated,193
+plate14,smp_2747,KATO III,CVCL_0371,Retinoic acid,treated,213
+plate14,smp_2747,LOX-IMVI,CVCL_1381,Retinoic acid,treated,233
+plate14,smp_2747,LoVo,CVCL_0399,Retinoic acid,treated,253
+plate14,smp_2747,NCI-H1573,CVCL_1478,Retinoic acid,treated,273
+plate14,smp_2747,NCI-H23,CVCL_1547,Retinoic acid,treated,293
+plate14,smp_2747,NCI-H2347,CVCL_1550,Retinoic acid,treated,313
+plate14,smp_2747,NCI-H460,CVCL_0459,Retinoic acid,treated,333
+plate14,smp_2747,PANC-1,CVCL_0480,Retinoic acid,treated,353
+plate14,smp_2747,RKO,CVCL_0504,Retinoic acid,treated,373
+plate14,smp_2747,SW1417,CVCL_1717,Retinoic acid,treated,393
+plate14,smp_2747,SW480,CVCL_0546,Retinoic acid,treated,413
+plate14,smp_2750,A-172,CVCL_0131,Pasireotide (acetate),treated,30
+plate14,smp_2750,A498,CVCL_1056,Pasireotide (acetate),treated,50
+plate14,smp_2750,A549,CVCL_0023,Pasireotide (acetate),treated,70
+plate14,smp_2750,AsPC-1,CVCL_0152,Pasireotide (acetate),treated,90
+plate14,smp_2750,C32,CVCL_1097,Pasireotide (acetate),treated,110
+plate14,smp_2750,CFPAC-1,CVCL_1119,Pasireotide (acetate),treated,130
+plate14,smp_2750,HEC-1-A,CVCL_0293,Pasireotide (acetate),treated,150
+plate14,smp_2750,HOP62,CVCL_1285,Pasireotide (acetate),treated,170
+plate14,smp_2750,J82,CVCL_0359,Pasireotide (acetate),treated,190
+plate14,smp_2750,KATO III,CVCL_0371,Pasireotide (acetate),treated,210
+plate14,smp_2750,LOX-IMVI,CVCL_1381,Pasireotide (acetate),treated,230
+plate14,smp_2750,LoVo,CVCL_0399,Pasireotide (acetate),treated,250
+plate14,smp_2750,NCI-H1573,CVCL_1478,Pasireotide (acetate),treated,270
+plate14,smp_2750,NCI-H23,CVCL_1547,Pasireotide (acetate),treated,290
+plate14,smp_2750,NCI-H2347,CVCL_1550,Pasireotide (acetate),treated,310
+plate14,smp_2750,NCI-H460,CVCL_0459,Pasireotide (acetate),treated,330
+plate14,smp_2750,PANC-1,CVCL_0480,Pasireotide (acetate),treated,350
+plate14,smp_2750,RKO,CVCL_0504,Pasireotide (acetate),treated,370
+plate14,smp_2750,SW1417,CVCL_1717,Pasireotide (acetate),treated,390
+plate14,smp_2750,SW480,CVCL_0546,Pasireotide (acetate),treated,410
+plate14,smp_2751,A-172,CVCL_0131,Riluzole hydrochloride,treated,34
+plate14,smp_2751,A498,CVCL_1056,Riluzole hydrochloride,treated,54
+plate14,smp_2751,A549,CVCL_0023,Riluzole hydrochloride,treated,74
+plate14,smp_2751,AsPC-1,CVCL_0152,Riluzole hydrochloride,treated,94
+plate14,smp_2751,C32,CVCL_1097,Riluzole hydrochloride,treated,114
+plate14,smp_2751,CFPAC-1,CVCL_1119,Riluzole hydrochloride,treated,134
+plate14,smp_2751,HEC-1-A,CVCL_0293,Riluzole hydrochloride,treated,154
+plate14,smp_2751,HOP62,CVCL_1285,Riluzole hydrochloride,treated,174
+plate14,smp_2751,J82,CVCL_0359,Riluzole hydrochloride,treated,194
+plate14,smp_2751,KATO III,CVCL_0371,Riluzole hydrochloride,treated,214
+plate14,smp_2751,LOX-IMVI,CVCL_1381,Riluzole hydrochloride,treated,234
+plate14,smp_2751,LoVo,CVCL_0399,Riluzole hydrochloride,treated,254
+plate14,smp_2751,NCI-H1573,CVCL_1478,Riluzole hydrochloride,treated,274
+plate14,smp_2751,NCI-H23,CVCL_1547,Riluzole hydrochloride,treated,294
+plate14,smp_2751,NCI-H2347,CVCL_1550,Riluzole hydrochloride,treated,314
+plate14,smp_2751,NCI-H460,CVCL_0459,Riluzole hydrochloride,treated,334
+plate14,smp_2751,PANC-1,CVCL_0480,Riluzole hydrochloride,treated,354
+plate14,smp_2751,RKO,CVCL_0504,Riluzole hydrochloride,treated,374
+plate14,smp_2751,SW1417,CVCL_1717,Riluzole hydrochloride,treated,394
+plate14,smp_2751,SW480,CVCL_0546,Riluzole hydrochloride,treated,414
+plate14,smp_2759,A-172,CVCL_0131,(R)-Verapamil (hydrochloride),treated,20
+plate14,smp_2759,A498,CVCL_1056,(R)-Verapamil (hydrochloride),treated,40
+plate14,smp_2759,A549,CVCL_0023,(R)-Verapamil (hydrochloride),treated,60
+plate14,smp_2759,AsPC-1,CVCL_0152,(R)-Verapamil (hydrochloride),treated,80
+plate14,smp_2759,C32,CVCL_1097,(R)-Verapamil (hydrochloride),treated,100
+plate14,smp_2759,CFPAC-1,CVCL_1119,(R)-Verapamil (hydrochloride),treated,120
+plate14,smp_2759,HEC-1-A,CVCL_0293,(R)-Verapamil (hydrochloride),treated,140
+plate14,smp_2759,HOP62,CVCL_1285,(R)-Verapamil (hydrochloride),treated,160
+plate14,smp_2759,J82,CVCL_0359,(R)-Verapamil (hydrochloride),treated,180
+plate14,smp_2759,KATO III,CVCL_0371,(R)-Verapamil (hydrochloride),treated,200
+plate14,smp_2759,LOX-IMVI,CVCL_1381,(R)-Verapamil (hydrochloride),treated,220
+plate14,smp_2759,LoVo,CVCL_0399,(R)-Verapamil (hydrochloride),treated,240
+plate14,smp_2759,NCI-H1573,CVCL_1478,(R)-Verapamil (hydrochloride),treated,260
+plate14,smp_2759,NCI-H23,CVCL_1547,(R)-Verapamil (hydrochloride),treated,280
+plate14,smp_2759,NCI-H2347,CVCL_1550,(R)-Verapamil (hydrochloride),treated,300
+plate14,smp_2759,NCI-H460,CVCL_0459,(R)-Verapamil (hydrochloride),treated,320
+plate14,smp_2759,PANC-1,CVCL_0480,(R)-Verapamil (hydrochloride),treated,340
+plate14,smp_2759,RKO,CVCL_0504,(R)-Verapamil (hydrochloride),treated,360
+plate14,smp_2759,SW1417,CVCL_1717,(R)-Verapamil (hydrochloride),treated,380
+plate14,smp_2759,SW480,CVCL_0546,(R)-Verapamil (hydrochloride),treated,400
+plate14,smp_2762,A-172,CVCL_0131,Temsirolimus,treated,35
+plate14,smp_2762,A498,CVCL_1056,Temsirolimus,treated,55
+plate14,smp_2762,A549,CVCL_0023,Temsirolimus,treated,75
+plate14,smp_2762,AsPC-1,CVCL_0152,Temsirolimus,treated,95
+plate14,smp_2762,C32,CVCL_1097,Temsirolimus,treated,115
+plate14,smp_2762,CFPAC-1,CVCL_1119,Temsirolimus,treated,135
+plate14,smp_2762,HEC-1-A,CVCL_0293,Temsirolimus,treated,155
+plate14,smp_2762,HOP62,CVCL_1285,Temsirolimus,treated,175
+plate14,smp_2762,J82,CVCL_0359,Temsirolimus,treated,195
+plate14,smp_2762,KATO III,CVCL_0371,Temsirolimus,treated,215
+plate14,smp_2762,LOX-IMVI,CVCL_1381,Temsirolimus,treated,235
+plate14,smp_2762,LoVo,CVCL_0399,Temsirolimus,treated,255
+plate14,smp_2762,NCI-H1573,CVCL_1478,Temsirolimus,treated,275
+plate14,smp_2762,NCI-H23,CVCL_1547,Temsirolimus,treated,295
+plate14,smp_2762,NCI-H2347,CVCL_1550,Temsirolimus,treated,315
+plate14,smp_2762,NCI-H460,CVCL_0459,Temsirolimus,treated,335
+plate14,smp_2762,PANC-1,CVCL_0480,Temsirolimus,treated,355
+plate14,smp_2762,RKO,CVCL_0504,Temsirolimus,treated,375
+plate14,smp_2762,SW1417,CVCL_1717,Temsirolimus,treated,395
+plate14,smp_2762,SW480,CVCL_0546,Temsirolimus,treated,415
+plate14,smp_2768,A-172,CVCL_0131,Quinestrol,treated,31
+plate14,smp_2768,A498,CVCL_1056,Quinestrol,treated,51
+plate14,smp_2768,A549,CVCL_0023,Quinestrol,treated,71
+plate14,smp_2768,AsPC-1,CVCL_0152,Quinestrol,treated,91
+plate14,smp_2768,C32,CVCL_1097,Quinestrol,treated,111
+plate14,smp_2768,CFPAC-1,CVCL_1119,Quinestrol,treated,131
+plate14,smp_2768,HEC-1-A,CVCL_0293,Quinestrol,treated,151
+plate14,smp_2768,HOP62,CVCL_1285,Quinestrol,treated,171
+plate14,smp_2768,J82,CVCL_0359,Quinestrol,treated,191
+plate14,smp_2768,KATO III,CVCL_0371,Quinestrol,treated,211
+plate14,smp_2768,LOX-IMVI,CVCL_1381,Quinestrol,treated,231
+plate14,smp_2768,LoVo,CVCL_0399,Quinestrol,treated,251
+plate14,smp_2768,NCI-H1573,CVCL_1478,Quinestrol,treated,271
+plate14,smp_2768,NCI-H23,CVCL_1547,Quinestrol,treated,291
+plate14,smp_2768,NCI-H2347,CVCL_1550,Quinestrol,treated,311
+plate14,smp_2768,NCI-H460,CVCL_0459,Quinestrol,treated,331
+plate14,smp_2768,PANC-1,CVCL_0480,Quinestrol,treated,351
+plate14,smp_2768,RKO,CVCL_0504,Quinestrol,treated,371
+plate14,smp_2768,SW1417,CVCL_1717,Quinestrol,treated,391
+plate14,smp_2768,SW480,CVCL_0546,Quinestrol,treated,411
+plate14,smp_2770,A-172,CVCL_0131,Trimetrexate,treated,38
+plate14,smp_2770,A498,CVCL_1056,Trimetrexate,treated,58
+plate14,smp_2770,A549,CVCL_0023,Trimetrexate,treated,78
+plate14,smp_2770,AsPC-1,CVCL_0152,Trimetrexate,treated,98
+plate14,smp_2770,C32,CVCL_1097,Trimetrexate,treated,118
+plate14,smp_2770,CFPAC-1,CVCL_1119,Trimetrexate,treated,138
+plate14,smp_2770,HEC-1-A,CVCL_0293,Trimetrexate,treated,158
+plate14,smp_2770,HOP62,CVCL_1285,Trimetrexate,treated,178
+plate14,smp_2770,J82,CVCL_0359,Trimetrexate,treated,198
+plate14,smp_2770,KATO III,CVCL_0371,Trimetrexate,treated,218
+plate14,smp_2770,LOX-IMVI,CVCL_1381,Trimetrexate,treated,238
+plate14,smp_2770,LoVo,CVCL_0399,Trimetrexate,treated,258
+plate14,smp_2770,NCI-H1573,CVCL_1478,Trimetrexate,treated,278
+plate14,smp_2770,NCI-H23,CVCL_1547,Trimetrexate,treated,298
+plate14,smp_2770,NCI-H2347,CVCL_1550,Trimetrexate,treated,318
+plate14,smp_2770,NCI-H460,CVCL_0459,Trimetrexate,treated,338
+plate14,smp_2770,PANC-1,CVCL_0480,Trimetrexate,treated,358
+plate14,smp_2770,RKO,CVCL_0504,Trimetrexate,treated,378
+plate14,smp_2770,SW1417,CVCL_1717,Trimetrexate,treated,398
+plate14,smp_2770,SW480,CVCL_0546,Trimetrexate,treated,418
+plate14,smp_2771,A-172,CVCL_0131,Gemfibrozil,treated,26
+plate14,smp_2771,A498,CVCL_1056,Gemfibrozil,treated,46
+plate14,smp_2771,A549,CVCL_0023,Gemfibrozil,treated,66
+plate14,smp_2771,AsPC-1,CVCL_0152,Gemfibrozil,treated,86
+plate14,smp_2771,C32,CVCL_1097,Gemfibrozil,treated,106
+plate14,smp_2771,CFPAC-1,CVCL_1119,Gemfibrozil,treated,126
+plate14,smp_2771,HEC-1-A,CVCL_0293,Gemfibrozil,treated,146
+plate14,smp_2771,HOP62,CVCL_1285,Gemfibrozil,treated,166
+plate14,smp_2771,J82,CVCL_0359,Gemfibrozil,treated,186
+plate14,smp_2771,KATO III,CVCL_0371,Gemfibrozil,treated,206
+plate14,smp_2771,LOX-IMVI,CVCL_1381,Gemfibrozil,treated,226
+plate14,smp_2771,LoVo,CVCL_0399,Gemfibrozil,treated,246
+plate14,smp_2771,NCI-H1573,CVCL_1478,Gemfibrozil,treated,266
+plate14,smp_2771,NCI-H23,CVCL_1547,Gemfibrozil,treated,286
+plate14,smp_2771,NCI-H2347,CVCL_1550,Gemfibrozil,treated,306
+plate14,smp_2771,NCI-H460,CVCL_0459,Gemfibrozil,treated,326
+plate14,smp_2771,PANC-1,CVCL_0480,Gemfibrozil,treated,346
+plate14,smp_2771,RKO,CVCL_0504,Gemfibrozil,treated,366
+plate14,smp_2771,SW1417,CVCL_1717,Gemfibrozil,treated,386
+plate14,smp_2771,SW480,CVCL_0546,Gemfibrozil,treated,406
+plate14,smp_2802,A-172,CVCL_0131,Radotinib,treated,32
+plate14,smp_2802,A498,CVCL_1056,Radotinib,treated,52
+plate14,smp_2802,A549,CVCL_0023,Radotinib,treated,72
+plate14,smp_2802,AsPC-1,CVCL_0152,Radotinib,treated,92
+plate14,smp_2802,C32,CVCL_1097,Radotinib,treated,112
+plate14,smp_2802,CFPAC-1,CVCL_1119,Radotinib,treated,132
+plate14,smp_2802,HEC-1-A,CVCL_0293,Radotinib,treated,152
+plate14,smp_2802,HOP62,CVCL_1285,Radotinib,treated,172
+plate14,smp_2802,J82,CVCL_0359,Radotinib,treated,192
+plate14,smp_2802,KATO III,CVCL_0371,Radotinib,treated,212
+plate14,smp_2802,LOX-IMVI,CVCL_1381,Radotinib,treated,232
+plate14,smp_2802,LoVo,CVCL_0399,Radotinib,treated,252
+plate14,smp_2802,NCI-H1573,CVCL_1478,Radotinib,treated,272
+plate14,smp_2802,NCI-H23,CVCL_1547,Radotinib,treated,292
+plate14,smp_2802,NCI-H2347,CVCL_1550,Radotinib,treated,312
+plate14,smp_2802,NCI-H460,CVCL_0459,Radotinib,treated,332
+plate14,smp_2802,PANC-1,CVCL_0480,Radotinib,treated,352
+plate14,smp_2802,RKO,CVCL_0504,Radotinib,treated,372
+plate14,smp_2802,SW1417,CVCL_1717,Radotinib,treated,392
+plate14,smp_2802,SW480,CVCL_0546,Radotinib,treated,412
+plate14,smp_2804,A-172,CVCL_0131,Triclosan,treated,37
+plate14,smp_2804,A498,CVCL_1056,Triclosan,treated,57
+plate14,smp_2804,A549,CVCL_0023,Triclosan,treated,77
+plate14,smp_2804,AsPC-1,CVCL_0152,Triclosan,treated,97
+plate14,smp_2804,C32,CVCL_1097,Triclosan,treated,117
+plate14,smp_2804,CFPAC-1,CVCL_1119,Triclosan,treated,137
+plate14,smp_2804,HEC-1-A,CVCL_0293,Triclosan,treated,157
+plate14,smp_2804,HOP62,CVCL_1285,Triclosan,treated,177
+plate14,smp_2804,J82,CVCL_0359,Triclosan,treated,197
+plate14,smp_2804,KATO III,CVCL_0371,Triclosan,treated,217
+plate14,smp_2804,LOX-IMVI,CVCL_1381,Triclosan,treated,237
+plate14,smp_2804,LoVo,CVCL_0399,Triclosan,treated,257
+plate14,smp_2804,NCI-H1573,CVCL_1478,Triclosan,treated,277
+plate14,smp_2804,NCI-H23,CVCL_1547,Triclosan,treated,297
+plate14,smp_2804,NCI-H2347,CVCL_1550,Triclosan,treated,317
+plate14,smp_2804,NCI-H460,CVCL_0459,Triclosan,treated,337
+plate14,smp_2804,PANC-1,CVCL_0480,Triclosan,treated,357
+plate14,smp_2804,RKO,CVCL_0504,Triclosan,treated,377
+plate14,smp_2804,SW1417,CVCL_1717,Triclosan,treated,397
+plate14,smp_2804,SW480,CVCL_0546,Triclosan,treated,417
+plate14,smp_2805,A-172,CVCL_0131,Tucidinostat,treated,39
+plate14,smp_2805,A498,CVCL_1056,Tucidinostat,treated,59
+plate14,smp_2805,A549,CVCL_0023,Tucidinostat,treated,79
+plate14,smp_2805,AsPC-1,CVCL_0152,Tucidinostat,treated,99
+plate14,smp_2805,C32,CVCL_1097,Tucidinostat,treated,119
+plate14,smp_2805,CFPAC-1,CVCL_1119,Tucidinostat,treated,139
+plate14,smp_2805,HEC-1-A,CVCL_0293,Tucidinostat,treated,159
+plate14,smp_2805,HOP62,CVCL_1285,Tucidinostat,treated,179
+plate14,smp_2805,J82,CVCL_0359,Tucidinostat,treated,199
+plate14,smp_2805,KATO III,CVCL_0371,Tucidinostat,treated,219
+plate14,smp_2805,LOX-IMVI,CVCL_1381,Tucidinostat,treated,239
+plate14,smp_2805,LoVo,CVCL_0399,Tucidinostat,treated,259
+plate14,smp_2805,NCI-H1573,CVCL_1478,Tucidinostat,treated,279
+plate14,smp_2805,NCI-H23,CVCL_1547,Tucidinostat,treated,299
+plate14,smp_2805,NCI-H2347,CVCL_1550,Tucidinostat,treated,319
+plate14,smp_2805,NCI-H460,CVCL_0459,Tucidinostat,treated,339
+plate14,smp_2805,PANC-1,CVCL_0480,Tucidinostat,treated,359
+plate14,smp_2805,RKO,CVCL_0504,Tucidinostat,treated,379
+plate14,smp_2805,SW1417,CVCL_1717,Tucidinostat,treated,399
+plate14,smp_2805,SW480,CVCL_0546,Tucidinostat,treated,419
+plate14,smp_2809,A-172,CVCL_0131,Triamcinolone,treated,36
+plate14,smp_2809,A498,CVCL_1056,Triamcinolone,treated,56
+plate14,smp_2809,A549,CVCL_0023,Triamcinolone,treated,76
+plate14,smp_2809,AsPC-1,CVCL_0152,Triamcinolone,treated,96
+plate14,smp_2809,C32,CVCL_1097,Triamcinolone,treated,116
+plate14,smp_2809,CFPAC-1,CVCL_1119,Triamcinolone,treated,136
+plate14,smp_2809,HEC-1-A,CVCL_0293,Triamcinolone,treated,156
+plate14,smp_2809,HOP62,CVCL_1285,Triamcinolone,treated,176
+plate14,smp_2809,J82,CVCL_0359,Triamcinolone,treated,196
+plate14,smp_2809,KATO III,CVCL_0371,Triamcinolone,treated,216
+plate14,smp_2809,LOX-IMVI,CVCL_1381,Triamcinolone,treated,236
+plate14,smp_2809,LoVo,CVCL_0399,Triamcinolone,treated,256
+plate14,smp_2809,NCI-H1573,CVCL_1478,Triamcinolone,treated,276
+plate14,smp_2809,NCI-H23,CVCL_1547,Triamcinolone,treated,296
+plate14,smp_2809,NCI-H2347,CVCL_1550,Triamcinolone,treated,316
+plate14,smp_2809,NCI-H460,CVCL_0459,Triamcinolone,treated,336
+plate14,smp_2809,PANC-1,CVCL_0480,Triamcinolone,treated,356
+plate14,smp_2809,RKO,CVCL_0504,Triamcinolone,treated,376
+plate14,smp_2809,SW1417,CVCL_1717,Triamcinolone,treated,396
+plate14,smp_2809,SW480,CVCL_0546,Triamcinolone,treated,416
+plate14,smp_2816,A-172,CVCL_0131,Hexylresorcinol,treated,27
+plate14,smp_2816,A498,CVCL_1056,Hexylresorcinol,treated,47
+plate14,smp_2816,A549,CVCL_0023,Hexylresorcinol,treated,67
+plate14,smp_2816,AsPC-1,CVCL_0152,Hexylresorcinol,treated,87
+plate14,smp_2816,C32,CVCL_1097,Hexylresorcinol,treated,107
+plate14,smp_2816,CFPAC-1,CVCL_1119,Hexylresorcinol,treated,127
+plate14,smp_2816,HEC-1-A,CVCL_0293,Hexylresorcinol,treated,147
+plate14,smp_2816,HOP62,CVCL_1285,Hexylresorcinol,treated,167
+plate14,smp_2816,J82,CVCL_0359,Hexylresorcinol,treated,187
+plate14,smp_2816,KATO III,CVCL_0371,Hexylresorcinol,treated,207
+plate14,smp_2816,LOX-IMVI,CVCL_1381,Hexylresorcinol,treated,227
+plate14,smp_2816,LoVo,CVCL_0399,Hexylresorcinol,treated,247
+plate14,smp_2816,NCI-H1573,CVCL_1478,Hexylresorcinol,treated,267
+plate14,smp_2816,NCI-H23,CVCL_1547,Hexylresorcinol,treated,287
+plate14,smp_2816,NCI-H2347,CVCL_1550,Hexylresorcinol,treated,307
+plate14,smp_2816,NCI-H460,CVCL_0459,Hexylresorcinol,treated,327
+plate14,smp_2816,PANC-1,CVCL_0480,Hexylresorcinol,treated,347
+plate14,smp_2816,RKO,CVCL_0504,Hexylresorcinol,treated,367
+plate14,smp_2816,SW1417,CVCL_1717,Hexylresorcinol,treated,387
+plate14,smp_2816,SW480,CVCL_0546,Hexylresorcinol,treated,407
+plate14,smp_2820,A-172,CVCL_0131,Neratinib (maleate),treated,29
+plate14,smp_2820,A498,CVCL_1056,Neratinib (maleate),treated,49
+plate14,smp_2820,A549,CVCL_0023,Neratinib (maleate),treated,69
+plate14,smp_2820,AsPC-1,CVCL_0152,Neratinib (maleate),treated,89
+plate14,smp_2820,C32,CVCL_1097,Neratinib (maleate),treated,109
+plate14,smp_2820,CFPAC-1,CVCL_1119,Neratinib (maleate),treated,129
+plate14,smp_2820,HEC-1-A,CVCL_0293,Neratinib (maleate),treated,149
+plate14,smp_2820,HOP62,CVCL_1285,Neratinib (maleate),treated,169
+plate14,smp_2820,J82,CVCL_0359,Neratinib (maleate),treated,189
+plate14,smp_2820,KATO III,CVCL_0371,Neratinib (maleate),treated,209
+plate14,smp_2820,LOX-IMVI,CVCL_1381,Neratinib (maleate),treated,229
+plate14,smp_2820,LoVo,CVCL_0399,Neratinib (maleate),treated,249
+plate14,smp_2820,NCI-H1573,CVCL_1478,Neratinib (maleate),treated,269
+plate14,smp_2820,NCI-H23,CVCL_1547,Neratinib (maleate),treated,289
+plate14,smp_2820,NCI-H2347,CVCL_1550,Neratinib (maleate),treated,309
+plate14,smp_2820,NCI-H460,CVCL_0459,Neratinib (maleate),treated,329
+plate14,smp_2820,PANC-1,CVCL_0480,Neratinib (maleate),treated,349
+plate14,smp_2820,RKO,CVCL_0504,Neratinib (maleate),treated,369
+plate14,smp_2820,SW1417,CVCL_1717,Neratinib (maleate),treated,389
+plate14,smp_2820,SW480,CVCL_0546,Neratinib (maleate),treated,409
+plate14,smp_2825,A-172,CVCL_0131,Cloxacillin (sodium),treated,24
+plate14,smp_2825,A498,CVCL_1056,Cloxacillin (sodium),treated,44
+plate14,smp_2825,A549,CVCL_0023,Cloxacillin (sodium),treated,64
+plate14,smp_2825,AsPC-1,CVCL_0152,Cloxacillin (sodium),treated,84
+plate14,smp_2825,C32,CVCL_1097,Cloxacillin (sodium),treated,104
+plate14,smp_2825,CFPAC-1,CVCL_1119,Cloxacillin (sodium),treated,124
+plate14,smp_2825,HEC-1-A,CVCL_0293,Cloxacillin (sodium),treated,144
+plate14,smp_2825,HOP62,CVCL_1285,Cloxacillin (sodium),treated,164
+plate14,smp_2825,J82,CVCL_0359,Cloxacillin (sodium),treated,184
+plate14,smp_2825,KATO III,CVCL_0371,Cloxacillin (sodium),treated,204
+plate14,smp_2825,LOX-IMVI,CVCL_1381,Cloxacillin (sodium),treated,224
+plate14,smp_2825,LoVo,CVCL_0399,Cloxacillin (sodium),treated,244
+plate14,smp_2825,NCI-H1573,CVCL_1478,Cloxacillin (sodium),treated,264
+plate14,smp_2825,NCI-H23,CVCL_1547,Cloxacillin (sodium),treated,284
+plate14,smp_2825,NCI-H2347,CVCL_1550,Cloxacillin (sodium),treated,304
+plate14,smp_2825,NCI-H460,CVCL_0459,Cloxacillin (sodium),treated,324
+plate14,smp_2825,PANC-1,CVCL_0480,Cloxacillin (sodium),treated,344
+plate14,smp_2825,RKO,CVCL_0504,Cloxacillin (sodium),treated,364
+plate14,smp_2825,SW1417,CVCL_1717,Cloxacillin (sodium),treated,384
+plate14,smp_2825,SW480,CVCL_0546,Cloxacillin (sodium),treated,404
+plate14,smp_2826,A-172,CVCL_0131,Artesunate,treated,21
+plate14,smp_2826,A498,CVCL_1056,Artesunate,treated,41
+plate14,smp_2826,A549,CVCL_0023,Artesunate,treated,61
+plate14,smp_2826,AsPC-1,CVCL_0152,Artesunate,treated,81
+plate14,smp_2826,C32,CVCL_1097,Artesunate,treated,101
+plate14,smp_2826,CFPAC-1,CVCL_1119,Artesunate,treated,121
+plate14,smp_2826,HEC-1-A,CVCL_0293,Artesunate,treated,141
+plate14,smp_2826,HOP62,CVCL_1285,Artesunate,treated,161
+plate14,smp_2826,J82,CVCL_0359,Artesunate,treated,181
+plate14,smp_2826,KATO III,CVCL_0371,Artesunate,treated,201
+plate14,smp_2826,LOX-IMVI,CVCL_1381,Artesunate,treated,221
+plate14,smp_2826,LoVo,CVCL_0399,Artesunate,treated,241
+plate14,smp_2826,NCI-H1573,CVCL_1478,Artesunate,treated,261
+plate14,smp_2826,NCI-H23,CVCL_1547,Artesunate,treated,281
+plate14,smp_2826,NCI-H2347,CVCL_1550,Artesunate,treated,301
+plate14,smp_2826,NCI-H460,CVCL_0459,Artesunate,treated,321
+plate14,smp_2826,PANC-1,CVCL_0480,Artesunate,treated,341
+plate14,smp_2826,RKO,CVCL_0504,Artesunate,treated,361
+plate14,smp_2826,SW1417,CVCL_1717,Artesunate,treated,381
+plate14,smp_2826,SW480,CVCL_0546,Artesunate,treated,401
+plate14,smp_2831,A-172,CVCL_0131,Gallic acid,treated,25
+plate14,smp_2831,A498,CVCL_1056,Gallic acid,treated,45
+plate14,smp_2831,A549,CVCL_0023,Gallic acid,treated,65
+plate14,smp_2831,AsPC-1,CVCL_0152,Gallic acid,treated,85
+plate14,smp_2831,C32,CVCL_1097,Gallic acid,treated,105
+plate14,smp_2831,CFPAC-1,CVCL_1119,Gallic acid,treated,125
+plate14,smp_2831,HEC-1-A,CVCL_0293,Gallic acid,treated,145
+plate14,smp_2831,HOP62,CVCL_1285,Gallic acid,treated,165
+plate14,smp_2831,J82,CVCL_0359,Gallic acid,treated,185
+plate14,smp_2831,KATO III,CVCL_0371,Gallic acid,treated,205
+plate14,smp_2831,LOX-IMVI,CVCL_1381,Gallic acid,treated,225
+plate14,smp_2831,LoVo,CVCL_0399,Gallic acid,treated,245
+plate14,smp_2831,NCI-H1573,CVCL_1478,Gallic acid,treated,265
+plate14,smp_2831,NCI-H23,CVCL_1547,Gallic acid,treated,285
+plate14,smp_2831,NCI-H2347,CVCL_1550,Gallic acid,treated,305
+plate14,smp_2831,NCI-H460,CVCL_0459,Gallic acid,treated,325
+plate14,smp_2831,PANC-1,CVCL_0480,Gallic acid,treated,345
+plate14,smp_2831,RKO,CVCL_0504,Gallic acid,treated,365
+plate14,smp_2831,SW1417,CVCL_1717,Gallic acid,treated,385
+plate14,smp_2831,SW480,CVCL_0546,Gallic acid,treated,405
+plate14,smp_2832,A-172,CVCL_0131,Lipoic acid,treated,28
+plate14,smp_2832,A498,CVCL_1056,Lipoic acid,treated,48
+plate14,smp_2832,A549,CVCL_0023,Lipoic acid,treated,68
+plate14,smp_2832,AsPC-1,CVCL_0152,Lipoic acid,treated,88
+plate14,smp_2832,C32,CVCL_1097,Lipoic acid,treated,108
+plate14,smp_2832,CFPAC-1,CVCL_1119,Lipoic acid,treated,128
+plate14,smp_2832,HEC-1-A,CVCL_0293,Lipoic acid,treated,148
+plate14,smp_2832,HOP62,CVCL_1285,Lipoic acid,treated,168
+plate14,smp_2832,J82,CVCL_0359,Lipoic acid,treated,188
+plate14,smp_2832,KATO III,CVCL_0371,Lipoic acid,treated,208
+plate14,smp_2832,LOX-IMVI,CVCL_1381,Lipoic acid,treated,228
+plate14,smp_2832,LoVo,CVCL_0399,Lipoic acid,treated,248
+plate14,smp_2832,NCI-H1573,CVCL_1478,Lipoic acid,treated,268
+plate14,smp_2832,NCI-H23,CVCL_1547,Lipoic acid,treated,288
+plate14,smp_2832,NCI-H2347,CVCL_1550,Lipoic acid,treated,308
+plate14,smp_2832,NCI-H460,CVCL_0459,Lipoic acid,treated,328
+plate14,smp_2832,PANC-1,CVCL_0480,Lipoic acid,treated,348
+plate14,smp_2832,RKO,CVCL_0504,Lipoic acid,treated,368
+plate14,smp_2832,SW1417,CVCL_1717,Lipoic acid,treated,388
+plate14,smp_2832,SW480,CVCL_0546,Lipoic acid,treated,408
+plate14,smp_2835,A-172,CVCL_0131,Clonidine (hydrochloride),treated,23
+plate14,smp_2835,A498,CVCL_1056,Clonidine (hydrochloride),treated,43
+plate14,smp_2835,A549,CVCL_0023,Clonidine (hydrochloride),treated,63
+plate14,smp_2835,AsPC-1,CVCL_0152,Clonidine (hydrochloride),treated,83
+plate14,smp_2835,C32,CVCL_1097,Clonidine (hydrochloride),treated,103
+plate14,smp_2835,CFPAC-1,CVCL_1119,Clonidine (hydrochloride),treated,123
+plate14,smp_2835,HEC-1-A,CVCL_0293,Clonidine (hydrochloride),treated,143
+plate14,smp_2835,HOP62,CVCL_1285,Clonidine (hydrochloride),treated,163
+plate14,smp_2835,J82,CVCL_0359,Clonidine (hydrochloride),treated,183
+plate14,smp_2835,KATO III,CVCL_0371,Clonidine (hydrochloride),treated,203
+plate14,smp_2835,LOX-IMVI,CVCL_1381,Clonidine (hydrochloride),treated,223
+plate14,smp_2835,LoVo,CVCL_0399,Clonidine (hydrochloride),treated,243
+plate14,smp_2835,NCI-H1573,CVCL_1478,Clonidine (hydrochloride),treated,263
+plate14,smp_2835,NCI-H23,CVCL_1547,Clonidine (hydrochloride),treated,283
+plate14,smp_2835,NCI-H2347,CVCL_1550,Clonidine (hydrochloride),treated,303
+plate14,smp_2835,NCI-H460,CVCL_0459,Clonidine (hydrochloride),treated,323
+plate14,smp_2835,PANC-1,CVCL_0480,Clonidine (hydrochloride),treated,343
+plate14,smp_2835,RKO,CVCL_0504,Clonidine (hydrochloride),treated,363
+plate14,smp_2835,SW1417,CVCL_1717,Clonidine (hydrochloride),treated,383
+plate14,smp_2835,SW480,CVCL_0546,Clonidine (hydrochloride),treated,403
+plate6,smp_2069,A-172,CVCL_0131,DMSO_TF,control,420
+plate6,smp_2069,A498,CVCL_1056,DMSO_TF,control,421
+plate6,smp_2069,A549,CVCL_0023,DMSO_TF,control,422
+plate6,smp_2069,AsPC-1,CVCL_0152,DMSO_TF,control,423
+plate6,smp_2069,C32,CVCL_1097,DMSO_TF,control,424
+plate6,smp_2069,CFPAC-1,CVCL_1119,DMSO_TF,control,425
+plate6,smp_2069,HEC-1-A,CVCL_0293,DMSO_TF,control,426
+plate6,smp_2069,HOP62,CVCL_1285,DMSO_TF,control,427
+plate6,smp_2069,J82,CVCL_0359,DMSO_TF,control,428
+plate6,smp_2069,KATO III,CVCL_0371,DMSO_TF,control,429
+plate6,smp_2069,LOX-IMVI,CVCL_1381,DMSO_TF,control,430
+plate6,smp_2069,LoVo,CVCL_0399,DMSO_TF,control,431
+plate6,smp_2069,NCI-H1573,CVCL_1478,DMSO_TF,control,432
+plate6,smp_2069,NCI-H23,CVCL_1547,DMSO_TF,control,433
+plate6,smp_2069,NCI-H2347,CVCL_1550,DMSO_TF,control,434
+plate6,smp_2069,NCI-H460,CVCL_0459,DMSO_TF,control,435
+plate6,smp_2069,PANC-1,CVCL_0480,DMSO_TF,control,436
+plate6,smp_2069,RKO,CVCL_0504,DMSO_TF,control,437
+plate6,smp_2069,SW1417,CVCL_1717,DMSO_TF,control,438
+plate6,smp_2069,SW480,CVCL_0546,DMSO_TF,control,439
+plate6,smp_2070,A-172,CVCL_0131,DMSO_TF,control,420
+plate6,smp_2070,A498,CVCL_1056,DMSO_TF,control,421
+plate6,smp_2070,A549,CVCL_0023,DMSO_TF,control,422
+plate6,smp_2070,AsPC-1,CVCL_0152,DMSO_TF,control,423
+plate6,smp_2070,C32,CVCL_1097,DMSO_TF,control,424
+plate6,smp_2070,CFPAC-1,CVCL_1119,DMSO_TF,control,425
+plate6,smp_2070,HEC-1-A,CVCL_0293,DMSO_TF,control,426
+plate6,smp_2070,HOP62,CVCL_1285,DMSO_TF,control,427
+plate6,smp_2070,J82,CVCL_0359,DMSO_TF,control,428
+plate6,smp_2070,KATO III,CVCL_0371,DMSO_TF,control,429
+plate6,smp_2070,LOX-IMVI,CVCL_1381,DMSO_TF,control,430
+plate6,smp_2070,LoVo,CVCL_0399,DMSO_TF,control,431
+plate6,smp_2070,NCI-H1573,CVCL_1478,DMSO_TF,control,432
+plate6,smp_2070,NCI-H23,CVCL_1547,DMSO_TF,control,433
+plate6,smp_2070,NCI-H2347,CVCL_1550,DMSO_TF,control,434
+plate6,smp_2070,NCI-H460,CVCL_0459,DMSO_TF,control,435
+plate6,smp_2070,PANC-1,CVCL_0480,DMSO_TF,control,436
+plate6,smp_2070,RKO,CVCL_0504,DMSO_TF,control,437
+plate6,smp_2070,SW1417,CVCL_1717,DMSO_TF,control,438
+plate6,smp_2070,SW480,CVCL_0546,DMSO_TF,control,439
+plate14,smp_2837,A-172,CVCL_0131,DMSO_TF,control,0
+plate14,smp_2837,A498,CVCL_1056,DMSO_TF,control,1
+plate14,smp_2837,A549,CVCL_0023,DMSO_TF,control,2
+plate14,smp_2837,AsPC-1,CVCL_0152,DMSO_TF,control,3
+plate14,smp_2837,C32,CVCL_1097,DMSO_TF,control,4
+plate14,smp_2837,CFPAC-1,CVCL_1119,DMSO_TF,control,5
+plate14,smp_2837,HEC-1-A,CVCL_0293,DMSO_TF,control,6
+plate14,smp_2837,HOP62,CVCL_1285,DMSO_TF,control,7
+plate14,smp_2837,J82,CVCL_0359,DMSO_TF,control,8
+plate14,smp_2837,KATO III,CVCL_0371,DMSO_TF,control,9
+plate14,smp_2837,LOX-IMVI,CVCL_1381,DMSO_TF,control,10
+plate14,smp_2837,LoVo,CVCL_0399,DMSO_TF,control,11
+plate14,smp_2837,NCI-H1573,CVCL_1478,DMSO_TF,control,12
+plate14,smp_2837,NCI-H23,CVCL_1547,DMSO_TF,control,13
+plate14,smp_2837,NCI-H2347,CVCL_1550,DMSO_TF,control,14
+plate14,smp_2837,NCI-H460,CVCL_0459,DMSO_TF,control,15
+plate14,smp_2837,PANC-1,CVCL_0480,DMSO_TF,control,16
+plate14,smp_2837,RKO,CVCL_0504,DMSO_TF,control,17
+plate14,smp_2837,SW1417,CVCL_1717,DMSO_TF,control,18
+plate14,smp_2837,SW480,CVCL_0546,DMSO_TF,control,19
+plate14,smp_2838,A-172,CVCL_0131,DMSO_TF,control,0
+plate14,smp_2838,A498,CVCL_1056,DMSO_TF,control,1
+plate14,smp_2838,A549,CVCL_0023,DMSO_TF,control,2
+plate14,smp_2838,AsPC-1,CVCL_0152,DMSO_TF,control,3
+plate14,smp_2838,C32,CVCL_1097,DMSO_TF,control,4
+plate14,smp_2838,CFPAC-1,CVCL_1119,DMSO_TF,control,5
+plate14,smp_2838,HEC-1-A,CVCL_0293,DMSO_TF,control,6
+plate14,smp_2838,HOP62,CVCL_1285,DMSO_TF,control,7
+plate14,smp_2838,J82,CVCL_0359,DMSO_TF,control,8
+plate14,smp_2838,KATO III,CVCL_0371,DMSO_TF,control,9
+plate14,smp_2838,LOX-IMVI,CVCL_1381,DMSO_TF,control,10
+plate14,smp_2838,LoVo,CVCL_0399,DMSO_TF,control,11
+plate14,smp_2838,NCI-H1573,CVCL_1478,DMSO_TF,control,12
+plate14,smp_2838,NCI-H23,CVCL_1547,DMSO_TF,control,13
+plate14,smp_2838,NCI-H2347,CVCL_1550,DMSO_TF,control,14
+plate14,smp_2838,NCI-H460,CVCL_0459,DMSO_TF,control,15
+plate14,smp_2838,PANC-1,CVCL_0480,DMSO_TF,control,16
+plate14,smp_2838,RKO,CVCL_0504,DMSO_TF,control,17
+plate14,smp_2838,SW1417,CVCL_1717,DMSO_TF,control,18
+plate14,smp_2838,SW480,CVCL_0546,DMSO_TF,control,19

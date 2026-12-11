@@ -1,0 +1,22 @@
+{
+  "ITERATIVE_PLAN.csv": "2d4eab98b957dd68007eb6829badc79191b86b595d11d64ad4bedcb277f32922",
+  "PARAMETERS.json": "e7ac31269203633b9ac84e5286391999d2f95690a4dd5d449f618cbf4b9ca7eb",
+  "SPLIT_MANIFEST.json": "9dfc8b6110968f67562d8245a864fe5074c7b63df8123730fb4b1a46bc0bbcec",
+  "architecture.json": "d894054de2d4a571e9365fd3a9c0fe51622d0ee1db245b83f176db98d4caeb48",
+  "bank_config.csv": "ce4e945204dc1ea4869f8079dcfa6ae8d9de408fbdb995501a134b995322b956",
+  "bank_groups.csv": "c8b9edb0524a0325ee1742e004ac13fa88f8f29098c81e2366ee1d78a125fe1e",
+  "batch_allocations.csv": "e34c41a2363e7325cb18b926341a5346bb19cbd28994cfd6d6e6b256f9015502",
+  "batch_catalog.csv": "d95c1cc8fe0d262e156d075c944ea482d6684af056355c519a603dd34da1829c",
+  "chemical_basis.csv": "3094b18762a74fd8ce129d5028b3d1029175e83b1ce43622fe4dfd2f3a7d940c",
+  "conditions.csv": "352dbff072b9d866ebb97337ed074da2535b55bbf6376593f573606db102abec",
+  "encoder_genes.csv": "f285c54df32dca14ebfcc5be4f5e04eb8c2222364df8c45a3f48126e5c71f49f",
+  "expected_uid_sets.json": "92974d1e1b3b5ef13b7f21816c1649b0084f734d03a33f58da6b57df89b6cae2",
+  "genes.csv": "e3290398c1dff518829f479d9a7be782801d0c9bcd133577dec7128dfb861cc4",
+  "inherited_evaluation_groups.csv": "92c6f8d797352f5dc19229746605d4389a4ed2c7aa976cca05eb84cfc517cc9c",
+  "inherited_evaluation_verified.json": "3da9b6ba2fa0f160cc41608e6ed3d2f50d7428635064ea0294cb185e16e072aa",
+  "legacy_pairs.csv": "3867234cd869a968c17427d186e1d36a17c3738512e149b47b73fa2a25dcd382",
+  "pilot_pairs.csv": "bc5e5dbd6feb3a7c9223163292ccfcd0ba3a366de7da45829eaa007ab940d424",
+  "policy_covariates.csv": "ee6efc084cc375e3cfb17798d4185e17c4acae579a952739e3b4882be6d42723",
+  "protocol.json": "1053565e353e967ec52570451e3af7d209d3634b77f3ac47d422bf694b2e58f4",
+  "sampled_groups.csv": "0ff4688aef8513b18929b99e3a991850a0c75b05be442c90f65bf891dea3f7ca"
+}

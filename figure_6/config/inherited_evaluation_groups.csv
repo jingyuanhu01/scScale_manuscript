@@ -1,0 +1,677 @@
+alternate_pair_id,plate,sample,cell_name,cell_line,drug
+60,plate6,smp_1991,C-33 A,CVCL_1094,(R)-Verapamil (hydrochloride)
+61,plate6,smp_2058,C-33 A,CVCL_1094,Artesunate
+62,plate6,smp_1976,C-33 A,CVCL_1094,Chlorhexidine (diacetate)
+63,plate6,smp_2067,C-33 A,CVCL_1094,Clonidine (hydrochloride)
+64,plate6,smp_2057,C-33 A,CVCL_1094,Cloxacillin (sodium)
+65,plate6,smp_2063,C-33 A,CVCL_1094,Gallic acid
+66,plate6,smp_2003,C-33 A,CVCL_1094,Gemfibrozil
+67,plate6,smp_2048,C-33 A,CVCL_1094,Hexylresorcinol
+68,plate6,smp_2064,C-33 A,CVCL_1094,Lipoic acid
+69,plate6,smp_2052,C-33 A,CVCL_1094,Neratinib (maleate)
+70,plate6,smp_1982,C-33 A,CVCL_1094,Pasireotide (acetate)
+71,plate6,smp_2000,C-33 A,CVCL_1094,Quinestrol
+72,plate6,smp_2034,C-33 A,CVCL_1094,Radotinib
+73,plate6,smp_1979,C-33 A,CVCL_1094,Retinoic acid
+74,plate6,smp_1983,C-33 A,CVCL_1094,Riluzole hydrochloride
+75,plate6,smp_1994,C-33 A,CVCL_1094,Temsirolimus
+76,plate6,smp_2041,C-33 A,CVCL_1094,Triamcinolone
+77,plate6,smp_2036,C-33 A,CVCL_1094,Triclosan
+78,plate6,smp_2002,C-33 A,CVCL_1094,Trimetrexate
+79,plate6,smp_2037,C-33 A,CVCL_1094,Tucidinostat
+100,plate6,smp_1991,HT-29,CVCL_0320,(R)-Verapamil (hydrochloride)
+101,plate6,smp_2058,HT-29,CVCL_0320,Artesunate
+102,plate6,smp_1976,HT-29,CVCL_0320,Chlorhexidine (diacetate)
+103,plate6,smp_2067,HT-29,CVCL_0320,Clonidine (hydrochloride)
+104,plate6,smp_2057,HT-29,CVCL_0320,Cloxacillin (sodium)
+105,plate6,smp_2063,HT-29,CVCL_0320,Gallic acid
+106,plate6,smp_2003,HT-29,CVCL_0320,Gemfibrozil
+107,plate6,smp_2048,HT-29,CVCL_0320,Hexylresorcinol
+108,plate6,smp_2064,HT-29,CVCL_0320,Lipoic acid
+109,plate6,smp_2052,HT-29,CVCL_0320,Neratinib (maleate)
+110,plate6,smp_1982,HT-29,CVCL_0320,Pasireotide (acetate)
+111,plate6,smp_2000,HT-29,CVCL_0320,Quinestrol
+112,plate6,smp_2034,HT-29,CVCL_0320,Radotinib
+113,plate6,smp_1979,HT-29,CVCL_0320,Retinoic acid
+114,plate6,smp_1983,HT-29,CVCL_0320,Riluzole hydrochloride
+115,plate6,smp_1994,HT-29,CVCL_0320,Temsirolimus
+116,plate6,smp_2041,HT-29,CVCL_0320,Triamcinolone
+117,plate6,smp_2036,HT-29,CVCL_0320,Triclosan
+118,plate6,smp_2002,HT-29,CVCL_0320,Trimetrexate
+119,plate6,smp_2037,HT-29,CVCL_0320,Tucidinostat
+140,plate6,smp_1991,HepG2/C3A,CVCL_1098,(R)-Verapamil (hydrochloride)
+141,plate6,smp_2058,HepG2/C3A,CVCL_1098,Artesunate
+142,plate6,smp_1976,HepG2/C3A,CVCL_1098,Chlorhexidine (diacetate)
+143,plate6,smp_2067,HepG2/C3A,CVCL_1098,Clonidine (hydrochloride)
+144,plate6,smp_2057,HepG2/C3A,CVCL_1098,Cloxacillin (sodium)
+145,plate6,smp_2063,HepG2/C3A,CVCL_1098,Gallic acid
+146,plate6,smp_2003,HepG2/C3A,CVCL_1098,Gemfibrozil
+147,plate6,smp_2048,HepG2/C3A,CVCL_1098,Hexylresorcinol
+148,plate6,smp_2064,HepG2/C3A,CVCL_1098,Lipoic acid
+149,plate6,smp_2052,HepG2/C3A,CVCL_1098,Neratinib (maleate)
+150,plate6,smp_1982,HepG2/C3A,CVCL_1098,Pasireotide (acetate)
+151,plate6,smp_2000,HepG2/C3A,CVCL_1098,Quinestrol
+152,plate6,smp_2034,HepG2/C3A,CVCL_1098,Radotinib
+153,plate6,smp_1979,HepG2/C3A,CVCL_1098,Retinoic acid
+154,plate6,smp_1983,HepG2/C3A,CVCL_1098,Riluzole hydrochloride
+155,plate6,smp_1994,HepG2/C3A,CVCL_1098,Temsirolimus
+156,plate6,smp_2041,HepG2/C3A,CVCL_1098,Triamcinolone
+157,plate6,smp_2036,HepG2/C3A,CVCL_1098,Triclosan
+158,plate6,smp_2002,HepG2/C3A,CVCL_1098,Trimetrexate
+159,plate6,smp_2037,HepG2/C3A,CVCL_1098,Tucidinostat
+180,plate6,smp_1991,NCI-H1792,CVCL_1495,(R)-Verapamil (hydrochloride)
+181,plate6,smp_2058,NCI-H1792,CVCL_1495,Artesunate
+182,plate6,smp_1976,NCI-H1792,CVCL_1495,Chlorhexidine (diacetate)
+183,plate6,smp_2067,NCI-H1792,CVCL_1495,Clonidine (hydrochloride)
+184,plate6,smp_2057,NCI-H1792,CVCL_1495,Cloxacillin (sodium)
+185,plate6,smp_2063,NCI-H1792,CVCL_1495,Gallic acid
+186,plate6,smp_2003,NCI-H1792,CVCL_1495,Gemfibrozil
+187,plate6,smp_2048,NCI-H1792,CVCL_1495,Hexylresorcinol
+188,plate6,smp_2064,NCI-H1792,CVCL_1495,Lipoic acid
+189,plate6,smp_2052,NCI-H1792,CVCL_1495,Neratinib (maleate)
+190,plate6,smp_1982,NCI-H1792,CVCL_1495,Pasireotide (acetate)
+191,plate6,smp_2000,NCI-H1792,CVCL_1495,Quinestrol
+192,plate6,smp_2034,NCI-H1792,CVCL_1495,Radotinib
+193,plate6,smp_1979,NCI-H1792,CVCL_1495,Retinoic acid
+194,plate6,smp_1983,NCI-H1792,CVCL_1495,Riluzole hydrochloride
+195,plate6,smp_1994,NCI-H1792,CVCL_1495,Temsirolimus
+196,plate6,smp_2041,NCI-H1792,CVCL_1495,Triamcinolone
+197,plate6,smp_2036,NCI-H1792,CVCL_1495,Triclosan
+198,plate6,smp_2002,NCI-H1792,CVCL_1495,Trimetrexate
+199,plate6,smp_2037,NCI-H1792,CVCL_1495,Tucidinostat
+200,plate6,smp_1991,NCI-H2030,CVCL_1517,(R)-Verapamil (hydrochloride)
+201,plate6,smp_2058,NCI-H2030,CVCL_1517,Artesunate
+202,plate6,smp_1976,NCI-H2030,CVCL_1517,Chlorhexidine (diacetate)
+203,plate6,smp_2067,NCI-H2030,CVCL_1517,Clonidine (hydrochloride)
+204,plate6,smp_2057,NCI-H2030,CVCL_1517,Cloxacillin (sodium)
+205,plate6,smp_2063,NCI-H2030,CVCL_1517,Gallic acid
+206,plate6,smp_2003,NCI-H2030,CVCL_1517,Gemfibrozil
+207,plate6,smp_2048,NCI-H2030,CVCL_1517,Hexylresorcinol
+208,plate6,smp_2064,NCI-H2030,CVCL_1517,Lipoic acid
+209,plate6,smp_2052,NCI-H2030,CVCL_1517,Neratinib (maleate)
+210,plate6,smp_1982,NCI-H2030,CVCL_1517,Pasireotide (acetate)
+211,plate6,smp_2000,NCI-H2030,CVCL_1517,Quinestrol
+212,plate6,smp_2034,NCI-H2030,CVCL_1517,Radotinib
+213,plate6,smp_1979,NCI-H2030,CVCL_1517,Retinoic acid
+214,plate6,smp_1983,NCI-H2030,CVCL_1517,Riluzole hydrochloride
+215,plate6,smp_1994,NCI-H2030,CVCL_1517,Temsirolimus
+216,plate6,smp_2041,NCI-H2030,CVCL_1517,Triamcinolone
+217,plate6,smp_2036,NCI-H2030,CVCL_1517,Triclosan
+218,plate6,smp_2002,NCI-H2030,CVCL_1517,Trimetrexate
+219,plate6,smp_2037,NCI-H2030,CVCL_1517,Tucidinostat
+240,plate6,smp_1991,RPMI-7951,CVCL_1666,(R)-Verapamil (hydrochloride)
+241,plate6,smp_2058,RPMI-7951,CVCL_1666,Artesunate
+242,plate6,smp_1976,RPMI-7951,CVCL_1666,Chlorhexidine (diacetate)
+243,plate6,smp_2067,RPMI-7951,CVCL_1666,Clonidine (hydrochloride)
+244,plate6,smp_2057,RPMI-7951,CVCL_1666,Cloxacillin (sodium)
+245,plate6,smp_2063,RPMI-7951,CVCL_1666,Gallic acid
+246,plate6,smp_2003,RPMI-7951,CVCL_1666,Gemfibrozil
+247,plate6,smp_2048,RPMI-7951,CVCL_1666,Hexylresorcinol
+248,plate6,smp_2064,RPMI-7951,CVCL_1666,Lipoic acid
+249,plate6,smp_2052,RPMI-7951,CVCL_1666,Neratinib (maleate)
+250,plate6,smp_1982,RPMI-7951,CVCL_1666,Pasireotide (acetate)
+251,plate6,smp_2000,RPMI-7951,CVCL_1666,Quinestrol
+252,plate6,smp_2034,RPMI-7951,CVCL_1666,Radotinib
+253,plate6,smp_1979,RPMI-7951,CVCL_1666,Retinoic acid
+254,plate6,smp_1983,RPMI-7951,CVCL_1666,Riluzole hydrochloride
+255,plate6,smp_1994,RPMI-7951,CVCL_1666,Temsirolimus
+256,plate6,smp_2041,RPMI-7951,CVCL_1666,Triamcinolone
+257,plate6,smp_2036,RPMI-7951,CVCL_1666,Triclosan
+258,plate6,smp_2002,RPMI-7951,CVCL_1666,Trimetrexate
+259,plate6,smp_2037,RPMI-7951,CVCL_1666,Tucidinostat
+280,plate6,smp_1991,SHP-77,CVCL_1693,(R)-Verapamil (hydrochloride)
+281,plate6,smp_2058,SHP-77,CVCL_1693,Artesunate
+282,plate6,smp_1976,SHP-77,CVCL_1693,Chlorhexidine (diacetate)
+283,plate6,smp_2067,SHP-77,CVCL_1693,Clonidine (hydrochloride)
+284,plate6,smp_2057,SHP-77,CVCL_1693,Cloxacillin (sodium)
+285,plate6,smp_2063,SHP-77,CVCL_1693,Gallic acid
+286,plate6,smp_2003,SHP-77,CVCL_1693,Gemfibrozil
+287,plate6,smp_2048,SHP-77,CVCL_1693,Hexylresorcinol
+288,plate6,smp_2064,SHP-77,CVCL_1693,Lipoic acid
+289,plate6,smp_2052,SHP-77,CVCL_1693,Neratinib (maleate)
+290,plate6,smp_1982,SHP-77,CVCL_1693,Pasireotide (acetate)
+291,plate6,smp_2000,SHP-77,CVCL_1693,Quinestrol
+292,plate6,smp_2034,SHP-77,CVCL_1693,Radotinib
+293,plate6,smp_1979,SHP-77,CVCL_1693,Retinoic acid
+294,plate6,smp_1983,SHP-77,CVCL_1693,Riluzole hydrochloride
+295,plate6,smp_1994,SHP-77,CVCL_1693,Temsirolimus
+296,plate6,smp_2041,SHP-77,CVCL_1693,Triamcinolone
+297,plate6,smp_2036,SHP-77,CVCL_1693,Triclosan
+298,plate6,smp_2002,SHP-77,CVCL_1693,Trimetrexate
+299,plate6,smp_2037,SHP-77,CVCL_1693,Tucidinostat
+340,plate6,smp_1991,SK-MEL-2,CVCL_0069,(R)-Verapamil (hydrochloride)
+341,plate6,smp_2058,SK-MEL-2,CVCL_0069,Artesunate
+342,plate6,smp_1976,SK-MEL-2,CVCL_0069,Chlorhexidine (diacetate)
+343,plate6,smp_2067,SK-MEL-2,CVCL_0069,Clonidine (hydrochloride)
+344,plate6,smp_2057,SK-MEL-2,CVCL_0069,Cloxacillin (sodium)
+345,plate6,smp_2063,SK-MEL-2,CVCL_0069,Gallic acid
+346,plate6,smp_2003,SK-MEL-2,CVCL_0069,Gemfibrozil
+347,plate6,smp_2048,SK-MEL-2,CVCL_0069,Hexylresorcinol
+348,plate6,smp_2064,SK-MEL-2,CVCL_0069,Lipoic acid
+349,plate6,smp_2052,SK-MEL-2,CVCL_0069,Neratinib (maleate)
+350,plate6,smp_1982,SK-MEL-2,CVCL_0069,Pasireotide (acetate)
+351,plate6,smp_2000,SK-MEL-2,CVCL_0069,Quinestrol
+352,plate6,smp_2034,SK-MEL-2,CVCL_0069,Radotinib
+353,plate6,smp_1979,SK-MEL-2,CVCL_0069,Retinoic acid
+354,plate6,smp_1983,SK-MEL-2,CVCL_0069,Riluzole hydrochloride
+355,plate6,smp_1994,SK-MEL-2,CVCL_0069,Temsirolimus
+356,plate6,smp_2041,SK-MEL-2,CVCL_0069,Triamcinolone
+357,plate6,smp_2036,SK-MEL-2,CVCL_0069,Triclosan
+358,plate6,smp_2002,SK-MEL-2,CVCL_0069,Trimetrexate
+359,plate6,smp_2037,SK-MEL-2,CVCL_0069,Tucidinostat
+403,plate6,smp_1980,C-33 A,CVCL_1094,Cysteamine (hydrochloride)
+405,plate6,smp_1980,HT-29,CVCL_0320,Cysteamine (hydrochloride)
+407,plate6,smp_1980,HepG2/C3A,CVCL_1098,Cysteamine (hydrochloride)
+409,plate6,smp_1980,NCI-H1792,CVCL_1495,Cysteamine (hydrochloride)
+410,plate6,smp_1980,NCI-H2030,CVCL_1517,Cysteamine (hydrochloride)
+412,plate6,smp_1980,RPMI-7951,CVCL_1666,Cysteamine (hydrochloride)
+414,plate6,smp_1980,SHP-77,CVCL_1693,Cysteamine (hydrochloride)
+417,plate6,smp_1980,SK-MEL-2,CVCL_0069,Cysteamine (hydrochloride)
+423,plate6,smp_2062,C-33 A,CVCL_1094,Adenine
+425,plate6,smp_2062,HT-29,CVCL_0320,Adenine
+427,plate6,smp_2062,HepG2/C3A,CVCL_1098,Adenine
+429,plate6,smp_2062,NCI-H1792,CVCL_1495,Adenine
+430,plate6,smp_2062,NCI-H2030,CVCL_1517,Adenine
+432,plate6,smp_2062,RPMI-7951,CVCL_1666,Adenine
+434,plate6,smp_2062,SHP-77,CVCL_1693,Adenine
+437,plate6,smp_2062,SK-MEL-2,CVCL_0069,Adenine
+443,plate6,smp_2042,C-33 A,CVCL_1094,Olanzapine
+445,plate6,smp_2042,HT-29,CVCL_0320,Olanzapine
+447,plate6,smp_2042,HepG2/C3A,CVCL_1098,Olanzapine
+449,plate6,smp_2042,NCI-H1792,CVCL_1495,Olanzapine
+450,plate6,smp_2042,NCI-H2030,CVCL_1517,Olanzapine
+452,plate6,smp_2042,RPMI-7951,CVCL_1666,Olanzapine
+454,plate6,smp_2042,SHP-77,CVCL_1693,Olanzapine
+457,plate6,smp_2042,SK-MEL-2,CVCL_0069,Olanzapine
+463,plate6,smp_2020,C-33 A,CVCL_1094,Lenalidomide (hemihydrate)
+465,plate6,smp_2020,HT-29,CVCL_0320,Lenalidomide (hemihydrate)
+467,plate6,smp_2020,HepG2/C3A,CVCL_1098,Lenalidomide (hemihydrate)
+469,plate6,smp_2020,NCI-H1792,CVCL_1495,Lenalidomide (hemihydrate)
+470,plate6,smp_2020,NCI-H2030,CVCL_1517,Lenalidomide (hemihydrate)
+472,plate6,smp_2020,RPMI-7951,CVCL_1666,Lenalidomide (hemihydrate)
+474,plate6,smp_2020,SHP-77,CVCL_1693,Lenalidomide (hemihydrate)
+477,plate6,smp_2020,SK-MEL-2,CVCL_0069,Lenalidomide (hemihydrate)
+483,plate6,smp_2032,C-33 A,CVCL_1094,Busulfan
+485,plate6,smp_2032,HT-29,CVCL_0320,Busulfan
+487,plate6,smp_2032,HepG2/C3A,CVCL_1098,Busulfan
+489,plate6,smp_2032,NCI-H1792,CVCL_1495,Busulfan
+490,plate6,smp_2032,NCI-H2030,CVCL_1517,Busulfan
+492,plate6,smp_2032,RPMI-7951,CVCL_1666,Busulfan
+494,plate6,smp_2032,SHP-77,CVCL_1693,Busulfan
+497,plate6,smp_2032,SK-MEL-2,CVCL_0069,Busulfan
+503,plate6,smp_1986,C-33 A,CVCL_1094,Raltitrexed
+505,plate6,smp_1986,HT-29,CVCL_0320,Raltitrexed
+507,plate6,smp_1986,HepG2/C3A,CVCL_1098,Raltitrexed
+509,plate6,smp_1986,NCI-H1792,CVCL_1495,Raltitrexed
+510,plate6,smp_1986,NCI-H2030,CVCL_1517,Raltitrexed
+512,plate6,smp_1986,RPMI-7951,CVCL_1666,Raltitrexed
+514,plate6,smp_1986,SHP-77,CVCL_1693,Raltitrexed
+517,plate6,smp_1986,SK-MEL-2,CVCL_0069,Raltitrexed
+523,plate6,smp_2009,C-33 A,CVCL_1094,S-Adenosyl-L-methionine (disulfate tosylate)
+525,plate6,smp_2009,HT-29,CVCL_0320,S-Adenosyl-L-methionine (disulfate tosylate)
+527,plate6,smp_2009,HepG2/C3A,CVCL_1098,S-Adenosyl-L-methionine (disulfate tosylate)
+529,plate6,smp_2009,NCI-H1792,CVCL_1495,S-Adenosyl-L-methionine (disulfate tosylate)
+530,plate6,smp_2009,NCI-H2030,CVCL_1517,S-Adenosyl-L-methionine (disulfate tosylate)
+532,plate6,smp_2009,RPMI-7951,CVCL_1666,S-Adenosyl-L-methionine (disulfate tosylate)
+534,plate6,smp_2009,SHP-77,CVCL_1693,S-Adenosyl-L-methionine (disulfate tosylate)
+537,plate6,smp_2009,SK-MEL-2,CVCL_0069,S-Adenosyl-L-methionine (disulfate tosylate)
+543,plate6,smp_2027,C-33 A,CVCL_1094,Ciclopirox
+545,plate6,smp_2027,HT-29,CVCL_0320,Ciclopirox
+547,plate6,smp_2027,HepG2/C3A,CVCL_1098,Ciclopirox
+549,plate6,smp_2027,NCI-H1792,CVCL_1495,Ciclopirox
+550,plate6,smp_2027,NCI-H2030,CVCL_1517,Ciclopirox
+552,plate6,smp_2027,RPMI-7951,CVCL_1666,Ciclopirox
+554,plate6,smp_2027,SHP-77,CVCL_1693,Ciclopirox
+557,plate6,smp_2027,SK-MEL-2,CVCL_0069,Ciclopirox
+563,plate6,smp_1977,C-33 A,CVCL_1094,Trifluridine
+565,plate6,smp_1977,HT-29,CVCL_0320,Trifluridine
+567,plate6,smp_1977,HepG2/C3A,CVCL_1098,Trifluridine
+569,plate6,smp_1977,NCI-H1792,CVCL_1495,Trifluridine
+570,plate6,smp_1977,NCI-H2030,CVCL_1517,Trifluridine
+572,plate6,smp_1977,RPMI-7951,CVCL_1666,Trifluridine
+574,plate6,smp_1977,SHP-77,CVCL_1693,Trifluridine
+577,plate6,smp_1977,SK-MEL-2,CVCL_0069,Trifluridine
+583,plate6,smp_1996,C-33 A,CVCL_1094,Diammonium Glycyrrhizinate
+585,plate6,smp_1996,HT-29,CVCL_0320,Diammonium Glycyrrhizinate
+587,plate6,smp_1996,HepG2/C3A,CVCL_1098,Diammonium Glycyrrhizinate
+589,plate6,smp_1996,NCI-H1792,CVCL_1495,Diammonium Glycyrrhizinate
+590,plate6,smp_1996,NCI-H2030,CVCL_1517,Diammonium Glycyrrhizinate
+592,plate6,smp_1996,RPMI-7951,CVCL_1666,Diammonium Glycyrrhizinate
+594,plate6,smp_1996,SHP-77,CVCL_1693,Diammonium Glycyrrhizinate
+597,plate6,smp_1996,SK-MEL-2,CVCL_0069,Diammonium Glycyrrhizinate
+603,plate6,smp_2006,C-33 A,CVCL_1094,Terfenadine
+605,plate6,smp_2006,HT-29,CVCL_0320,Terfenadine
+607,plate6,smp_2006,HepG2/C3A,CVCL_1098,Terfenadine
+609,plate6,smp_2006,NCI-H1792,CVCL_1495,Terfenadine
+610,plate6,smp_2006,NCI-H2030,CVCL_1517,Terfenadine
+612,plate6,smp_2006,RPMI-7951,CVCL_1666,Terfenadine
+614,plate6,smp_2006,SHP-77,CVCL_1693,Terfenadine
+617,plate6,smp_2006,SK-MEL-2,CVCL_0069,Terfenadine
+623,plate6,smp_2039,C-33 A,CVCL_1094,Allantoin
+625,plate6,smp_2039,HT-29,CVCL_0320,Allantoin
+627,plate6,smp_2039,HepG2/C3A,CVCL_1098,Allantoin
+629,plate6,smp_2039,NCI-H1792,CVCL_1495,Allantoin
+630,plate6,smp_2039,NCI-H2030,CVCL_1517,Allantoin
+632,plate6,smp_2039,RPMI-7951,CVCL_1666,Allantoin
+634,plate6,smp_2039,SHP-77,CVCL_1693,Allantoin
+637,plate6,smp_2039,SK-MEL-2,CVCL_0069,Allantoin
+643,plate6,smp_2046,C-33 A,CVCL_1094,Relugolix
+645,plate6,smp_2046,HT-29,CVCL_0320,Relugolix
+647,plate6,smp_2046,HepG2/C3A,CVCL_1098,Relugolix
+649,plate6,smp_2046,NCI-H1792,CVCL_1495,Relugolix
+650,plate6,smp_2046,NCI-H2030,CVCL_1517,Relugolix
+652,plate6,smp_2046,RPMI-7951,CVCL_1666,Relugolix
+654,plate6,smp_2046,SHP-77,CVCL_1693,Relugolix
+657,plate6,smp_2046,SK-MEL-2,CVCL_0069,Relugolix
+663,plate6,smp_2053,C-33 A,CVCL_1094,Sinomenine
+665,plate6,smp_2053,HT-29,CVCL_0320,Sinomenine
+667,plate6,smp_2053,HepG2/C3A,CVCL_1098,Sinomenine
+669,plate6,smp_2053,NCI-H1792,CVCL_1495,Sinomenine
+670,plate6,smp_2053,NCI-H2030,CVCL_1517,Sinomenine
+672,plate6,smp_2053,RPMI-7951,CVCL_1666,Sinomenine
+674,plate6,smp_2053,SHP-77,CVCL_1693,Sinomenine
+677,plate6,smp_2053,SK-MEL-2,CVCL_0069,Sinomenine
+683,plate6,smp_2025,C-33 A,CVCL_1094,Sulfisoxazole
+685,plate6,smp_2025,HT-29,CVCL_0320,Sulfisoxazole
+687,plate6,smp_2025,HepG2/C3A,CVCL_1098,Sulfisoxazole
+689,plate6,smp_2025,NCI-H1792,CVCL_1495,Sulfisoxazole
+690,plate6,smp_2025,NCI-H2030,CVCL_1517,Sulfisoxazole
+692,plate6,smp_2025,RPMI-7951,CVCL_1666,Sulfisoxazole
+694,plate6,smp_2025,SHP-77,CVCL_1693,Sulfisoxazole
+697,plate6,smp_2025,SK-MEL-2,CVCL_0069,Sulfisoxazole
+703,plate6,smp_2059,C-33 A,CVCL_1094,Pyridoxine (hydrochloride)
+705,plate6,smp_2059,HT-29,CVCL_0320,Pyridoxine (hydrochloride)
+707,plate6,smp_2059,HepG2/C3A,CVCL_1098,Pyridoxine (hydrochloride)
+709,plate6,smp_2059,NCI-H1792,CVCL_1495,Pyridoxine (hydrochloride)
+710,plate6,smp_2059,NCI-H2030,CVCL_1517,Pyridoxine (hydrochloride)
+712,plate6,smp_2059,RPMI-7951,CVCL_1666,Pyridoxine (hydrochloride)
+714,plate6,smp_2059,SHP-77,CVCL_1693,Pyridoxine (hydrochloride)
+717,plate6,smp_2059,SK-MEL-2,CVCL_0069,Pyridoxine (hydrochloride)
+723,plate6,smp_2066,C-33 A,CVCL_1094,Anethole trithione
+725,plate6,smp_2066,HT-29,CVCL_0320,Anethole trithione
+727,plate6,smp_2066,HepG2/C3A,CVCL_1098,Anethole trithione
+729,plate6,smp_2066,NCI-H1792,CVCL_1495,Anethole trithione
+730,plate6,smp_2066,NCI-H2030,CVCL_1517,Anethole trithione
+732,plate6,smp_2066,RPMI-7951,CVCL_1666,Anethole trithione
+734,plate6,smp_2066,SHP-77,CVCL_1693,Anethole trithione
+737,plate6,smp_2066,SK-MEL-2,CVCL_0069,Anethole trithione
+743,plate6,smp_2022,C-33 A,CVCL_1094,Ritonavir
+745,plate6,smp_2022,HT-29,CVCL_0320,Ritonavir
+747,plate6,smp_2022,HepG2/C3A,CVCL_1098,Ritonavir
+749,plate6,smp_2022,NCI-H1792,CVCL_1495,Ritonavir
+750,plate6,smp_2022,NCI-H2030,CVCL_1517,Ritonavir
+752,plate6,smp_2022,RPMI-7951,CVCL_1666,Ritonavir
+754,plate6,smp_2022,SHP-77,CVCL_1693,Ritonavir
+757,plate6,smp_2022,SK-MEL-2,CVCL_0069,Ritonavir
+763,plate6,smp_1975,C-33 A,CVCL_1094,8-Hydroxyquinoline
+765,plate6,smp_1975,HT-29,CVCL_0320,8-Hydroxyquinoline
+767,plate6,smp_1975,HepG2/C3A,CVCL_1098,8-Hydroxyquinoline
+769,plate6,smp_1975,NCI-H1792,CVCL_1495,8-Hydroxyquinoline
+770,plate6,smp_1975,NCI-H2030,CVCL_1517,8-Hydroxyquinoline
+772,plate6,smp_1975,RPMI-7951,CVCL_1666,8-Hydroxyquinoline
+774,plate6,smp_1975,SHP-77,CVCL_1693,8-Hydroxyquinoline
+777,plate6,smp_1975,SK-MEL-2,CVCL_0069,8-Hydroxyquinoline
+783,plate6,smp_2001,C-33 A,CVCL_1094,Tofacitinib
+785,plate6,smp_2001,HT-29,CVCL_0320,Tofacitinib
+787,plate6,smp_2001,HepG2/C3A,CVCL_1098,Tofacitinib
+789,plate6,smp_2001,NCI-H1792,CVCL_1495,Tofacitinib
+790,plate6,smp_2001,NCI-H2030,CVCL_1517,Tofacitinib
+792,plate6,smp_2001,RPMI-7951,CVCL_1666,Tofacitinib
+794,plate6,smp_2001,SHP-77,CVCL_1693,Tofacitinib
+797,plate6,smp_2001,SK-MEL-2,CVCL_0069,Tofacitinib
+803,plate6,smp_1987,C-33 A,CVCL_1094,Furosemide
+805,plate6,smp_1987,HT-29,CVCL_0320,Furosemide
+807,plate6,smp_1987,HepG2/C3A,CVCL_1098,Furosemide
+809,plate6,smp_1987,NCI-H1792,CVCL_1495,Furosemide
+810,plate6,smp_1987,NCI-H2030,CVCL_1517,Furosemide
+812,plate6,smp_1987,RPMI-7951,CVCL_1666,Furosemide
+814,plate6,smp_1987,SHP-77,CVCL_1693,Furosemide
+817,plate6,smp_1987,SK-MEL-2,CVCL_0069,Furosemide
+823,plate6,smp_2050,C-33 A,CVCL_1094,Berberine (chloride hydrate)
+825,plate6,smp_2050,HT-29,CVCL_0320,Berberine (chloride hydrate)
+827,plate6,smp_2050,HepG2/C3A,CVCL_1098,Berberine (chloride hydrate)
+829,plate6,smp_2050,NCI-H1792,CVCL_1495,Berberine (chloride hydrate)
+830,plate6,smp_2050,NCI-H2030,CVCL_1517,Berberine (chloride hydrate)
+832,plate6,smp_2050,RPMI-7951,CVCL_1666,Berberine (chloride hydrate)
+834,plate6,smp_2050,SHP-77,CVCL_1693,Berberine (chloride hydrate)
+837,plate6,smp_2050,SK-MEL-2,CVCL_0069,Berberine (chloride hydrate)
+843,plate6,smp_2026,C-33 A,CVCL_1094,Norepinephrine (hydrochloride)
+845,plate6,smp_2026,HT-29,CVCL_0320,Norepinephrine (hydrochloride)
+847,plate6,smp_2026,HepG2/C3A,CVCL_1098,Norepinephrine (hydrochloride)
+849,plate6,smp_2026,NCI-H1792,CVCL_1495,Norepinephrine (hydrochloride)
+850,plate6,smp_2026,NCI-H2030,CVCL_1517,Norepinephrine (hydrochloride)
+852,plate6,smp_2026,RPMI-7951,CVCL_1666,Norepinephrine (hydrochloride)
+854,plate6,smp_2026,SHP-77,CVCL_1693,Norepinephrine (hydrochloride)
+857,plate6,smp_2026,SK-MEL-2,CVCL_0069,Norepinephrine (hydrochloride)
+863,plate6,smp_1997,C-33 A,CVCL_1094,L-Thyroxine (sodium salt pentahydrate)
+865,plate6,smp_1997,HT-29,CVCL_0320,L-Thyroxine (sodium salt pentahydrate)
+867,plate6,smp_1997,HepG2/C3A,CVCL_1098,L-Thyroxine (sodium salt pentahydrate)
+869,plate6,smp_1997,NCI-H1792,CVCL_1495,L-Thyroxine (sodium salt pentahydrate)
+870,plate6,smp_1997,NCI-H2030,CVCL_1517,L-Thyroxine (sodium salt pentahydrate)
+872,plate6,smp_1997,RPMI-7951,CVCL_1666,L-Thyroxine (sodium salt pentahydrate)
+874,plate6,smp_1997,SHP-77,CVCL_1693,L-Thyroxine (sodium salt pentahydrate)
+877,plate6,smp_1997,SK-MEL-2,CVCL_0069,L-Thyroxine (sodium salt pentahydrate)
+883,plate6,smp_1988,C-33 A,CVCL_1094,Clotrimazole
+885,plate6,smp_1988,HT-29,CVCL_0320,Clotrimazole
+887,plate6,smp_1988,HepG2/C3A,CVCL_1098,Clotrimazole
+889,plate6,smp_1988,NCI-H1792,CVCL_1495,Clotrimazole
+890,plate6,smp_1988,NCI-H2030,CVCL_1517,Clotrimazole
+892,plate6,smp_1988,RPMI-7951,CVCL_1666,Clotrimazole
+894,plate6,smp_1988,SHP-77,CVCL_1693,Clotrimazole
+897,plate6,smp_1988,SK-MEL-2,CVCL_0069,Clotrimazole
+903,plate6,smp_2043,C-33 A,CVCL_1094,Rimonabant
+905,plate6,smp_2043,HT-29,CVCL_0320,Rimonabant
+907,plate6,smp_2043,HepG2/C3A,CVCL_1098,Rimonabant
+909,plate6,smp_2043,NCI-H1792,CVCL_1495,Rimonabant
+910,plate6,smp_2043,NCI-H2030,CVCL_1517,Rimonabant
+912,plate6,smp_2043,RPMI-7951,CVCL_1666,Rimonabant
+914,plate6,smp_2043,SHP-77,CVCL_1693,Rimonabant
+917,plate6,smp_2043,SK-MEL-2,CVCL_0069,Rimonabant
+923,plate6,smp_2056,C-33 A,CVCL_1094,Balsalazide (sodium hydrate)
+925,plate6,smp_2056,HT-29,CVCL_0320,Balsalazide (sodium hydrate)
+927,plate6,smp_2056,HepG2/C3A,CVCL_1098,Balsalazide (sodium hydrate)
+929,plate6,smp_2056,NCI-H1792,CVCL_1495,Balsalazide (sodium hydrate)
+930,plate6,smp_2056,NCI-H2030,CVCL_1517,Balsalazide (sodium hydrate)
+932,plate6,smp_2056,RPMI-7951,CVCL_1666,Balsalazide (sodium hydrate)
+934,plate6,smp_2056,SHP-77,CVCL_1693,Balsalazide (sodium hydrate)
+937,plate6,smp_2056,SK-MEL-2,CVCL_0069,Balsalazide (sodium hydrate)
+943,plate6,smp_2008,C-33 A,CVCL_1094,Fluvoxamine (maleate)
+945,plate6,smp_2008,HT-29,CVCL_0320,Fluvoxamine (maleate)
+947,plate6,smp_2008,HepG2/C3A,CVCL_1098,Fluvoxamine (maleate)
+949,plate6,smp_2008,NCI-H1792,CVCL_1495,Fluvoxamine (maleate)
+950,plate6,smp_2008,NCI-H2030,CVCL_1517,Fluvoxamine (maleate)
+952,plate6,smp_2008,RPMI-7951,CVCL_1666,Fluvoxamine (maleate)
+954,plate6,smp_2008,SHP-77,CVCL_1693,Fluvoxamine (maleate)
+957,plate6,smp_2008,SK-MEL-2,CVCL_0069,Fluvoxamine (maleate)
+963,plate6,smp_2055,C-33 A,CVCL_1094,Fusidic acid
+965,plate6,smp_2055,HT-29,CVCL_0320,Fusidic acid
+967,plate6,smp_2055,HepG2/C3A,CVCL_1098,Fusidic acid
+969,plate6,smp_2055,NCI-H1792,CVCL_1495,Fusidic acid
+970,plate6,smp_2055,NCI-H2030,CVCL_1517,Fusidic acid
+972,plate6,smp_2055,RPMI-7951,CVCL_1666,Fusidic acid
+974,plate6,smp_2055,SHP-77,CVCL_1693,Fusidic acid
+977,plate6,smp_2055,SK-MEL-2,CVCL_0069,Fusidic acid
+983,plate6,smp_1998,C-33 A,CVCL_1094,Ropivacaine (hydrochloride monohydrate)
+985,plate6,smp_1998,HT-29,CVCL_0320,Ropivacaine (hydrochloride monohydrate)
+987,plate6,smp_1998,HepG2/C3A,CVCL_1098,Ropivacaine (hydrochloride monohydrate)
+989,plate6,smp_1998,NCI-H1792,CVCL_1495,Ropivacaine (hydrochloride monohydrate)
+990,plate6,smp_1998,NCI-H2030,CVCL_1517,Ropivacaine (hydrochloride monohydrate)
+992,plate6,smp_1998,RPMI-7951,CVCL_1666,Ropivacaine (hydrochloride monohydrate)
+994,plate6,smp_1998,SHP-77,CVCL_1693,Ropivacaine (hydrochloride monohydrate)
+997,plate6,smp_1998,SK-MEL-2,CVCL_0069,Ropivacaine (hydrochloride monohydrate)
+1003,plate6,smp_1978,C-33 A,CVCL_1094,Berbamine
+1005,plate6,smp_1978,HT-29,CVCL_0320,Berbamine
+1007,plate6,smp_1978,HepG2/C3A,CVCL_1098,Berbamine
+1009,plate6,smp_1978,NCI-H1792,CVCL_1495,Berbamine
+1010,plate6,smp_1978,NCI-H2030,CVCL_1517,Berbamine
+1012,plate6,smp_1978,RPMI-7951,CVCL_1666,Berbamine
+1014,plate6,smp_1978,SHP-77,CVCL_1693,Berbamine
+1017,plate6,smp_1978,SK-MEL-2,CVCL_0069,Berbamine
+1023,plate6,smp_2038,C-33 A,CVCL_1094,Bergenin
+1025,plate6,smp_2038,HT-29,CVCL_0320,Bergenin
+1027,plate6,smp_2038,HepG2/C3A,CVCL_1098,Bergenin
+1029,plate6,smp_2038,NCI-H1792,CVCL_1495,Bergenin
+1030,plate6,smp_2038,NCI-H2030,CVCL_1517,Bergenin
+1032,plate6,smp_2038,RPMI-7951,CVCL_1666,Bergenin
+1034,plate6,smp_2038,SHP-77,CVCL_1693,Bergenin
+1037,plate6,smp_2038,SK-MEL-2,CVCL_0069,Bergenin
+1043,plate6,smp_1995,C-33 A,CVCL_1094,Megestrol
+1045,plate6,smp_1995,HT-29,CVCL_0320,Megestrol
+1047,plate6,smp_1995,HepG2/C3A,CVCL_1098,Megestrol
+1049,plate6,smp_1995,NCI-H1792,CVCL_1495,Megestrol
+1050,plate6,smp_1995,NCI-H2030,CVCL_1517,Megestrol
+1052,plate6,smp_1995,RPMI-7951,CVCL_1666,Megestrol
+1054,plate6,smp_1995,SHP-77,CVCL_1693,Megestrol
+1057,plate6,smp_1995,SK-MEL-2,CVCL_0069,Megestrol
+1063,plate6,smp_2012,C-33 A,CVCL_1094,Resveratrol
+1065,plate6,smp_2012,HT-29,CVCL_0320,Resveratrol
+1067,plate6,smp_2012,HepG2/C3A,CVCL_1098,Resveratrol
+1069,plate6,smp_2012,NCI-H1792,CVCL_1495,Resveratrol
+1070,plate6,smp_2012,NCI-H2030,CVCL_1517,Resveratrol
+1072,plate6,smp_2012,RPMI-7951,CVCL_1666,Resveratrol
+1074,plate6,smp_2012,SHP-77,CVCL_1693,Resveratrol
+1077,plate6,smp_2012,SK-MEL-2,CVCL_0069,Resveratrol
+1083,plate6,smp_2049,C-33 A,CVCL_1094,Baicalin
+1085,plate6,smp_2049,HT-29,CVCL_0320,Baicalin
+1087,plate6,smp_2049,HepG2/C3A,CVCL_1098,Baicalin
+1089,plate6,smp_2049,NCI-H1792,CVCL_1495,Baicalin
+1090,plate6,smp_2049,NCI-H2030,CVCL_1517,Baicalin
+1092,plate6,smp_2049,RPMI-7951,CVCL_1666,Baicalin
+1094,plate6,smp_2049,SHP-77,CVCL_1693,Baicalin
+1097,plate6,smp_2049,SK-MEL-2,CVCL_0069,Baicalin
+1103,plate6,smp_2045,C-33 A,CVCL_1094,Lumateperone (tosylate)
+1105,plate6,smp_2045,HT-29,CVCL_0320,Lumateperone (tosylate)
+1107,plate6,smp_2045,HepG2/C3A,CVCL_1098,Lumateperone (tosylate)
+1109,plate6,smp_2045,NCI-H1792,CVCL_1495,Lumateperone (tosylate)
+1110,plate6,smp_2045,NCI-H2030,CVCL_1517,Lumateperone (tosylate)
+1112,plate6,smp_2045,RPMI-7951,CVCL_1666,Lumateperone (tosylate)
+1114,plate6,smp_2045,SHP-77,CVCL_1693,Lumateperone (tosylate)
+1117,plate6,smp_2045,SK-MEL-2,CVCL_0069,Lumateperone (tosylate)
+1123,plate6,smp_2007,C-33 A,CVCL_1094,Aliskiren
+1125,plate6,smp_2007,HT-29,CVCL_0320,Aliskiren
+1127,plate6,smp_2007,HepG2/C3A,CVCL_1098,Aliskiren
+1129,plate6,smp_2007,NCI-H1792,CVCL_1495,Aliskiren
+1130,plate6,smp_2007,NCI-H2030,CVCL_1517,Aliskiren
+1132,plate6,smp_2007,RPMI-7951,CVCL_1666,Aliskiren
+1134,plate6,smp_2007,SHP-77,CVCL_1693,Aliskiren
+1137,plate6,smp_2007,SK-MEL-2,CVCL_0069,Aliskiren
+1143,plate6,smp_2054,C-33 A,CVCL_1094,Goserelin (acetate)
+1145,plate6,smp_2054,HT-29,CVCL_0320,Goserelin (acetate)
+1147,plate6,smp_2054,HepG2/C3A,CVCL_1098,Goserelin (acetate)
+1149,plate6,smp_2054,NCI-H1792,CVCL_1495,Goserelin (acetate)
+1150,plate6,smp_2054,NCI-H2030,CVCL_1517,Goserelin (acetate)
+1152,plate6,smp_2054,RPMI-7951,CVCL_1666,Goserelin (acetate)
+1154,plate6,smp_2054,SHP-77,CVCL_1693,Goserelin (acetate)
+1157,plate6,smp_2054,SK-MEL-2,CVCL_0069,Goserelin (acetate)
+1163,plate6,smp_2011,C-33 A,CVCL_1094,Elagolix sodium
+1165,plate6,smp_2011,HT-29,CVCL_0320,Elagolix sodium
+1167,plate6,smp_2011,HepG2/C3A,CVCL_1098,Elagolix sodium
+1169,plate6,smp_2011,NCI-H1792,CVCL_1495,Elagolix sodium
+1170,plate6,smp_2011,NCI-H2030,CVCL_1517,Elagolix sodium
+1172,plate6,smp_2011,RPMI-7951,CVCL_1666,Elagolix sodium
+1174,plate6,smp_2011,SHP-77,CVCL_1693,Elagolix sodium
+1177,plate6,smp_2011,SK-MEL-2,CVCL_0069,Elagolix sodium
+1183,plate6,smp_1989,C-33 A,CVCL_1094,Sodium Salicylate
+1185,plate6,smp_1989,HT-29,CVCL_0320,Sodium Salicylate
+1187,plate6,smp_1989,HepG2/C3A,CVCL_1098,Sodium Salicylate
+1189,plate6,smp_1989,NCI-H1792,CVCL_1495,Sodium Salicylate
+1190,plate6,smp_1989,NCI-H2030,CVCL_1517,Sodium Salicylate
+1192,plate6,smp_1989,RPMI-7951,CVCL_1666,Sodium Salicylate
+1194,plate6,smp_1989,SHP-77,CVCL_1693,Sodium Salicylate
+1197,plate6,smp_1989,SK-MEL-2,CVCL_0069,Sodium Salicylate
+1200,plate6,smp_1990,A-172,CVCL_0131,Gallic acid (hydrate)
+1201,plate6,smp_1990,A498,CVCL_1056,Gallic acid (hydrate)
+1202,plate6,smp_1990,A549,CVCL_0023,Gallic acid (hydrate)
+1203,plate6,smp_1990,C-33 A,CVCL_1094,Gallic acid (hydrate)
+1204,plate6,smp_1990,C32,CVCL_1097,Gallic acid (hydrate)
+1205,plate6,smp_1990,HT-29,CVCL_0320,Gallic acid (hydrate)
+1206,plate6,smp_1990,HEC-1-A,CVCL_0293,Gallic acid (hydrate)
+1207,plate6,smp_1990,HepG2/C3A,CVCL_1098,Gallic acid (hydrate)
+1208,plate6,smp_1990,J82,CVCL_0359,Gallic acid (hydrate)
+1209,plate6,smp_1990,NCI-H1792,CVCL_1495,Gallic acid (hydrate)
+1210,plate6,smp_1990,NCI-H2030,CVCL_1517,Gallic acid (hydrate)
+1211,plate6,smp_1990,LoVo,CVCL_0399,Gallic acid (hydrate)
+1212,plate6,smp_1990,RPMI-7951,CVCL_1666,Gallic acid (hydrate)
+1213,plate6,smp_1990,NCI-H23,CVCL_1547,Gallic acid (hydrate)
+1214,plate6,smp_1990,SHP-77,CVCL_1693,Gallic acid (hydrate)
+1215,plate6,smp_1990,NCI-H460,CVCL_0459,Gallic acid (hydrate)
+1216,plate6,smp_1990,PANC-1,CVCL_0480,Gallic acid (hydrate)
+1217,plate6,smp_1990,SK-MEL-2,CVCL_0069,Gallic acid (hydrate)
+1218,plate6,smp_1990,SW1417,CVCL_1717,Gallic acid (hydrate)
+1219,plate6,smp_1990,SW480,CVCL_0546,Gallic acid (hydrate)
+1223,plate6,smp_2021,C-33 A,CVCL_1094,Azithromycin (hydrate)
+1225,plate6,smp_2021,HT-29,CVCL_0320,Azithromycin (hydrate)
+1227,plate6,smp_2021,HepG2/C3A,CVCL_1098,Azithromycin (hydrate)
+1229,plate6,smp_2021,NCI-H1792,CVCL_1495,Azithromycin (hydrate)
+1230,plate6,smp_2021,NCI-H2030,CVCL_1517,Azithromycin (hydrate)
+1232,plate6,smp_2021,RPMI-7951,CVCL_1666,Azithromycin (hydrate)
+1234,plate6,smp_2021,SHP-77,CVCL_1693,Azithromycin (hydrate)
+1237,plate6,smp_2021,SK-MEL-2,CVCL_0069,Azithromycin (hydrate)
+1243,plate6,smp_1981,C-33 A,CVCL_1094,Vinblastine (sulfate)
+1245,plate6,smp_1981,HT-29,CVCL_0320,Vinblastine (sulfate)
+1247,plate6,smp_1981,HepG2/C3A,CVCL_1098,Vinblastine (sulfate)
+1249,plate6,smp_1981,NCI-H1792,CVCL_1495,Vinblastine (sulfate)
+1250,plate6,smp_1981,NCI-H2030,CVCL_1517,Vinblastine (sulfate)
+1252,plate6,smp_1981,RPMI-7951,CVCL_1666,Vinblastine (sulfate)
+1254,plate6,smp_1981,SHP-77,CVCL_1693,Vinblastine (sulfate)
+1257,plate6,smp_1981,SK-MEL-2,CVCL_0069,Vinblastine (sulfate)
+1263,plate6,smp_2068,C-33 A,CVCL_1094,Adagrasib
+1265,plate6,smp_2068,HT-29,CVCL_0320,Adagrasib
+1267,plate6,smp_2068,HepG2/C3A,CVCL_1098,Adagrasib
+1269,plate6,smp_2068,NCI-H1792,CVCL_1495,Adagrasib
+1270,plate6,smp_2068,NCI-H2030,CVCL_1517,Adagrasib
+1272,plate6,smp_2068,RPMI-7951,CVCL_1666,Adagrasib
+1274,plate6,smp_2068,SHP-77,CVCL_1693,Adagrasib
+1277,plate6,smp_2068,SK-MEL-2,CVCL_0069,Adagrasib
+1283,plate6,smp_2040,C-33 A,CVCL_1094,Bimatoprost
+1285,plate6,smp_2040,HT-29,CVCL_0320,Bimatoprost
+1287,plate6,smp_2040,HepG2/C3A,CVCL_1098,Bimatoprost
+1289,plate6,smp_2040,NCI-H1792,CVCL_1495,Bimatoprost
+1290,plate6,smp_2040,NCI-H2030,CVCL_1517,Bimatoprost
+1292,plate6,smp_2040,RPMI-7951,CVCL_1666,Bimatoprost
+1294,plate6,smp_2040,SHP-77,CVCL_1693,Bimatoprost
+1297,plate6,smp_2040,SK-MEL-2,CVCL_0069,Bimatoprost
+1303,plate6,smp_2023,C-33 A,CVCL_1094,Pentamidine (isethionate)
+1305,plate6,smp_2023,HT-29,CVCL_0320,Pentamidine (isethionate)
+1307,plate6,smp_2023,HepG2/C3A,CVCL_1098,Pentamidine (isethionate)
+1309,plate6,smp_2023,NCI-H1792,CVCL_1495,Pentamidine (isethionate)
+1310,plate6,smp_2023,NCI-H2030,CVCL_1517,Pentamidine (isethionate)
+1312,plate6,smp_2023,RPMI-7951,CVCL_1666,Pentamidine (isethionate)
+1314,plate6,smp_2023,SHP-77,CVCL_1693,Pentamidine (isethionate)
+1317,plate6,smp_2023,SK-MEL-2,CVCL_0069,Pentamidine (isethionate)
+1320,plate6,smp_1992,A-172,CVCL_0131,Pyridoxine
+1321,plate6,smp_1992,A498,CVCL_1056,Pyridoxine
+1322,plate6,smp_1992,A549,CVCL_0023,Pyridoxine
+1323,plate6,smp_1992,C-33 A,CVCL_1094,Pyridoxine
+1324,plate6,smp_1992,C32,CVCL_1097,Pyridoxine
+1325,plate6,smp_1992,HT-29,CVCL_0320,Pyridoxine
+1326,plate6,smp_1992,HEC-1-A,CVCL_0293,Pyridoxine
+1327,plate6,smp_1992,HepG2/C3A,CVCL_1098,Pyridoxine
+1328,plate6,smp_1992,J82,CVCL_0359,Pyridoxine
+1329,plate6,smp_1992,NCI-H1792,CVCL_1495,Pyridoxine
+1330,plate6,smp_1992,NCI-H2030,CVCL_1517,Pyridoxine
+1331,plate6,smp_1992,LoVo,CVCL_0399,Pyridoxine
+1332,plate6,smp_1992,RPMI-7951,CVCL_1666,Pyridoxine
+1333,plate6,smp_1992,NCI-H23,CVCL_1547,Pyridoxine
+1334,plate6,smp_1992,SHP-77,CVCL_1693,Pyridoxine
+1335,plate6,smp_1992,NCI-H460,CVCL_0459,Pyridoxine
+1336,plate6,smp_1992,PANC-1,CVCL_0480,Pyridoxine
+1337,plate6,smp_1992,SK-MEL-2,CVCL_0069,Pyridoxine
+1338,plate6,smp_1992,SW1417,CVCL_1717,Pyridoxine
+1339,plate6,smp_1992,SW480,CVCL_0546,Pyridoxine
+1340,plate6,smp_2013,A-172,CVCL_0131,Rapamycin
+1341,plate6,smp_2013,A498,CVCL_1056,Rapamycin
+1342,plate6,smp_2013,A549,CVCL_0023,Rapamycin
+1343,plate6,smp_2013,C-33 A,CVCL_1094,Rapamycin
+1344,plate6,smp_2013,C32,CVCL_1097,Rapamycin
+1345,plate6,smp_2013,HT-29,CVCL_0320,Rapamycin
+1346,plate6,smp_2013,HEC-1-A,CVCL_0293,Rapamycin
+1347,plate6,smp_2013,HepG2/C3A,CVCL_1098,Rapamycin
+1348,plate6,smp_2013,J82,CVCL_0359,Rapamycin
+1349,plate6,smp_2013,NCI-H1792,CVCL_1495,Rapamycin
+1350,plate6,smp_2013,NCI-H2030,CVCL_1517,Rapamycin
+1351,plate6,smp_2013,LoVo,CVCL_0399,Rapamycin
+1352,plate6,smp_2013,RPMI-7951,CVCL_1666,Rapamycin
+1353,plate6,smp_2013,NCI-H23,CVCL_1547,Rapamycin
+1354,plate6,smp_2013,SHP-77,CVCL_1693,Rapamycin
+1355,plate6,smp_2013,NCI-H460,CVCL_0459,Rapamycin
+1356,plate6,smp_2013,PANC-1,CVCL_0480,Rapamycin
+1357,plate6,smp_2013,SK-MEL-2,CVCL_0069,Rapamycin
+1358,plate6,smp_2013,SW1417,CVCL_1717,Rapamycin
+1359,plate6,smp_2013,SW480,CVCL_0546,Rapamycin
+1363,plate6,smp_2016,C-33 A,CVCL_1094,Thymol
+1365,plate6,smp_2016,HT-29,CVCL_0320,Thymol
+1367,plate6,smp_2016,HepG2/C3A,CVCL_1098,Thymol
+1369,plate6,smp_2016,NCI-H1792,CVCL_1495,Thymol
+1370,plate6,smp_2016,NCI-H2030,CVCL_1517,Thymol
+1372,plate6,smp_2016,RPMI-7951,CVCL_1666,Thymol
+1374,plate6,smp_2016,SHP-77,CVCL_1693,Thymol
+1377,plate6,smp_2016,SK-MEL-2,CVCL_0069,Thymol
+1383,plate6,smp_2019,C-33 A,CVCL_1094,Vilanterol
+1385,plate6,smp_2019,HT-29,CVCL_0320,Vilanterol
+1387,plate6,smp_2019,HepG2/C3A,CVCL_1098,Vilanterol
+1389,plate6,smp_2019,NCI-H1792,CVCL_1495,Vilanterol
+1390,plate6,smp_2019,NCI-H2030,CVCL_1517,Vilanterol
+1392,plate6,smp_2019,RPMI-7951,CVCL_1666,Vilanterol
+1394,plate6,smp_2019,SHP-77,CVCL_1693,Vilanterol
+1397,plate6,smp_2019,SK-MEL-2,CVCL_0069,Vilanterol
+1403,plate6,smp_2065,C-33 A,CVCL_1094,Amsacrine
+1405,plate6,smp_2065,HT-29,CVCL_0320,Amsacrine
+1407,plate6,smp_2065,HepG2/C3A,CVCL_1098,Amsacrine
+1409,plate6,smp_2065,NCI-H1792,CVCL_1495,Amsacrine
+1410,plate6,smp_2065,NCI-H2030,CVCL_1517,Amsacrine
+1412,plate6,smp_2065,RPMI-7951,CVCL_1666,Amsacrine
+1414,plate6,smp_2065,SHP-77,CVCL_1693,Amsacrine
+1417,plate6,smp_2065,SK-MEL-2,CVCL_0069,Amsacrine
+1423,plate6,smp_2061,C-33 A,CVCL_1094,Selinexor 
+1425,plate6,smp_2061,HT-29,CVCL_0320,Selinexor 
+1427,plate6,smp_2061,HepG2/C3A,CVCL_1098,Selinexor 
+1429,plate6,smp_2061,NCI-H1792,CVCL_1495,Selinexor 
+1430,plate6,smp_2061,NCI-H2030,CVCL_1517,Selinexor 
+1432,plate6,smp_2061,RPMI-7951,CVCL_1666,Selinexor 
+1434,plate6,smp_2061,SHP-77,CVCL_1693,Selinexor 
+1437,plate6,smp_2061,SK-MEL-2,CVCL_0069,Selinexor 
+1443,plate6,smp_2044,C-33 A,CVCL_1094,Pentagastrin
+1445,plate6,smp_2044,HT-29,CVCL_0320,Pentagastrin
+1447,plate6,smp_2044,HepG2/C3A,CVCL_1098,Pentagastrin
+1449,plate6,smp_2044,NCI-H1792,CVCL_1495,Pentagastrin
+1450,plate6,smp_2044,NCI-H2030,CVCL_1517,Pentagastrin
+1452,plate6,smp_2044,RPMI-7951,CVCL_1666,Pentagastrin
+1454,plate6,smp_2044,SHP-77,CVCL_1693,Pentagastrin
+1457,plate6,smp_2044,SK-MEL-2,CVCL_0069,Pentagastrin
+1463,plate6,smp_2005,C-33 A,CVCL_1094,Tolcapone
+1465,plate6,smp_2005,HT-29,CVCL_0320,Tolcapone
+1467,plate6,smp_2005,HepG2/C3A,CVCL_1098,Tolcapone
+1469,plate6,smp_2005,NCI-H1792,CVCL_1495,Tolcapone
+1470,plate6,smp_2005,NCI-H2030,CVCL_1517,Tolcapone
+1472,plate6,smp_2005,RPMI-7951,CVCL_1666,Tolcapone
+1474,plate6,smp_2005,SHP-77,CVCL_1693,Tolcapone
+1477,plate6,smp_2005,SK-MEL-2,CVCL_0069,Tolcapone
+1483,plate6,smp_2060,C-33 A,CVCL_1094,Folic acid
+1485,plate6,smp_2060,HT-29,CVCL_0320,Folic acid
+1487,plate6,smp_2060,HepG2/C3A,CVCL_1098,Folic acid
+1489,plate6,smp_2060,NCI-H1792,CVCL_1495,Folic acid
+1490,plate6,smp_2060,NCI-H2030,CVCL_1517,Folic acid
+1492,plate6,smp_2060,RPMI-7951,CVCL_1666,Folic acid
+1494,plate6,smp_2060,SHP-77,CVCL_1693,Folic acid
+1497,plate6,smp_2060,SK-MEL-2,CVCL_0069,Folic acid
+1503,plate6,smp_2051,C-33 A,CVCL_1094,Medroxyprogesterone acetate
+1505,plate6,smp_2051,HT-29,CVCL_0320,Medroxyprogesterone acetate
+1507,plate6,smp_2051,HepG2/C3A,CVCL_1098,Medroxyprogesterone acetate
+1509,plate6,smp_2051,NCI-H1792,CVCL_1495,Medroxyprogesterone acetate
+1510,plate6,smp_2051,NCI-H2030,CVCL_1517,Medroxyprogesterone acetate
+1512,plate6,smp_2051,RPMI-7951,CVCL_1666,Medroxyprogesterone acetate
+1514,plate6,smp_2051,SHP-77,CVCL_1693,Medroxyprogesterone acetate
+1517,plate6,smp_2051,SK-MEL-2,CVCL_0069,Medroxyprogesterone acetate
+1523,plate6,smp_1985,C-33 A,CVCL_1094,Isocorydine
+1525,plate6,smp_1985,HT-29,CVCL_0320,Isocorydine
+1527,plate6,smp_1985,HepG2/C3A,CVCL_1098,Isocorydine
+1529,plate6,smp_1985,NCI-H1792,CVCL_1495,Isocorydine
+1530,plate6,smp_1985,NCI-H2030,CVCL_1517,Isocorydine
+1532,plate6,smp_1985,RPMI-7951,CVCL_1666,Isocorydine
+1534,plate6,smp_1985,SHP-77,CVCL_1693,Isocorydine
+1537,plate6,smp_1985,SK-MEL-2,CVCL_0069,Isocorydine
+1543,plate6,smp_2024,C-33 A,CVCL_1094,Adenosine
+1545,plate6,smp_2024,HT-29,CVCL_0320,Adenosine
+1547,plate6,smp_2024,HepG2/C3A,CVCL_1098,Adenosine
+1549,plate6,smp_2024,NCI-H1792,CVCL_1495,Adenosine
+1550,plate6,smp_2024,NCI-H2030,CVCL_1517,Adenosine
+1552,plate6,smp_2024,RPMI-7951,CVCL_1666,Adenosine
+1554,plate6,smp_2024,SHP-77,CVCL_1693,Adenosine
+1557,plate6,smp_2024,SK-MEL-2,CVCL_0069,Adenosine
+1563,plate6,smp_1984,C-33 A,CVCL_1094,Palmatine (chloride)
+1565,plate6,smp_1984,HT-29,CVCL_0320,Palmatine (chloride)
+1567,plate6,smp_1984,HepG2/C3A,CVCL_1098,Palmatine (chloride)
+1569,plate6,smp_1984,NCI-H1792,CVCL_1495,Palmatine (chloride)
+1570,plate6,smp_1984,NCI-H2030,CVCL_1517,Palmatine (chloride)
+1572,plate6,smp_1984,RPMI-7951,CVCL_1666,Palmatine (chloride)
+1574,plate6,smp_1984,SHP-77,CVCL_1693,Palmatine (chloride)
+1577,plate6,smp_1984,SK-MEL-2,CVCL_0069,Palmatine (chloride)
+1583,plate6,smp_2015,C-33 A,CVCL_1094,Tofacitinib (citrate)
+1585,plate6,smp_2015,HT-29,CVCL_0320,Tofacitinib (citrate)
+1587,plate6,smp_2015,HepG2/C3A,CVCL_1098,Tofacitinib (citrate)
+1589,plate6,smp_2015,NCI-H1792,CVCL_1495,Tofacitinib (citrate)
+1590,plate6,smp_2015,NCI-H2030,CVCL_1517,Tofacitinib (citrate)
+1592,plate6,smp_2015,RPMI-7951,CVCL_1666,Tofacitinib (citrate)
+1594,plate6,smp_2015,SHP-77,CVCL_1693,Tofacitinib (citrate)
+1597,plate6,smp_2015,SK-MEL-2,CVCL_0069,Tofacitinib (citrate)

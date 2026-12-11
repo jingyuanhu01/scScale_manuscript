@@ -1,1 +1,0 @@
-Data and model weights are not committed. From the `figure_6` directory, run `python scripts/download_data.py` to download the pinned public Tahoe source without authentication. See the root README for the distinction between public raw data and the historical processed experiment inputs, whose portable preparation chain is not yet complete.
