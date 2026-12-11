@@ -1,4 +1,4 @@
-"""Count-reference ARI/PT, full-depth scGPT network recovery, and own-reference MI."""
+"""Full-depth scGPT task recovery and own-reference MI."""
 import sys,json
 from pathlib import Path
 import numpy as np
@@ -42,14 +42,31 @@ def update_network_only():
  (W/'NETWORK_REFERENCE.json').write_text(json.dumps(receipt,indent=2)+'\n')
  print(summary[summary.metric=='top_edge_overlap_fraction'].to_string(index=False),flush=True)
 
+def update_tasks_only():
+ views=pd.read_csv(W/'views.csv');native=views[(views.cohort=='native')&(views.design=='scaling')];anchor=native[native.sampling_rate==1];assert len(anchor)==1;anchor=anchor.iloc[0].view_id
+ with np.load(STORE/'outputs/native'/anchor/'features.npz') as f:cl=f['clusters'];pt=f['pseudotime']
+ raw=pd.read_csv(W/'metrics_by_view.csv',float_precision='round_trip');network=raw[raw.metric=='top_edge_overlap_fraction'].copy()
+ for row in native.itertuples():
+  with np.load(STORE/'outputs/native'/row.view_id/'features.npz') as f:values={'adjusted_rand_index':adjusted_rand_score(cl,f['clusters']),'pseudotime_spearman':spearmanr(pt,f['pseudotime']).statistic}
+  for metric,value in values.items():
+   assert np.isfinite(value)
+   if row.view_id==anchor:assert np.isclose(value,1,atol=1e-12)
+   raw.loc[(raw.metric==metric)&(raw.view_id==row.view_id),'value']=value
+ pd.testing.assert_frame_equal(network,raw[raw.metric=='top_edge_overlap_fraction'])
+ summary=pd.read_csv(W/'recovery.csv',float_precision='round_trip');network_summary=summary[summary.metric=='top_edge_overlap_fraction'].copy();grouped=raw.groupby(['metric','depth_index']).value.agg(['mean','std']).fillna(0)
+ for idx,row in summary[summary.metric!='top_edge_overlap_fraction'].iterrows():summary.loc[idx,['value','thinning_sd']]=grouped.loc[(row.metric,row.depth_index),['mean','std']].to_numpy()
+ pd.testing.assert_frame_equal(network_summary,summary[summary.metric=='top_edge_overlap_fraction'])
+ raw.to_csv(W/'metrics_by_view.csv',index=False);summary.to_csv(W/'recovery.csv',index=False)
+ (W/'TASK_REFERENCE.json').write_text(json.dumps(dict(reference='full-depth scGPT scaling view',reference_view_id=anchor,metrics=['adjusted_rand_index','pseudotime_spearman','top_edge_overlap_fraction'],network_metric_unchanged=True,inference_rerun=False),indent=2)+'\n');print(summary.to_string(index=False),flush=True)
+
 def main():
  views=pd.read_csv(W/'views.csv');native=views[(views.cohort=='native')&(views.design=='scaling')]
  ref=np.load(STORE/'outputs/native/molecular_reference/features.npz');genes=ref['gene'];allgenes=pd.read_csv(SOURCE/'inputs/native/genes.csv').gene;ix=pd.Index(allgenes).get_indexer(genes);assert (ix>=0).all()
  x=sparse.load_npz(SOURCE/'inputs/native/views/molecular_reference.npz');meta=pd.read_csv(SOURCE/'inputs/native/metadata.csv.gz');graphmod=original('01_information_scaling','04_generate_network_representations.py','original_graph')
  # Normalize original counts on the full original gene set, then restrict graph to shared genes.
  adjusted=graphmod.donor_standardize(norm(x),meta.Donor.astype(str).to_numpy())[:,ix];g=adjusted.T@adjusted/(len(meta)-meta.Donor.nunique());original_edges=g[np.triu_indices(len(genes),1)];top=np.argpartition(abs(original_edges),-10000)[-10000:]
- cl=pd.read_csv(NATIVE/'02_clustering_representations/02_cluster_assignments.csv.gz');cl=cl[cl.view_id=='molecular_reference'].cluster.to_numpy()
- pt=pd.read_csv(NATIVE/'03_pseudotime_representations/03_pseudotime_values.csv.gz');pt=pt[pt.view_id=='molecular_reference'].pseudotime.to_numpy()
+ anchor=native[native.sampling_rate==1];assert len(anchor)==1
+ with np.load(STORE/'outputs/native'/anchor.iloc[0].view_id/'features.npz') as task_ref:cl=task_ref['clusters'];pt=task_ref['pseudotime']
  global_points=pd.read_csv(BASE/'03_metric_relationship/results/01_global_rna_information/01_global_rna_information_points.csv').set_index('view_id')
  _,network_genes,network_top=network_reference(native);assert np.array_equal(genes,network_genes)
  rows=[];points=[];scvi=[]
@@ -68,5 +85,6 @@ def main():
  assert len(summary)==36 and np.isfinite(summary.select_dtypes('number')).all().all()
  print('EVALUATED',len(rows),'metrics; shared native network genes',len(genes),flush=True)
 if __name__=='__main__':
- if '--network-only' in sys.argv:update_network_only()
+ if '--tasks-only' in sys.argv:update_tasks_only()
+ elif '--network-only' in sys.argv:update_network_only()
  else:main()

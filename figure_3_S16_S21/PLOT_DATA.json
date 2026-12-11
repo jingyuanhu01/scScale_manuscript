@@ -54,9 +54,9 @@
     "jingyuan/figure3_scgpt_pretrained/plot_data/information.csv.gz": "eddc909cbb3b12bf3cc6c7a1a4df06cd04e28a0d227ec94a632db230b1a7ecff",
     "jingyuan/figure3_scgpt_pretrained/plot_data/network_edges.csv.gz": "4871f8a9e3286d6f71209a84d0248c9b5bf5835d9eece2d9677d416d1d308d23",
     "jingyuan/figure3_scgpt_pretrained/plot_data/network_nodes.csv": "83cb023764ca0e075ec90565f76b15185a649d308a629cd85160b664b3cc8f8f",
-    "jingyuan/figure3_scgpt_pretrained/plot_data/recovery.csv": "0cf5e0b7188a4de79ac3ac05e0d13b11f1d9db07d78041fa094c88fe42c9d712",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/recovery.csv": "ba798411eab347872d3376113329a45474db58db566c8deb8d234fd77bdcf156",
     "jingyuan/figure3_scgpt_pretrained/plot_data/snapshot_depths.csv": "bb9d156c2389cdb0c7fb80241f8e852a4a4940d6ffaf07fb6bc202dd9ac07ec0",
-    "jingyuan/figure3_scvi/03_metric_relationship/companion_recovery.csv": "c3d321a5d9c0eff2ce5a0f89364c439bc0d7ffcd2ad2b6d75046ca01fcad4713",
+    "jingyuan/figure3_scvi/03_metric_relationship/companion_recovery.csv": "812286f84673020045462368fc27bcbb9d620a2550c13507591081c4f6001723",
     "jingyuan/figure3_scvi/02_mi_level_task_grid/companion_network_edges.csv.gz": "338dc529839207267e74632d854aff22c9d25a40fd6ba06a7a1fa3f625974658"
   },
   "exports": {
@@ -544,7 +544,7 @@
       ]
     },
     "data/09_recovery.csv": {
-      "sha256": "c3d321a5d9c0eff2ce5a0f89364c439bc0d7ffcd2ad2b6d75046ca01fcad4713",
+      "sha256": "812286f84673020045462368fc27bcbb9d620a2550c13507591081c4f6001723",
       "rows": 36,
       "columns": [
         "cohort",
@@ -634,7 +634,7 @@
       ]
     },
     "data/10_recovery.csv": {
-      "sha256": "0cf5e0b7188a4de79ac3ac05e0d13b11f1d9db07d78041fa094c88fe42c9d712",
+      "sha256": "ba798411eab347872d3376113329a45474db58db566c8deb8d234fd77bdcf156",
       "rows": 36,
       "columns": [
         "metric",

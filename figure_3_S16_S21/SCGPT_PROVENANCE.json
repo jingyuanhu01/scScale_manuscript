@@ -987,7 +987,7 @@
       "positive": "green",
       "negative": "red"
     },
-    "recovery_table_sha256": "0cf5e0b7188a4de79ac3ac05e0d13b11f1d9db07d78041fa094c88fe42c9d712",
+    "recovery_table_sha256": "ba798411eab347872d3376113329a45474db58db566c8deb8d234fd77bdcf156",
     "display_threshold_affects_recovery": false,
     "cutoff_rule": "fixed across all depths"
   },
@@ -998,8 +998,18 @@
     "top_edges": 10000,
     "ranking": "absolute correlation; pair identity without sign",
     "full_depth_overlap": 1.0,
-    "other_recovery_metrics_unchanged": true,
     "model_inference_rerun": false
   },
-  "panel_A": "Model representation information only, single y-axis; no global-RNA overlay"
+  "panel_A": "Model representation information only, single y-axis; no global-RNA overlay",
+  "task_recovery": {
+    "reference": "full-depth scGPT scaling view",
+    "reference_view_id": "umi_12_rep_01",
+    "metrics": [
+      "adjusted_rand_index",
+      "pseudotime_spearman",
+      "top_edge_overlap_fraction"
+    ],
+    "network_metric_unchanged": true,
+    "inference_rerun": false
+  }
 }

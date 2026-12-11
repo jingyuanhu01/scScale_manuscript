@@ -19,5 +19,12 @@
     "1.0": 3730
   },
   "training_rerun": false,
-  "panel_A": "Model representation information only, single y-axis; no global-RNA overlay"
+  "panel_A": "Model representation information only, single y-axis; no global-RNA overlay",
+  "task_reference": "All three recovery metrics use the same-seed full-depth scVI scaling view",
+  "task_metrics": [
+    "adjusted_rand_index",
+    "pseudotime_spearman",
+    "top_edge_overlap_fraction"
+  ],
+  "network_metric_unchanged": true
 }

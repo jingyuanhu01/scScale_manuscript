@@ -37,8 +37,9 @@ def main():
  for stage in ['04','09','10']:
   c=read(stage,'centres.csv');e=read(stage,'edges.csv');assert len(c)==48 and len(e)==44 and c.is_root.sum()==4
  for stage in ['09','10']:
-  network_recovery=read(stage,'recovery.csv');network_recovery=network_recovery[network_recovery.metric=='top_edge_overlap_fraction'].sort_values('depth_index')
-  assert network_recovery.iloc[-1].value==1 and network_recovery.value.between(0,1).all()
+  recovery=read(stage,'recovery.csv')
+  for metric,t in recovery.groupby('metric'):
+   assert np.isfinite(t.value).all() and np.isclose(t.sort_values('depth_index').iloc[-1].value,1,atol=1e-12)
  q=read('02','05_pseudotime_parameters.csv').set_index('parameter').estimate
  c=read('02','05_pseudotime_curve.csv');points=read('02','05_pseudotime_mi_points.csv')
  ratio=float(q.I_infinity/np.interp(points.U.max(),c.U,c.I_fitted));assert 1.18<ratio<1.20

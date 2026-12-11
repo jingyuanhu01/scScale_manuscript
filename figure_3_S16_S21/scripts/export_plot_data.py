@@ -98,7 +98,7 @@ for f,table in zip(FRACTIONS,projections):
    if len(y)>20000:y=np.random.default_rng(SEED).choice(y,20000,replace=False)
    density.append(pd.DataFrame({'information_fraction':f,'pair':pair,'Cell_type':label,'x':x,'density':gaussian_kde(y)(x)}))
 save(s,'densities.csv.gz',pd.concat(density,ignore_index=True))
-# Saved scVI recovery: count-reference ARI/PT and own-full-depth network overlap.
+# Saved scVI recovery: all three metrics use own full-depth model outputs.
 # Run analysis stage 09 / 13_companion_network.py after the original evaluation.
 recovery=read(V/'03_metric_relationship/companion_recovery.csv')
 recovery=recovery[(recovery.cohort=='native')&(recovery.design=='scaling')&recovery.metric.isin(['adjusted_rand_index','pseudotime_spearman','top_edge_overlap_fraction'])]
