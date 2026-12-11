@@ -98,5 +98,10 @@ for f,table in zip(FRACTIONS,projections):
    if len(y)>20000:y=np.random.default_rng(SEED).choice(y,20000,replace=False)
    density.append(pd.DataFrame({'information_fraction':f,'pair':pair,'Cell_type':label,'x':x,'density':gaussian_kde(y)(x)}))
 save(s,'densities.csv.gz',pd.concat(density,ignore_index=True))
+# Three saved scVI recovery metrics against the original count-based reference.
+recovery=read(V/'03_metric_relationship/depth_summary.csv')
+recovery=recovery[(recovery.cohort=='native')&(recovery.design=='scaling')&(recovery.target=='original_reference')&recovery.metric.isin(['adjusted_rand_index','pseudotime_spearman','top_edge_overlap_fraction'])]
+assert len(recovery)==36
+save('09_scvi_companion','recovery.csv',recovery)
 (HERE/'PLOT_DATA.json').write_text(json.dumps({'sources':sources,'exports':exports,'source_root':str(R),'note':'Final display values only. No model training, information estimation, or scaling refit. scVI density curves and KMeans display centres extracted with original settings.'},indent=2)+'\n')
 print('Exported',len(exports),'final plotting tables')

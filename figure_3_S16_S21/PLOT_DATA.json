@@ -45,7 +45,8 @@
     "jingyuan/figure3_scvi/outputs/separation/snapshot_f100_seed0/separation_scores.csv.gz": "4ce7ebdd7c6ba9ad5b9d4f36e081b3c0564daf1381bb8dc920a38d4022c44a95",
     "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_mi_points.csv": "ab2ca13210b9568f8712369c19f5298f14ecc16e683a38b529d2b97a8aa6b502",
     "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_curve.csv": "f3ce32739ead9dba9ac1e4b2bdd48de263b883721778890aa33942bc07967156",
-    "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_parameters.csv": "b80857178ef7a2d77873b74a8aace9f8523e4c1647121c14704239d2b5db1679"
+    "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_parameters.csv": "b80857178ef7a2d77873b74a8aace9f8523e4c1647121c14704239d2b5db1679",
+    "jingyuan/figure3_scvi/03_metric_relationship/depth_summary.csv": "db8d64f146e6dcf415a865702a191aee3e89f0ffa10be13db3a673635214b534"
   },
   "exports": {
     "data/02_07_empirical_umi_summary.csv": {
@@ -529,6 +530,24 @@
         "Cell_type",
         "x",
         "density"
+      ]
+    },
+    "data/09_recovery.csv": {
+      "sha256": "8e04310259146bc81be087f81595e86068c79fe465f7c6cff2b48c47e1ccaa81",
+      "rows": 36,
+      "columns": [
+        "cohort",
+        "design",
+        "depth_index",
+        "task",
+        "metric",
+        "target",
+        "value",
+        "thinning_sd",
+        "training_seed_sd",
+        "n_thinning",
+        "input_rna_information",
+        "U"
       ]
     }
   },
