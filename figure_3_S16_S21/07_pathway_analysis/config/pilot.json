@@ -1,0 +1,20 @@
+{
+  "work_dir": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot",
+  "full_counts": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_information_scaling/outputs/03_prepared_matrix/03_tcell_counts_all_genes.npz",
+  "metadata": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_information_scaling/outputs/03_prepared_matrix/03_tcell_metadata.csv.gz",
+  "genes": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_information_scaling/outputs/03_prepared_matrix/03_tcell_genes.csv",
+  "gene_sets": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/pbmc_flex_information_scaling/input/pathways/MSigDB_Hallmark_2020.txt",
+  "lineages": ["TN", "TCM", "TEM", "TEMRA"],
+  "baseline_stage": "0h",
+  "comparison_stages": ["16h", "40h", "5d"],
+  "fractions": [0.001, 0.0015, 0.0025, 0.004, 0.006, 0.01, 0.017, 0.03, 0.05, 0.085, 0.14, 0.23, 0.38, 0.62, 0.85],
+  "n_trajectories": 10,
+  "seed": 20260827,
+  "min_cells_per_pseudobulk": 3,
+  "min_total_gene_count": 20,
+  "min_matched_donors": 20,
+  "fgsea_min_size": 15,
+  "fgsea_max_size": 500,
+  "fgsea_eps": 0.0001,
+  "detection_fdr": 0.05
+}

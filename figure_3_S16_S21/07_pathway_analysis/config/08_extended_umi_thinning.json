@@ -1,0 +1,17 @@
+{
+  "work_dir": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot",
+  "output_dir": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot/outputs/08_extended_umi_thinning",
+  "source_reference_result": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot/results/tasks/task_00_fgsea.csv.gz",
+  "gene_sets": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/pbmc_flex_information_scaling/input/pathways/MSigDB_Hallmark_2020.txt",
+  "lineages": ["TN", "TCM", "TEM", "TEMRA"],
+  "baseline_stage": "0h",
+  "comparison_stages": ["16h", "40h", "5d"],
+  "fractions": [0.01, 0.02, 0.03, 0.04, 0.05, 0.085, 0.14, 0.23, 0.38, 0.62, 0.85],
+  "n_trajectories": 20,
+  "seed": 20260827,
+  "min_matched_donors": 20,
+  "fgsea_min_size": 15,
+  "fgsea_max_size": 500,
+  "fgsea_eps": 0.0001,
+  "detection_fdr": 0.05
+}

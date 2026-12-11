@@ -1,0 +1,17 @@
+{
+  "work_dir": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot",
+  "output_dir": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot/outputs/09_linear_mi_fill",
+  "source_reference_result": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot/results/tasks/task_00_fgsea.csv.gz",
+  "gene_sets": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/pbmc_flex_information_scaling/input/pathways/MSigDB_Hallmark_2020.txt",
+  "lineages": ["TN", "TCM", "TEM", "TEMRA"],
+  "baseline_stage": "0h",
+  "comparison_stages": ["16h", "40h", "5d"],
+  "fractions": [0.073637, 0.114823, 0.167347, 0.198800, 0.273767, 0.319927, 0.438260, 0.514733, 0.720738],
+  "n_trajectories": 20,
+  "seed": 20260828,
+  "min_matched_donors": 20,
+  "fgsea_min_size": 15,
+  "fgsea_max_size": 500,
+  "fgsea_eps": 0.0001,
+  "detection_fdr": 0.05
+}

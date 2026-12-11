@@ -1,0 +1,14 @@
+{
+  "work_dir": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot",
+  "output_dir": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pathway_pilot/outputs/16_limma_voom_linear_mi_deg_discoverability",
+  "lineages": ["TN", "TCM", "TEM", "TEMRA"],
+  "baseline_stage": "0h",
+  "comparison_stages": ["16h", "40h", "5d"],
+  "target_global_mi": [1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0, 10.5],
+  "fractions": [0.0134393, 0.0252892, 0.0401599, 0.0562837, 0.0736368, 0.0929371, 0.1148226, 0.1395373, 0.1673467, 0.1987998, 0.2337633, 0.2737667, 0.3199269, 0.3740427, 0.4382597, 0.5147330, 0.6072467, 0.7207375, 0.8621889],
+  "full_depth_global_mi": 10.887019,
+  "n_trajectories": 20,
+  "seed": 20260829,
+  "min_matched_donors": 20,
+  "detection_fdr": 0.05
+}

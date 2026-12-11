@@ -1,0 +1,10 @@
+{
+  "seconds": 15.704,
+  "stages": {
+    "3": 5.09,
+    "S16-S20": 6.227,
+    "S21": 4.387
+  },
+  "output": "output/",
+  "mode": "saved final plot data; no training or refitting"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "analysis_sources": 89,
+  "plot_tables": 36,
+  "python_sources_parsed": 70,
+  "notebooks_parsed": 2,
+  "final_pdfs": 7,
+  "task_metrics": 56,
+  "maximum_metric_correlation_error": 6.661338147750939e-16,
+  "pseudotime_asymptote_ratio": 1.1931614680907585,
+  "raw_analysis_rerun": false,
+  "errors": [],
+  "R_syntax_files": 18,
+  "visual_review": "All seven final PDFs inspected; final S21 header spacing verified.",
+  "analysis_layout_restoration_files": 118
+}

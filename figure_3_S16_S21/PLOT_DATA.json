@@ -1,0 +1,537 @@
+{
+  "sources": {
+    "jingyuan/figure3_final_audit/01_information_scaling/inputs/global_rna/07_empirical_umi_summary.csv": "760dd37cb0a0781118c273a0bd65667a2d0f7c73fbd39e4f0a16b8dbf20a35c1",
+    "jingyuan/figure3_final_audit/01_information_scaling/inputs/global_rna/07_umi_anchored_curve.csv": "a3eef120383f2d707ca46cc5fec61956bdd714a2c5fa75682dc380663304fa51",
+    "jingyuan/figure3_final_audit/01_information_scaling/inputs/global_rna/07_umi_anchored_parameters.csv": "56ea0398ec26cd7b57855f5b07620edde881342ef5317823ca1c8056b13fa4c7",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/01_native_pipeline/05_representation_information_scaling/05_clustering_mi_points.csv": "7caf134135f2568b766f4f4e378700cb5d87c781f63761f98f49331771d1a130",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/01_native_pipeline/05_representation_information_scaling/05_clustering_curve.csv": "8dd6ca6776a1edb790d0bb7283a1e7cebd8dfe4201bdab67d2ab63f2a0363ae3",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/01_native_pipeline/05_representation_information_scaling/05_clustering_parameters.csv": "3403e0e3bf2b7b2babebc5df785bd1866e87f1ae48fca439649fa1dca429ae68",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/01_native_pipeline/05_representation_information_scaling/05_network_mi_points.csv": "b35ea1a4466e6857ee06bec2351be63bb7f62b925f4af3e884e16117881d3394",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/01_native_pipeline/05_representation_information_scaling/05_network_curve.csv": "d6829b749dc4f1d126577021665c4038509af918f58fe52b5d5f2c821f635576",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/01_native_pipeline/05_representation_information_scaling/05_network_parameters.csv": "fecfab875624b7d740ae2ee06077444ae46e93a3e32dfdf1e197ed342466aca3",
+    "jingyuan/figure3_final_audit/02_mi_level_task_grid/results/01_clustering/01B_umap_coordinates.csv.gz": "bc9a7c40ab43968d4b8eb20f28368ed2b922c6fa6ff5b2d9eeaef2a2bc76d672",
+    "jingyuan/figure3_final_audit/03_metric_relationship/results/09_ari_main_panel/09_ari_depth_summary.csv": "653f4054267e5df465b82d59b4d5277c973f9c61fad5b43ba449950fbe2d2859",
+    "jingyuan/figure3_final_audit/02_mi_level_task_grid/inputs/24_pseudotime/24_frozen_pseudotime_task_basis.csv.gz": "4115294cb2e4d88e1befa79fc0bf12783ca955ca111a6c03710af4286c34fe76",
+    "jingyuan/figure3_final_audit/02_mi_level_task_grid/results/04_trajectory/04E_slingshot_cluster_centres.csv": "570bb15cfa7b3c57a6589ee67e878e6d3a8b9d358d804d0681d6f10f813192b8",
+    "jingyuan/figure3_final_audit/02_mi_level_task_grid/results/04_trajectory/04E_slingshot_mst_edges.csv": "9ca60ea7d89d89bee52db15ae0d5aeea549d15731076331d195291c84fd8c5b1",
+    "jingyuan/figure3_final_audit/03_metric_relationship/results/10_spearman_main_panel/10_spearman_depth_summary.csv": "70c31785d8a9fbfb4a665021a71dd3b1dbb0855c172ff0ef3b19e8430a426f09",
+    "jingyuan/figure3_final_audit/02_mi_level_task_grid/results/05_coexpression_network/05F_network_nodes.csv": "e4a167d683338af5c803e99a9b35ca25156328f99ca1c080aa3d5666090a93a2",
+    "jingyuan/figure3_final_audit/02_mi_level_task_grid/results/05_coexpression_network/05F_network_edges.csv.gz": "a52d6bccd88745e482c76e7577de7f702e2746cd3fc556a02089917a46f1cec5",
+    "jingyuan/figure3_final_audit/03_metric_relationship/results/11_jaccard_main_panel/11_jaccard_summary.csv": "ce19d1db147d1d10be42d59b712da6fafd5e2e9e8d15162c7e6d87464524ce3a",
+    "jingyuan/tcell_pathway_pilot/outputs/18_gene_detectability_heatmap/18_tcm16h_gene_detectability_heatmap_data.csv.gz": "71666de549684f8b6b59a1801ac1d00bc2fe6f5eac20d7e9ad902c85d33d323b",
+    "jingyuan/tcell_pathway_pilot/outputs/10_pooled_mi_plot/10_pooled_pathway_discoverability_vs_global_mi.csv": "251f436ebd99d00a7cef0eafea2b07111e00cc20c4ceb1ad3e96ae6bc88c5dd5",
+    "jingyuan/tcell_information_scaling/outputs/06_scaling_fit/06_scaling_parameters.csv": "b932b01741a1a829e34500bcfe76062aca567d4d476505e8f2e1e2af1102559a",
+    "jingyuan/figure3_final_audit/03_metric_relationship/results/05_all_metric_pearson/05_all_metric_pearson_cards.csv": "908e4bf3d0ad3ccb6867be67e1426303edf744d62102a6b98f09f886024e4a01",
+    "jingyuan/figure3_final_audit/03_metric_relationship/results/05_all_metric_pearson/05_all_metric_depth_series.csv.gz": "b8554d7b6db1b1e824827fb124d6a264617531c8b800d0602364bd6e8d385878",
+    "jingyuan/figure3_scvi/manifests/snapshot_depths.csv": "bb9d156c2389cdb0c7fb80241f8e852a4a4940d6ffaf07fb6bc202dd9ac07ec0",
+    "jingyuan/figure3_scvi/01_information_scaling/information_points.csv.gz": "67603f748859fa423e2b791f0a8bfda197f77656e4d33e26a1ff5db82f24c661",
+    "jingyuan/figure3_scvi/01_information_scaling/fitted_curves.csv": "ce53ad24db1dd3eac0edff1982ad69126539766cf5a17237ca5d91b955f5f8f0",
+    "jingyuan/figure3_scvi/02_mi_level_task_grid/umap_coordinates.csv.gz": "1a291f32b502800b0dcdf1ac292b6b27a408d62ee6d87fee4a1a7e61b0370e2c",
+    "jingyuan/figure3_scvi/manifests/jobs.csv": "2e2711f4c82b30bd03ec318a16c76f6705ea6934a69aadec056621918a87152b",
+    "jingyuan/figure3_scvi/outputs/native/snapshot_f015_seed0/umap.npy": "d2d29efe4820e304e2f36f16ecfb77dc5427591c25459077b85d75d152461535",
+    "jingyuan/figure3_scvi/outputs/native/snapshot_f050_seed0/umap.npy": "55fab24dd5c15255f4d8cb62f673da83e9427bb9d8c9aa2c355b1f751c3970b3",
+    "jingyuan/figure3_scvi/outputs/native/snapshot_f080_seed0/umap.npy": "b16194f04f6bec6543ce7e1efe47156b3a6a83706966a875234af73796f9117d",
+    "jingyuan/figure3_scvi/outputs/native/snapshot_f100_seed0/umap.npy": "d412f5f8cef366eab67bb62955010558ea4e2d8a92d058e1ecda683561c8d52b",
+    "jingyuan/figure3_scvi/02_mi_level_task_grid/slingshot_edges.csv": "c867b389b01865b0330b518cc46aace717fd5b553705fbc4bde274d699313e76",
+    "jingyuan/figure3_scvi/02_mi_level_task_grid/heatmap_values.csv.gz": "59f8e1772e6b88d026069b1528900157f782195e8a96e716e87dfe98c9aaa0cd",
+    "jingyuan/figure3_scvi/inputs/network/frozen_network_nodes.csv": "b900373b9f009e1315856f44143bc57b12d42943d841c3b77e30013a13fe5e1d",
+    "jingyuan/figure3_scvi/outputs/network/snapshot_f015_seed0/panel_correlation.npy": "f034ee1198ae7af8a3830f6177b6accc6a66f92bc180fdfd80412e44bacff58b",
+    "jingyuan/figure3_scvi/outputs/network/snapshot_f050_seed0/panel_correlation.npy": "d71f6a6b4ba1d4e59de44b3370b4b7a3deb36a6d1b3ee40011bb9c7e7cbcb9fa",
+    "jingyuan/figure3_scvi/outputs/network/snapshot_f080_seed0/panel_correlation.npy": "4626a8581764a3bc47404976f00ffc2a8384d1d3d7b2de207cb961e874869909",
+    "jingyuan/figure3_scvi/outputs/network/snapshot_f100_seed0/panel_correlation.npy": "2536f6f2072fa30ca1622e3393381a0d456e4abff93f152d59b0e0e1b8468d7c",
+    "jingyuan/figure3_scvi/outputs/separation/snapshot_f015_seed0/separation_scores.csv.gz": "e51b96f2d5b402db9bc6a6daf0ebf369d4f4ae1ae55fb37ac0240c02299b690a",
+    "jingyuan/figure3_scvi/outputs/separation/snapshot_f050_seed0/separation_scores.csv.gz": "41c3e09ef8677ec3695c73b528dc86c2bc034dbaa936441d8816f2bb48f16691",
+    "jingyuan/figure3_scvi/outputs/separation/snapshot_f080_seed0/separation_scores.csv.gz": "3db207b6c4bb469558403e05db7dc1161f6fea9d3c752af4944c4a4c0fd986a5",
+    "jingyuan/figure3_scvi/outputs/separation/snapshot_f100_seed0/separation_scores.csv.gz": "4ce7ebdd7c6ba9ad5b9d4f36e081b3c0564daf1381bb8dc920a38d4022c44a95",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_mi_points.csv": "ab2ca13210b9568f8712369c19f5298f14ecc16e683a38b529d2b97a8aa6b502",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_curve.csv": "f3ce32739ead9dba9ac1e4b2bdd48de263b883721778890aa33942bc07967156",
+    "jingyuan/figure3_final_audit/01_information_scaling/results/03_pseudotime_1d/05_pseudotime_parameters.csv": "b80857178ef7a2d77873b74a8aace9f8523e4c1647121c14704239d2b5db1679"
+  },
+  "exports": {
+    "02_scaling_law_fits/plot_data/07_empirical_umi_summary.csv": {
+      "sha256": "eae30a1cc839174af47cff1ea11d96af7cdb43f590f26d186f2b595f3b9a859b",
+      "rows": 14,
+      "columns": [
+        "U",
+        "I_mean",
+        "I_sd"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/07_umi_anchored_curve.csv": {
+      "sha256": "463e191e59e2d99953069429ecb56d89b2d26db0a672203a054a2dccb6969d4f",
+      "rows": 500,
+      "columns": [
+        "n",
+        "U",
+        "q_linear",
+        "q",
+        "theta_X",
+        "A_n",
+        "n_BBP",
+        "I_BBP",
+        "I_theory",
+        "I_fitted"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/07_umi_anchored_parameters.csv": {
+      "sha256": "54c730bad1d83c3f50affe16698f839b13d5404f49117fe4229a8f3f97d2b076",
+      "rows": 5,
+      "columns": [
+        "parameter",
+        "estimate",
+        "rmse",
+        "mae",
+        "I_infinity_identified",
+        "I_infinity_boundary",
+        "convergence"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_clustering_mi_points.csv": {
+      "sha256": "aed168a30a68152d9cc69a6bdcf9eee924d500fead99e3cc33ece4ba0139d112",
+      "rows": 34,
+      "columns": [
+        "task",
+        "entity_axis",
+        "view_id",
+        "depth_index",
+        "sampling_rate",
+        "target_U",
+        "U",
+        "U_realized",
+        "umi_replicate",
+        "calibration_axis",
+        "n",
+        "d",
+        "I_raw",
+        "I_null_mean",
+        "I_null_sd",
+        "I_empirical",
+        "r_eff"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_clustering_curve.csv": {
+      "sha256": "5b07c528010cba30dcba859eb672f6e60dc48f326dfe34287a7b1a315cf1029a",
+      "rows": 500,
+      "columns": [
+        "n",
+        "U",
+        "q_linear",
+        "q",
+        "theta_X",
+        "A_n",
+        "n_BBP",
+        "I_BBP",
+        "I_theory",
+        "I_fitted",
+        "task"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_clustering_parameters.csv": {
+      "sha256": "6670d68edd6a608ed8b28d1ac5ca7e5048f86485991d646943c8028c834eca07",
+      "rows": 5,
+      "columns": [
+        "task",
+        "parameter",
+        "estimate",
+        "rmse",
+        "mae",
+        "I_infinity_identified",
+        "I_infinity_boundary",
+        "convergence"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_pseudotime_mi_points.csv": {
+      "sha256": "c368e572c5b46f8c8355437aa86395a951078331f7884cb7b9ee7c07edc2b1fa",
+      "rows": 34,
+      "columns": [
+        "task",
+        "entity_axis",
+        "view_id",
+        "depth_index",
+        "sampling_rate",
+        "target_U",
+        "U",
+        "U_realized",
+        "umi_replicate",
+        "calibration_axis",
+        "n",
+        "d",
+        "I_raw",
+        "pearson_r",
+        "formula_error",
+        "I_null_mean",
+        "I_null_sd",
+        "I_empirical",
+        "r_eff"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_pseudotime_curve.csv": {
+      "sha256": "1d247993459972b048c549ae0dd2f23d2b89ac8df2d5231c70cfd2b5b379e265",
+      "rows": 500,
+      "columns": [
+        "n",
+        "U",
+        "q_linear",
+        "q",
+        "theta_X",
+        "A_n",
+        "n_BBP",
+        "I_BBP",
+        "I_theory",
+        "I_fitted",
+        "task"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_pseudotime_parameters.csv": {
+      "sha256": "80b72c0b299120e19a8babe48f4912cf99db9a7fb59e790932d358941ac0d2b8",
+      "rows": 5,
+      "columns": [
+        "task",
+        "parameter",
+        "estimate",
+        "rmse",
+        "mae",
+        "I_infinity_identified",
+        "I_infinity_boundary",
+        "convergence"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_network_mi_points.csv": {
+      "sha256": "f82f11677d204ce74d0a0d4b2a16d8ea7ad101f46973a02cb43d37dd95598daa",
+      "rows": 34,
+      "columns": [
+        "task",
+        "entity_axis",
+        "view_id",
+        "depth_index",
+        "sampling_rate",
+        "target_U",
+        "U",
+        "U_realized",
+        "umi_replicate",
+        "calibration_axis",
+        "n",
+        "d",
+        "I_raw",
+        "I_null_mean",
+        "I_null_sd",
+        "I_empirical",
+        "r_eff"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_network_curve.csv": {
+      "sha256": "dcb5481274543e8ec21601c1262337e8a412750eeda7c8b318258bb1c9ad68a7",
+      "rows": 500,
+      "columns": [
+        "n",
+        "U",
+        "q_linear",
+        "q",
+        "theta_X",
+        "A_n",
+        "n_BBP",
+        "I_BBP",
+        "I_theory",
+        "I_fitted",
+        "task"
+      ]
+    },
+    "02_scaling_law_fits/plot_data/05_network_parameters.csv": {
+      "sha256": "1da946d8dac5489c1dca58924f725034d2f95e2a807ff8880e997eed8026beb7",
+      "rows": 5,
+      "columns": [
+        "task",
+        "parameter",
+        "estimate",
+        "rmse",
+        "mae",
+        "I_infinity_identified",
+        "I_infinity_boundary",
+        "convergence"
+      ]
+    },
+    "03_clustering_analysis/plot_data/coordinates.csv.gz": {
+      "sha256": "6631cf3912d07adac44c12a2a9709968260e950df87afcfcb2d82439e2b8b2f2",
+      "rows": 23472,
+      "columns": [
+        "cell_id",
+        "Cell_type",
+        "Time_point",
+        "level_index",
+        "target_information_fraction_of_full_depth",
+        "umap_1_aligned",
+        "umap_2_aligned"
+      ]
+    },
+    "03_clustering_analysis/plot_data/ari.csv": {
+      "sha256": "1eef76c78acb5c6e4d0338065ee0a50027340c5e707243aefba082828e0514d7",
+      "rows": 12,
+      "columns": [
+        "depth_index",
+        "U",
+        "information_fraction",
+        "ari_mean",
+        "ari_sd",
+        "n"
+      ]
+    },
+    "04_trajectory_analysis/plot_data/pseudotime.csv.gz": {
+      "sha256": "0d06b752ff17d487b959aa2dbafdbe54658218b68b9c9dea6c04517fbea6f21d",
+      "rows": 5868,
+      "columns": [
+        "cell_id",
+        "pseudotime"
+      ]
+    },
+    "04_trajectory_analysis/plot_data/centres.csv": {
+      "sha256": "10f5d8292d2f6a467e86af78334e44b3e5d8a328bb92851b958e8da084209e30",
+      "rows": 48,
+      "columns": [
+        "level_index",
+        "information_fraction",
+        "cluster_id",
+        "umap_1",
+        "umap_2",
+        "median_activation_pseudotime_0_1",
+        "is_root"
+      ]
+    },
+    "04_trajectory_analysis/plot_data/edges.csv": {
+      "sha256": "9ca60ea7d89d89bee52db15ae0d5aeea549d15731076331d195291c84fd8c5b1",
+      "rows": 44,
+      "columns": [
+        "level_index",
+        "information_fraction",
+        "source",
+        "target"
+      ]
+    },
+    "04_trajectory_analysis/plot_data/spearman.csv": {
+      "sha256": "81b8d40254269565621597359afd150bfe7144e973a5ac3b4588a5d9bca98ff5",
+      "rows": 12,
+      "columns": [
+        "depth_index",
+        "U",
+        "information_fraction",
+        "spearman_mean",
+        "spearman_sd",
+        "n"
+      ]
+    },
+    "05_network_analysis/plot_data/nodes.csv": {
+      "sha256": "b900373b9f009e1315856f44143bc57b12d42943d841c3b77e30013a13fe5e1d",
+      "rows": 100,
+      "columns": [
+        "gene",
+        "module",
+        "module_name",
+        "network_x",
+        "network_y"
+      ]
+    },
+    "05_network_analysis/plot_data/edges.csv.gz": {
+      "sha256": "9bbd195ab58fe1b479ca39844408c4bb38b947206242098eea496ff81f04d814",
+      "rows": 2243,
+      "columns": [
+        "information_fraction",
+        "source_gene",
+        "target_gene",
+        "correlation"
+      ]
+    },
+    "05_network_analysis/plot_data/jaccard.csv": {
+      "sha256": "5f6bc91ffd4469019b61b32bbce9991821a780f10ea43f78b4234d7412fce5b2",
+      "rows": 12,
+      "columns": [
+        "depth_index",
+        "information_fraction",
+        "jaccard_mean",
+        "jaccard_sd",
+        "n"
+      ]
+    },
+    "06_deg_analysis/plot_data/detection.csv.gz": {
+      "sha256": "e7e24e34c2c47eabbac22673e9d9674a6175ac952d6c98f69f6e266d9c444553",
+      "rows": 91460,
+      "columns": [
+        "gene",
+        "target_global_mi",
+        "detection_probability",
+        "reference_logFC",
+        "reference_t",
+        "i50",
+        "direction",
+        "information_in_i_star",
+        "signed_detection_probability"
+      ]
+    },
+    "07_pathway_analysis/plot_data/detection.csv.gz": {
+      "sha256": "83ce4e283dc4e239c1aff956ac34f67fa21aee37597b7b5e920746af2d12a6ef",
+      "rows": 588,
+      "columns": [
+        "pathway",
+        "fraction",
+        "global_mi_fitted",
+        "detection_probability"
+      ]
+    },
+    "07_pathway_analysis/plot_data/parameters.csv": {
+      "sha256": "fc93d04389717dedf3472f96d2d6a3fdb1289d8c839b83dee2ea00b37e165595",
+      "rows": 5,
+      "columns": [
+        "parameter",
+        "estimate"
+      ]
+    },
+    "08_additional_task_metrics/plot_data/05_all_metric_pearson_cards.csv": {
+      "sha256": "149f2363d0a1178021abf728ecc99759d4467f37db853fee5c793598a7bc24db",
+      "rows": 56,
+      "columns": [
+        "task_order",
+        "task",
+        "card_order",
+        "metric_id",
+        "metric_abbreviation",
+        "metric_full_name",
+        "pearson_r",
+        "pearson_p_value",
+        "n_depths",
+        "depth_design",
+        "lower_is_better",
+        "orientation_for_correlation",
+        "source_file",
+        "anchor"
+      ]
+    },
+    "08_additional_task_metrics/plot_data/05_all_metric_depth_series.csv.gz": {
+      "sha256": "e36ee8139fcd077032b6f5dd135091fc19ef70c14d604001e3fc2908639d14d8",
+      "rows": 760,
+      "columns": [
+        "metric_id",
+        "task",
+        "metric_abbreviation",
+        "depth",
+        "umi_level",
+        "global_rna_information",
+        "metric_value",
+        "metric_value_oriented"
+      ]
+    },
+    "09_scvi_companion/plot_data/snapshot_depths.csv": {
+      "sha256": "bb9d156c2389cdb0c7fb80241f8e852a4a4940d6ffaf07fb6bc202dd9ac07ec0",
+      "rows": 4,
+      "columns": [
+        "level_index",
+        "target_information_fraction_of_full_depth",
+        "target_global_rna_information",
+        "target_cell_type_mi",
+        "target_median_hvg_umi",
+        "sampling_rate_of_query_pool",
+        "seed",
+        "median_hvg_umi_realized",
+        "mean_hvg_umi_realized",
+        "zero_hvg_umi_cells",
+        "cell_type_mi_empirical",
+        "cell_type_mi_fitted_at_realized_umi",
+        "fitted_information_fraction_realized",
+        "global_rna_information_fitted_at_realized_umi",
+        "global_recoverable_information_fraction_realized"
+      ]
+    },
+    "09_scvi_companion/plot_data/information.csv.gz": {
+      "sha256": "2fd5ac5b258381e699cea117c1cca4e86820c3bd5253015a63fcd211b04ab931",
+      "rows": 408,
+      "columns": [
+        "task",
+        "depth_index",
+        "view_id",
+        "U",
+        "I_empirical"
+      ]
+    },
+    "09_scvi_companion/plot_data/curves.csv": {
+      "sha256": "96f42b793eb367ae257c8bb33734e46d003382d8e77b35c410d76fe736c0d572",
+      "rows": 2000,
+      "columns": [
+        "task",
+        "U",
+        "I_fitted"
+      ]
+    },
+    "09_scvi_companion/plot_data/coordinates.csv.gz": {
+      "sha256": "a6364de3a6abb57652eae6697ed2c44123c766d2d8ddf596276b056051ad02c5",
+      "rows": 23472,
+      "columns": [
+        "cell_id",
+        "Cell_type",
+        "Time_point",
+        "information_fraction",
+        "umap_1",
+        "umap_2"
+      ]
+    },
+    "09_scvi_companion/plot_data/centres.csv": {
+      "sha256": "6886fc466edff359d7b7b73a5323c58777c45e702cdca6c4d1adc967dba640e1",
+      "rows": 48,
+      "columns": [
+        "information_fraction",
+        "cluster_id",
+        "umap_1",
+        "umap_2",
+        "is_root"
+      ]
+    },
+    "09_scvi_companion/plot_data/edges.csv": {
+      "sha256": "c867b389b01865b0330b518cc46aace717fd5b553705fbc4bde274d699313e76",
+      "rows": 44,
+      "columns": [
+        "information_fraction",
+        "source",
+        "target"
+      ]
+    },
+    "09_scvi_companion/plot_data/heatmap.csv.gz": {
+      "sha256": "6402c50e5a7d5904cbb54165b998b0cd6e4ae938f69f2542515eba5cab3fb360",
+      "rows": 2000,
+      "columns": [
+        "information_fraction",
+        "gene",
+        "Cell_type",
+        "z_score"
+      ]
+    },
+    "09_scvi_companion/plot_data/network_nodes.csv": {
+      "sha256": "f5d5c1184bef89c8a2a89f879f1748944d094c9daf65e21408fe9017346f66b0",
+      "rows": 100,
+      "columns": [
+        "gene",
+        "module",
+        "network_x",
+        "network_y"
+      ]
+    },
+    "09_scvi_companion/plot_data/network_edges.csv.gz": {
+      "sha256": "29e22733a73abf0b16c5caed9817641f66e61dbee9931fc944e69b87214290ff",
+      "rows": 13971,
+      "columns": [
+        "information_fraction",
+        "source_gene",
+        "target_gene",
+        "correlation"
+      ]
+    },
+    "09_scvi_companion/plot_data/densities.csv.gz": {
+      "sha256": "216cd6ee22702daabafa0c31aa0293e2189c61f1a57bb6d839c8ec76b0a3e9f1",
+      "rows": 7200,
+      "columns": [
+        "information_fraction",
+        "pair",
+        "Cell_type",
+        "x",
+        "density"
+      ]
+    }
+  },
+  "source_root": "/n/holylabs/rongma_lab/Lab/scaling_law",
+  "note": "Final display values only. No model training, information estimation, or scaling refit. scVI density curves and KMeans display centres extracted with original settings."
+}
