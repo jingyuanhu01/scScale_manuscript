@@ -1,0 +1,32 @@
+{
+  "cell_grid": [
+    500,
+    1000,
+    2000,
+    4000,
+    8000
+  ],
+  "participant_grid": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "replicates": 20,
+  "matrices": 500,
+  "eligible_participants": 32,
+  "plan_seed": 20260819,
+  "balance_range_by_B": {
+    "1": 1,
+    "2": 1,
+    "4": 1,
+    "8": 0,
+    "16": 0
+  },
+  "plan_search_attempt": 33,
+  "nesting": {
+    "participants_within_replicate": true,
+    "cells_within_fixed_B": true
+  }
+}

@@ -1,0 +1,12 @@
+method	family	native_dimension	selected_rank	input_dimension	rank_policy
+pca	linear	50	10	2000	common rank 10
+factor_analysis	linear	50	10	2000	common rank 10
+ica	linear	50	10	2000	common rank 10
+nmf	linear	50	10	2000	common rank 10
+umap	manifold	2	2	2000	full native rank
+tsne	manifold	2	2	2000	full native rank
+phate	manifold	2	2	2000	full native rank
+diffusion_maps	manifold	20	10	2000	common rank 10
+spectral_embedding	manifold	20	10	2000	common rank 10
+scvi	count_vae	10	10	2000	full native rank
+ldvae	count_vae	10	10	2000	full native rank

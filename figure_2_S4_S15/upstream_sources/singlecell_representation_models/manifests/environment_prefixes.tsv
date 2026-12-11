@@ -1,0 +1,16 @@
+environment	path	methods
+modern-scvi-py311	$SCSCALE_MODERN_ENV	PCA;FA;ICA;NMF;UMAP;t-SNE;DiffusionMaps;PHATE;SpectralEmbedding;Autoencoder;SimCLR;scVI;LDVAE
+nonfoundation-r44	$SCSCALE_PROJECT/singlecell_representation_models/environments/nonfoundation-r44	GLM-PCA;ZINB-WaVE;scDHA;NMF-R
+concerto-dca-tf24	$SCSCALE_PROJECT/singlecell_representation_models/environments/concerto-dca-tf24	Concerto;DCA
+legacy-tf115	$SCSCALE_PROJECT/singlecell_representation_models/environments/legacy-tf115	scScope;SAUCIE
+graphsc-py38	$SCSCALE_PROJECT/singlecell_representation_models/environments/graphsc-py38	graph-sc
+foundation-scgpt	$SCSCALE_PROJECT/foundation_panelB_gpu_transfer_bundle/Application/Layer 1A/.venv-gpu	scGPT
+foundation-geneformer	$SCSCALE_GENEFOMER_ENV	Geneformer
+foundation-scimilarity	$SCSCALE_MODERN_ENV	scimilarity
+foundation-classic-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-classic-py311	UCE;scFoundation
+foundation-state-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-state-py311	STATE-SE600M
+foundation-scprint2-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-scprint2-py311	scPRINT-2
+foundation-transcriptformer-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-transcriptformer-py311	TranscriptFormer
+foundation-tahoe-x1-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-tahoe-x1-py311	Tahoe-X1
+foundation-cellplm-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-cellplm-py311	CellPLM
+foundation-nicheformer-py311	$SCSCALE_PROJECT/singlecell_representation_models/environments/foundation-nicheformer-py311	Nicheformer

@@ -1,0 +1,21 @@
+name: dogma-repr-tf24
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8
+  - pip=21.3.1
+  - setuptools<60
+  - wheel
+  - pip:
+      - tensorflow==2.4.1
+      - keras==2.4.3
+      - numpy==1.19.5
+      - pandas==1.1.5
+      - scipy==1.5.4
+      - scikit-learn==0.24.2
+      - scanpy==1.7.1
+      - loompy==3.0.6
+      - openTSNE==0.4.4
+      - umap-learn==0.5.1
+      - h5py==2.10.0
+      - Pillow==8.4.0

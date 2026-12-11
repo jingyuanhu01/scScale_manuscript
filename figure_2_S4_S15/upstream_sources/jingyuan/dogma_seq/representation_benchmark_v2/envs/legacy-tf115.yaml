@@ -1,0 +1,16 @@
+name: dogma-repr-tf115
+channels:
+  - conda-forge
+dependencies:
+  - python=3.7
+  - pip=21.3.1
+  - setuptools<60
+  - wheel
+  - pip:
+      - tensorflow==1.15.5
+      - protobuf==3.20.3
+      - numpy==1.18.5
+      - pandas==1.3.5
+      - scipy==1.5.4
+      - scikit-learn==0.24.2
+      - phenograph==1.5.7

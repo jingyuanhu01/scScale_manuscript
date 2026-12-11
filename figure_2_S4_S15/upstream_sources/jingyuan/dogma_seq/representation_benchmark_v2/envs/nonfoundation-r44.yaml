@@ -1,0 +1,29 @@
+name: dogma-repr-r44
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.4
+  - r-glmpca=0.2.0
+  - bioconductor-zinbwave=1.28.0
+  - r-nmf
+  - r-matrix
+  - r-remotes
+  - r-jsonlite
+  - r-optparse
+  # Compiled scDHA dependency chain. Installing these through conda avoids
+  # fragile source builds on compute nodes; scDHA itself is installed from CRAN.
+  - r-fnn
+  - r-irlba
+  - r-rcppannoy
+  - r-rspectra
+  - r-dqrng
+  - r-processx
+  - r-callr
+  - r-uwot
+  - r-torch
+  - r-igraph
+  - r-rcppparallel
+  - r-rhpcblasctl
+  - r-rcpparmadillo
+  - cxx-compiler

@@ -1,0 +1,19 @@
+{
+  "representations_rerun": false,
+  "raw_matrices_regenerated": false,
+  "python_files_compile": 33,
+  "shell_files_syntax": 3,
+  "representation_routes_dry_run": 61,
+  "dogma_design_views": 46,
+  "synthetic_thinning_matches_original": 8,
+  "combat_design_views": 110,
+  "saved_cell_selection_files_verified": 60,
+  "fixed_batch_views": 500,
+  "frozen_participant_plan_matches": true,
+  "cell_evaluation_split_matches_original": true,
+  "cell_training_pool_matches_original": true,
+  "cell_count_grid_matches_original": true,
+  "nested_training_permutations": 50,
+  "bundled_R_sources_parse": true,
+  "limitations": "Dry-run dispatch and sampling checks only; encoder execution and environment reinstallation were not repeated."
+}

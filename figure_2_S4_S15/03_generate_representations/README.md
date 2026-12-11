@@ -1,5 +1,26 @@
 # 03 — Generate representations
 
-Historical upstream stage, not rerun here. The 30 methods and dimensions are listed in `../inputs/methods.tsv`. Existing representations were reused to calculate the bundled information scores; embeddings and model checkpoints are not included.
+The original preprocessing and encoder runners for all 30 manuscript methods are included under [upstream_sources](../upstream_sources/). Run one method/view at a time in the appropriate software environment:
 
-For batch fits, each native RNA representation was centered separately within participant before scoring. ADT retained its original normalization. The included S15 table contains 2,420 corrected scores (22 method/rank combinations × 110 views). These scores suffice for refitting; changing the scoring definition requires the original representations and data. This repository does not claim to regenerate representations from raw data.
+```sh
+python figure_2_S4_S15/03_generate_representations/run.py dogma \
+  --workspace /path/to/workspace --method pca --index 0
+python figure_2_S4_S15/03_generate_representations/run.py combat \
+  --workspace /path/to/workspace --method scgpt --index 0 \
+  --python /path/to/scgpt-environment/bin/python
+```
+
+DOGMA indices are 0–45; COMBAT indices are 0–109. Use `--dry-run` to inspect dispatch without loading a model. Extra arguments such as `--batch-size` are forwarded to the original runner. GPU methods need an allocated CUDA GPU; this entry point does not submit jobs or reserve hardware.
+
+Outputs are method-specific `.npz` files containing representations, cell IDs and metadata under the workspace's original experiment directories. Preprocessing and training parameters remain in the original source files. scGPT, Geneformer and scimilarity retain their original implementations; the other methods use the shared 30-method runner/adapters.
+
+Figure 2F uses its archived PCA exporter:
+
+```sh
+python figure_2_S4_S15/03_generate_representations/run.py combat-fixed-batch \
+  --workspace /path/to/workspace --method pca --index 0
+```
+
+Repeat indices 0–499. This exporter writes PCA/ADT binary arrays, dimensions and cell IDs.
+
+[Environment and checkpoint setup](../01_download_install/upstream/README.md). Weights, installed environments and raw matrices are not bundled. Step 04 continues to use the finalized information-score tables; regenerating representations does not automatically replace those tables.

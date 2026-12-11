@@ -1,0 +1,5 @@
+target	selected_rank	rank_policy
+ADT	12	frozen v1 target rank
+ATAC	12	frozen v1 target rank
+Stimulation	1	binary target rank
+CellType	8	frozen v1 target rank

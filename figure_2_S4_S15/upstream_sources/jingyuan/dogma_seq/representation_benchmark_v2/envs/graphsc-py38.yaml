@@ -1,0 +1,13 @@
+name: dogma-repr-graphsc
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.8
+  - pip=23.3
+  - pytorch=1.8.1=py3.8_cpu_0
+  - cpuonly
+  # PyTorch 1.8 calls the Intel JIT profiling symbol removed from newer MKL.
+  - mkl=2023.2.0
+  - pip:
+      - graph-sc==0.0.3

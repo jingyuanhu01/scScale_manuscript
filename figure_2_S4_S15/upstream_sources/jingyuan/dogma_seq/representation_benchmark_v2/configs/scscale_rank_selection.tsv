@@ -1,0 +1,31 @@
+method	family	native_dimension	selected_rank	effective_dimension	minimum_umi_rho	rank_policy
+pca	linear	50	10	50	0.01	common cap min(10, native dimension)
+factor_analysis	linear	50	10	50	0.01	common cap min(10, native dimension)
+ica	linear	50	10	50	0.01	common cap min(10, native dimension)
+nmf	linear	50	10	50	0.01	common cap min(10, native dimension)
+glmpca	count_factor	50	10	50	0.01	common cap min(10, native dimension)
+umap	manifold	2	2	2	0.01	full native rank below common cap
+tsne	manifold	2	2	2	0.01	full native rank below common cap
+phate	manifold	2	2	2	0.01	full native rank below common cap
+diffusion_maps	manifold	20	10	20	0.01	common cap min(10, native dimension)
+spectral_embedding	manifold	20	10	20	0.01	common cap min(10, native dimension)
+autoencoder	neural	50	10	50	0.01	common cap min(10, native dimension)
+simclr	contrastive	50	10	50	0.01	common cap min(10, native dimension)
+scvi	count_vae	10	10	10	0.01	full native rank at common cap
+ldvae	count_vae	10	10	10	0.01	full native rank at common cap
+dca	denoising_autoencoder	32	10	32	0.01	common cap min(10, native dimension)
+scdha	neural	135	10	135	0.01	common cap min(10, native dimension)
+scscope	neural	100	10	100	0.01	common cap min(10, native dimension)
+saucie	neural	2	2	2	0.01	full native rank below common cap
+graph_sc	graph	50	10	50	0.01	common cap min(10, native dimension)
+concerto	contrastive	128	10	128	0.01	common cap min(10, native dimension)
+scgpt	foundation	512	10	512	0.01	common cap min(10, native dimension)
+geneformer	foundation	1152	10	1152	0.01	common cap min(10, native dimension)
+scimilarity	foundation	128	10	128	0.01	common cap min(10, native dimension)
+uce	foundation	1280	10	1280	0.01	common cap min(10, native dimension)
+scfoundation	foundation	3072	10	3072	0.01	common cap min(10, native dimension)
+cellplm	foundation	512	10	512	0.01	common cap min(10, native dimension)
+nicheformer	foundation	512	10	512	0.01	common cap min(10, native dimension)
+state	foundation	2058	10	2058	0.01	common cap min(10, native dimension)
+scprint2	foundation	424	10	424	0.10	common cap; exclude rho below 0.10 because fixed cohort is too small
+transcriptformer	foundation	2048	10	2048	0.01	common cap min(10, native dimension)

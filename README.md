@@ -21,3 +21,5 @@ python figure_2_S4_S15/05_generate_plots/run.py
 ```
 
 [Pipeline and outputs](figure_2_S4_S15/README.md) · [S1 sampling settings](figure_S1/intermediate/methods.json) · [Validation](figure_2_S4_S15/validation/publication.json)
+
+[Downsample replicates](figure_2_S4_S15/02_downsample_replicates/README.md) · [Generate representations](figure_2_S4_S15/03_generate_representations/README.md)

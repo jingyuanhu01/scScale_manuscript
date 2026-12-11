@@ -1,0 +1,530 @@
+{
+  "files": [
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/01_generate_raw_count_matrices.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/01_generate_raw_count_matrices.py",
+      "original_sha256": "d2d0fad4881e192fa0d7f0ff05cfb14c9df232ba64bb6ba1d360cdaea26f5508"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/02_preprocess_method_input.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/02_preprocess_method_input.py",
+      "original_sha256": "3127a8b59cc32d05362bc619ee5b8e3eed8940889d8cbe729982fe7824fa8beb"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/03_run_representation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/03_run_representation.py",
+      "original_sha256": "8b4e07cfb683f480d324531a926b56812676b092d5e4273ccc42b04ac4f280b0"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/06_run_classic_foundation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/06_run_classic_foundation.py",
+      "original_sha256": "de788f199a75dece10cef995928449ee0068dd0e1abfe9f32308eb7b5c5d801f"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/07_run_python_foundation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/07_run_python_foundation.py",
+      "original_sha256": "c3abb7ce55b38f996e2fc7eee03460ac469afd773475b02df303d891b8be379f"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/08_run_cli_foundation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/08_run_cli_foundation.py",
+      "original_sha256": "5bfe64b63a7113a2655adc217982d348287459712ee532ed6336c5dec939b45a"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/09_run_r_representation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/09_run_r_representation.py",
+      "original_sha256": "804e62b25c4b3919149c4403e33310c18e8bf9e14eb1352dab082cbf4bdfc74f"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/10_run_legacy_representation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/10_run_legacy_representation.py",
+      "original_sha256": "423284924baa1364c0f1850c736272306a1780beb7660e340ff715a73614bc55"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/legacy_representation_worker.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/legacy_representation_worker.py",
+      "original_sha256": "29fbfe82e60ec71d8a409be3102a1c8128eae86a511c6cb6d298c6246938d064"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/run_r_representation.R",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/run_r_representation.R",
+      "original_sha256": "e9cf2defc75e342491ef8adff83775edc7ab1e703fb39aa42d701d8e6e868cfe"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/scprint2_benchmark_cli.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/scprint2_benchmark_cli.py",
+      "original_sha256": "7e8a4a5a837dab22a0f87daaae4ab2df7c847fdfbff2a09f7add0fcfc826efbe"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/__init__.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/__init__.py",
+      "original_sha256": "bd811babc95792550a0749c8314c0c19d2e56bf28359a132d7398e9ed59c14c5"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/adapters.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/adapters.py",
+      "original_sha256": "f5d9b60f9c278e98fc11ee06180f9abe5268d6a3422e6b956f21a286a82b9320"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/io.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/io.py",
+      "original_sha256": "25def2aa651790957b74e99672a8b114f1024fafb53198bc7df7d6f76873a385"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/preprocessing.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/preprocessing.py",
+      "original_sha256": "c3cd74297764184df47c1bcbc3435951fa1ef73b5462e81fea6711eaa4fa07af"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/representations.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/representations.py",
+      "original_sha256": "15431f273ad4d513d2596303ef8db575a8673c2fea7ce4f1e09f36ba220ea138"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/configs/method_preprocessing.tsv",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/configs/method_preprocessing.tsv",
+      "original_sha256": "f8219fbe9f86869b7e03e85b7371904cb8f39466538315ddd748393320677c93"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/configs/scscale_rank_selection.tsv",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/configs/scscale_rank_selection.tsv",
+      "original_sha256": "93abf909773d1cbec9fade66167c2f7c0040849a68e06f3f70203e728b174636"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/configs/scscale_target_ranks.tsv",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/configs/scscale_target_ranks.tsv",
+      "original_sha256": "7edbe565836ff21df6dd8b05accb2e975807f0f854a36c556d9cf94e12073d9b"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/configs/umi_rank_selection.tsv",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/configs/umi_rank_selection.tsv",
+      "original_sha256": "9b99b6f1193f3beda91540f0d16e6db71efdde50eeabc07724525d6367263525"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/envs/concerto-dca-tf24.yaml",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/concerto-dca-tf24.yaml",
+      "original_sha256": "0f165ea26eecc149b4bb4a7dcb816456afd2d6b4bece55bb87362a4672cdf8a2"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/envs/graphsc-py38.yaml",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/graphsc-py38.yaml",
+      "original_sha256": "7e1f6bceb323be779baf4928be19fe1a138e2668ef4c72d32f173e30304df119"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/envs/legacy-tf115.yaml",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/legacy-tf115.yaml",
+      "original_sha256": "d204a2151fb22c1935614a31904a751c66a83c174a61634e185d12067c8b2487"
+    },
+    {
+      "source": "jingyuan/dogma_seq/representation_benchmark_v2/envs/nonfoundation-r44.yaml",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/nonfoundation-r44.yaml",
+      "original_sha256": "6c03a511c6ca664ee856d5ed37606b1f37f6c55e573b44dba1a000dbe4ccaff9"
+    },
+    {
+      "source": "jingyuan/dogma_seq/pca_scaling_pipeline/02_common.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/pca_scaling_pipeline/02_common.py",
+      "original_sha256": "1cbeafe0ce945b3b2042504a622b527f32cf171f57c45cc870070ff942203664"
+    },
+    {
+      "source": "jingyuan/dogma_seq/pca_scaling_pipeline/02c_scgpt.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/pca_scaling_pipeline/02c_scgpt.py",
+      "original_sha256": "16d0bd5191832bf7601583d198b2c0d37b2c5c55679acb526872b63b572fbbb2"
+    },
+    {
+      "source": "jingyuan/dogma_seq/pca_scaling_pipeline/02d_geneformer.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/pca_scaling_pipeline/02d_geneformer.py",
+      "original_sha256": "dced949178483b8c0df1fcd771303ca72c718c9d49cd0f0d52040f9cb9a1f785"
+    },
+    {
+      "source": "jingyuan/dogma_seq/pca_scaling_pipeline/02e_scimilarity.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/pca_scaling_pipeline/02e_scimilarity.py",
+      "original_sha256": "8f420f5d9cffcbef2c6d5fb63f877c395940213346d85f7ddc452871771387ab"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/representation_pipeline/01_generate_sampling_matrices.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/01_generate_sampling_matrices.py",
+      "original_sha256": "68f0222090ff80b24efd2a46c9459613ef35000ed28bda7b38b5f691d5a0f768"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/representation_pipeline/02_common.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/02_common.py",
+      "original_sha256": "c2e76400bebb400c617be21ef27b9ab09837efb85e44b50c1d8ca902da9591ec"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/representation_pipeline/02c_scgpt.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/02c_scgpt.py",
+      "original_sha256": "1478df08f5457db09bf0031583656f16b81f31c85cdcc3e3e4cfb172bd7d2ec8"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/representation_pipeline/02d_geneformer.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/02d_geneformer.py",
+      "original_sha256": "62dc12dd0bbd840c9e30b6951668ae75b213e66d8ff565f20376d20bd244c4a9"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/representation_pipeline/02e_scimilarity.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/02e_scimilarity.py",
+      "original_sha256": "5ac09253cc82dfe3533ed4e22057a73041047e800aeedf68ced87b18c860b52a"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/representation_pipeline/10_run_expanded_representation.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/representation_pipeline/10_run_expanded_representation.py",
+      "original_sha256": "7d05ca0065cbe6e3b1366752f4d3ba41d53d8a3f92e383f47e101e5cbe7c118d"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/scripts/build_combat_manifests.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/scripts/build_combat_manifests.py",
+      "original_sha256": "f1e7f6776179651dd4db37048299fc2a3bca4d40e9b6f57bc782ab00f093931a"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/sample_manifest.tsv",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/sample_manifest.tsv",
+      "original_sha256": "092abb4c759a0e9b62717641c3e6b1e29dc431c9bb7c9a4a1a611267991663f0"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep01/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep01/cells.tsv.gz",
+      "original_sha256": "0307faa02f9b70fce6a79c54369d28d457cd51e02ae22f99f200c1992c6b8332"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep02/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep02/cells.tsv.gz",
+      "original_sha256": "9f77640a540295226e5bd95b49f9e52c18df160454271753dda4e5b1c0366675"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep03/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep03/cells.tsv.gz",
+      "original_sha256": "b3d0e4f0ee063b3b9e75f03de5e8a078e8d8c1b11809f2c224ee4926cf7c4e22"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep04/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep04/cells.tsv.gz",
+      "original_sha256": "30c36cea908576b7c69462ed63af9a14583b35f3786d2de0b7c38bb954a97dfc"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep05/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep05/cells.tsv.gz",
+      "original_sha256": "beeb9a286f2d06270eebcdaa1a842122ca711174e23a520a5e5a119ad40dfbfd"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep06/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep06/cells.tsv.gz",
+      "original_sha256": "4793cbeeeb41cecedefd4148e6d742ed4229ba870c151f5fcae33bc73d291bf2"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep07/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep07/cells.tsv.gz",
+      "original_sha256": "f19a43901093cca1338ff70b07af77b2bb0d280cf71a70bfd5107c4f0c3fbdc4"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep08/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep08/cells.tsv.gz",
+      "original_sha256": "b48f4b10dce8ab2d2f4f82d3b6742ca6229676c27cea314ccbf51189219028a8"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep09/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep09/cells.tsv.gz",
+      "original_sha256": "fd0bb6886f9a4ab4e334abe8d0683a02573d868a9194f9e5624d27dfbac2b373"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep10/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D004_rep10/cells.tsv.gz",
+      "original_sha256": "679549be85bb6cfd0d91b0035e1ba78699c97c2b66d519ca1b3dbc66ea6f64e4"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep01/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep01/cells.tsv.gz",
+      "original_sha256": "fa845ccac8825ec155f4d555aaffc4b28a46570e20ad377797fcc3a6d38b26d4"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep02/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep02/cells.tsv.gz",
+      "original_sha256": "45d171ce19c8f98776cc82eb23b121fdd5bd6cbc51b9a546942252b80b33e11e"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep03/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep03/cells.tsv.gz",
+      "original_sha256": "5a5b318e1be5e09be233e1e2df67f2ffd5918acdd7d935792ca64f24dd4ecef9"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep04/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep04/cells.tsv.gz",
+      "original_sha256": "f71e530e28ae2f8ede6c366f04533b7ca9ba12283269c651c05e923d01ac3370"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep05/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep05/cells.tsv.gz",
+      "original_sha256": "45ef16e29311bf8ebc864c4bca2a5ff721c5e94368a4b92f2ab42ea92588d034"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep06/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep06/cells.tsv.gz",
+      "original_sha256": "a560fe801ae4728ff913b5f5736941d201ec3cb328e231a998cb3069f2c3316c"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep07/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep07/cells.tsv.gz",
+      "original_sha256": "39df80fc9c4b5d688439464ae25472473a2e5dd34e2dc6f4af5cb75e2154c44a"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep08/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep08/cells.tsv.gz",
+      "original_sha256": "e9674fe79110ba84a262045a1ada5405eb95dca997492420ae7facf1850fd6b7"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep09/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep09/cells.tsv.gz",
+      "original_sha256": "245b42ef3b0cc1b6cfae97f4abf309151b1bc559e55bc35be21e7b97d08aee21"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep10/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D008_rep10/cells.tsv.gz",
+      "original_sha256": "b6ff0dcd555bbaccf3ddb485404b797ae1ea7c44f45edf890560b0e7fc256f21"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep01/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep01/cells.tsv.gz",
+      "original_sha256": "8d80679570f1642d0b05fbde0ab8b08e10352f14fe082c655eab373f6ffeda50"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep02/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep02/cells.tsv.gz",
+      "original_sha256": "65157ea39385f24aa26a20ee0e8ddbfd6b652ca7570fa826f69b120370ff86d9"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep03/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep03/cells.tsv.gz",
+      "original_sha256": "af36a80fcffebe712880fe44940a71ea977eb31d8b0e220f198ee38b0ebfb593"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep04/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep04/cells.tsv.gz",
+      "original_sha256": "ce01d581cf433aec04eef705ac6ab2c3fdc9e98d3e06233124d72536a72217e9"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep05/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep05/cells.tsv.gz",
+      "original_sha256": "a90f7fa15ccc25eb64f215e223da14bb60a67bc4e1a8bbdf81803ffbacb33e6b"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep06/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep06/cells.tsv.gz",
+      "original_sha256": "128d08f456a7e98ce964cbb48406cd671ac281cb006b93fd59a150f128788cb5"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep07/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep07/cells.tsv.gz",
+      "original_sha256": "ca4d099080c9bc7eb125ea90ff94865ff60c603cac3ff3dd098e7c004ebd0eb9"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep08/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep08/cells.tsv.gz",
+      "original_sha256": "79a7df765f2a7b5978be3f1cf0539142356fc619232f033a7988595eeab199ed"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep09/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep09/cells.tsv.gz",
+      "original_sha256": "75036c55fb3357e8222d2c8948fce485c44969374c17be1c85942de9f8a5356d"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep10/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D016_rep10/cells.tsv.gz",
+      "original_sha256": "71e6539a18fdb025604adfd32dc029e4e1e601a66a6f0a195120d227f0cf836c"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep01/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep01/cells.tsv.gz",
+      "original_sha256": "0f45af6e3221f840b86eab6797fff9c162e8baef65b9afcd43e47c76b7dd4389"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep02/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep02/cells.tsv.gz",
+      "original_sha256": "96d9df392e29d131b30f625d6060fd3ce9c9897ffb75651847e8621ac90b9beb"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep03/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep03/cells.tsv.gz",
+      "original_sha256": "715c2c1b2bc9ca1b72e320b792b4b8ececc449353d8cbd6e271b71e68b9925d6"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep04/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep04/cells.tsv.gz",
+      "original_sha256": "ee5eead91dfda0be2d6ad440d19c88c0c5145cef4677ab18e487dbabd71d7916"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep05/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep05/cells.tsv.gz",
+      "original_sha256": "fa91f19691804d0b65d6cd32ca9f6f632eb97f0b0daa2123c297aa0e0148dd84"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep06/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep06/cells.tsv.gz",
+      "original_sha256": "5c7e481e46cd99e007d54126b3d0481c0db61c9411ab93b56f5f69b7a0883fef"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep07/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep07/cells.tsv.gz",
+      "original_sha256": "60d375698699231680d32f8f9d4b7bda3a8739f18b42b0ab09b9c03505f4cc87"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep08/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep08/cells.tsv.gz",
+      "original_sha256": "918e43a72ed6e323228d4427b0945c0da3e02580580f05fe3d8e98c4d309c0e8"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep09/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep09/cells.tsv.gz",
+      "original_sha256": "c580a8ec790056870188bee73a900a5da62c17313a18e5408b4e063843481d11"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep10/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D032_rep10/cells.tsv.gz",
+      "original_sha256": "4928a0c8f4cf3401355e886c8559b378f34a79ff879f3f83af2db0711d5dcad6"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep01/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep01/cells.tsv.gz",
+      "original_sha256": "c9d32446a5d75bcb74a8c6d3e4a2a5ea0a130947b254555dc180115495351811"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep02/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep02/cells.tsv.gz",
+      "original_sha256": "5a99b796d256884e46351797d7538a5223b64bc909a548e5c8d407c924b9ead5"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep03/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep03/cells.tsv.gz",
+      "original_sha256": "f5146b27acc5924c68eb1b2703c8a2c8ffb1b9daa7ac9eb053e7049be5cd3e58"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep04/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep04/cells.tsv.gz",
+      "original_sha256": "6e85b453b6bd35bd7f0ed8878e5a2350bbf43e1793406c5a3aa6e86c579f5752"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep05/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep05/cells.tsv.gz",
+      "original_sha256": "55dbe03030e38ea0b0ad6519d78f8e3ef459501797102887b3b59e75930088c9"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep06/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep06/cells.tsv.gz",
+      "original_sha256": "10ada85889dd71ec253ab87bcc2b61c92097bcdbb59414ea7b9b73e05213273e"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep07/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep07/cells.tsv.gz",
+      "original_sha256": "6bf48b5ae998ba7ec45bfa9f68ebf76cdb1ed334f6ee7e623651830a54f36870"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep08/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep08/cells.tsv.gz",
+      "original_sha256": "7ed410b1a5ec2267020bb0ad318bf4713177985eb2677b03629590e5ad2ba7a9"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep09/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep09/cells.tsv.gz",
+      "original_sha256": "20eacb7a8851ff41e85aa4fcb1001e917e42b2ae48a87dc410f77cb92c83a9fd"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep10/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D064_rep10/cells.tsv.gz",
+      "original_sha256": "32cf4e86fbae854ee676ad56af88f95285f721186efd75745da19f41a80b41de"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep01/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep01/cells.tsv.gz",
+      "original_sha256": "329b0858d0447486d996b697c1d09d0e30a721aea1dd29114951a93f0d2e0234"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep02/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep02/cells.tsv.gz",
+      "original_sha256": "83732fedbed16d7abd08759d26e01f47df33568275b9898772b13e5961b2a081"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep03/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep03/cells.tsv.gz",
+      "original_sha256": "9faa3ae91fca7d1fb2f83ca2371c55fb5b392c12f78135764621b5900f9f5396"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep04/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep04/cells.tsv.gz",
+      "original_sha256": "348f9661c0ec68beb0c2b308416f6af3edea57a7eb4fe2a8d66f928ecbe8de6c"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep05/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep05/cells.tsv.gz",
+      "original_sha256": "7349da2720c80483975499387199f04f7aa0ef717e424d4a82b5ef4106e863d5"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep06/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep06/cells.tsv.gz",
+      "original_sha256": "7fd0520b80f3cca100daa18eebed374f73af40e8730dd1057747cfd633ee5ed6"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep07/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep07/cells.tsv.gz",
+      "original_sha256": "96e009863b88a3d0efe61d537182d3882e94bd73f7328189e5ebcfef473c76b6"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep08/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep08/cells.tsv.gz",
+      "original_sha256": "08d85c1eb1010e7c0c5e6794dba2c249b380ea0ee3f2cbc80efd5900a936d8bb"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep09/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep09/cells.tsv.gz",
+      "original_sha256": "9e96d3b0de6828d85210e7c06993d26c71c431c9c47bf33916bbea20b8990d92"
+    },
+    {
+      "source": "jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep10/cells.tsv.gz",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/manifests/reused_cell_selections/D100_rep10/cells.tsv.gz",
+      "original_sha256": "cbedb80175f7b95ba4de94c5135552f924d0ee28ba9d07ed12d29b8bd7d6d80e"
+    },
+    {
+      "source": "jingyuan/.cleanup_archive/2026-09-19/combat_batch_scaling/fixed_batch_curve_pipeline/01_generate_fixed_batch_matrices.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/fixed_batch_curve_pipeline/01_generate_fixed_batch_matrices.py",
+      "original_sha256": "0ba9778fff7b268ab189a8090e13c31bd7eabed71777ba06d1b0b59d3c557c23"
+    },
+    {
+      "source": "jingyuan/.cleanup_archive/2026-09-19/combat_batch_scaling/fixed_batch_curve_pipeline/02_export_pca_adt.py",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/fixed_batch_curve_pipeline/02_export_pca_adt.py",
+      "original_sha256": "0f494ec4899dea9c1d742bdb7135ed6934aef2d3e2313dded2a81e02729171be"
+    },
+    {
+      "source": "jingyuan/.cleanup_archive/2026-09-19/combat_batch_scaling/outputs/05_fixed_batch_cell_curves/01_sampling_matrices/01_participant_plan.tsv",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/fixed_batch_curve_pipeline/frozen_design/01_participant_plan.tsv",
+      "original_sha256": "079760c7a3c6dc0ca261b7d3243dbaaca16e28676cc9a643c0303c772b84ad2b"
+    },
+    {
+      "source": "jingyuan/.cleanup_archive/2026-09-19/combat_batch_scaling/outputs/05_fixed_batch_cell_curves/01_sampling_matrices/01_eligible_participants.tsv",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/fixed_batch_curve_pipeline/frozen_design/01_eligible_participants.tsv",
+      "original_sha256": "2d5c4685fb30ba4668f788b02e0967e6aae489f9582fcf83faab592239f9d457"
+    },
+    {
+      "source": "jingyuan/.cleanup_archive/2026-09-19/combat_batch_scaling/outputs/05_fixed_batch_cell_curves/01_sampling_matrices/01_sampling_design.json",
+      "path": "upstream_sources/jingyuan/combat_batch_scaling/fixed_batch_curve_pipeline/frozen_design/01_sampling_design.json",
+      "original_sha256": "af491bdaec9c6e3d2d00b49e57693788d86b3ddfc933ceb9534591ae50ced3ff"
+    },
+    {
+      "source": "singlecell_representation_models/manifests/model_registry.tsv",
+      "path": "upstream_sources/singlecell_representation_models/manifests/model_registry.tsv",
+      "original_sha256": "68c3e6d92764b549c2b025d0424c6e62433faac17858a82620e4ce2db4f79583"
+    },
+    {
+      "source": "singlecell_representation_models/manifests/checkpoint_inventory.tsv",
+      "path": "upstream_sources/singlecell_representation_models/manifests/checkpoint_inventory.tsv",
+      "original_sha256": "c39d7fd38d5832b0ce589d71cf0c9d55aa1b6dbfe856c85ee55dfb9c76338058"
+    },
+    {
+      "source": "singlecell_representation_models/manifests/environment_prefixes.tsv",
+      "path": "upstream_sources/singlecell_representation_models/manifests/environment_prefixes.tsv",
+      "original_sha256": "e11876f8e5ba45a30ccc111262cc27ed822ee06023775e53ad83a7bcc8b85440"
+    }
+  ],
+  "changes": [
+    "Replace lab project roots with SCSCALE_PROJECT.",
+    "Unify legacy foundation checkpoint paths under the model store.",
+    "Reuse the frozen Figure 2F participant plan."
+  ],
+  "reran_representations": false
+}

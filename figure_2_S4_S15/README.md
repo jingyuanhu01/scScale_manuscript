@@ -12,12 +12,12 @@ The bundled score inputs are sufficient: no raw-data download, representation tr
 | Step | Procedure | This reproduction |
 |---|---|---|
 | 01 | Download data and install software | Install the pinned scScale version and plotting dependencies |
-| 02 | Downsample and generate replicates | Reuse the included observations |
-| 03 | Generate representations | Reuse scores from the saved representations |
+| 02 | Downsample and generate replicates | [Seeded sampling scripts](02_downsample_replicates/README.md) |
+| 03 | Generate representations | [Runners for all 30 methods](03_generate_representations/README.md) |
 | 04 | Fit models | Run `04_fit_models/run.R` |
 | 05 | Generate plots | Run `05_generate_plots/run.py` |
 
-Steps 02–03 document the historical upstream stages; they are not raw-data or representation-generation runners. Raw data, embeddings and checkpoints are deliberately not bundled.
+Steps 02–03 include the original sampling and representation code, saved cell selections, and portable entry points. See [software setup](01_download_install/upstream/README.md) and [required input layout](upstream_sources/README.md). Raw matrices, embeddings, environments, and checkpoints are not bundled. Step 04 uses the frozen manuscript score inputs; new representations are not automatically rescored into those inputs.
 
 ## Models
 
