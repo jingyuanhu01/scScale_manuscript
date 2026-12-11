@@ -43,17 +43,16 @@ def main(out,png=False):
             ax.text(.97,.07,f'$r = {correlation:.2f}$',ha='right',transform=ax.transAxes,fontsize=9,
                     bbox=dict(facecolor='white',edgecolor='none',alpha=.85,pad=1.5))
             ax.set_title(title,loc='left',fontsize=10,pad=9)
-            ax.text(-.14,1.08,chr(65+row*4+col),transform=ax.transAxes,fontweight='bold',fontsize=11)
             ax.set(xlim=(0,460),ylim=(-.04,1.04),xticks=[0,100,200,300,400],yticks=[0,.5,1])
             ax.tick_params(labelsize=8,length=3)
             ax.grid(axis='y',color='#E5E7EB',lw=.6)
 
-    fig.subplots_adjust(left=.08,right=.985,bottom=.07,top=.90,wspace=.34,hspace=.85)
+    fig.subplots_adjust(left=.08,right=.985,bottom=.12,top=.94,wspace=.34,hspace=.85)
     for row,(task,_,_) in enumerate(SELECTION):
         pos=axes[row,0].get_position()
         fig.text(.06,pos.y1+.037,task,color=colors[row],fontsize=12,fontweight='bold')
     handles,labels=axes[0,0].get_legend_handles_labels()
-    fig.legend(handles[::-1],labels[::-1],loc='upper center',bbox_to_anchor=(.54,.995),ncol=2,frameon=False,fontsize=11)
-    fig.supxlabel('Median UMI/cell',y=.025,fontsize=12)
+    fig.legend(handles[::-1],labels[::-1],loc='lower center',bbox_to_anchor=(.54,.005),ncol=2,frameon=False,fontsize=11)
+    fig.supxlabel('Median UMI/cell',y=.067,fontsize=12)
     fig.supylabel('Normalized value (min–max)',x=.012,fontsize=11)
     save(fig,Path(out),'FigureS16',png)
