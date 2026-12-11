@@ -16,7 +16,7 @@ import scipy.sparse as sp
 
 
 PROJECT = Path(os.environ["SCSCALE_PROJECT"])
-PIPELINE = PROJECT / "jingyuan/dogma_seq/representation_benchmark_v2"
+PIPELINE = PROJECT / "jingyuan/dogma_seq/representation_methods"
 RAW_DIR = PIPELINE / "outputs/01_raw_count_matrices"
 RAW_MANIFEST = RAW_DIR / "raw_count_manifest.csv"
 PREPROCESSED_DIR = PIPELINE / "outputs/02_preprocessed"

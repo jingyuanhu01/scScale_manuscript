@@ -3,9 +3,9 @@ from pathlib import Path
 import os,shutil,subprocess,sys,json
 HERE=Path(__file__).resolve().parent
 BUNDLE=HERE/'upstream_sources'
-BENCH=Path('jingyuan/dogma_seq/representation_benchmark_v2')
+BENCH=Path('jingyuan/dogma_seq/representation_methods')
 COMBAT=Path('jingyuan/combat_batch_scaling')
-V1=Path('jingyuan/dogma_seq/pca_scaling_pipeline')
+PRETRAINED=Path('jingyuan/dogma_seq/pretrained_encoders')
 def workspace(path):
     root=Path(path).expanduser().resolve()
     if root==BUNDLE.resolve():raise ValueError('Use a separate working directory, not upstream_sources.')

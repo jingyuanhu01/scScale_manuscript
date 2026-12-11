@@ -14,7 +14,7 @@ import pandas as pd
 
 
 PROJECT = Path(os.environ["SCSCALE_PROJECT"])
-PIPELINE = PROJECT / "jingyuan/dogma_seq/pca_scaling_pipeline"
+PIPELINE = PROJECT / "jingyuan/dogma_seq/pretrained_encoders"
 INPUT_DIR = PIPELINE / "outputs/01_umi_matrices"
 MANIFEST = INPUT_DIR / "01_umi_manifest.csv"
 OUTPUT_DIR = PIPELINE / "outputs/02_representations"

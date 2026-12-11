@@ -1,6 +1,6 @@
 # Representation software and weights
 
-The 30 methods use separate runtimes; they cannot all share one Python environment. The original environment YAMLs are bundled under `../../upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/`; `modern-versions.txt` records the base runtime. `source_revisions.tsv` pins external source repositories; `checkpoint_inventory.tsv` under the bundled model manifests records weight hashes.
+The 30 methods use separate runtimes; they cannot all share one Python environment. The original environment YAMLs are bundled under `../../upstream_sources/jingyuan/dogma_seq/representation_methods/envs/`; `modern-versions.txt` records the base runtime. `source_revisions.tsv` pins external source repositories; `checkpoint_inventory.tsv` under the bundled model manifests records weight hashes.
 
 ```sh
 python figure_2_S4_S15/01_download_install/upstream/fetch_sources.py \

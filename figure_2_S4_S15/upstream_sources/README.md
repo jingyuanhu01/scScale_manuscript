@@ -1,6 +1,6 @@
 # Original upstream source
 
-This tree preserves the original relative directory layout so that shared preprocessing and method implementations remain inspectable. `provenance.json` records original source hashes. Publication changes replace the lab root with `SCSCALE_PROJECT`, unify legacy checkpoint paths, and retain the saved Figure 2F participant plan. The numbered entry points prepare a separate workspace and set this variable automatically.
+This tree contains the shared preprocessing and method implementations. Under `jingyuan/dogma_seq/`, `representation_methods/` contains the shared preprocessing and 27 method runners; `pretrained_encoders/` contains the original scGPT, Geneformer and scimilarity adapters. Both are used for DOGMA and COMBAT. `provenance.json` records original source paths and hashes. Folder names describe their current role; the numerical implementations are unchanged. Publication changes replace the lab root with `SCSCALE_PROJECT`, unify legacy checkpoint paths, and retain the saved Figure 2F participant plan. The numbered entry points prepare a separate workspace and set this variable automatically.
 
 Before generating matrices, place the data at these paths relative to `--workspace`:
 

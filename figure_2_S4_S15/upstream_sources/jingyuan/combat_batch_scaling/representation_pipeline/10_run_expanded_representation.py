@@ -12,7 +12,7 @@ PROJECT = Path(os.environ["SCSCALE_PROJECT"])
 WORK = PROJECT / 'jingyuan/combat_batch_scaling'
 RUN = WORK / 'outputs/02_fixed10k_representation_bank'
 OUTPUT = WORK / 'outputs/06_harmonized_batch_panel'
-REFERENCE = PROJECT / 'jingyuan/dogma_seq/representation_benchmark_v2'
+REFERENCE = PROJECT / 'jingyuan/dogma_seq/representation_methods'
 RUNNERS = {
     **dict.fromkeys(['pca', 'umap', 'scvi', 'factor_analysis', 'ica', 'nmf', 'tsne', 'phate', 'diffusion_maps', 'spectral_embedding', 'autoencoder', 'simclr', 'ldvae'], '03_run_representation.py'),
     **dict.fromkeys(['uce', 'scfoundation'], '06_run_classic_foundation.py'),

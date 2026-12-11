@@ -2,137 +2,137 @@
   "files": [
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/01_generate_raw_count_matrices.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/01_generate_raw_count_matrices.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/01_generate_raw_count_matrices.py",
       "original_sha256": "d2d0fad4881e192fa0d7f0ff05cfb14c9df232ba64bb6ba1d360cdaea26f5508"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/03_run_representation.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/03_run_representation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/03_run_representation.py",
       "original_sha256": "8b4e07cfb683f480d324531a926b56812676b092d5e4273ccc42b04ac4f280b0"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/06_run_classic_foundation.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/06_run_classic_foundation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/06_run_classic_foundation.py",
       "original_sha256": "de788f199a75dece10cef995928449ee0068dd0e1abfe9f32308eb7b5c5d801f"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/07_run_python_foundation.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/07_run_python_foundation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/07_run_python_foundation.py",
       "original_sha256": "c3abb7ce55b38f996e2fc7eee03460ac469afd773475b02df303d891b8be379f"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/08_run_cli_foundation.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/08_run_cli_foundation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/08_run_cli_foundation.py",
       "original_sha256": "5bfe64b63a7113a2655adc217982d348287459712ee532ed6336c5dec939b45a"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/09_run_r_representation.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/09_run_r_representation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/09_run_r_representation.py",
       "original_sha256": "804e62b25c4b3919149c4403e33310c18e8bf9e14eb1352dab082cbf4bdfc74f"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/10_run_legacy_representation.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/10_run_legacy_representation.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/10_run_legacy_representation.py",
       "original_sha256": "423284924baa1364c0f1850c736272306a1780beb7660e340ff715a73614bc55"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/legacy_representation_worker.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/legacy_representation_worker.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/legacy_representation_worker.py",
       "original_sha256": "29fbfe82e60ec71d8a409be3102a1c8128eae86a511c6cb6d298c6246938d064"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/run_r_representation.R",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/run_r_representation.R",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/run_r_representation.R",
       "original_sha256": "e9cf2defc75e342491ef8adff83775edc7ab1e703fb39aa42d701d8e6e868cfe"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/scripts/scprint2_benchmark_cli.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/scripts/scprint2_benchmark_cli.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/scripts/scprint2_benchmark_cli.py",
       "original_sha256": "7e8a4a5a837dab22a0f87daaae4ab2df7c847fdfbff2a09f7add0fcfc826efbe"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/__init__.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/__init__.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/src/dogma_repr/__init__.py",
       "original_sha256": "bd811babc95792550a0749c8314c0c19d2e56bf28359a132d7398e9ed59c14c5"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/adapters.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/adapters.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/src/dogma_repr/adapters.py",
       "original_sha256": "f5d9b60f9c278e98fc11ee06180f9abe5268d6a3422e6b956f21a286a82b9320"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/io.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/io.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/src/dogma_repr/io.py",
       "original_sha256": "25def2aa651790957b74e99672a8b114f1024fafb53198bc7df7d6f76873a385"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/preprocessing.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/preprocessing.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/src/dogma_repr/preprocessing.py",
       "original_sha256": "c3cd74297764184df47c1bcbc3435951fa1ef73b5462e81fea6711eaa4fa07af"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/representations.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/src/dogma_repr/representations.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/src/dogma_repr/representations.py",
       "original_sha256": "15431f273ad4d513d2596303ef8db575a8673c2fea7ce4f1e09f36ba220ea138"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/configs/method_preprocessing.tsv",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/configs/method_preprocessing.tsv",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/configs/method_preprocessing.tsv",
       "original_sha256": "f8219fbe9f86869b7e03e85b7371904cb8f39466538315ddd748393320677c93"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/configs/scscale_rank_selection.tsv",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/configs/scscale_rank_selection.tsv",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/configs/scscale_rank_selection.tsv",
       "original_sha256": "93abf909773d1cbec9fade66167c2f7c0040849a68e06f3f70203e728b174636"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/configs/scscale_target_ranks.tsv",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/configs/scscale_target_ranks.tsv",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/configs/scscale_target_ranks.tsv",
       "original_sha256": "7edbe565836ff21df6dd8b05accb2e975807f0f854a36c556d9cf94e12073d9b"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/configs/umi_rank_selection.tsv",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/configs/umi_rank_selection.tsv",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/configs/umi_rank_selection.tsv",
       "original_sha256": "9b99b6f1193f3beda91540f0d16e6db71efdde50eeabc07724525d6367263525"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/envs/concerto-dca-tf24.yaml",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/concerto-dca-tf24.yaml",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/envs/concerto-dca-tf24.yaml",
       "original_sha256": "0f165ea26eecc149b4bb4a7dcb816456afd2d6b4bece55bb87362a4672cdf8a2"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/envs/graphsc-py38.yaml",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/graphsc-py38.yaml",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/envs/graphsc-py38.yaml",
       "original_sha256": "7e1f6bceb323be779baf4928be19fe1a138e2668ef4c72d32f173e30304df119"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/envs/legacy-tf115.yaml",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/legacy-tf115.yaml",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/envs/legacy-tf115.yaml",
       "original_sha256": "d204a2151fb22c1935614a31904a751c66a83c174a61634e185d12067c8b2487"
     },
     {
       "source": "jingyuan/dogma_seq/representation_benchmark_v2/envs/nonfoundation-r44.yaml",
-      "path": "upstream_sources/jingyuan/dogma_seq/representation_benchmark_v2/envs/nonfoundation-r44.yaml",
+      "path": "upstream_sources/jingyuan/dogma_seq/representation_methods/envs/nonfoundation-r44.yaml",
       "original_sha256": "6c03a511c6ca664ee856d5ed37606b1f37f6c55e573b44dba1a000dbe4ccaff9"
     },
     {
       "source": "jingyuan/dogma_seq/pca_scaling_pipeline/02_common.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/pca_scaling_pipeline/02_common.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/pretrained_encoders/02_common.py",
       "original_sha256": "1cbeafe0ce945b3b2042504a622b527f32cf171f57c45cc870070ff942203664"
     },
     {
       "source": "jingyuan/dogma_seq/pca_scaling_pipeline/02c_scgpt.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/pca_scaling_pipeline/02c_scgpt.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/pretrained_encoders/02c_scgpt.py",
       "original_sha256": "16d0bd5191832bf7601583d198b2c0d37b2c5c55679acb526872b63b572fbbb2"
     },
     {
       "source": "jingyuan/dogma_seq/pca_scaling_pipeline/02d_geneformer.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/pca_scaling_pipeline/02d_geneformer.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/pretrained_encoders/02d_geneformer.py",
       "original_sha256": "dced949178483b8c0df1fcd771303ca72c718c9d49cd0f0d52040f9cb9a1f785"
     },
     {
       "source": "jingyuan/dogma_seq/pca_scaling_pipeline/02e_scimilarity.py",
-      "path": "upstream_sources/jingyuan/dogma_seq/pca_scaling_pipeline/02e_scimilarity.py",
+      "path": "upstream_sources/jingyuan/dogma_seq/pretrained_encoders/02e_scimilarity.py",
       "original_sha256": "8f420f5d9cffcbef2c6d5fb63f877c395940213346d85f7ddc452871771387ab"
     },
     {
@@ -502,5 +502,9 @@
     "Reuse the frozen Figure 2F participant plan."
   ],
   "reran_representations": false,
-  "minimal_publication": "Unused wrappers and non-manuscript Tahoe/ZINB-WaVE branches removed; retained encoder parameters unchanged."
+  "minimal_publication": "Unused wrappers and non-manuscript Tahoe/ZINB-WaVE branches removed; retained encoder parameters unchanged.",
+  "folder_names": {
+    "pca_scaling_pipeline": "pretrained_encoders",
+    "representation_benchmark_v2": "representation_methods"
+  }
 }

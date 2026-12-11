@@ -9,5 +9,17 @@
   "launcher_batch_sizes": "preserved",
   "legacy_TensorFlow_CPU_setting": "preserved",
   "models_rerun": false,
-  "removed": "per-view run metadata, historical scheduler/migration scripts, unused wrappers, Tahoe and ZINB-WaVE branches"
+  "removed": "per-view run metadata, historical scheduler/migration scripts, unused wrappers, Tahoe and ZINB-WaVE branches",
+  "folder_rename_validation": {
+    "renamed_folders": {
+      "pca_scaling_pipeline": "pretrained_encoders",
+      "representation_benchmark_v2": "representation_methods"
+    },
+    "code_files_verified_as_path_only_changes": 50,
+    "input_and_result_files_byte_identical": 214,
+    "representation_dispatch_checks": 60,
+    "sampling_dispatch_checks": 3,
+    "method_links": "passed",
+    "models_rerun": false
+  }
 }

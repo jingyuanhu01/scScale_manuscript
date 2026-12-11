@@ -24,13 +24,13 @@ import scipy.sparse as sp
 
 
 PROJECT = Path(os.environ["SCSCALE_PROJECT"])
-RELATIVE_PIPELINE = Path("jingyuan/dogma_seq/representation_benchmark_v2")
+RELATIVE_PIPELINE = Path("jingyuan/dogma_seq/representation_methods")
 SOURCE_BASE = Path("jingyuan/dogma_seq/outputs/log_grid_n500_u25/base")
 FEATURE_TABLE = Path(
     "jingyuan/dogma_seq/data/processed/"
     "GSM5065531_DIG_CTRL_GExp_ATAC_filtered_features.tsv.gz"
 )
-V1_BANK = Path("jingyuan/dogma_seq/pca_scaling_pipeline/outputs/01_umi_matrices")
+V1_BANK = Path("jingyuan/dogma_seq/pretrained_encoders/outputs/01_umi_matrices")
 
 RATES = (0.01, 0.02, 0.05, 0.10, 0.20, 0.35, 0.50, 0.70, 0.85, 1.00)
 REPLICATES = 5

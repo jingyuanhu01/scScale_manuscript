@@ -3,7 +3,7 @@
 set -euo pipefail
 
 PROJECT=${SCSCALE_PROJECT:?Set SCSCALE_PROJECT}
-BENCHMARK="$PROJECT/jingyuan/dogma_seq/representation_benchmark_v2"
+BENCHMARK="$PROJECT/jingyuan/dogma_seq/representation_methods"
 STORE="$PROJECT/singlecell_representation_models"
 ENV_ROOT="$STORE/environments"
 SOURCE_ROOT="$STORE/sources"

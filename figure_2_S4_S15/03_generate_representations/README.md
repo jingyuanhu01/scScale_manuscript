@@ -2,6 +2,8 @@
 
 [All 30 methods: source code and parameters](METHODS.md).
 
+The source folders are `representation_methods` (shared preprocessing and 27 runners) and `pretrained_encoders` (scGPT, Geneformer and scimilarity). They form one workflow for both datasets.
+
 The original preprocessing and encoder runners for all 30 manuscript methods are included under [upstream_sources](../upstream_sources/). Run one method/view at a time in the appropriate software environment:
 
 ```sh
