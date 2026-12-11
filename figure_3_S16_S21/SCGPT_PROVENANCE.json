@@ -974,22 +974,22 @@
     }
   ],
   "network_visualization": {
-    "full_depth_fraction": 0.1,
-    "absolute_correlation_cutoff": 0.5709657565298056,
+    "absolute_correlation_cutoff": 0.2,
     "possible_pairs": 4656,
     "retained_edges": {
-      "0.15": 770,
-      "0.5": 540,
-      "0.8": 467,
-      "1.0": 466
+      "0.15": 3108,
+      "0.5": 2879,
+      "0.8": 2839,
+      "1.0": 2788
     },
-    "opacity": "0.15 + 0.70 * clip((abs(r)-cutoff)/(1-cutoff), 0, 1)",
+    "opacity": "0.15 + 0.70 * clip((abs(r)-0.20)/0.80, 0, 1)",
     "sign_colors": {
       "positive": "green",
       "negative": "red"
     },
     "recovery_table_sha256": "0cf5e0b7188a4de79ac3ac05e0d13b11f1d9db07d78041fa094c88fe42c9d712",
-    "display_threshold_affects_recovery": false
+    "display_threshold_affects_recovery": false,
+    "cutoff_rule": "fixed across all depths"
   },
   "network_recovery": {
     "reference": "full-depth scGPT scaling view",

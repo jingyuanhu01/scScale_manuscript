@@ -52,7 +52,7 @@
     "jingyuan/figure3_scgpt_pretrained/plot_data/curves.csv": "1afec3b5dadddf2db063489f9e444286fbe0f615be539898f701b340645c820a",
     "jingyuan/figure3_scgpt_pretrained/plot_data/edges.csv": "6cc017e032e8df13b5a1c3b47e922e50d133141f662fa821f167bd0614aa8f71",
     "jingyuan/figure3_scgpt_pretrained/plot_data/information.csv.gz": "eddc909cbb3b12bf3cc6c7a1a4df06cd04e28a0d227ec94a632db230b1a7ecff",
-    "jingyuan/figure3_scgpt_pretrained/plot_data/network_edges.csv.gz": "3de4885fee22fef4afbdf4e3ac90c5e6696edf7a4fda76ae5282b241f4acf876",
+    "jingyuan/figure3_scgpt_pretrained/plot_data/network_edges.csv.gz": "4871f8a9e3286d6f71209a84d0248c9b5bf5835d9eece2d9677d416d1d308d23",
     "jingyuan/figure3_scgpt_pretrained/plot_data/network_nodes.csv": "83cb023764ca0e075ec90565f76b15185a649d308a629cd85160b664b3cc8f8f",
     "jingyuan/figure3_scgpt_pretrained/plot_data/recovery.csv": "0cf5e0b7188a4de79ac3ac05e0d13b11f1d9db07d78041fa094c88fe42c9d712",
     "jingyuan/figure3_scgpt_pretrained/plot_data/snapshot_depths.csv": "bb9d156c2389cdb0c7fb80241f8e852a4a4940d6ffaf07fb6bc202dd9ac07ec0"
@@ -612,8 +612,8 @@
       ]
     },
     "data/10_network_edges.csv.gz": {
-      "sha256": "3de4885fee22fef4afbdf4e3ac90c5e6696edf7a4fda76ae5282b241f4acf876",
-      "rows": 10001,
+      "sha256": "4871f8a9e3286d6f71209a84d0248c9b5bf5835d9eece2d9677d416d1d308d23",
+      "rows": 11614,
       "columns": [
         "information_fraction",
         "source_gene",

@@ -24,7 +24,7 @@ for j,(f,u) in enumerate(zip(fractions,raw)):
 save('coordinates.csv.gz',pd.concat(coordinates));save('centres.csv',pd.DataFrame(centres));save('edges.csv',pd.DataFrame(edges))
 panel=pd.read_csv(folder('network',1.)/'panel_nodes.csv');save('network_nodes.csv',panel[['gene','module','network_x','network_y']]);net=[]
 for f in fractions:
- c=np.load(folder('network',f)/'panel_correlation.npy');a,b=np.triu_indices(len(c),1);keep=abs(c[a,b])>=.25
+ c=np.load(folder('network',f)/'panel_correlation.npy');a,b=np.triu_indices(len(c),1);keep=abs(c[a,b])>=.20
  for i,j in zip(a[keep],b[keep]):net.append(dict(information_fraction=f,source_gene=panel.iloc[i].gene,target_gene=panel.iloc[j].gene,correlation=c[i,j]))
 save('network_edges.csv.gz',pd.DataFrame(net,columns=['information_fraction','source_gene','target_gene','correlation']))
 save('snapshot_depths.csv',pd.read_csv(SOURCE/'manifests/snapshot_depths.csv'));save('information.csv.gz',pd.read_csv(W/'information.csv')[['task','depth_index','view_id','U','I_empirical']]);save('curves.csv',pd.read_csv(W/'curves.csv')[['task','U','I_fitted']]);save('recovery.csv',pd.read_csv(W/'recovery.csv'))

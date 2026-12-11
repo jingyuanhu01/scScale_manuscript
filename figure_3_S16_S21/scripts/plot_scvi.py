@@ -14,14 +14,7 @@ def main(out,png=False,model_name='scVI',stage='09',stem='FigureS21'):
     panel=read(stage,'network_nodes.csv');net_edges=read(stage,'network_edges.csv.gz')
     network_cutoff=None
     if model_name=='scGPT':
-        # Select 10% of all possible full-depth pairs, not 10% of stored edges.
-        # Saved edges already exclude |r|<.25; require the selected tail to
-        # remain above that floor so missing pairs cannot affect the cutoff.
-        full_edges=net_edges.loc[net_edges.information_fraction==1,'correlation'].abs().sort_values(ascending=False)
-        keep=int(np.ceil(.10*len(panel)*(len(panel)-1)/2))
-        assert len(full_edges)>=keep
-        network_cutoff=float(full_edges.iloc[keep-1])
-        assert .25<network_cutoff<1
+        network_cutoff=0.20
         net_edges=net_edges[net_edges.correlation.abs()>=network_cutoff]
     fig=plt.figure(figsize=(16,14));outer=fig.add_gridspec(4,6,width_ratios=[.82,1,1,1,1,.65],height_ratios=[1.05,1.25,1.25,1.25],hspace=.40,wspace=.035,left=.065,right=.98,top=.94,bottom=.045)
     top=outer[0,:].subgridspec(1,4,wspace=.65)
@@ -80,7 +73,7 @@ def main(out,png=False,model_name='scVI',stage='09',stem='FigureS21'):
     ax=fig.add_subplot(outer[2,5]);ax.axis('off');cax=ax.inset_axes([.28,.15,.10,.70]);fig.colorbar(mpl.cm.ScalarMappable(norm=Normalize(0,1),cmap='viridis'),cax=cax,ticks=[0,.5,1],label='Activation pseudotime')
     ax=fig.add_subplot(outer[3,5]);ax.axis('off');handles=[Line2D([],[],marker='o',lw=0,color=PALETTE[k],label=v) for k,v in MODULE_NAMES.items()];handles += [Line2D([],[],color='#2e8b57',label='Positive correlation'),Line2D([],[],color='#d1495b',label='Negative correlation')];ax.legend(handles=handles,loc='center left',fontsize=8,frameon=False)
     if network_cutoff is not None:
-        ax.text(.02,.12,f'All depths: |r| ≥ {network_cutoff:.3f}\nCutoff: full-depth top 10%\nOpacity increases with |r|',transform=ax.transAxes,fontsize=8,va='top')
+        ax.text(.02,.12,f'All depths: |r| ≥ {network_cutoff:.2f}\nOpacity increases with |r|',transform=ax.transAxes,fontsize=8,va='top')
     fig.suptitle(f'Biological task recovery through {model_name}',fontsize=19,y=.995)
     display='prespecified seed 0' if model_name=='scVI' else 'frozen pretrained model; fixed layout seeds'
     fig.text(.065,.014,f'Snapshot columns: original input-RNA MI levels. Display: {display}. Trajectory color: published activation pseudotime. Network: decoded coexpression.',fontsize=9)

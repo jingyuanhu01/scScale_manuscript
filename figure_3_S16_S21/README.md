@@ -74,4 +74,4 @@ One official human scGPT checkpoint stays frozen across all 43 input views: no t
 
 ### scGPT network display
 
-The scGPT snapshots use one absolute-correlation cutoff (|r| ≥ 0.570966), chosen to retain the strongest 10% of all 4,656 possible edges at full depth. That same cutoff is applied at every depth, retaining 770, 540, 467, and 466 edges. Green/red encode positive/negative correlations; opacity increases continuously from 0.15 at the cutoff to 0.85 at |r| = 1 using the same scale across panels. Node positions and modules are fixed. This display threshold does not enter the top-10,000-edge recovery calculation.
+The scGPT snapshots use a fixed absolute-correlation cutoff (|r| ≥ 0.20) at all four depths. Green/red encode positive/negative correlations; opacity increases continuously from 0.15 at the cutoff to 0.85 at |r| = 1 using the same scale across panels. Node positions and modules are fixed. This display threshold does not enter the top-10,000-edge recovery calculation, which continues to use full-depth scGPT as reference.
