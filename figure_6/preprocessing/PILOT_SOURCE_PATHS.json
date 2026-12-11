@@ -1,0 +1,866 @@
+[
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p020.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p020.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p021.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p021.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p023.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p023.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p024.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p024.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p025.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p025.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p026.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p026.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p027.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p027.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p029.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p029.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p030.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p030.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p031.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p031.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p032.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p032.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p033.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p033.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p034.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p034.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p035.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p035.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p036.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p036.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p037.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p037.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p038.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p038.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p039.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p039.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p080.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p080.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p081.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p081.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p083.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p083.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p084.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p084.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p085.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p085.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p086.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p086.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p087.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p087.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p089.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p089.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p090.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p090.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p091.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p091.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p092.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p092.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p093.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p093.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p094.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p094.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p095.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p095.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p096.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p096.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p097.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p097.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p098.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p098.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p099.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p099.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p160.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p160.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p161.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p161.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p163.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p163.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p164.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p164.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p165.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p165.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p166.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p166.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p167.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p167.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p169.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p169.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p170.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p170.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p171.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p171.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p172.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p172.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p173.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p173.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p174.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p174.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p175.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p175.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p176.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p176.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p177.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p177.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p178.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p178.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p179.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p179.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p320.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p320.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p321.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p321.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p323.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p323.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p324.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p324.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p325.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p325.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p326.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p326.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p327.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p327.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p329.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p329.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p330.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p330.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p331.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p331.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p332.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p332.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p333.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p333.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p334.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p334.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p335.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p335.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p336.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p336.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p337.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p337.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p338.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p338.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p339.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p339.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p401.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p401.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p404.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p404.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p408.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p408.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p416.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p416.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p421.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p421.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p424.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p424.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p428.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p428.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p436.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p436.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p441.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p441.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p444.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p444.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p448.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p448.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p456.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p456.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p461.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p461.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p464.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p464.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p468.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p468.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p476.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p476.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p481.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p481.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p484.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p484.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p488.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p488.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p496.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p496.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p501.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p501.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p504.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p504.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p508.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p508.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p516.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p516.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p521.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p521.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p524.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p524.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p528.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p528.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p536.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p536.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p541.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p541.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p544.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p544.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p548.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p548.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p556.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p556.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p561.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p561.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p564.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p564.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p568.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p568.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p576.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p576.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p581.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p581.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p584.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p584.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p588.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p588.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p596.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p596.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p601.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p601.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p604.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p604.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p608.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p608.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p616.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p616.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p621.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p621.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p624.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p624.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p628.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p628.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p636.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p636.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p641.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p641.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p644.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p644.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p648.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p648.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p656.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p656.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p661.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p661.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p664.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p664.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p668.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p668.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p676.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p676.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p681.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p681.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p684.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p684.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p688.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p688.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p696.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p696.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p701.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p701.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p704.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p704.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p708.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p708.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p716.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p716.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p721.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p721.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p724.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p724.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p728.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p728.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p736.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p736.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p741.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p741.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p744.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p744.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p748.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p748.npy",
+    "is_symlink": false,
+    "exists": true
+  },
+  {
+    "path": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p756.npy",
+    "resolved": "/n/netscratch/rongma_lab/Lab/jingyuan/virtual_cell_fresh_start_20261112/cells/p756.npy",
+    "is_symlink": false,
+    "exists": true
+  }
+]

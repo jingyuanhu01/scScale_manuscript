@@ -14,5 +14,7 @@
   "archive_recovery": "Optional locally available archives; no network downloader",
   "anonymous_pinned_source_http_status": 200,
   "downloader_request_and_receipt_smoke_test": true,
-  "full_dataset_download_performed": false
+  "full_dataset_download_performed": false,
+  "preprocessing_trace": "preprocessing/TRACE_VALIDATION.json",
+  "preprocessing_sources_recovered": 97
 }

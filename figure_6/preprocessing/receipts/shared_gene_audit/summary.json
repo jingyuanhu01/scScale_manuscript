@@ -1,0 +1,83 @@
+{
+  "source": "four already-extracted chunks only; no jobs launched or covariance computed",
+  "available_partial_cells": 15920,
+  "sampled_cells_per_group": 80,
+  "groups": 108,
+  "seed": 20261022,
+  "summary": [
+    {
+      "scope": "all_108_groups",
+      "minimum_detected_cells_out_of_80": 1,
+      "shared_genes": 4354,
+      "shared_excluding_MT_RPL_RPS": 4265
+    },
+    {
+      "scope": "all_108_groups",
+      "minimum_detected_cells_out_of_80": 4,
+      "shared_genes": 2047,
+      "shared_excluding_MT_RPL_RPS": 1977
+    },
+    {
+      "scope": "all_108_groups",
+      "minimum_detected_cells_out_of_80": 8,
+      "shared_genes": 1027,
+      "shared_excluding_MT_RPL_RPS": 976
+    },
+    {
+      "scope": "all_108_groups",
+      "minimum_detected_cells_out_of_80": 16,
+      "shared_genes": 311,
+      "shared_excluding_MT_RPL_RPS": 293
+    },
+    {
+      "scope": "plate6_54_groups",
+      "minimum_detected_cells_out_of_80": 1,
+      "shared_genes": 5195,
+      "shared_excluding_MT_RPL_RPS": 5098
+    },
+    {
+      "scope": "plate6_54_groups",
+      "minimum_detected_cells_out_of_80": 4,
+      "shared_genes": 2418,
+      "shared_excluding_MT_RPL_RPS": 2337
+    },
+    {
+      "scope": "plate6_54_groups",
+      "minimum_detected_cells_out_of_80": 8,
+      "shared_genes": 1229,
+      "shared_excluding_MT_RPL_RPS": 1158
+    },
+    {
+      "scope": "plate6_54_groups",
+      "minimum_detected_cells_out_of_80": 16,
+      "shared_genes": 414,
+      "shared_excluding_MT_RPL_RPS": 368
+    },
+    {
+      "scope": "plate14_54_groups",
+      "minimum_detected_cells_out_of_80": 1,
+      "shared_genes": 4926,
+      "shared_excluding_MT_RPL_RPS": 4836
+    },
+    {
+      "scope": "plate14_54_groups",
+      "minimum_detected_cells_out_of_80": 4,
+      "shared_genes": 2404,
+      "shared_excluding_MT_RPL_RPS": 2332
+    },
+    {
+      "scope": "plate14_54_groups",
+      "minimum_detected_cells_out_of_80": 8,
+      "shared_genes": 1257,
+      "shared_excluding_MT_RPL_RPS": 1206
+    },
+    {
+      "scope": "plate14_54_groups",
+      "minimum_detected_cells_out_of_80": 16,
+      "shared_genes": 425,
+      "shared_excluding_MT_RPL_RPS": 407
+    }
+  ],
+  "per_group_genes_detected_at_least_once_min": 11108,
+  "per_group_genes_detected_at_least_once_max": 17331
+}

@@ -1,0 +1,12 @@
+{
+  "audit_date": "2026-12-11",
+  "source_files_and_receipts": 105,
+  "python_sources": 97,
+  "source_hashes_verified": true,
+  "syntax_checked": true,
+  "steps": 15,
+  "evidence_links_checked": true,
+  "chemical_basis_identical_in_four_sources": true,
+  "scientific_reruns": 0,
+  "end_to_end_public_rebuild_verified": false
+}

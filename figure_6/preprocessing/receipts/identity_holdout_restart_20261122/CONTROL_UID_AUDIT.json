@@ -1,0 +1,269 @@
+{
+  "lines": [
+    {
+      "line": "A498",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "C32",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "J82",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "PANC-1",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "A-172",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "A-427",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "A549",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "AN3 CA",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "AsPC-1",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "BT-474",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "C-33 A",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "CFPAC-1",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "COLO 205",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "H4",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "HCT15",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "HEC-1-A",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "HOP62",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "HS-578T",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "HT-29",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "HepG2/C3A",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "Hs 766T",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "KATO III",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "LOX-IMVI",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "LS 180",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "LoVo",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "MIA PaCa-2",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "NCI-H1573",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "NCI-H1792",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "NCI-H2030",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "NCI-H23",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "NCI-H2347",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "NCI-H460",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "Panc 03.27",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "RKO",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "RPMI-7951",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "SHP-77",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "SK-MEL-2",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "SNU-1",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "SNU-423",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "SW 900",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "SW1417",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "SW48",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    },
+    {
+      "line": "SW480",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "matched_stratified_actual_control_uids"
+    },
+    {
+      "line": "hTERT-HPNE",
+      "exact_control_rows_match": true,
+      "cached_cells": 750,
+      "source": "full150cache"
+    }
+  ],
+  "all_exact": true
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "pairs": 4136,
+  "real_measured_only": true,
+  "min_cells": 29,
+  "new_control_reference_disjoint_from_training": true
+}

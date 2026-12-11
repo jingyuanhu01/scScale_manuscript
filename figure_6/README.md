@@ -37,6 +37,8 @@ python scripts/check_package.py
 
 ### Reproduction status
 
+The [preprocessing trace](preprocessing/README.md) now documents 15 stages, with 97 recovered Python source snapshots, historical audit receipts, exact seeds and input dependencies. [Remaining open items](preprocessing/OPEN_ITEMS.md) distinguish unresolved provenance from portability work.
+
 The public download supplies the original raw dataset. The historical scientific scripts are preserved, but their preparation chain still references prior experiment intermediates: cell partitions and orders, normalized pools, control embeddings and calibration inputs. **A complete portable raw-Tahoe-to-training-input builder is not yet provided.** Therefore this package currently provides the code, saved results and public source downloader, not a verified end-to-end public reproduction pipeline. No scientific reruns were performed during packaging.
 
 ### Optional recovery from locally available preserved artifacts

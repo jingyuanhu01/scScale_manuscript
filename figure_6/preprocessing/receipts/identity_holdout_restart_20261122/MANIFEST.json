@@ -1,0 +1,158 @@
+{
+  "pilot_data": "/n/netscratch/rongma_lab/Lab/jingyuan/pilot_half_prnet_state_20261117",
+  "data_seed": 20261117,
+  "pilot_checkpoint_sha256": {
+    "PRnet": "6dd9b4dcfffd01be12da393774a1206d884bb20395e64153c68eab292de80e36",
+    "STATE": "23e6e0857bac966f146765a0ebee6081202d32d6f648891f45d40e200e17361a"
+  },
+  "learning_rate": 0.0001,
+  "parameters_sha256": "e7ac31269203633b9ac84e5286391999d2f95690a4dd5d449f618cbf4b9ca7eb",
+  "policy_sha256": "1b71cc9b85809e9de623f9f193ad5d3e2279cb96a04f3d9710d5850cc94950f4",
+  "output": "/n/netscratch/rongma_lab/Lab/jingyuan/identity_holdout_restart_20261122",
+  "budget_cells": 500000,
+  "seed": 0,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "models": [
+    "PRnet",
+    "STATE"
+  ],
+  "methods": [
+    "random",
+    "iterative",
+    "badge",
+    "iterpert_fixed"
+  ],
+  "common_prefix": [
+    {
+      "pair_id": 2295,
+      "cell_name": "MIA PaCa-2",
+      "drug": "Gemfibrozil",
+      "cells": 250
+    },
+    {
+      "pair_id": 3652,
+      "cell_name": "SNU-423",
+      "drug": "Sulfisoxazole",
+      "cells": 250
+    },
+    {
+      "pair_id": 2744,
+      "cell_name": "NCI-H2347",
+      "drug": "Bergenin",
+      "cells": 250
+    },
+    {
+      "pair_id": 1078,
+      "cell_name": "H4",
+      "drug": "Isocorydine",
+      "cells": 250
+    },
+    {
+      "pair_id": 2366,
+      "cell_name": "NCI-H1573",
+      "drug": "Berbamine",
+      "cells": 250
+    },
+    {
+      "pair_id": 2868,
+      "cell_name": "NCI-H460",
+      "drug": "Lidocaine (hydrochloride)",
+      "cells": 250
+    },
+    {
+      "pair_id": 131,
+      "cell_name": "A-427",
+      "drug": "Gallic acid",
+      "cells": 250
+    },
+    {
+      "pair_id": 4114,
+      "cell_name": "hTERT-HPNE",
+      "drug": "Ritonavir",
+      "cells": 250
+    },
+    {
+      "pair_id": 2187,
+      "cell_name": "LoVo",
+      "drug": "Clotrimazole",
+      "cells": 250
+    },
+    {
+      "pair_id": 2530,
+      "cell_name": "NCI-H1792",
+      "drug": "Tolcapone",
+      "cells": 250
+    },
+    {
+      "pair_id": 1344,
+      "cell_name": "HOP62",
+      "drug": "Darinaparsin",
+      "cells": 250
+    },
+    {
+      "pair_id": 1038,
+      "cell_name": "H4",
+      "drug": "Adagrasib",
+      "cells": 250
+    },
+    {
+      "pair_id": 1627,
+      "cell_name": "HepG2/C3A",
+      "drug": "Demeclocycline",
+      "cells": 250
+    },
+    {
+      "pair_id": 2744,
+      "cell_name": "NCI-H2347",
+      "drug": "Bergenin",
+      "cells": 750,
+      "reason": "common budget alignment"
+    }
+  ],
+  "common_prefix_cells": 4000,
+  "policy_plan_cells": 496000,
+  "updates_per_1000": 80,
+  "training_device": "cpu",
+  "evaluation_budgets": [
+    0,
+    100000,
+    200000,
+    300000,
+    400000,
+    500000
+  ],
+  "source_data": "/n/netscratch/rongma_lab/Lab/jingyuan/acquisition_structured_pilot_seed0_20261120",
+  "permanent": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/permanent",
+  "per_cell_storage": "/n/netscratch/rongma_lab/Lab/jingyuan/identity_holdout_restart_20261122/per_cell_predictions",
+  "pilot_reuse": "Audited treated and control UID exclusions; exact source checkpoint hashes preserved",
+  "upstream_exposure": "Frozen SE/gene-panel/IMS calibration may include heldout identities; adaptation-heldout claims only",
+  "inference_controls": "Original frozen query control arrays; separate from new disjoint controls used as measured DEG references",
+  "storage_authorization": "User explicitly approved permanent checkpoints/mean predictions and scratch per-cell predictions",
+  "split_manifest_sha256": "5b3d78b37474fa5b2f041773cc9da8803b4deef2a3cbd28be930d551a38e34cb",
+  "plan_sha256": "2d4eab98b957dd68007eb6829badc79191b86b595d11d64ad4bedcb277f32922",
+  "menu_actions": 4789,
+  "execution": {
+    "seed0_seed1": "CPU16threads,16parallelworkers",
+    "seed2": "GPU4hostCPU,8parallelworkers",
+    "backend_comparison": "Methods within each seed share backend. Seed2 differs numerically fromCPU; do not treat backend effects as solely RNG variance.",
+    "request_cpu_peak": 288,
+    "gpu_count_requested": 8,
+    "gpu_memory_evidence": "A10080GB diagnostic peak<0.51GB; request compatible A100/H100/H200 including MIG; complete-output backend smoke gates production",
+    "permanent_headroom_bytes_before_cleanup": 32758138724,
+    "old_canonical_checkpoint_bytes_deleted": 8605976553,
+    "estimated_permanent_budget_gib": 25,
+    "per_cell_scratch_estimate_gib": 900,
+    "queue_at_submission": "             JOBID                     NAME                PARTITION     STATE       TIME                         NODELIST(REASON)\n",
+    "gpu_limits": "Account|Partition|QOS|GrpTRES|MaxTRES|MaxJobs\nrongma_lab||normal|||10100\n",
+    "pending_reviews_minutes": [
+      5,
+      15,
+      30
+    ],
+    "timestamp": 1795384212.1594367
+  }
+}

@@ -1,0 +1,639 @@
+{
+  "files": [
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/audit.py",
+      "snapshot": "sources/jingyuan/identity_holdout_restart_20261122/audit.py",
+      "sha256": "1f411c32b64553abbe6ac3e493eeb8242aee0fa821a0b039d9e7b9e5a1ba2356",
+      "bytes": 11580
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/prepare_restart.py",
+      "snapshot": "sources/jingyuan/identity_holdout_restart_20261122/prepare_restart.py",
+      "sha256": "ae72becbd56de52503774ddeb0a58bd06a3997addc497da2ec4821c05f238460",
+      "bytes": 7670
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/run_restart.py",
+      "snapshot": "sources/jingyuan/identity_holdout_restart_20261122/run_restart.py",
+      "sha256": "03b9437050f53e5ec5c6e92b6fba8b90d75d2bfa63313aad2ad811e4ff609d4b",
+      "bytes": 8484
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/runtime.py",
+      "snapshot": "sources/jingyuan/identity_holdout_restart_20261122/runtime.py",
+      "sha256": "b36ca180c5482cfec6507099d52f87defaba17e70f75597846ab51e476ca4478",
+      "bytes": 14283
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/structured_batches_pilot_20261120/generate_batches.py",
+      "snapshot": "sources/jingyuan/structured_batches_pilot_20261120/generate_batches.py",
+      "sha256": "f941f6376b894f542acefb6acc9db0e17760a0fe7cf07e619e1ef97b3a80a1d2",
+      "bytes": 14062
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/acquisition_structured_pilot_seed0_20261120/prepare.py",
+      "snapshot": "sources/jingyuan/acquisition_structured_pilot_seed0_20261120/prepare.py",
+      "sha256": "3d32593ed0da671c49cf597180e6f6c2a2b201d7a3e0979d94026b8e8b5581e8",
+      "bytes": 10233
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/acquisition_20x80_seed0_20261117/prepare_source.py",
+      "snapshot": "sources/jingyuan/acquisition_20x80_seed0_20261117/prepare_source.py",
+      "sha256": "0ccaaf5250d0e6852e3fbac62d2d33fa5a5bf4f7ec50937ba1abe308c06aedf5",
+      "bytes": 13816
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/acquisition_20x80_seed0_20261117/prepare.py",
+      "snapshot": "sources/jingyuan/acquisition_20x80_seed0_20261117/prepare.py",
+      "sha256": "1ae07e60632509caf9bb0dd2dd2b316c5c5270e6c11ce1b704877f4580109693",
+      "bytes": 6538
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/pilot_half_prnet_state_20261117/prepare.py",
+      "snapshot": "sources/jingyuan/pilot_half_prnet_state_20261117/prepare.py",
+      "sha256": "7a46b4da41489163fd46ae4677708a12190051f1a0f05d8233ad1a645a303372",
+      "bytes": 3097
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/panel_g_deg_replay_20261122/archive_checkpoints.py",
+      "snapshot": "sources/jingyuan/panel_g_deg_replay_20261122/archive_checkpoints.py",
+      "sha256": "de04d223c380b68da14d31bc0b2a0f2d0c38094491f419847b646ab39eff6d8d",
+      "bytes": 1960
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/panel_g_deg_replay_20261122/deg_math.py",
+      "snapshot": "sources/jingyuan/panel_g_deg_replay_20261122/deg_math.py",
+      "sha256": "a599dde7b7474de83ac17a98bf615b59bd6c56164f7ddf22860d11389c668f07",
+      "bytes": 1679
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/panel_g_deg_replay_20261122/evaluate_deg.py",
+      "snapshot": "sources/jingyuan/panel_g_deg_replay_20261122/evaluate_deg.py",
+      "sha256": "d74155de144870657bd552adcc29805a505839690dcbc3c448f21e43ab2dd378",
+      "bytes": 3386
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/panel_g_deg_replay_20261122/reference.py",
+      "snapshot": "sources/jingyuan/panel_g_deg_replay_20261122/reference.py",
+      "sha256": "45d18ec7e06f561d3644fdafce199a34f26097ab761e7a85367a9cf7d15fc891",
+      "bytes": 2852
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/panel_g_deg_replay_20261122/report.py",
+      "snapshot": "sources/jingyuan/panel_g_deg_replay_20261122/report.py",
+      "sha256": "fe0f29c73716383e633647618692d30c4ff634d5c1a04d4f0fa1fd7186b49e26",
+      "bytes": 5232
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/panel_g_deg_replay_20261122/submit.py",
+      "snapshot": "sources/jingyuan/panel_g_deg_replay_20261122/submit.py",
+      "sha256": "9a02294b56e28e83d40f0c87852a4dfd03cbb8e5194704b3c6cd55112aa02873",
+      "bytes": 1931
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/panel_g_deg_replay_20261122/submit_evaluation.py",
+      "snapshot": "sources/jingyuan/panel_g_deg_replay_20261122/submit_evaluation.py",
+      "sha256": "1e7bb86eefecd87b0d41b71daac68ced53d8e60fe460d50a383d398b322704bc",
+      "bytes": 1997
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/panel_g_deg_replay_20261122/task.py",
+      "snapshot": "sources/jingyuan/panel_g_deg_replay_20261122/task.py",
+      "sha256": "5a67716cd14acb62b060c412ff22b2c9b7cf25ef122ed0b3787b86a2d6f2db3f",
+      "bytes": 264
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_combined_18x4_20261030/prepare.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_combined_18x4_20261030/prepare.py",
+      "sha256": "3ed85bc1fc5a6e0337c34b25387ccc790553320aae70fe69d657ffd2a7ba10b2",
+      "bytes": 3864
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_combined_18x4_20261030/build.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_combined_18x4_20261030/build.py",
+      "sha256": "8d997c41183b9e2225e9c8e106ed0e7835191e27a47d52583fb6c695f99faa20",
+      "bytes": 3578
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_combined_18x4_20261030/source_pipeline.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_combined_18x4_20261030/source_pipeline.py",
+      "sha256": "d683051a35f1d81e0e2b7c11d9d2f00907f04d4ce8e4fa6220711e4e76d90700",
+      "bytes": 15502
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_combined_18x4_20261030/state_common.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_combined_18x4_20261030/state_common.py",
+      "sha256": "769e44c2e62688ae08b85f0c949ef7081e646958fc75d82fe36246b169b9a4c2",
+      "bytes": 6047
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_matched_stratified_20261027/prepare.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_matched_stratified_20261027/prepare.py",
+      "sha256": "d8dac83a5a3eb6b72d4e0c3eedf5efff90c4c985f75ec986ce21f7ac58d0dbf7",
+      "bytes": 7465
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_matched_stratified_20261027/extract.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_matched_stratified_20261027/extract.py",
+      "sha256": "10136b527048a68b43038ed8f37edb9759b6bd8d0b20b327b9ec42f8f8ff58bb",
+      "bytes": 6936
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_matched_stratified_20261027/align_controls.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_matched_stratified_20261027/align_controls.py",
+      "sha256": "911a0f9a36edeadba002abbc2b49e0344cb69bb549ddcc8bab94a8b6250c103d",
+      "bytes": 1130
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_matched_stratified_20261027/align_new_controls.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_matched_stratified_20261027/align_new_controls.py",
+      "sha256": "cd0196e9ffb71914669b2c1df8b883191ae5bfb13abd26c1c5df6844fe12efce",
+      "bytes": 1432
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_matched_stratified_20261027/materialize_manifests.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_matched_stratified_20261027/materialize_manifests.py",
+      "sha256": "92b8a13dfabf237298c6e7f3742a7043443ec819dd6820b321584d37fc42148d",
+      "bytes": 1062
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_full_150x5_20261028/code/pack.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_full_150x5_20261028/code/pack.py",
+      "sha256": "6ba17820c7817c98e2d018ab333b16b1beaed848dfb873b50a9f34e58f6cc198",
+      "bytes": 4076
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_full_150x5_20261028/code/reference_data.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_full_150x5_20261028/code/reference_data.py",
+      "sha256": "543a17aeb8175a4c43b0d61eb3dfb3598649fb8cadc3fa76e677c572785d7c04",
+      "bytes": 6591
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_full_150x5_20261028/code/data.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_full_150x5_20261028/code/data.py",
+      "sha256": "ff41a9e8350de378e6e76fa062f1a0c786dc62f9aac518857ed9b32e62f6cbc7",
+      "bytes": 5513
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_full_150x5_20261028/code/common.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_full_150x5_20261028/code/common.py",
+      "sha256": "7d772e391b7d5af55952f944172f414f829ef82728ed5ac7ead7974afe80b127",
+      "bytes": 710
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_full_150x5_20261028/code/embedding_store.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_full_150x5_20261028/code/embedding_store.py",
+      "sha256": "4f93fd8fee18e1db0a5d2622992478363fe9e43cf7c4775ffb58adc45bc15efd",
+      "bytes": 2561
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_STATE_full_150x5_20261028/code/se_encoder.py",
+      "snapshot": "sources/jingyuan/tahoe_STATE_full_150x5_20261028/code/se_encoder.py",
+      "sha256": "0fc30faba5e8ce4bdcd1d4945f42285f95dd1fb2adb9cbe575a1c50e1773bd88",
+      "bytes": 4362
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_full_panel_20drug_10line_20261026/prepare.py",
+      "snapshot": "sources/jingyuan/tahoe_full_panel_20drug_10line_20261026/prepare.py",
+      "sha256": "cf667a63e537dee0e00500c30ffd85f535d349c32b6ecf151f1809b059d7c1ac",
+      "bytes": 8602
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_full_panel_20drug_10line_20261026/bank_pipeline.py",
+      "snapshot": "sources/jingyuan/tahoe_full_panel_20drug_10line_20261026/bank_pipeline.py",
+      "sha256": "c00eaa9f5d854db5b4f5f4d46f4a8cd1a2f7b75d6d127cb00782a8a14fa2ca74",
+      "bytes": 7626
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_full_panel_20drug_10line_20261026/chemical_audit.py",
+      "snapshot": "sources/jingyuan/tahoe_full_panel_20drug_10line_20261026/chemical_audit.py",
+      "sha256": "21fae4f5241ad5eb637b94a725d294435af20b14993f1d11410933b6221a4566",
+      "bytes": 1105
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/01_audit_metadata.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/01_audit_metadata.py",
+      "sha256": "45153c9c92ed31ac14ad97fd9c0fd7d527081814d2319e86c0ec5f1ea3c54dab",
+      "bytes": 3696
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/02_select_panel.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/02_select_panel.py",
+      "sha256": "2707841fb7dbdffeb296bec4602e772ed12938ce75f182cb544e77f6f3b57b34",
+      "bytes": 5085
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/assemble.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/assemble.py",
+      "sha256": "9ebd62d23cd7f5898418f3baa3c7c420b3ad07632d179bfc5cc0414863b1ac26",
+      "bytes": 1091
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/audit_masked.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/audit_masked.py",
+      "sha256": "7063e5fd9e33a41062074a516a91b2c566c43d71d98e018a0cfec55211b0cc2b",
+      "bytes": 7603
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/encode.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/encode.py",
+      "sha256": "e430a60665a3b34b6759f590da9ab31aa03d6fa5af806d35415991caea1384fd",
+      "bytes": 2911
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/encode_parallel.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/encode_parallel.py",
+      "sha256": "8c6a99af47efd576c9594d72cb0fef9525dc344a35284129411c537602ecdda8",
+      "bytes": 2777
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/evaluate.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/evaluate.py",
+      "sha256": "39df0b8b540265c8c39a38eca404599e7a0793ad40142e3c32a70073d4fac08b",
+      "bytes": 7349
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/extract.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/extract.py",
+      "sha256": "a6491e6332c3eb5f57bc08b2784aa8ee8541a834024c356cad9204bbca002e70",
+      "bytes": 320
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/finalize.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/finalize.py",
+      "sha256": "d993a0ca970c27d5ea6f67dd2bba643d6b3b9f216a1a1d9af517a61f1a1cc3d1",
+      "bytes": 7068
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/merge.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/merge.py",
+      "sha256": "982eb8f3dfef8e663ef0f8d2fb565985f4ff2bec694f36aa0c68b76265dc939b",
+      "bytes": 720
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/prepare.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/prepare.py",
+      "sha256": "fbeecd1ecc46c8927bff48dc63246f057cfa85020378593708f1e4b8ad71ad85",
+      "bytes": 2443
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/select_diverse.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/select_diverse.py",
+      "sha256": "79654a05b433edcb11b9acb3cb053408c230cadc8c60d8726fcefbe5cfc0a01e",
+      "bytes": 2940
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/select_panel.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/select_panel.py",
+      "sha256": "d0d890cc8ebbe477672ef2bc87cb4c53ce6e5f45d5ea15c2d61e9127a24b73e7",
+      "bytes": 2524
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/submit_remaining.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/expanded_20x20_20261025/submit_remaining.py",
+      "sha256": "6c0000b66287d89a53d84727ca4022b8bcbf352a41de46873bb8c1a349a6091c",
+      "bytes": 885
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_transfer60x20_20261102_v1/prepare.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_transfer60x20_20261102_v1/prepare.py",
+      "sha256": "2c8654519374122049dec17b0730d84f32a5dfd8ff2eab38595d7d99df9ecc3a",
+      "bytes": 14257
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_large40x20_20261102_v1/prepare.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_large40x20_20261102_v1/prepare.py",
+      "sha256": "62af4aebac83f3845773e6d5f8a6221f5c26acc058a7d4370d0853be2e383fad",
+      "bytes": 14157
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_pilot_coverage_20261102_v1/prepare.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_pilot_coverage_20261102_v1/prepare.py",
+      "sha256": "bc4531b0ef25b92601b9b6d561241d095e8c3189c2bc179f2bc9620f78ae24fc",
+      "bytes": 3707
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_pilot_coverage_20261102_v1/audit_pilot_uids.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_pilot_coverage_20261102_v1/audit_pilot_uids.py",
+      "sha256": "f1792f94e8a61a6fd0f12002ad010f2b1b23b9451f7e57dda88c8db4542c0e20",
+      "bytes": 3428
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_adoption_20261102_v1/prepare.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_adoption_20261102_v1/prepare.py",
+      "sha256": "3c0f4104dad188e0f172ff3f988db1fcb497a01af7d3bca2f483f8301af2b686",
+      "bytes": 8203
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_STATE_SE600M_20x10_20261026/assets.py",
+      "snapshot": "sources/sijiazhu/tahoe_STATE_SE600M_20x10_20261026/assets.py",
+      "sha256": "a07e9816c6867b68971a5900a6e57581042f0f37a87c4eef9470fe0126574351",
+      "bytes": 1058
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_STATE_SE600M_20x10_20261026/raw_controls.py",
+      "snapshot": "sources/sijiazhu/tahoe_STATE_SE600M_20x10_20261026/raw_controls.py",
+      "sha256": "1fb5d2fa9a597dac469504d27456e323035d331a791b21be5ac192224f53011c",
+      "bytes": 4071
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_STATE_SE600M_20x10_20261026/se_encoder.py",
+      "snapshot": "sources/sijiazhu/tahoe_STATE_SE600M_20x10_20261026/se_encoder.py",
+      "sha256": "e7d38aa2102e25eb6f55ecf5f126fa18a30c95a7ba8f86e3030af348e432f78c",
+      "bytes": 4368
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_STATE_SE600M_20x10_20261026/prepare.py",
+      "snapshot": "sources/sijiazhu/tahoe_STATE_SE600M_20x10_20261026/prepare.py",
+      "sha256": "85c262fef69db2fed53bd27cfcb01b312c8a1ebf95d879f55448fa82033ddd22",
+      "bytes": 11367
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_STATE_SE600M_20x10_20261026/common.py",
+      "snapshot": "sources/sijiazhu/tahoe_STATE_SE600M_20x10_20261026/common.py",
+      "sha256": "e6e3c296e6f01fcd9f3f7c743f05dc422fa726b668a13b2b75933df5a70e0bcb",
+      "bytes": 1529
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/pilot_covariance_1977/pipeline.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_20261022/pilot_covariance_1977/pipeline.py",
+      "sha256": "d683051a35f1d81e0e2b7c11d9d2f00907f04d4ce8e4fa6220711e4e76d90700",
+      "bytes": 15502
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_small_STATE_6x6_20x20_20261027/prepare.py",
+      "snapshot": "sources/jingyuan/tahoe_small_STATE_6x6_20x20_20261027/prepare.py",
+      "sha256": "49cd8c985653c950a51dad6fec024b5e77631d933976fd640ad8b6e02b367799",
+      "bytes": 4511
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_adoption_20261102_v1/prepare_expansion.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_adoption_20261102_v1/prepare_expansion.py",
+      "sha256": "0d0437e15bb07ac8e030d02656b828cef120864ea3b333cacca85618dcadeca4",
+      "bytes": 6345
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_adoption_20261102_v1/prepare_expansion_cpu.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_adoption_20261102_v1/prepare_expansion_cpu.py",
+      "sha256": "8113fa022e8949cd1f76f9bbc2e6927eebf612c64af577056598958d526c053e",
+      "bytes": 873
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_adoption_20261102_v1/extract_expansion.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_adoption_20261102_v1/extract_expansion.py",
+      "sha256": "1be35df8ce4f413a80d5913c0e2863dab6db4f1f353e1fddb0da211258f79da3",
+      "bytes": 413
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_adoption_20261102_v1/build_expansion.py",
+      "snapshot": "sources/sijiazhu/tahoe_JY3_adoption_20261102_v1/build_expansion.py",
+      "sha256": "c4f8a2d9ee0371527f77fe66fd013af62e285e6b518fc820f920955e6d0e7d80",
+      "bytes": 4098
+    },
+    {
+      "source": "/n/netscratch/rongma_lab/Lab/jingyuan/tahoe_STATE_full_150x5_20261028/prepare_metadata.py",
+      "snapshot": "sources/scratch_jingyuan/tahoe_STATE_full_150x5_20261028/prepare_metadata.py",
+      "sha256": "e1bdc9ed4e38c201356dfb4ffa3a0f2303e453f4b42fd6326849ae3bc4286b44",
+      "bytes": 3778
+    },
+    {
+      "source": "/n/netscratch/rongma_lab/Lab/jingyuan/tahoe_STATE_full_150x5_20261028/prepare_metadata_v2.py",
+      "snapshot": "sources/scratch_jingyuan/tahoe_STATE_full_150x5_20261028/prepare_metadata_v2.py",
+      "sha256": "f506d022116cd04be787b4029cd4c3875ef5b59495dd2f8528fee15fd5761fb4",
+      "bytes": 4395
+    },
+    {
+      "source": "/n/netscratch/rongma_lab/Lab/jingyuan/tahoe_STATE_full_150x5_20261028/prepare_metadata_v3.py",
+      "snapshot": "sources/scratch_jingyuan/tahoe_STATE_full_150x5_20261028/prepare_metadata_v3.py",
+      "sha256": "4cbb7b66e9ee77d89c6388cfd50da0e1278d436e70aae8f152a127b8218ad7d3",
+      "bytes": 4573
+    },
+    {
+      "source": "/n/netscratch/rongma_lab/Lab/jingyuan/tahoe_STATE_full_150x5_20261028/extract.py",
+      "snapshot": "sources/scratch_jingyuan/tahoe_STATE_full_150x5_20261028/extract.py",
+      "sha256": "d698e2e180adf77cd97a08b8ea2e88cf0c6cb0c72e82774fe762e851bc18b089",
+      "bytes": 4407
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/frozen_policy.py",
+      "snapshot": "sources/jingyuan/identity_holdout_restart_20261122/frozen_policy.py",
+      "sha256": "1b71cc9b85809e9de623f9f193ad5d3e2279cb96a04f3d9710d5850cc94950f4",
+      "bytes": 1015
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_fullpool_online_20261030/prepare.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_fullpool_online_20261030/prepare.py",
+      "sha256": "9277b7f68594910277abd563c3892a216b2b58bc2391b556a049879ada5e0c17",
+      "bytes": 3267
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_fullpool_online_20261030/build.py",
+      "snapshot": "sources/jingyuan/tahoe_pilot_fullpool_online_20261030/build.py",
+      "sha256": "a858fa141e515ca3bdc2a3e1abc6542b7a30415b7b01031f6ef1d927d2874949",
+      "bytes": 3507
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/acquisition_panelB_20x80_seed0_20261117/prepare_source.py",
+      "snapshot": "sources/jingyuan/acquisition_panelB_20x80_seed0_20261117/prepare_source.py",
+      "sha256": "9e40da561858f9f57f8ebfe819e68a5d10bc1bc3be787c86fcca21b6bea2f669",
+      "bytes": 10929
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/acquisition_panelB_20x80_seed0_20261117/select_panel.py",
+      "snapshot": "sources/jingyuan/acquisition_panelB_20x80_seed0_20261117/select_panel.py",
+      "sha256": "d2f94483e4640c7cfb3b0ca54b979ba59b52d4b2226cf79652819dbd0fb0054b",
+      "bytes": 3484
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_protocol_v27_parallel_20261027/common.py",
+      "snapshot": "sources/sijiazhu/tahoe_protocol_v27_parallel_20261027/common.py",
+      "sha256": "487f96cc9ada31a47c5d0c3d417334f28f22e244a7d9fc687b1774a008cdc11d",
+      "bytes": 1656
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_protocol_v27_parallel_20261027/pilot_metadata.py",
+      "snapshot": "sources/sijiazhu/tahoe_protocol_v27_parallel_20261027/pilot_metadata.py",
+      "sha256": "78830da7b8c5038ffa849973e680e1e497bc6158bf4e502f8c5d5063abb7451c",
+      "bytes": 5184
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_protocol_v27_parallel_20261027/pilot_extract.py",
+      "snapshot": "sources/sijiazhu/tahoe_protocol_v27_parallel_20261027/pilot_extract.py",
+      "sha256": "18ad029eb4956c1969f2bd3b36541cbb6b2e4ea026e2142c9570028711ccd2e1",
+      "bytes": 7518
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_protocol_v27_parallel_20261027/se_encoder.py",
+      "snapshot": "sources/sijiazhu/tahoe_protocol_v27_parallel_20261027/se_encoder.py",
+      "sha256": "e7d38aa2102e25eb6f55ecf5f126fa18a30c95a7ba8f86e3030af348e432f78c",
+      "bytes": 4368
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_protocol_v27_parallel_20261027/encode_worker.py",
+      "snapshot": "sources/sijiazhu/tahoe_protocol_v27_parallel_20261027/encode_worker.py",
+      "sha256": "792965feb93d15c9fad9b2f049849e6358beaf8b12bef49873e8955aa4f87942",
+      "bytes": 4477
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::01_pilot_inventory/step01_count_pilot_cells.py",
+      "snapshot": "sources/calibration_archive/01_pilot_inventory/step01_count_pilot_cells.py",
+      "sha256": "3fccdcad3909585d3284db63771bba8077d77675b09345ff50ddd3a29eea2b7c",
+      "bytes": 5379
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::02_simulation_design/step02_prepare_design.py",
+      "snapshot": "sources/calibration_archive/02_simulation_design/step02_prepare_design.py",
+      "sha256": "14bb418abf5613e275c4a3c65fef1a97ec760dbaa82226f3d8446f178cb0a4cd",
+      "bytes": 15658
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::03_execution/common.py",
+      "snapshot": "sources/calibration_archive/03_execution/common.py",
+      "sha256": "988c02056745feae26a33456abc2672dd4fdb462962ce0e12f43dbd4b1f8d018",
+      "bytes": 84
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::03_execution/models.py",
+      "snapshot": "sources/calibration_archive/03_execution/models.py",
+      "sha256": "34a6498791e47993b346153638cd97bd664773df0830aa256deddf42809efae6",
+      "bytes": 3308
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::03_execution/native_PRnet.py",
+      "snapshot": "sources/calibration_archive/03_execution/native_PRnet.py",
+      "sha256": "024f39a07e2887fea45a42f60b07b3ba17dc7501f134285ff72798eacb8bea3e",
+      "bytes": 10794
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::03_execution/parallel_trajectory.py",
+      "snapshot": "sources/calibration_archive/03_execution/parallel_trajectory.py",
+      "sha256": "21ecc8a35b9e144bdfd515d79e1dcc98479176bf2f7895dc2ada4c99afd6d399",
+      "bytes": 1257
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::03_execution/step03_prepare_cells.py",
+      "snapshot": "sources/calibration_archive/03_execution/step03_prepare_cells.py",
+      "sha256": "73fdcd6230c06e74c056350db06900c4918d5e86b9eeadca52ec2e6a9b933252",
+      "bytes": 2950
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::03_execution/step05_summarize.py",
+      "snapshot": "sources/calibration_archive/03_execution/step05_summarize.py",
+      "sha256": "c0058f96d6d1a0ebb3e1e8db8fc94e4d6e26abafac2ba8438cffaa2c5142c358",
+      "bytes": 3437
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::03_execution/worker_cpu.py",
+      "snapshot": "sources/calibration_archive/03_execution/worker_cpu.py",
+      "sha256": "0f8819780d2ace7482e9fd3449ca26d9012137c0fe8d23b1fbcaf6bd7c9e1f17",
+      "bytes": 11783
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::04_trajectory_expansion/aggregate.py",
+      "snapshot": "sources/calibration_archive/04_trajectory_expansion/aggregate.py",
+      "sha256": "81388c0e57592416c674a1a6beb81196abe98e82355bae42f798076f20540a40",
+      "bytes": 4017
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::04_trajectory_expansion/prepare.py",
+      "snapshot": "sources/calibration_archive/04_trajectory_expansion/prepare.py",
+      "sha256": "e8f288cc02567646a5d581e792c58de9c8a46449977f62335b98140efa7a07ad",
+      "bytes": 4675
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::04_trajectory_expansion/worker.py",
+      "snapshot": "sources/calibration_archive/04_trajectory_expansion/worker.py",
+      "sha256": "05910a10fe59699782e3ddbbe14d9eed0eb349b6d9e1776964f76effd71f875d",
+      "bytes": 1490
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::16_old_old_replicate/prepare.py",
+      "snapshot": "sources/calibration_archive/16_old_old_replicate/prepare.py",
+      "sha256": "13802b039da3434f4ccccefe0ef607e96870007d9342080dfe4d05f311373206",
+      "bytes": 5324
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::16_old_old_replicate/worker.py",
+      "snapshot": "sources/calibration_archive/16_old_old_replicate/worker.py",
+      "sha256": "73a528ea7cf8d23f9a45d7aea3fa0c6b26a8dade2d668787a8233c39d4d176e3",
+      "bytes": 917
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::17_coverage_relationships_20261116/analyze.py",
+      "snapshot": "sources/calibration_archive/17_coverage_relationships_20261116/analyze.py",
+      "sha256": "3f2f3828358b555b7ebdfdaefdb96d1250a9f744e8e00a9385ba68bf546744fd",
+      "bytes": 6068
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::26_prnet_min_similarity_20261116/compare.py",
+      "snapshot": "sources/calibration_archive/26_prnet_min_similarity_20261116/compare.py",
+      "sha256": "3ad59d9868cd2eecee5095c44dceafa4a201865b91442bfad31583767771d634",
+      "bytes": 1402
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::26_prnet_min_similarity_20261116/fit.py",
+      "snapshot": "sources/calibration_archive/26_prnet_min_similarity_20261116/fit.py",
+      "sha256": "63337430ab4be406e95f78503e9601f3da93a950b4e47758184a572540abdc42",
+      "bytes": 6946
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::26_prnet_min_similarity_20261116/prepare.py",
+      "snapshot": "sources/calibration_archive/26_prnet_min_similarity_20261116/prepare.py",
+      "sha256": "99ef8fda0eb221bbe60f91b3fafab082491e3cded2650c57300c73ec6fc98217",
+      "bytes": 2351
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/pilot_half_prnet_state_20261117/INPUTS_VERIFIED.json",
+      "snapshot": "receipts/pilot_half_prnet_state_20261117/INPUTS_VERIFIED.json",
+      "sha256": "43b6288a50ea0cda2a4180667f0b5ad2aeba4a79e710bbd148e78e8b283aaa63",
+      "bytes": 547
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/CONTROL_UID_AUDIT.json",
+      "snapshot": "receipts/identity_holdout_restart_20261122/CONTROL_UID_AUDIT.json",
+      "sha256": "cb31392cd23b51a18fd826ee104fc8073b0619be52339f686870fd96ad09b778",
+      "bytes": 6519
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/REFERENCES_READY.json",
+      "snapshot": "receipts/identity_holdout_restart_20261122/REFERENCES_READY.json",
+      "sha256": "f9b0b9a407f98d4364da6038c944f7da9ac83a448bc7f439e8427d9ef70d2ffc",
+      "bytes": 143
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/MANIFEST.json",
+      "snapshot": "receipts/identity_holdout_restart_20261122/MANIFEST.json",
+      "sha256": "c73475e039fdc82261e77326813834865ab107c0efa64eb7ceab39aa43bee3b6",
+      "bytes": 4780
+    },
+    {
+      "source": "/n/netscratch/rongma_lab/Lab/jingyuan/tahoe_STATE_full_150x5_20261028/METADATA_READY.json",
+      "snapshot": "receipts/tahoe_STATE_full_150x5_20261028/METADATA_READY.json",
+      "sha256": "8d1597d7683558ad60ead8b8fed163ec2e96e36838e630b2f6d892a0bef49dd4",
+      "bytes": 2963
+    },
+    {
+      "source": "/n/netscratch/rongma_lab/Lab/sijiazhu/tahoe_STATE_SE600M_20x10_20261026_v1/ASSETS_VERIFIED.json",
+      "snapshot": "receipts/tahoe_STATE_SE600M_20x10_20261026_v1/ASSETS_VERIFIED.json",
+      "sha256": "6f2090e2bc49b0a41f396b8279a1981ad6c23ff98680853be026001e05db3dc8",
+      "bytes": 963
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tahoe_pilot_20261022/shared_gene_audit/summary.json",
+      "snapshot": "receipts/shared_gene_audit/summary.json",
+      "sha256": "f9daf31c5005c9cc74191305af6b09d82423a7b2632ea81de7e8a067fbeb99cf",
+      "bytes": 2277
+    },
+    {
+      "source": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/tahoe_JY3_pilot_coverage_20261102_v1/PLAN.json",
+      "snapshot": "receipts/tahoe_JY3_pilot_coverage_20261102_v1/PLAN.json",
+      "sha256": "76bad517715b149248b85107e4fe27ca5426267d3341a6091ce98694caa3a121",
+      "bytes": 6087
+    }
+  ],
+  "missing_requested_sources": [],
+  "scientific_execution": false,
+  "resolved_filename_corrections": {
+    "identity_holdout_restart_20261122/make_fixed_policy.py": "identity_holdout_restart_20261122/frozen_policy.py"
+  }
+}
