@@ -60,17 +60,17 @@ for (axis,target),y in zip(row_keys,ypos):
   ax.scatter(x,y,s=9+190*np.clip(value,0,1),color=cmap(norm(value)),edgecolors='none',zorder=3)
   plotted.append(dict(method=method,axis=axis,target=target,R2=value))
 for y in ypos:ax.axhline(y,color='#eeeeee',lw=.6,zorder=0)
-for a,b,title in [(0,4,'Linear'),(5,9,'Manifold learning'),(10,19,'Neural networks'),(20,29,'Foundation models')]:
- ax.text((a+b)/2,-.9,title,ha='center',fontweight='bold',fontsize=11)
+for a,b,title in [(0,4,'Linear'),(5,9,'Manifold\nlearning'),(10,19,'Neural networks'),(20,29,'Foundation models')]:
+ ax.text((a+b)/2,-.9,title,ha='center',fontweight='bold',fontsize=23.1)
 for x in [4.5,9.5,19.5]:ax.axvline(x,color='#eeeeee',lw=.8)
-for y,label in [(1.5,'UMI'),(6.2,'Cell number'),(9.4,'Batch number')]:ax.text(30.1,y,label,ha='left',va='center',fontweight='bold',fontsize=11)
+for y,label in [(1.5,'UMI'),(6.2,'Cell number'),(9.4,'Batch number')]:ax.text(30.1,y,label,ha='left',va='center',fontweight='bold',fontsize=23.1)
 ax.set(xlim=(-.6,32.8),ylim=(10.1,-1.3));ax.set_yticks(ypos,rowlabels);ax.set_xticks(range(30),order.label,rotation=60,ha='right',rotation_mode='anchor')
 for tick,featured in zip(ax.get_xticklabels(),order.featured):
  if featured:tick.set_fontweight('bold')
-ax.tick_params(axis='both',length=0,labelsize=10)
+ax.tick_params(axis='both',length=0,labelsize=21)
 for spine in ax.spines.values():spine.set_visible(False)
 handles=[ax.scatter([],[],s=9+190*v,color=cmap(norm(v)),label=f'{v:.2f}',edgecolors='none') for v in [0,.25,.5,.75,1]]
-if min(lookup.values()) < -1e-8:fig.text(.07,.008,'Negative R² values use the zero-size/color floor; exact values are retained in the table.',fontsize=8)
+if min(lookup.values()) < -1e-8:fig.text(.07,.008,'Negative R² values use the zero-size/color floor; exact values are retained in the table.',fontsize=16.8)
 fig.subplots_adjust(left=.07,right=.98,top=.9,bottom=.32);save(fig,'Figure2_H_R2_heatmap');plt.close(fig)
 legend_fig=plt.figure(figsize=(7,.75))
 legend_fig.legend(handles=handles,title=r'Goodness of fit $R^2$',loc='center',ncol=5,frameon=False,columnspacing=2.3,handletextpad=.7)

@@ -8,93 +8,9 @@
   "figure2_files": 16,
   "supplementary_files": 24,
   "representations_rerun": false,
-  "scscale_version": "0.1.1",
-  "scscale_commit": "3313be47e0b805bd676155af42db2b737798a5b3",
-  "R_CMD_check": "Status: OK",
-  "png_comparison": [
-    {
-      "file": "Figure2/Figure2_B_PCA_ADT.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Figure2/Figure2_C_UMI.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Figure2/Figure2_D_PCA_ADT.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Figure2/Figure2_E_cell_number.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Figure2/Figure2_F_fixed_batch_cell_number.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Figure2/Figure2_G_batch_number.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Figure2/Figure2_H_R2_heatmap.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Figure2/Figure2_H_legend.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/neural_networks_cell.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/foundation_models_cell.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/batch_scaling.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/scoring_dimension_umi.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/scoring_dimension_cell.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/scoring_dimension_batch.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/linear_umi.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/manifold_umi.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/neural_networks_umi.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/foundation_models_umi.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/linear_cell.png",
-      "pixel_identical": true
-    },
-    {
-      "file": "Supplementary/manifold_cell.png",
-      "pixel_identical": true
-    }
-  ],
-  "S1_maximum_numeric_differences": {
-    "calibration_fits.csv": 0.0,
-    "fit_summary.csv": 0.0
-  }
+  "scscale_version": "0.2.1",
+  "scscale_commit": "1e423da0a58e964c8becaeeb313101bbfb7f2f76",
+  "equation_checks": "473 passed",
+  "reference_status": "New references established after independent equation and metric checks; old references archived.",
+  "R_CMD_check": "Status: OK"
 }

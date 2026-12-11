@@ -18,13 +18,12 @@ write_tsv(z,'batch_centered_scores.tsv')
 fits<-curves<-points<-scores<-parameters<-diagnostics<-list()
 value<-function(x)if(is.null(x))NA else x
 diagnose<-function(f,m,rank,target)data.frame(method=m,scoring_rank=rank,axis=f$axis,target=target,
- convergence=f$diagnostics$convergence,asymptote_boundary=value(f$diagnostics$asymptote_boundary),
- asymptote_identified=value(f$diagnostics$asymptote_identified),cell_B_boundary=value(f$diagnostics$B_boundary),
- batch_A_identified=value(f$diagnostics$A_B_identified))
+ convergence=f$diagnostics$convergence,A_boundary=value(f$diagnostics$A_boundary),
+ D_boundary=value(f$diagnostics$D_boundary))
 for(i in seq_len(nrow(jobs))) {
  m<-jobs$method[i];rank<-jobs$rank[i];stem<-paste(m,rank,sep='_')
  b<-z[z$method==m & z$scoring_rank==rank,];stopifnot(nrow(b)==110)
- f<-scscale_empirical_fit(b,'batch',x_col='n_participants',n_reference=10000,n_starts=24)
+ f<-scscale_empirical_fit(b,'batch',x_col='n_participants')
  parameters[[stem]]<-data.frame(method=m,scoring_rank=rank,axis='batch',target='ADT',parameter=names(coef(f)),estimate=unname(coef(f)))
  fits[[stem]]<-f;x<-seq(min(b$n_participants),max(b$n_participants),length.out=400)
  curves[[stem]]<-data.frame(method=m,scoring_rank=rank,axis='batch',target='ADT',x=x,I_fitted=as.numeric(predict(f,x)),observed_min=min(x),observed_max=max(x))
