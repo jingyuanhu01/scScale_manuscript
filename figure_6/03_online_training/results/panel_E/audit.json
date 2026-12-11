@@ -1,0 +1,29 @@
+{
+  "model": "PRnet",
+  "method": "IMS",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "groups": "Fixed by treated pilot membership (4 lines, 36 drugs), not dynamic seen/unseen exposure. PRnet pilot controls additionally exposed 20 lines; non-pilot-treated does not mean unseen.",
+  "group_counts": {
+    "oldxold": 144,
+    "oldxnew": 232,
+    "newxold": 1440,
+    "newxnew": 2320
+  },
+  "all_pairs": 4136,
+  "source_complete_hashes": {
+    "/n/netscratch/rongma_lab/Lab/jingyuan/identity_holdout_restart_20261122/runs/seed_0/PRnet_iterative/COMPLETE.json": "f971527c3ef276169543db3310cc6847931fd194be85a4f2548debe7ba3badf2",
+    "/n/netscratch/rongma_lab/Lab/jingyuan/identity_holdout_restart_20261122/runs/seed_1/PRnet_iterative/COMPLETE.json": "30484ee9ef984b55c8ceee554f56c3a3d60c82fac630ccca19137ba4b56ad8ca",
+    "/n/netscratch/rongma_lab/Lab/jingyuan/identity_holdout_restart_20261122/runs/seed_2/PRnet_iterative/COMPLETE.json": "690a5b23cf148858363c14fdc008c7f3155f4107a1fd09f00d7c11ab8e49a7a0"
+  },
+  "reconstruction": "Per-seed weighted gains sum to full-panel gain; weighted group MSE reconstructs full-panel RMSE. Mean of per-seed RMSE, not RMSE of mean prediction.",
+  "max_difference_vs_panel_B_source": 1.1102230246251565e-16,
+  "baseline": "Each seed own pilot prediction",
+  "backend": "Seeds 0\u20131 CPU; seed 2 GPU",
+  "smoothing": false,
+  "bands": false,
+  "heldout": "Held-out pairs included; no acquisition eligibility filter applied."
+}

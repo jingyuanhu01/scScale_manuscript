@@ -1,0 +1,21 @@
+row,cell_line,seen
+0,MIA PaCa-2,True
+1,SNU-423,True
+2,NCI-H2347,True
+3,H4,True
+4,PANC-1,True
+5,NCI-H1573,True
+6,NCI-H460,True
+7,A-427,True
+8,hTERT-HPNE,True
+9,LoVo,True
+10,HT-29,False
+11,SW48,False
+12,Panc 03.27,False
+13,SHP-77,False
+14,LS 180,False
+15,HS-578T,False
+16,SNU-1,False
+17,HCT15,False
+18,SK-MEL-2,False
+19,AN3 CA,False

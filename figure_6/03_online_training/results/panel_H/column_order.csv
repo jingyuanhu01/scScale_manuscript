@@ -1,0 +1,21 @@
+column,drug,seen
+0,Quinestrol,True
+1,Clotrimazole,True
+2,Tolcapone,True
+3,Cysteamine (hydrochloride),True
+4,Lenalidomide (hemihydrate),True
+5,Clonidine (hydrochloride),True
+6,Darinaparsin,True
+7,Adenine,True
+8,Adagrasib,True
+9,Demeclocycline,True
+10,Norepinephrine (hydrochloride),False
+11,Adenosine,False
+12,Tofacitinib (citrate),False
+13,Bimatoprost,False
+14,Amsacrine,False
+15,Aliskiren,False
+16,Fluvoxamine (maleate),False
+17,Acetohexamide,False
+18,Saquinavir,False
+19,Thymol,False

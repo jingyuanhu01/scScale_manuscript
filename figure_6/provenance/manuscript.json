@@ -1,0 +1,19 @@
+{
+  "filename": "CELL_Scaling_law-5.pdf",
+  "sha256": "72e98fc407d03c1d5fe6c9e38e1ea7f4d42b49ac6282a46295064be0a138320a",
+  "figure6_page": 18,
+  "methods_pages": [
+    41,
+    42,
+    43
+  ],
+  "calibration_figure_s21_page": 64,
+  "selected_version": "shared 4000-cell acquisition + 496000 policy-selected cells",
+  "panel_F_check": {
+    "PRnet_IMS": 129000,
+    "PRnet_Random": 198000,
+    "STATE_IMS": 44000,
+    "STATE_Random": 69666.66666666667
+  },
+  "selection_authority": "User explicitly selected manuscript shared-4k version on 2026-12-11"
+}

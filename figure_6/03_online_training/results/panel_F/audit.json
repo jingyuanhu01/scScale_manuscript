@@ -1,0 +1,12 @@
+{
+  "source_sha256": "a87c46c6bf95b5652295c3d0191c3b599b21b46ba6d838ca33c2788bddc8b7b8",
+  "target": 0.1,
+  "rule": "first observed crossing",
+  "all_24_reached": true,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "error_bars": "sample SD"
+}

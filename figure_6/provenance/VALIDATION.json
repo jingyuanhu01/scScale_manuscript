@@ -1,0 +1,18 @@
+{
+  "static_syntax_passed": true,
+  "source_hashes_passed": true,
+  "shared_prefix_cells": 4000,
+  "policy_selected_cells": 496000,
+  "panel_F_values_match_pdf": true,
+  "raw_data_and_weights_excluded": true,
+  "no_analysis_reruns": true,
+  "end_to_end_execution_tested": false,
+  "download_routes": [
+    "anonymous public Tahoe at pinned revision"
+  ],
+  "public_raw_to_training_preparation_complete": false,
+  "archive_recovery": "Optional locally available archives; no network downloader",
+  "anonymous_pinned_source_http_status": 200,
+  "downloader_request_and_receipt_smoke_test": true,
+  "full_dataset_download_performed": false
+}

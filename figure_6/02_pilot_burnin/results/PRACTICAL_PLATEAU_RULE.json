@@ -1,0 +1,11 @@
+{
+  "reason": "User explicitly clarified: stop if only fluctuating; continue if improving",
+  "scope": "Supplementary manual STATE stop assessment; original automatic rule unchanged",
+  "smoothed_metric": "Mean training RMSE per nonoverlapping10epoch block",
+  "meaningful_improvement": "At least1% lower than last meaningfully improved best block mean",
+  "patience_epochs": 30,
+  "additional_loss_gate": "Absolute relative difference between latest two10epoch mean training losses below0.5%",
+  "no_evaluation_data": true,
+  "earliest_current_patience_expiry_epoch": 420,
+  "time": 1794902227.9293368
+}

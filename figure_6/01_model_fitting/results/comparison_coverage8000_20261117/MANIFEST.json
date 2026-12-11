@@ -1,0 +1,43 @@
+{
+  "target": "Observed I(8000)-I(0), one endpoint per trajectory; not sum of errors along cumulative curve",
+  "trajectories": 384,
+  "kernel_sum": 0.00404739608857538,
+  "s_fixed": 239.38,
+  "fit": "Cell slope from new/new vs old/new with burn-in nuisance amplitudes; shared drug slope from both line-status contrasts with burn-in x line-status nuisance amplitudes; global A on all groups including random",
+  "weights": "Equal burn-in/group total weight",
+  "counts": "Fixed pilot coverage, as in original calibration; no sequential rollout performed",
+  "beta": "Retained unregularized coefficients unchanged; excluded from coverage calibration",
+  "parameters": {
+    "s": 239.38,
+    "A": 5.233592298748892,
+    "theta_cell_per_1000": 0.028953243011318106,
+    "theta_drug_per_1000": 0.05260075654127371,
+    "intercept": -0.33591980210978034,
+    "beta_cell": 0.6894922915860655,
+    "beta_drug": -0.2834146607869864,
+    "ridge_lambda": 0.0,
+    "status": "CUMULATIVE_8000_COVERAGE_COMPARISON",
+    "shared_across_groups": true,
+    "manual_beta_multiplier": 1.0,
+    "mixture_to_pair_mapping_factor": 1,
+    "coverage_updates": true,
+    "similarity_updates": false
+  },
+  "metrics": [
+    {
+      "model": "previous_coverage",
+      "rmse": 0.009109544179748463,
+      "r2": -0.36346322008400733
+    },
+    {
+      "model": "new_coverage",
+      "rmse": 0.004043377588611551,
+      "r2": 0.7313797595794579
+    },
+    {
+      "model": "new_full_fixed_beta",
+      "rmse": 0.004604581212263134,
+      "r2": 0.6516382940950964
+    }
+  ]
+}

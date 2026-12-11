@@ -1,0 +1,53 @@
+{
+  "captured_epoch": 428,
+  "updates": 68052,
+  "checkpoint": "/n/netscratch/rongma_lab/Lab/jingyuan/pilot_half_prnet_state_20261117/STATE/convergence/plateau_capture.pt",
+  "sha256": "6794e8edba43dadfae81f7b9e8987fc085bbb9da9f986b05e1144d2bce0777df",
+  "assessment": {
+    "current_completed_epoch": 423,
+    "last_block_epoch": 420,
+    "anchor_epoch": 390,
+    "epochs_without_meaningful_improvement": 30,
+    "loss_relative_change": 0.003221849830391259,
+    "practical_plateau": true,
+    "recent_blocks": [
+      {
+        "epoch": 380,
+        "rmse": 0.03577126152813435,
+        "loss": 0.4582715070472573,
+        "anchor": 0.0354680310934782,
+        "last_meaningful_improvement_epoch": 370
+      },
+      {
+        "epoch": 390,
+        "rmse": 0.0350847352296114,
+        "loss": 0.45819876988728836,
+        "anchor": 0.0350847352296114,
+        "last_meaningful_improvement_epoch": 390
+      },
+      {
+        "epoch": 400,
+        "rmse": 0.035929400473833084,
+        "loss": 0.4592594170720322,
+        "anchor": 0.0350847352296114,
+        "last_meaningful_improvement_epoch": 390
+      },
+      {
+        "epoch": 410,
+        "rmse": 0.03544572591781616,
+        "loss": 0.4586414781006627,
+        "anchor": 0.0350847352296114,
+        "last_meaningful_improvement_epoch": 390
+      },
+      {
+        "epoch": 420,
+        "rmse": 0.03482973389327526,
+        "loss": 0.4571638041322337,
+        "anchor": 0.0350847352296114,
+        "last_meaningful_improvement_epoch": 390
+      }
+    ]
+  },
+  "job_stopped": "61404373",
+  "time": 1794902349.9691079
+}

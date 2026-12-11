@@ -1,0 +1,1 @@
+Panel F. Added cells to first observed absolute information proxy >=0.10, evaluated over all 4,136 measured combinations. Same threshold as the previous panel; originally exploratory, not a preregistered target. No interpolation or smoothing. Bars: mean of three seeds; error bars: sample SD. All 24 runs reach the target. Seeds 0–1 CPU, seed 2 GPU.

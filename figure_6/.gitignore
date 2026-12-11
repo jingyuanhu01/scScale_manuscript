@@ -1,0 +1,15 @@
+.cache/
+.work/
+**/data/*
+!**/data/README.md
+__pycache__/
+*.pyc
+*.log
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.h5ad
+*.parquet
+*.tar.gz

@@ -1,0 +1,207 @@
+{
+  "source_sha256": {
+    "results/curves_all.csv": "a87c46c6bf95b5652295c3d0191c3b599b21b46ba6d838ca33c2788bddc8b7b8",
+    "results/smoothed_curve_grid.csv": "fce0a603f423b42ca598f26c45bae489c50e9d9c23ccf88fa2362fd7e326d6df",
+    "COMPARISON_COMPLETE.json": "e46e4c382da9e6ed5e3cf8ddf226fa68e9e34aa6215fcb54cdf6a52d6dba9464"
+  },
+  "curves": [
+    {
+      "model": "PRnet",
+      "method": "iterative",
+      "seed": 0,
+      "points": 292,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "iterative",
+      "seed": 1,
+      "points": 292,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "iterative",
+      "seed": 2,
+      "points": 292,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "random",
+      "seed": 0,
+      "points": 177,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "random",
+      "seed": 1,
+      "points": 176,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "random",
+      "seed": 2,
+      "points": 184,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "badge",
+      "seed": 0,
+      "points": 192,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "badge",
+      "seed": 1,
+      "points": 206,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "badge",
+      "seed": 2,
+      "points": 203,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "iterpert_fixed",
+      "seed": 0,
+      "points": 318,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "iterpert_fixed",
+      "seed": 1,
+      "points": 318,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "PRnet",
+      "method": "iterpert_fixed",
+      "seed": 2,
+      "points": 319,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "iterative",
+      "seed": 0,
+      "points": 292,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "iterative",
+      "seed": 1,
+      "points": 292,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "iterative",
+      "seed": 2,
+      "points": 292,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "random",
+      "seed": 0,
+      "points": 177,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "random",
+      "seed": 1,
+      "points": 176,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "random",
+      "seed": 2,
+      "points": 184,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "badge",
+      "seed": 0,
+      "points": 204,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "badge",
+      "seed": 1,
+      "points": 221,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "badge",
+      "seed": 2,
+      "points": 220,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "iterpert_fixed",
+      "seed": 0,
+      "points": 301,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "iterpert_fixed",
+      "seed": 1,
+      "points": 301,
+      "endpoint": 500000,
+      "derivative_verified": true
+    },
+    {
+      "model": "STATE",
+      "method": "iterpert_fixed",
+      "seed": 2,
+      "points": 305,
+      "endpoint": 500000,
+      "derivative_verified": true
+    }
+  ],
+  "evaluation": "All 4136 measured combinations, including 575 raw combinations below acquisition eligibility threshold. All 4136 have finite information scores at every plotted budget.",
+  "aggregation": "Equal-pair average information; RMSE=sqrt(mean pair MSE). Mean across three seeds after linear interpolation onto union of observed budgets; no extrapolation.",
+  "uncertainty": "Mean curves only, consistent with prior Panel B. Sample SD saved in plotted_mean_sd.csv; not a confidence interval.",
+  "derivative": "Pre-specified local quadratic fit to actual per-seed observations, tricube weights with 50k half-window, minimum 5 observations. Slope evaluated every 1k and converted to nats/10k added cells. One-sided window near boundaries.",
+  "backend": "Seeds 0\u20131 CPU; seed 2 GPU; replicate variation includes backend differences.",
+  "claims": "Adaptation identity holdout; evaluation uses control inputs. Not a never-seen-in-pretraining claim."
+}

@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "model": "STATE",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "definition_restored": true,
+  "no_top_k": true,
+  "no_retraining": true,
+  "finite_pair_counts": [
+    {
+      "seed": 0,
+      "added_cells": 100000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 0,
+      "added_cells": 200000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 0,
+      "added_cells": 300000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 0,
+      "added_cells": 400000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 0,
+      "added_cells": 500000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 1,
+      "added_cells": 100000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 1,
+      "added_cells": 200000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 1,
+      "added_cells": 300000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 1,
+      "added_cells": 400000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 1,
+      "added_cells": 500000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 2,
+      "added_cells": 100000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 2,
+      "added_cells": 200000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 2,
+      "added_cells": 300000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 2,
+      "added_cells": 400000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    },
+    {
+      "seed": 2,
+      "added_cells": 500000,
+      "eligible_evaluation_pairs": 4136,
+      "finite_common_pairs": 4136,
+      "excluded_undefined": 0
+    }
+  ],
+  "source_tasks_sha256": "3bf5b362628e6d0d820821ffc500a107f9fd43d7c4369e44c4feb0125609023c"
+}

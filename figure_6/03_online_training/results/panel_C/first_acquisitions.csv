@@ -1,0 +1,1670 @@
+pair_id,cell_name,drug,phase,round,added_cells
+2295,MIA PaCa-2,Gemfibrozil,common warm-up,0,250
+3652,SNU-423,Sulfisoxazole,common warm-up,0,500
+2744,NCI-H2347,Bergenin,common warm-up,0,750
+1078,H4,Isocorydine,common warm-up,0,1000
+2366,NCI-H1573,Berbamine,common warm-up,0,1250
+2868,NCI-H460,Lidocaine (hydrochloride),common warm-up,0,1500
+131,A-427,Gallic acid,common warm-up,0,1750
+4114,hTERT-HPNE,Ritonavir,common warm-up,0,2000
+2187,LoVo,Clotrimazole,common warm-up,0,2250
+2530,NCI-H1792,Tolcapone,common warm-up,0,2500
+1344,HOP62,Darinaparsin,common warm-up,0,2750
+1038,H4,Adagrasib,common warm-up,0,3000
+1627,HepG2/C3A,Demeclocycline,common warm-up,0,3250
+1933,KATO III,Mitoxantrone (dihydrochloride),IMS,1,5000
+2390,NCI-H1573,Goserelin (acetate),IMS,1,5000
+1021,COLO 205,Temsirolimus,IMS,1,5000
+2864,NCI-H460,Isocorydine,IMS,1,5000
+2379,NCI-H1573,Demeclocycline,IMS,2,6000
+2178,LoVo,Berbamine,IMS,2,6000
+3732,SW 900,Rapamycin,IMS,2,6000
+3973,SW480,Clotrimazole,IMS,2,6000
+173,A-427,Sodium Salicylate,IMS,3,7000
+3161,RKO,Pentagastrin,IMS,3,7000
+2661,NCI-H23,Demeclocycline,IMS,3,7000
+2841,NCI-H460,Cepharanthine,IMS,3,7000
+2166,LoVo,Adagrasib,IMS,4,10000
+1651,HepG2/C3A,Mitoxantrone (dihydrochloride),IMS,4,10000
+1235,HEC-1-A,Azithromycin (hydrate),IMS,4,10000
+717,C-33 A,Pentagastrin,IMS,4,10000
+1253,HEC-1-A,Docetaxel,IMS,4,10000
+1281,HEC-1-A,Pentagastrin,IMS,4,10000
+2877,NCI-H460,Palmatine (chloride),IMS,4,10000
+3688,SW 900,Chlorhexidine (diacetate),IMS,4,10000
+3957,SW480,Almonertinib (hydrochloride),IMS,4,10000
+2636,NCI-H23,Adagrasib,IMS,4,10000
+2392,NCI-H1573,Homoharringtonine,IMS,4,10000
+1351,HOP62,Furosemide,IMS,4,10000
+3195,RKO,Vinblastine (sulfate),IMS,5,11000
+708,C-33 A,Lumateperone (tosylate),IMS,5,11000
+2611,NCI-H2030,Ropivacaine (hydrochloride monohydrate),IMS,5,11000
+2682,NCI-H23,Lumateperone (tosylate),IMS,5,11000
+42,A-172,Homoharringtonine,IMS,6,12000
+1893,KATO III,Azithromycin (hydrate),IMS,6,12000
+4019,SW480,Rimonabant,IMS,6,12000
+2560,NCI-H2030,Chlorhexidine (diacetate),IMS,6,12000
+3115,RKO,Azithromycin (hydrate),IMS,7,14000
+2648,NCI-H23,Berbamine,IMS,7,14000
+2510,NCI-H1792,Rapamycin,IMS,7,14000
+2394,NCI-H1573,Isocorydine,IMS,7,14000
+2031,LOX-IMVI,Palmatine (chloride),IMS,7,14000
+1955,KATO III,Salicylic acid,IMS,7,14000
+3991,SW480,Idarubicin (hydrochloride),IMS,7,14000
+3253,RPMI-7951,Palmatine (chloride),IMS,7,14000
+1275,HEC-1-A,Mitoxantrone (dihydrochloride),IMS,8,15000
+187,A-427,Vinblastine (sulfate),IMS,8,15000
+1973,KATO III,Vinblastine (sulfate),IMS,8,15000
+2913,NCI-H460,Vinblastine (sulfate),IMS,8,15000
+130,A-427,Fusidic acid,IMS,9,17000
+914,CFPAC-1,Resveratrol,IMS,9,17000
+1915,KATO III,Furosemide,IMS,9,17000
+2213,LoVo,Medroxyprogesterone acetate,IMS,9,17000
+3769,SW1417,Almonertinib (hydrochloride),IMS,9,17000
+3610,SNU-423,Gallic acid (hydrate),IMS,9,17000
+1238,HEC-1-A,Berbamine,IMS,9,17000
+1884,KATO III,Adagrasib,IMS,9,17000
+2034,LOX-IMVI,Pentamidine (isethionate),IMS,10,18000
+2554,NCI-H2030,Berbamine,IMS,10,18000
+580,BT-474,Berbamine,IMS,10,18000
+656,BT-474,Vilanterol,IMS,10,18000
+2751,NCI-H2347,Clotrimazole,IMS,11,19000
+1299,HEC-1-A,Selinexor ,IMS,11,19000
+341,A549,Pentagastrin,IMS,11,19000
+729,C-33 A,Rimonabant,IMS,11,19000
+1909,KATO III,Demeclocycline,IMS,12,20000
+3961,SW480,Azithromycin (hydrate),IMS,12,20000
+1623,HepG2/C3A,Clotrimazole,IMS,12,20000
+368,A549,Tolcapone,IMS,12,20000
+1929,KATO III,Lipoic acid,IMS,13,21000
+2410,NCI-H1573,Pentamidine (isethionate),IMS,13,21000
+3762,SW1417,8-Hydroxyquinoline,IMS,13,21000
+2865,NCI-H460,L-Thyroxine (sodium salt pentahydrate),IMS,13,21000
+110,A-427,Berbamine,IMS,14,23000
+48,A-172,Lidocaine (hydrochloride),IMS,14,23000
+932,CFPAC-1,Tolcapone,IMS,14,23000
+1262,HEC-1-A,Goserelin (acetate),IMS,14,23000
+693,C-33 A,Furosemide,IMS,14,23000
+291,A549,Almonertinib (hydrochloride),IMS,14,23000
+2866,NCI-H460,Larotrectinib,IMS,14,23000
+3631,SNU-423,Pentagastrin,IMS,14,23000
+2897,NCI-H460,Selinexor ,IMS,15,24000
+3833,SW1417,Ropivacaine (hydrochloride monohydrate),IMS,15,24000
+1282,HEC-1-A,Pentamidine (isethionate),IMS,15,24000
+1359,HOP62,Idarubicin (hydrochloride),IMS,15,24000
+3232,RPMI-7951,Fusidic acid,IMS,16,26000
+3704,SW 900,Gallic acid (hydrate),IMS,16,26000
+2609,NCI-H2030,Rimonabant,IMS,16,26000
+2381,NCI-H1573,Docetaxel,IMS,16,26000
+1274,HEC-1-A,Megestrol,IMS,16,26000
+1325,HOP62,Almonertinib (hydrochloride),IMS,16,26000
+1928,KATO III,Lidocaine (hydrochloride),IMS,16,26000
+1931,KATO III,Medroxyprogesterone acetate,IMS,16,26000
+1251,HEC-1-A,Demeclocycline,IMS,17,27000
+57,A-172,Palmatine (chloride),IMS,17,27000
+3118,RKO,Berbamine,IMS,17,27000
+1941,KATO III,Pyridoxine,IMS,17,27000
+3992,SW480,Isocorydine,IMS,18,28000
+3810,SW1417,Lumateperone (tosylate),IMS,18,28000
+3146,RKO,Isocorydine,IMS,18,28000
+501,AsPC-1,Docetaxel,IMS,18,28000
+3745,SW 900,Sodium Salicylate,IMS,19,30000
+2785,NCI-H2347,Pentagastrin,IMS,19,30000
+107,A-427,Azithromycin (hydrate),IMS,19,30000
+16,A-172,Berbamine,IMS,19,30000
+630,BT-474,Rapamycin,IMS,19,30000
+1382,HOP62,Rapamycin,IMS,19,30000
+2423,NCI-H1573,Ropivacaine (hydrochloride monohydrate),IMS,19,30000
+2683,NCI-H23,Medroxyprogesterone acetate,IMS,19,30000
+2212,LoVo,Lumateperone (tosylate),IMS,20,33000
+2488,NCI-H1792,Isocorydine,IMS,20,33000
+3717,SW 900,Medroxyprogesterone acetate,IMS,20,33000
+3106,RKO,Adagrasib,IMS,20,33000
+519,AsPC-1,Lipoic acid,IMS,20,33000
+311,A549,Demeclocycline,IMS,20,33000
+3802,SW1417,Homoharringtonine,IMS,20,33000
+4034,SW480,Tolcapone,IMS,20,33000
+543,AsPC-1,Ropivacaine (hydrochloride monohydrate),IMS,20,33000
+613,BT-474,Lipoic acid,IMS,20,33000
+707,C-33 A,Lipoic acid,IMS,20,33000
+868,CFPAC-1,Chlorhexidine (diacetate),IMS,20,33000
+1940,KATO III,Pentamidine (isethionate),IMS,21,35000
+1638,HepG2/C3A,Goserelin (acetate),IMS,21,35000
+2400,NCI-H1573,Lumateperone (tosylate),IMS,21,35000
+2322,MIA PaCa-2,Rapamycin,IMS,21,35000
+2650,NCI-H23,Bergenin,IMS,21,35000
+2425,NCI-H1573,Salicylic acid,IMS,21,35000
+486,AsPC-1,Berbamine,IMS,21,35000
+1000,COLO 205,Pentamidine (isethionate),IMS,21,35000
+530,AsPC-1,Pentamidine (isethionate),IMS,22,37000
+342,A549,Pentamidine (isethionate),IMS,22,37000
+1895,KATO III,Balsalazide (sodium hydrate),IMS,22,37000
+744,C-33 A,Tolcapone,IMS,22,37000
+2382,NCI-H1573,Elagolix sodium,IMS,22,37000
+2202,LoVo,Goserelin (acetate),IMS,22,37000
+3969,SW480,Cepharanthine,IMS,22,37000
+4092,hTERT-HPNE,Lumateperone (tosylate),IMS,22,37000
+990,COLO 205,Lumateperone (tosylate),IMS,23,38000
+1239,HEC-1-A,Berberine (chloride hydrate),IMS,23,38000
+2711,NCI-H23,Sodium Salicylate,IMS,23,38000
+3262,RPMI-7951,Rapamycin,IMS,23,38000
+609,BT-474,L-Thyroxine (sodium salt pentahydrate),IMS,24,39000
+2411,NCI-H1573,Pyridoxine,IMS,24,39000
+2586,NCI-H2030,Lidocaine (hydrochloride),IMS,24,39000
+2705,NCI-H23,Ropivacaine (hydrochloride monohydrate),IMS,24,39000
+1669,HepG2/C3A,Rimonabant,IMS,25,40000
+1707,Hs 766T,Balsalazide (sodium hydrate),IMS,25,40000
+2647,NCI-H23,Balsalazide (sodium hydrate),IMS,25,40000
+2208,LoVo,Larotrectinib,IMS,25,40000
+103,A-427,Almonertinib (hydrochloride),IMS,26,41000
+1684,HepG2/C3A,Tolcapone,IMS,26,41000
+2580,NCI-H2030,Homoharringtonine,IMS,26,41000
+3997,SW480,Lipoic acid,IMS,26,41000
+2774,NCI-H2347,Lidocaine (hydrochloride),IMS,27,42000
+3119,RKO,Berberine (chloride hydrate),IMS,27,42000
+686,C-33 A,Darinaparsin,IMS,27,42000
+2237,LoVo,Salicylic acid,IMS,27,42000
+632,BT-474,Resveratrol,IMS,28,43000
+1258,HEC-1-A,Fusidic acid,IMS,28,43000
+2180,LoVo,Bergenin,IMS,28,43000
+2649,NCI-H23,Berberine (chloride hydrate),IMS,28,43000
+2260,MIA PaCa-2,Adagrasib,IMS,29,45000
+2022,LOX-IMVI,Lidocaine (hydrochloride),IMS,29,45000
+2654,NCI-H23,Chlorhexidine (diacetate),IMS,29,45000
+4060,hTERT-HPNE,Bergenin,IMS,29,45000
+556,AsPC-1,Tolcapone,IMS,29,45000
+623,BT-474,Pentagastrin,IMS,29,45000
+888,CFPAC-1,Homoharringtonine,IMS,29,45000
+702,C-33 A,Isocorydine,IMS,29,45000
+737,C-33 A,Sodium Salicylate,IMS,30,49000
+689,C-33 A,Docetaxel,IMS,30,49000
+1734,Hs 766T,Homoharringtonine,IMS,30,49000
+2023,LOX-IMVI,Lipoic acid,IMS,30,49000
+954,COLO 205,Baicalin,IMS,30,49000
+1026,COLO 205,Tolcapone,IMS,30,49000
+2200,LoVo,Gallic acid (hydrate),IMS,30,49000
+2210,LoVo,Lidocaine (hydrochloride),IMS,30,49000
+3776,SW1417,Berbamine,IMS,30,49000
+3835,SW1417,Salicylic acid,IMS,30,49000
+1368,HOP62,Megestrol,IMS,30,49000
+1301,HEC-1-A,Sodium Salicylate,IMS,30,49000
+284,A549,8-Hydroxyquinoline,IMS,30,49000
+541,AsPC-1,Rimonabant,IMS,30,49000
+2595,NCI-H2030,Palmatine (chloride),IMS,30,49000
+3255,RPMI-7951,Pentagastrin,IMS,30,49000
+899,CFPAC-1,Mitoxantrone (dihydrochloride),IMS,31,50000
+2588,NCI-H2030,Lumateperone (tosylate),IMS,31,50000
+3134,RKO,Elagolix sodium,IMS,31,50000
+4101,hTERT-HPNE,Pentagastrin,IMS,31,50000
+2294,MIA PaCa-2,Gallic acid (hydrate),IMS,32,51000
+2230,LoVo,Resveratrol,IMS,32,51000
+1008,COLO 205,Resveratrol,IMS,32,51000
+335,A549,Mitoxantrone (dihydrochloride),IMS,32,51000
+2797,NCI-H2347,Rimonabant,IMS,33,54000
+3649,SNU-423,Selinexor ,IMS,33,54000
+145,A-427,Medroxyprogesterone acetate,IMS,33,54000
+322,A549,Goserelin (acetate),IMS,33,54000
+596,BT-474,Elagolix sodium,IMS,33,54000
+355,A549,Ropivacaine (hydrochloride monohydrate),IMS,33,54000
+2197,LoVo,Furosemide,IMS,33,54000
+874,CFPAC-1,Darinaparsin,IMS,33,54000
+3852,SW1417,Vilanterol,IMS,33,54000
+3817,SW1417,Palmatine (chloride),IMS,33,54000
+2375,NCI-H1573,Clotrimazole,IMS,33,54000
+2403,NCI-H1573,Mitoxantrone (dihydrochloride),IMS,33,54000
+3154,RKO,Megestrol,IMS,34,56000
+3213,RPMI-7951,Berberine (chloride hydrate),IMS,34,56000
+694,C-33 A,Fusidic acid,IMS,34,56000
+22,A-172,Chlorhexidine (diacetate),IMS,34,56000
+3976,SW480,Darinaparsin,IMS,34,56000
+3691,SW 900,Clotrimazole,IMS,34,56000
+2677,NCI-H23,L-Thyroxine (sodium salt pentahydrate),IMS,34,56000
+3133,RKO,Docetaxel,IMS,34,56000
+2725,NCI-H23,Vinblastine (sulfate),IMS,35,58000
+3764,SW1417,Adagrasib,IMS,35,58000
+317,A549,Furosemide,IMS,35,58000
+18,A-172,Bergenin,IMS,35,58000
+4027,SW480,Sodium Salicylate,IMS,35,58000
+4021,SW480,Ropivacaine (hydrochloride monohydrate),IMS,35,58000
+1925,KATO III,L-Thyroxine (sodium salt pentahydrate),IMS,35,58000
+2542,NCI-H2030,Adagrasib,IMS,35,58000
+1696,Hs 766T,Adagrasib,IMS,36,60000
+2211,LoVo,Lipoic acid,IMS,36,60000
+3979,SW480,Docetaxel,IMS,36,60000
+2556,NCI-H2030,Bergenin,IMS,36,60000
+143,A-427,Lipoic acid,IMS,36,60000
+523,AsPC-1,Mitoxantrone (dihydrochloride),IMS,36,60000
+726,C-33 A,Resveratrol,IMS,36,60000
+1648,HepG2/C3A,Lumateperone (tosylate),IMS,36,60000
+2582,NCI-H2030,Isocorydine,IMS,37,61000
+2359,NCI-H1573,Almonertinib (hydrochloride),IMS,37,61000
+563,AsPC-1,Vinblastine (sulfate),IMS,37,61000
+353,A549,Rimonabant,IMS,37,61000
+1916,KATO III,Fusidic acid,IMS,38,63000
+877,CFPAC-1,Docetaxel,IMS,38,63000
+126,A-427,Elagolix sodium,IMS,38,63000
+167,A-427,Ropivacaine (hydrochloride monohydrate),IMS,38,63000
+3963,SW480,Balsalazide (sodium hydrate),IMS,38,63000
+3993,SW480,L-Thyroxine (sodium salt pentahydrate),IMS,38,63000
+3205,RPMI-7951,Almonertinib (hydrochloride),IMS,38,63000
+3256,RPMI-7951,Pentamidine (isethionate),IMS,38,63000
+614,BT-474,Lumateperone (tosylate),IMS,39,64000
+2709,NCI-H23,Selinexor ,IMS,39,64000
+2821,NCI-H460,18β-Glycyrrhetinic acid,IMS,39,64000
+2869,NCI-H460,Lipoic acid,IMS,39,64000
+889,CFPAC-1,Idarubicin (hydrochloride),IMS,40,65000
+35,A-172,Furosemide,IMS,40,65000
+1881,KATO III,18β-Glycyrrhetinic acid,IMS,40,65000
+2858,NCI-H460,Gallic acid (hydrate),IMS,40,65000
+2872,NCI-H460,Megestrol,IMS,41,66000
+2272,MIA PaCa-2,Berbamine,IMS,41,66000
+884,CFPAC-1,Gallic acid (hydrate),IMS,41,66000
+2198,LoVo,Fusidic acid,IMS,41,66000
+2583,NCI-H2030,L-Thyroxine (sodium salt pentahydrate),IMS,42,69000
+2676,NCI-H23,Isocorydine,IMS,42,69000
+2787,NCI-H2347,Pyridoxine,IMS,42,69000
+4055,hTERT-HPNE,Azithromycin (hydrate),IMS,42,69000
+2363,NCI-H1573,Azithromycin (hydrate),IMS,42,69000
+2384,NCI-H1573,Folic acid,IMS,42,69000
+582,BT-474,Bergenin,IMS,42,69000
+139,A-427,L-Thyroxine (sodium salt pentahydrate),IMS,42,69000
+999,COLO 205,Pentagastrin,IMS,42,69000
+1897,KATO III,Berberine (chloride hydrate),IMS,42,69000
+2469,NCI-H1792,Clotrimazole,IMS,42,69000
+2576,NCI-H2030,Gallic acid (hydrate),IMS,42,69000
+518,AsPC-1,Lidocaine (hydrochloride),IMS,43,70000
+1930,KATO III,Lumateperone (tosylate),IMS,43,70000
+2399,NCI-H1573,Lipoic acid,IMS,43,70000
+4074,hTERT-HPNE,Elagolix sodium,IMS,43,70000
+2768,NCI-H2347,Homoharringtonine,IMS,44,72000
+3103,RKO,18β-Glycyrrhetinic acid,IMS,44,72000
+1297,HEC-1-A,Salicylic acid,IMS,44,72000
+660,C-33 A,8-Hydroxyquinoline,IMS,44,72000
+3177,RKO,Salicylic acid,IMS,44,72000
+3240,RPMI-7951,Isocorydine,IMS,44,72000
+1972,KATO III,Vilanterol,IMS,44,72000
+1741,Hs 766T,Lipoic acid,IMS,44,72000
+3988,SW480,Goserelin (acetate),IMS,45,73000
+2792,NCI-H2347,Rapamycin,IMS,45,73000
+2448,NCI-H1792,Adagrasib,IMS,45,73000
+1367,HOP62,Medroxyprogesterone acetate,IMS,45,73000
+2842,NCI-H460,Chlorhexidine (diacetate),IMS,46,75000
+2766,NCI-H2347,Goserelin (acetate),IMS,46,75000
+1932,KATO III,Megestrol,IMS,46,75000
+1989,LOX-IMVI,Balsalazide (sodium hydrate),IMS,46,75000
+3607,SNU-423,Furosemide,IMS,46,75000
+3804,SW1417,Isocorydine,IMS,46,75000
+1894,KATO III,Baicalin,IMS,46,75000
+1272,HEC-1-A,Lumateperone (tosylate),IMS,46,75000
+1990,LOX-IMVI,Berbamine,IMS,47,76000
+2459,NCI-H1792,Balsalazide (sodium hydrate),IMS,47,76000
+3782,SW1417,Chlorhexidine (diacetate),IMS,47,76000
+3194,RKO,Vilanterol,IMS,47,76000
+2693,NCI-H23,Pyridoxine,IMS,48,77000
+1991,LOX-IMVI,Berberine (chloride hydrate),IMS,48,77000
+3796,SW1417,Fusidic acid,IMS,48,77000
+2879,NCI-H460,Pentagastrin,IMS,48,77000
+2313,MIA PaCa-2,Palmatine (chloride),IMS,49,78000
+4001,SW480,Mitoxantrone (dihydrochloride),IMS,49,78000
+625,BT-474,Pyridoxine,IMS,49,78000
+1743,Hs 766T,Medroxyprogesterone acetate,IMS,49,78000
+1760,Hs 766T,Resveratrol,IMS,50,79000
+2755,NCI-H2347,Demeclocycline,IMS,50,79000
+942,COLO 205,8-Hydroxyquinoline,IMS,50,79000
+1387,HOP62,Rimonabant,IMS,50,79000
+3984,SW480,Fusidic acid,IMS,51,80000
+2906,NCI-H460,Tolcapone,IMS,51,80000
+956,COLO 205,Berbamine,IMS,51,80000
+1659,HepG2/C3A,Pyridoxine,IMS,51,80000
+1366,HOP62,Lumateperone (tosylate),IMS,52,81000
+1001,COLO 205,Pyridoxine,IMS,52,81000
+43,A-172,Idarubicin (hydrochloride),IMS,52,81000
+547,AsPC-1,Selinexor ,IMS,52,81000
+3170,RKO,Resveratrol,IMS,53,82000
+4014,SW480,Rapamycin,IMS,53,82000
+2461,NCI-H1792,Berberine (chloride hydrate),IMS,53,82000
+2351,NCI-H1573,18β-Glycyrrhetinic acid,IMS,53,82000
+1068,H4,Folic acid,IMS,54,83000
+1350,HOP62,Folic acid,IMS,54,83000
+17,A-172,Berberine (chloride hydrate),IMS,54,83000
+68,A-172,Resveratrol,IMS,54,83000
+3788,SW1417,Darinaparsin,IMS,55,85000
+3124,RKO,Chlorhexidine (diacetate),IMS,55,85000
+4051,hTERT-HPNE,Almonertinib (hydrochloride),IMS,55,85000
+4044,hTERT-HPNE,8-Hydroxyquinoline,IMS,55,85000
+1966,KATO III,Tolcapone,IMS,55,85000
+1288,HEC-1-A,Rapamycin,IMS,55,85000
+488,AsPC-1,Bergenin,IMS,55,85000
+709,C-33 A,Medroxyprogesterone acetate,IMS,55,85000
+2754,NCI-H2347,Darinaparsin,IMS,56,87000
+3104,RKO,8-Hydroxyquinoline,IMS,56,87000
+3246,RPMI-7951,Lumateperone (tosylate),IMS,56,87000
+3970,SW480,Chlorhexidine (diacetate),IMS,56,87000
+506,AsPC-1,Fusidic acid,IMS,56,87000
+848,CFPAC-1,8-Hydroxyquinoline,IMS,56,87000
+2663,NCI-H23,Docetaxel,IMS,56,87000
+1260,HEC-1-A,Gallic acid (hydrate),IMS,56,87000
+1049,H4,Balsalazide (sodium hydrate),IMS,57,90000
+890,CFPAC-1,Isocorydine,IMS,57,90000
+1677,HepG2/C3A,Sodium Salicylate,IMS,57,90000
+2258,MIA PaCa-2,8-Hydroxyquinoline,IMS,57,90000
+2743,NCI-H2347,Berberine (chloride hydrate),IMS,57,90000
+2590,NCI-H2030,Megestrol,IMS,57,90000
+471,AsPC-1,18β-Glycyrrhetinic acid,IMS,57,90000
+51,A-172,Medroxyprogesterone acetate,IMS,57,90000
+3227,RPMI-7951,Docetaxel,IMS,57,90000
+2893,NCI-H460,Ropivacaine (hydrochloride monohydrate),IMS,57,90000
+3952,SW480,Adagrasib,IMS,57,90000
+3950,SW480,8-Hydroxyquinoline,IMS,57,90000
+1620,HepG2/C3A,Chlorhexidine (diacetate),IMS,58,91000
+896,CFPAC-1,Lumateperone (tosylate),IMS,58,91000
+2578,NCI-H2030,Goserelin (acetate),IMS,58,91000
+3594,SNU-423,Chlorhexidine (diacetate),IMS,58,91000
+3819,SW1417,Pentagastrin,IMS,59,92000
+4016,SW480,Resveratrol,IMS,59,92000
+1634,HepG2/C3A,Fusidic acid,IMS,59,92000
+2856,NCI-H460,Fusidic acid,IMS,59,92000
+492,AsPC-1,Chlorhexidine (diacetate),IMS,60,93000
+2175,LoVo,Azithromycin (hydrate),IMS,60,93000
+2254,LoVo,Vilanterol,IMS,60,93000
+4099,hTERT-HPNE,Palmatine (chloride),IMS,60,93000
+1085,H4,Medroxyprogesterone acetate,IMS,61,94000
+2040,LOX-IMVI,Rapamycin,IMS,61,94000
+515,AsPC-1,L-Thyroxine (sodium salt pentahydrate),IMS,61,94000
+919,CFPAC-1,Ropivacaine (hydrochloride monohydrate),IMS,61,94000
+326,A549,Isocorydine,IMS,62,96000
+1120,H4,Tolcapone,IMS,62,96000
+1338,HOP62,Chlorhexidine (diacetate),IMS,62,96000
+1317,HOP62,18β-Glycyrrhetinic acid,IMS,62,96000
+3809,SW1417,Lipoic acid,IMS,62,96000
+1358,HOP62,Homoharringtonine,IMS,62,96000
+2222,LoVo,Pentamidine (isethionate),IMS,62,96000
+4121,hTERT-HPNE,Sodium Salicylate,IMS,63,97000
+2884,NCI-H460,Radotinib,IMS,63,97000
+1332,HOP62,Berbamine,IMS,63,97000
+2739,NCI-H2347,Azithromycin (hydrate),IMS,63,97000
+2512,NCI-H1792,Resveratrol,IMS,64,98000
+2567,NCI-H2030,Demeclocycline,IMS,64,98000
+566,BT-474,8-Hydroxyquinoline,IMS,64,98000
+672,C-33 A,Baicalin,IMS,64,98000
+2045,LOX-IMVI,Rimonabant,IMS,65,100000
+1769,Hs 766T,Selinexor ,IMS,65,100000
+2324,MIA PaCa-2,Resveratrol,IMS,65,100000
+2301,MIA PaCa-2,L-Thyroxine (sodium salt pentahydrate),IMS,65,100000
+3680,SW 900,Baicalin,IMS,65,100000
+2372,NCI-H1573,Chlorhexidine (diacetate),IMS,65,100000
+635,BT-474,Rimonabant,IMS,65,100000
+863,CFPAC-1,Berberine (chloride hydrate),IMS,65,100000
+1912,KATO III,Elagolix sodium,IMS,66,103000
+1643,HepG2/C3A,L-Thyroxine (sodium salt pentahydrate),IMS,66,103000
+3218,RPMI-7951,Chlorhexidine (diacetate),IMS,66,103000
+2393,NCI-H1573,Idarubicin (hydrochloride),IMS,66,103000
+3774,SW1417,Baicalin,IMS,66,103000
+4103,hTERT-HPNE,Pyridoxine,IMS,66,103000
+955,COLO 205,Balsalazide (sodium hydrate),IMS,66,103000
+579,BT-474,Balsalazide (sodium hydrate),IMS,66,103000
+2388,NCI-H1573,Gallic acid (hydrate),IMS,66,103000
+2300,MIA PaCa-2,Isocorydine,IMS,66,103000
+2278,MIA PaCa-2,Chlorhexidine (diacetate),IMS,66,103000
+2014,LOX-IMVI,Goserelin (acetate),IMS,66,103000
+1987,LOX-IMVI,Azithromycin (hydrate),IMS,67,104000
+897,CFPAC-1,Medroxyprogesterone acetate,IMS,67,104000
+2776,NCI-H2347,Lumateperone (tosylate),IMS,67,104000
+2397,NCI-H1573,Lenalidomide (hemihydrate),IMS,67,104000
+735,C-33 A,Selinexor ,IMS,68,105000
+724,C-33 A,Rapamycin,IMS,68,105000
+1364,HOP62,Lidocaine (hydrochloride),IMS,68,105000
+2551,NCI-H2030,Azithromycin (hydrate),IMS,68,105000
+38,A-172,Gallic acid (hydrate),IMS,69,106000
+40,A-172,Goserelin (acetate),IMS,69,106000
+1348,HOP62,Elagolix sodium,IMS,69,106000
+2730,NCI-H2347,Adagrasib,IMS,69,106000
+4091,hTERT-HPNE,Lipoic acid,IMS,70,107000
+4108,hTERT-HPNE,Rapamycin,IMS,70,107000
+671,C-33 A,Azithromycin (hydrate),IMS,70,107000
+1642,HepG2/C3A,Isocorydine,IMS,70,107000
+3221,RPMI-7951,Clotrimazole,IMS,71,108000
+3805,SW1417,L-Thyroxine (sodium salt pentahydrate),IMS,71,108000
+657,BT-474,Vinblastine (sulfate),IMS,71,108000
+2574,NCI-H2030,Fusidic acid,IMS,71,108000
+1629,HepG2/C3A,Docetaxel,IMS,72,110000
+2462,NCI-H1792,Bergenin,IMS,72,110000
+3241,RPMI-7951,L-Thyroxine (sodium salt pentahydrate),IMS,72,110000
+2615,NCI-H2030,Selinexor ,IMS,72,110000
+3821,SW1417,Pyridoxine,IMS,72,110000
+3702,SW 900,Fusidic acid,IMS,72,110000
+334,A549,Megestrol,IMS,72,110000
+531,AsPC-1,Pyridoxine,IMS,72,110000
+972,COLO 205,Elagolix sodium,IMS,73,114000
+1270,HEC-1-A,Lidocaine (hydrochloride),IMS,73,114000
+1640,HepG2/C3A,Homoharringtonine,IMS,73,114000
+1694,Hs 766T,8-Hydroxyquinoline,IMS,73,114000
+2862,NCI-H460,Homoharringtonine,IMS,73,114000
+2771,NCI-H2347,L-Thyroxine (sodium salt pentahydrate),IMS,73,114000
+2018,LOX-IMVI,Isocorydine,IMS,73,114000
+2006,LOX-IMVI,Elagolix sodium,IMS,73,114000
+155,A-427,Pyridoxine,IMS,73,114000
+624,BT-474,Pentamidine (isethionate),IMS,73,114000
+641,BT-474,Selinexor ,IMS,73,114000
+912,CFPAC-1,Rapamycin,IMS,73,114000
+4119,hTERT-HPNE,Selinexor ,IMS,73,114000
+3716,SW 900,Lumateperone (tosylate),IMS,73,114000
+2870,NCI-H460,Lumateperone (tosylate),IMS,73,114000
+2587,NCI-H2030,Lipoic acid,IMS,74,115000
+3604,SNU-423,Elagolix sodium,IMS,74,115000
+2458,NCI-H1792,Baicalin,IMS,74,115000
+2361,NCI-H1573,Anethole trithione,IMS,74,115000
+1911,KATO III,Docetaxel,IMS,75,117000
+2626,NCI-H2030,Triclosan,IMS,75,117000
+1668,HepG2/C3A,Riluzole hydrochloride,IMS,75,117000
+1019,COLO 205,Sodium Salicylate,IMS,75,117000
+314,A549,Elagolix sodium,IMS,75,117000
+119,A-427,Clotrimazole,IMS,75,117000
+2845,NCI-H460,Clotrimazole,IMS,75,117000
+3773,SW1417,Azithromycin (hydrate),IMS,75,117000
+3791,SW1417,Docetaxel,IMS,76,120000
+3616,SNU-423,Isocorydine,IMS,76,120000
+125,A-427,Docetaxel,IMS,76,120000
+600,BT-474,Fusidic acid,IMS,76,120000
+1352,HOP62,Fusidic acid,IMS,76,120000
+690,C-33 A,Elagolix sodium,IMS,76,120000
+1908,KATO III,Darinaparsin,IMS,76,120000
+2569,NCI-H2030,Docetaxel,IMS,76,120000
+2777,NCI-H2347,Medroxyprogesterone acetate,IMS,76,120000
+3173,RKO,Rimonabant,IMS,76,120000
+2912,NCI-H460,Vilanterol,IMS,76,120000
+2053,LOX-IMVI,Sodium Salicylate,IMS,77,122000
+1957,KATO III,Selinexor ,IMS,77,122000
+1898,KATO III,Bergenin,IMS,77,122000
+991,COLO 205,Medroxyprogesterone acetate,IMS,77,122000
+3681,SW 900,Balsalazide (sodium hydrate),IMS,77,122000
+2288,MIA PaCa-2,Elagolix sodium,IMS,77,122000
+2191,LoVo,Demeclocycline,IMS,77,122000
+327,A549,L-Thyroxine (sodium salt pentahydrate),IMS,78,125000
+975,COLO 205,Furosemide,IMS,78,125000
+997,COLO 205,Palmatine (chloride),IMS,78,125000
+1050,H4,Berbamine,IMS,78,125000
+1250,HEC-1-A,Darinaparsin,IMS,78,125000
+2176,LoVo,Baicalin,IMS,78,125000
+2204,LoVo,Homoharringtonine,IMS,78,125000
+2838,NCI-H460,Bergenin,IMS,78,125000
+2597,NCI-H2030,Pentagastrin,IMS,78,125000
+2214,LoVo,Megestrol,IMS,78,125000
+2537,NCI-H1792,Vinblastine (sulfate),IMS,79,127000
+965,COLO 205,Clotrimazole,IMS,79,127000
+906,CFPAC-1,Pentamidine (isethionate),IMS,79,127000
+88,A-172,Triclosan,IMS,79,127000
+3660,SNU-423,Triclosan,IMS,79,127000
+2734,NCI-H2347,Allantoin,IMS,79,127000
+2727,NCI-H2347,18β-Glycyrrhetinic acid,IMS,79,127000
+2695,NCI-H23,Quinestrol,IMS,79,127000
+2666,NCI-H23,Folic acid,IMS,80,129000
+2368,NCI-H1573,Bergenin,IMS,80,129000
+2320,MIA PaCa-2,Radotinib,IMS,80,129000
+1673,HepG2/C3A,Salicylic acid,IMS,80,129000
+3698,SW 900,Elagolix sodium,IMS,80,129000
+2749,NCI-H2347,Ciclopirox,IMS,80,129000
+2724,NCI-H23,Vilanterol,IMS,80,129000
+2714,NCI-H23,Terfenadine,IMS,80,129000
+4116,hTERT-HPNE,S-Adenosyl-L-methionine (disulfate tosylate),IMS,81,130000
+3995,SW480,Lenalidomide (hemihydrate),IMS,81,130000
+3216,RPMI-7951,Busulfan,IMS,81,130000
+697,C-33 A,Gemfibrozil,IMS,81,130000
+324,A549,Homoharringtonine,IMS,82,132000
+516,AsPC-1,Larotrectinib,IMS,82,132000
+652,BT-474,Triclosan,IMS,82,132000
+1616,HepG2/C3A,Bergenin,IMS,82,132000
+2791,NCI-H2347,Raltitrexed,IMS,82,132000
+2525,NCI-H1792,Temsirolimus,IMS,82,132000
+2026,LOX-IMVI,Megestrol,IMS,82,132000
+1943,KATO III,Quinestrol,IMS,82,132000
+2308,MIA PaCa-2,Megestrol,IMS,83,134000
+2274,MIA PaCa-2,Bergenin,IMS,83,134000
+1902,KATO III,Chlorhexidine (diacetate),IMS,83,134000
+31,A-172,Docetaxel,IMS,83,134000
+2480,NCI-H1792,Fusidic acid,IMS,83,134000
+2504,NCI-H1792,Pentamidine (isethionate),IMS,83,134000
+2667,NCI-H23,Furosemide,IMS,83,134000
+2824,NCI-H460,Adagrasib,IMS,83,134000
+153,A-427,Pentagastrin,IMS,84,136000
+667,C-33 A,Almonertinib (hydrochloride),IMS,84,136000
+680,C-33 A,Chlorhexidine (diacetate),IMS,84,136000
+1330,HOP62,Baicalin,IMS,84,136000
+1615,HepG2/C3A,Berberine (chloride hydrate),IMS,84,136000
+2539,NCI-H2030,18β-Glycyrrhetinic acid,IMS,84,136000
+3212,RPMI-7951,Berbamine,IMS,84,136000
+1296,HEC-1-A,S-Adenosyl-L-methionine (disulfate tosylate),IMS,85,137000
+1891,KATO III,Anethole trithione,IMS,85,137000
+2598,NCI-H2030,Pentamidine (isethionate),IMS,85,137000
+3142,RKO,Goserelin (acetate),IMS,85,137000
+3735,SW 900,Retinoic acid,IMS,86,138000
+3636,SNU-423,Radotinib,IMS,86,138000
+2367,NCI-H1573,Berberine (chloride hydrate),IMS,86,138000
+41,A-172,Hexylresorcinol,IMS,86,138000
+2010,LOX-IMVI,Fusidic acid,IMS,87,140000
+3147,RKO,L-Thyroxine (sodium salt pentahydrate),IMS,87,140000
+3231,RPMI-7951,Furosemide,IMS,87,140000
+483,AsPC-1,Azithromycin (hydrate),IMS,87,140000
+683,C-33 A,Clotrimazole,IMS,87,140000
+1017,COLO 205,Selinexor ,IMS,87,140000
+1389,HOP62,Ropivacaine (hydrochloride monohydrate),IMS,87,140000
+134,A-427,Goserelin (acetate),IMS,88,142000
+895,CFPAC-1,Lipoic acid,IMS,88,142000
+1633,HepG2/C3A,Furosemide,IMS,88,142000
+1951,KATO III,Rimonabant,IMS,88,142000
+2476,NCI-H1792,Elagolix sodium,IMS,88,142000
+2769,NCI-H2347,Idarubicin (hydrochloride),IMS,88,142000
+111,A-427,Berberine (chloride hydrate),IMS,89,144000
+784,C32,Elagolix sodium,IMS,89,144000
+976,COLO 205,Fusidic acid,IMS,89,144000
+1231,HEC-1-A,Almonertinib (hydrochloride),IMS,89,144000
+2515,NCI-H1792,Rimonabant,IMS,89,144000
+2573,NCI-H2030,Furosemide,IMS,89,144000
+4036,SW480,Triclosan,IMS,89,144000
+4040,SW480,Vilanterol,IMS,89,144000
+180,A-427,Tolcapone,IMS,90,146000
+608,BT-474,Isocorydine,IMS,90,146000
+2365,NCI-H1573,Balsalazide (sodium hydrate),IMS,90,146000
+4082,hTERT-HPNE,Goserelin (acetate),IMS,90,146000
+3629,SNU-423,Palmatine (chloride),IMS,90,146000
+3257,RPMI-7951,Pyridoxine,IMS,90,146000
+3120,RKO,Bergenin,IMS,90,146000
+1247,HEC-1-A,Clotrimazole,IMS,91,148000
+651,BT-474,Triamcinolone,IMS,91,148000
+482,AsPC-1,Artesunate,IMS,91,148000
+15,A-172,Balsalazide (sodium hydrate),IMS,91,148000
+1944,KATO III,Radotinib,IMS,91,148000
+2552,NCI-H2030,Baicalin,IMS,91,148000
+2761,NCI-H2347,Furosemide,IMS,91,148000
+4085,hTERT-HPNE,Idarubicin (hydrochloride),IMS,91,148000
+1628,HepG2/C3A,Diammonium Glycyrrhizinate,IMS,92,150000
+1052,H4,Bergenin,IMS,92,150000
+979,COLO 205,Gemfibrozil,IMS,92,150000
+587,BT-474,Ciclopirox,IMS,92,150000
+1924,KATO III,Isocorydine,IMS,92,150000
+2691,NCI-H23,Pentagastrin,IMS,92,150000
+3760,SW1417,(R)-Verapamil (hydrochloride),IMS,92,150000
+3948,SW480,(R)-Verapamil (hydrochloride),IMS,92,150000
+4071,hTERT-HPNE,Demeclocycline,IMS,93,153000
+4046,hTERT-HPNE,Adagrasib,IMS,93,153000
+3248,RPMI-7951,Megestrol,IMS,93,153000
+3150,RKO,Lidocaine (hydrochloride),IMS,93,153000
+2505,NCI-H1792,Pyridoxine,IMS,93,153000
+2429,NCI-H1573,Sodium Salicylate,IMS,93,153000
+2349,MIA PaCa-2,Vinblastine (sulfate),IMS,93,153000
+615,BT-474,Medroxyprogesterone acetate,IMS,93,153000
+162,A-427,Resveratrol,IMS,93,153000
+128,A-427,Folic acid,IMS,93,153000
+4008,SW480,Pentamidine (isethionate),IMS,94,154000
+1102,H4,Resveratrol,IMS,94,154000
+850,CFPAC-1,Adagrasib,IMS,94,154000
+962,COLO 205,Chlorhexidine (diacetate),IMS,95,155000
+1276,HEC-1-A,Neratinib (maleate),IMS,95,155000
+2659,NCI-H23,Cysteamine (hydrochloride),IMS,95,155000
+2770,NCI-H2347,Isocorydine,IMS,95,155000
+1027,COLO 205,Triamcinolone,IMS,96,156000
+1397,HOP62,Temsirolimus,IMS,96,156000
+1675,HepG2/C3A,Selinexor ,IMS,96,156000
+2782,NCI-H2347,Olanzapine,IMS,96,156000
+79,A-172,Sodium Salicylate,IMS,97,158000
+1361,HOP62,L-Thyroxine (sodium salt pentahydrate),IMS,97,158000
+1918,KATO III,Gallic acid (hydrate),IMS,97,158000
+2177,LoVo,Balsalazide (sodium hydrate),IMS,97,158000
+2315,MIA PaCa-2,Pentagastrin,IMS,97,158000
+2692,NCI-H23,Pentamidine (isethionate),IMS,97,158000
+3683,SW 900,Berberine (chloride hydrate),IMS,97,158000
+3114,RKO,Artesunate,IMS,98,159000
+3638,SNU-423,Rapamycin,IMS,98,159000
+3839,SW1417,Sodium Salicylate,IMS,98,159000
+4056,hTERT-HPNE,Baicalin,IMS,98,159000
+980,COLO 205,Goserelin (acetate),IMS,99,161000
+1403,HOP62,Triamcinolone,IMS,99,161000
+2413,NCI-H1573,Quinestrol,IMS,99,161000
+2479,NCI-H1792,Furosemide,IMS,99,161000
+2738,NCI-H2347,Artesunate,IMS,99,161000
+3138,RKO,Fusidic acid,IMS,99,161000
+3140,RKO,Gallic acid (hydrate),IMS,99,161000
+4039,SW480,Tucidinostat,IMS,99,161000
+108,A-427,Baicalin,IMS,100,162000
+2531,NCI-H1792,Triamcinolone,IMS,100,162000
+2863,NCI-H460,Idarubicin (hydrochloride),IMS,100,162000
+3176,RKO,S-Adenosyl-L-methionine (disulfate tosylate),IMS,100,162000
+1708,Hs 766T,Berbamine,IMS,101,163000
+2374,NCI-H1573,Clonidine (hydrochloride),IMS,101,163000
+3162,RKO,Pentamidine (isethionate),IMS,101,163000
+3693,SW 900,Cysteamine (hydrochloride),IMS,101,163000
+3999,SW480,Medroxyprogesterone acetate,IMS,102,164000
+2899,NCI-H460,Sodium Salicylate,IMS,102,164000
+1976,LOX-IMVI,8-Hydroxyquinoline,IMS,102,164000
+1726,Hs 766T,Folic acid,IMS,102,164000
+4064,hTERT-HPNE,Chlorhexidine (diacetate),IMS,103,168000
+3643,SNU-423,Rimonabant,IMS,103,168000
+2812,NCI-H2347,Tolcapone,IMS,103,168000
+2352,NCI-H1573,8-Hydroxyquinoline,IMS,103,168000
+2270,MIA PaCa-2,Baicalin,IMS,103,168000
+2024,LOX-IMVI,Lumateperone (tosylate),IMS,103,168000
+859,CFPAC-1,Azithromycin (hydrate),IMS,103,168000
+880,CFPAC-1,Folic acid,IMS,103,168000
+1709,Hs 766T,Berberine (chloride hydrate),IMS,103,168000
+2012,LOX-IMVI,Gallic acid (hydrate),IMS,103,168000
+598,BT-474,Folic acid,IMS,103,168000
+160,A-427,Rapamycin,IMS,103,168000
+25,A-172,Clotrimazole,IMS,103,168000
+2248,LoVo,Tolcapone,IMS,104,169000
+2205,LoVo,Idarubicin (hydrochloride),IMS,104,169000
+1084,H4,Lumateperone (tosylate),IMS,104,169000
+158,A-427,Radotinib,IMS,104,169000
+45,A-172,L-Thyroxine (sodium salt pentahydrate),IMS,105,172000
+310,A549,Darinaparsin,IMS,105,172000
+1658,HepG2/C3A,Pentamidine (isethionate),IMS,105,172000
+1765,Hs 766T,Ropivacaine (hydrochloride monohydrate),IMS,105,172000
+4087,hTERT-HPNE,L-Thyroxine (sodium salt pentahydrate),IMS,105,172000
+3761,SW1417,18β-Glycyrrhetinic acid,IMS,105,172000
+3645,SNU-423,Ropivacaine (hydrochloride monohydrate),IMS,105,172000
+3168,RKO,Rapamycin,IMS,105,172000
+2398,NCI-H1573,Lidocaine (hydrochloride),IMS,105,172000
+2421,NCI-H1573,Rimonabant,IMS,105,172000
+2493,NCI-H1792,Lipoic acid,IMS,105,172000
+283,A549,18β-Glycyrrhetinic acid,IMS,106,174000
+520,AsPC-1,Lumateperone (tosylate),IMS,106,174000
+676,C-33 A,Bergenin,IMS,106,174000
+2243,LoVo,Temsirolimus,IMS,106,174000
+2327,MIA PaCa-2,Rimonabant,IMS,106,174000
+2852,NCI-H460,Elagolix sodium,IMS,106,174000
+4130,hTERT-HPNE,Triclosan,IMS,106,174000
+855,CFPAC-1,Almonertinib (hydrochloride),IMS,107,175000
+938,CFPAC-1,Vilanterol,IMS,107,175000
+3651,SNU-423,Sodium Salicylate,IMS,107,175000
+1959,KATO III,Sodium Salicylate,IMS,108,178000
+2446,NCI-H1792,8-Hydroxyquinoline,IMS,108,178000
+2855,NCI-H460,Furosemide,IMS,108,178000
+4020,SW480,Ritonavir,IMS,108,178000
+493,AsPC-1,Ciclopirox,IMS,108,178000
+511,AsPC-1,Hexylresorcinol,IMS,108,178000
+1742,Hs 766T,Lumateperone (tosylate),IMS,108,178000
+29,A-172,Demeclocycline,IMS,108,178000
+34,A-172,Folic acid,IMS,108,178000
+146,A-427,Megestrol,IMS,108,178000
+373,A549,Tucidinostat,IMS,108,178000
+2627,NCI-H2030,Trifluridine,IMS,109,181000
+2603,NCI-H2030,Raltitrexed,IMS,109,181000
+1939,KATO III,Pentagastrin,IMS,109,181000
+1612,HepG2/C3A,Baicalin,IMS,109,181000
+4000,SW480,Megestrol,IMS,109,181000
+3964,SW480,Berbamine,IMS,109,181000
+3132,RKO,Diammonium Glycyrrhizinate,IMS,109,181000
+2835,NCI-H460,Balsalazide (sodium hydrate),IMS,109,181000
+1343,HOP62,Cysteamine (hydrochloride),IMS,109,181000
+1030,COLO 205,Trimetrexate,IMS,109,181000
+588,BT-474,Clonidine (hydrochloride),IMS,109,181000
+150,A-427,Olanzapine,IMS,109,181000
+2757,NCI-H2347,Docetaxel,IMS,110,182000
+2235,LoVo,Ropivacaine (hydrochloride monohydrate),IMS,110,182000
+1269,HEC-1-A,Lenalidomide (hemihydrate),IMS,110,182000
+308,A549,Cloxacillin (sodium),IMS,110,182000
+3966,SW480,Bergenin,IMS,111,185000
+549,AsPC-1,Sodium Salicylate,IMS,111,185000
+750,C-33 A,Vilanterol,IMS,111,185000
+1341,HOP62,Clotrimazole,IMS,111,185000
+2494,NCI-H1792,Lumateperone (tosylate),IMS,111,185000
+2680,NCI-H23,Lidocaine (hydrochloride),IMS,111,185000
+2025,LOX-IMVI,Medroxyprogesterone acetate,IMS,111,185000
+2342,MIA PaCa-2,Tolcapone,IMS,111,185000
+3236,RPMI-7951,Goserelin (acetate),IMS,111,185000
+2718,NCI-H23,Tolcapone,IMS,111,185000
+1395,HOP62,Sodium Salicylate,IMS,112,187000
+602,BT-474,Gallic acid (hydrate),IMS,112,187000
+860,CFPAC-1,Baicalin,IMS,112,187000
+3127,RKO,Clotrimazole,IMS,112,187000
+307,A549,Clotrimazole,IMS,112,187000
+320,A549,Gallic acid (hydrate),IMS,112,187000
+881,CFPAC-1,Furosemide,IMS,113,189000
+1240,HEC-1-A,Bergenin,IMS,113,189000
+2047,LOX-IMVI,Ropivacaine (hydrochloride monohydrate),IMS,113,189000
+2805,NCI-H2347,Sodium Salicylate,IMS,113,189000
+3612,SNU-423,Goserelin (acetate),IMS,113,189000
+3247,RPMI-7951,Medroxyprogesterone acetate,IMS,113,189000
+3210,RPMI-7951,Baicalin,IMS,113,189000
+2196,LoVo,Folic acid,IMS,114,191000
+2005,LOX-IMVI,Docetaxel,IMS,114,191000
+2657,NCI-H23,Clotrimazole,IMS,114,191000
+2449,NCI-H1792,Adenine,IMS,114,191000
+3729,SW 900,Quinestrol,IMS,114,191000
+2890,NCI-H460,Riluzole hydrochloride,IMS,114,191000
+1295,HEC-1-A,Ropivacaine (hydrochloride monohydrate),IMS,114,191000
+151,A-427,Palmatine (chloride),IMS,115,193000
+82,A-172,Terfenadine,IMS,115,193000
+261,A498,Ropivacaine (hydrochloride monohydrate),IMS,115,193000
+3778,SW1417,Bergenin,IMS,115,193000
+2694,NCI-H23,Pyridoxine (hydrochloride),IMS,115,193000
+637,BT-474,Ropivacaine (hydrochloride monohydrate),IMS,115,193000
+1737,Hs 766T,L-Thyroxine (sodium salt pentahydrate),IMS,115,193000
+3590,SNU-423,Bergenin,IMS,116,194000
+2219,LoVo,Palmatine (chloride),IMS,116,194000
+171,A-427,Selinexor ,IMS,116,194000
+485,AsPC-1,Balsalazide (sodium hydrate),IMS,117,198000
+710,C-33 A,Megestrol,IMS,117,198000
+893,CFPAC-1,Lenalidomide (hemihydrate),IMS,117,198000
+1224,HEC-1-A,8-Hydroxyquinoline,IMS,117,198000
+1722,Hs 766T,Diammonium Glycyrrhizinate,IMS,117,198000
+1766,Hs 766T,S-Adenosyl-L-methionine (disulfate tosylate),IMS,117,198000
+2620,NCI-H2030,Terfenadine,IMS,117,198000
+1618,HepG2/C3A,Busulfan,IMS,117,198000
+1700,Hs 766T,Allantoin,IMS,117,198000
+2867,NCI-H460,Lenalidomide (hemihydrate),IMS,117,198000
+3682,SW 900,Berbamine,IMS,117,198000
+2689,NCI-H23,Palmatine (chloride),IMS,117,198000
+2756,NCI-H2347,Diammonium Glycyrrhizinate,IMS,117,198000
+1772,Hs 766T,Sulfisoxazole,IMS,117,198000
+2170,LoVo,Allantoin,IMS,117,198000
+1309,HEC-1-A,Triamcinolone,IMS,118,201000
+1060,H4,Cloxacillin (sodium),IMS,118,201000
+2162,LoVo,(R)-Verapamil (hydrochloride),IMS,118,201000
+1680,HepG2/C3A,Terfenadine,IMS,118,201000
+569,BT-474,Adenine,IMS,118,201000
+545,AsPC-1,Salicylic acid,IMS,118,201000
+2430,NCI-H1573,Sulfisoxazole,IMS,118,201000
+2630,NCI-H2030,Vilanterol,IMS,118,201000
+3211,RPMI-7951,Balsalazide (sodium hydrate),IMS,118,201000
+3131,RKO,Demeclocycline,IMS,118,201000
+1404,HOP62,Triclosan,IMS,118,201000
+1390,HOP62,S-Adenosyl-L-methionine (disulfate tosylate),IMS,118,201000
+4086,hTERT-HPNE,Isocorydine,IMS,119,203000
+2306,MIA PaCa-2,Lumateperone (tosylate),IMS,119,203000
+2207,LoVo,L-Thyroxine (sodium salt pentahydrate),IMS,119,203000
+1254,HEC-1-A,Elagolix sodium,IMS,119,203000
+514,AsPC-1,Isocorydine,IMS,119,203000
+898,CFPAC-1,Megestrol,IMS,119,203000
+3738,SW 900,Ritonavir,IMS,120,204000
+2796,NCI-H2347,Riluzole hydrochloride,IMS,120,204000
+2577,NCI-H2030,Gemfibrozil,IMS,120,204000
+1280,HEC-1-A,Pasireotide (acetate),IMS,120,204000
+2758,NCI-H2347,Elagolix sodium,IMS,121,207000
+2818,NCI-H2347,Vilanterol,IMS,121,207000
+2881,NCI-H460,Pyridoxine,IMS,121,207000
+3727,SW 900,Pyridoxine,IMS,121,207000
+2427,NCI-H1573,Selinexor ,IMS,121,207000
+2348,MIA PaCa-2,Vilanterol,IMS,121,207000
+1889,KATO III,Almonertinib (hydrochloride),IMS,121,207000
+1690,HepG2/C3A,Vilanterol,IMS,121,207000
+1649,HepG2/C3A,Medroxyprogesterone acetate,IMS,121,207000
+2252,LoVo,Trimetrexate,IMS,122,209000
+2344,MIA PaCa-2,Triclosan,IMS,122,209000
+2594,NCI-H2030,Olanzapine,IMS,122,209000
+2876,NCI-H460,Olanzapine,IMS,122,209000
+2209,LoVo,Lenalidomide (hemihydrate),IMS,122,209000
+1692,Hs 766T,(R)-Verapamil (hydrochloride),IMS,122,209000
+560,AsPC-1,Trimetrexate,IMS,122,209000
+175,A-427,Temsirolimus,IMS,122,209000
+903,CFPAC-1,Palmatine (chloride),IMS,123,211000
+505,AsPC-1,Furosemide,IMS,123,211000
+374,A549,Vilanterol,IMS,123,211000
+1689,HepG2/C3A,Tucidinostat,IMS,123,211000
+1905,KATO III,Clotrimazole,IMS,123,211000
+3812,SW1417,Megestrol,IMS,123,211000
+2370,NCI-H1573,Busulfan,IMS,124,212000
+1958,KATO III,Sinomenine,IMS,124,212000
+1022,COLO 205,Terfenadine,IMS,124,212000
+561,AsPC-1,Tucidinostat,IMS,124,212000
+1660,HepG2/C3A,Pyridoxine (hydrochloride),IMS,125,214000
+1046,H4,Artesunate,IMS,125,214000
+474,AsPC-1,Adagrasib,IMS,125,214000
+39,A-172,Gemfibrozil,IMS,125,214000
+1950,KATO III,Riluzole hydrochloride,IMS,125,214000
+2849,NCI-H460,Demeclocycline,IMS,125,214000
+4041,SW480,Vinblastine (sulfate),IMS,125,214000
+369,A549,Triamcinolone,IMS,126,215000
+1227,HEC-1-A,Adenine,IMS,126,215000
+1278,HEC-1-A,Olanzapine,IMS,126,215000
+3158,RKO,Olanzapine,IMS,126,215000
+325,A549,Idarubicin (hydrochloride),IMS,127,218000
+862,CFPAC-1,Berbamine,IMS,127,218000
+2296,MIA PaCa-2,Goserelin (acetate),IMS,127,218000
+2880,NCI-H460,Pentamidine (isethionate),IMS,127,218000
+3800,SW1417,Goserelin (acetate),IMS,127,218000
+1636,HepG2/C3A,Gallic acid (hydrate),IMS,127,218000
+1079,H4,L-Thyroxine (sodium salt pentahydrate),IMS,127,218000
+1032,COLO 205,Vilanterol,IMS,127,218000
+121,A-427,Cysteamine (hydrochloride),IMS,128,219000
+1009,COLO 205,Retinoic acid,IMS,128,219000
+1042,H4,Allantoin,IMS,128,219000
+2815,NCI-H2347,Trifluridine,IMS,128,219000
+1750,Hs 766T,Pasireotide (acetate),IMS,129,220000
+2346,MIA PaCa-2,Trimetrexate,IMS,129,220000
+2509,NCI-H1792,Raltitrexed,IMS,129,220000
+3160,RKO,Pasireotide (acetate),IMS,129,220000
+3584,SNU-423,Artesunate,IMS,130,223000
+3853,SW1417,Vinblastine (sulfate),IMS,130,223000
+3982,SW480,Folic acid,IMS,130,223000
+4100,hTERT-HPNE,Pasireotide (acetate),IMS,130,223000
+141,A-427,Lenalidomide (hemihydrate),IMS,130,223000
+329,A549,Lenalidomide (hemihydrate),IMS,130,223000
+344,A549,Pyridoxine (hydrochloride),IMS,130,223000
+512,AsPC-1,Homoharringtonine,IMS,130,223000
+1365,HOP62,Lipoic acid,IMS,130,223000
+1967,KATO III,Triamcinolone,IMS,130,223000
+2297,MIA PaCa-2,Hexylresorcinol,IMS,130,223000
+3658,SNU-423,Tolcapone,IMS,131,225000
+3181,RKO,Sodium Salicylate,IMS,131,225000
+2837,NCI-H460,Berberine (chloride hydrate),IMS,131,225000
+2233,LoVo,Rimonabant,IMS,131,225000
+1226,HEC-1-A,Adagrasib,IMS,131,225000
+472,AsPC-1,8-Hydroxyquinoline,IMS,131,225000
+3743,SW 900,Selinexor ,IMS,132,226000
+1900,KATO III,Busulfan,IMS,132,226000
+1385,HOP62,Retinoic acid,IMS,132,226000
+557,AsPC-1,Triamcinolone,IMS,132,226000
+4115,hTERT-HPNE,Ropivacaine (hydrochloride monohydrate),IMS,133,228000
+3624,SNU-423,Megestrol,IMS,133,228000
+3289,RPMI-7951,Vinblastine (sulfate),IMS,133,228000
+1647,HepG2/C3A,Lipoic acid,IMS,133,228000
+1937,KATO III,Palmatine (chloride),IMS,133,228000
+2503,NCI-H1792,Pentagastrin,IMS,133,228000
+921,CFPAC-1,Salicylic acid,IMS,134,230000
+529,AsPC-1,Pentagastrin,IMS,134,230000
+3831,SW1417,Rimonabant,IMS,134,230000
+2728,NCI-H2347,8-Hydroxyquinoline,IMS,134,230000
+1999,LOX-IMVI,Clotrimazole,IMS,134,230000
+2829,NCI-H460,Almonertinib (hydrochloride),IMS,135,233000
+2891,NCI-H460,Rimonabant,IMS,135,233000
+2964,PANC-1,Lumateperone (tosylate),IMS,135,233000
+3832,SW1417,Ritonavir,IMS,135,233000
+3794,SW1417,Folic acid,IMS,135,233000
+3576,SNU-423,Adagrasib,IMS,135,233000
+3222,RPMI-7951,Cloxacillin (sodium),IMS,135,233000
+1986,LOX-IMVI,Artesunate,IMS,135,233000
+1630,HepG2/C3A,Elagolix sodium,IMS,135,233000
+1381,HOP62,Raltitrexed,IMS,135,233000
+105,A-427,Anethole trithione,IMS,135,233000
+2475,NCI-H1792,Docetaxel,IMS,136,234000
+2354,NCI-H1573,Adagrasib,IMS,136,234000
+138,A-427,Isocorydine,IMS,136,234000
+2795,NCI-H2347,Retinoic acid,IMS,137,235000
+1339,HOP62,Ciclopirox,IMS,137,235000
+1303,HEC-1-A,Temsirolimus,IMS,137,235000
+620,BT-474,Olanzapine,IMS,137,235000
+1012,COLO 205,Ritonavir,IMS,138,238000
+1088,H4,Neratinib (maleate),IMS,138,238000
+1291,HEC-1-A,Retinoic acid,IMS,138,238000
+295,A549,Azithromycin (hydrate),IMS,138,238000
+98,A-427,Adagrasib,IMS,138,238000
+91,A-172,Tucidinostat,IMS,138,238000
+3725,SW 900,Pentagastrin,IMS,138,238000
+3136,RKO,Folic acid,IMS,138,238000
+1948,KATO III,Resveratrol,IMS,138,238000
+3209,RPMI-7951,Azithromycin (hydrate),IMS,139,240000
+2606,NCI-H2030,Resveratrol,IMS,139,240000
+2003,LOX-IMVI,Demeclocycline,IMS,139,240000
+1978,LOX-IMVI,Adagrasib,IMS,139,240000
+957,COLO 205,Berberine (chloride hydrate),IMS,139,240000
+3783,SW1417,Ciclopirox,IMS,140,241000
+3744,SW 900,Sinomenine,IMS,140,241000
+1398,HOP62,Terfenadine,IMS,140,241000
+352,A549,Riluzole hydrochloride,IMS,140,241000
+678,C-33 A,Busulfan,IMS,141,242000
+936,CFPAC-1,Trimetrexate,IMS,141,242000
+1355,HOP62,Gemfibrozil,IMS,141,242000
+2422,NCI-H1573,Ritonavir,IMS,141,242000
+2901,NCI-H460,Temsirolimus,IMS,142,247000
+2713,NCI-H23,Temsirolimus,IMS,142,247000
+2408,NCI-H1573,Pasireotide (acetate),IMS,142,247000
+3663,SNU-423,Tucidinostat,IMS,142,247000
+3818,SW1417,Pasireotide (acetate),IMS,142,247000
+3728,SW 900,Pyridoxine (hydrochloride),IMS,142,247000
+4098,hTERT-HPNE,Olanzapine,IMS,142,247000
+4047,hTERT-HPNE,Adenine,IMS,142,247000
+3572,SNU-423,(R)-Verapamil (hydrochloride),IMS,142,247000
+282,A549,(R)-Verapamil (hydrochloride),IMS,142,247000
+636,BT-474,Ritonavir,IMS,142,247000
+551,AsPC-1,Temsirolimus,IMS,142,247000
+490,AsPC-1,Busulfan,IMS,142,247000
+3285,RPMI-7951,Trifluridine,IMS,142,247000
+2911,NCI-H460,Tucidinostat,IMS,142,247000
+736,C-33 A,Sinomenine,IMS,142,247000
+1336,HOP62,Busulfan,IMS,142,247000
+1952,KATO III,Ritonavir,IMS,142,247000
+2063,LOX-IMVI,Trifluridine,IMS,142,247000
+2167,LoVo,Adenine,IMS,142,247000
+1244,HEC-1-A,Chlorhexidine (diacetate),IMS,143,251000
+1013,COLO 205,Ropivacaine (hydrochloride monohydrate),IMS,143,251000
+1885,KATO III,Adenine,IMS,143,251000
+3606,SNU-423,Folic acid,IMS,143,251000
+3151,RKO,Lipoic acid,IMS,143,251000
+499,AsPC-1,Demeclocycline,IMS,143,251000
+13,A-172,Azithromycin (hydrate),IMS,143,251000
+1652,HepG2/C3A,Neratinib (maleate),IMS,143,251000
+192,A498,Adagrasib,IMS,143,251000
+628,BT-474,Radotinib,IMS,143,251000
+2885,NCI-H460,Raltitrexed,IMS,143,251000
+3143,RKO,Hexylresorcinol,IMS,143,251000
+3990,SW480,Homoharringtonine,IMS,143,251000
+3829,SW1417,Retinoic acid,IMS,143,251000
+2431,NCI-H1573,Temsirolimus,IMS,144,252000
+3968,SW480,Busulfan,IMS,144,252000
+722,C-33 A,Radotinib,IMS,144,252000
+2199,LoVo,Gallic acid,IMS,144,252000
+2698,NCI-H23,Rapamycin,IMS,145,253000
+2599,NCI-H2030,Pyridoxine,IMS,145,253000
+1992,LOX-IMVI,Bergenin,IMS,145,253000
+9,A-172,Almonertinib (hydrochloride),IMS,146,255000
+3986,SW480,Gallic acid (hydrate),IMS,146,255000
+3646,SNU-423,S-Adenosyl-L-methionine (disulfate tosylate),IMS,146,255000
+3598,SNU-423,Cloxacillin (sodium),IMS,146,255000
+2681,NCI-H23,Lipoic acid,IMS,146,255000
+3259,RPMI-7951,Quinestrol,IMS,146,255000
+3733,SW 900,Relugolix,IMS,147,257000
+1645,HepG2/C3A,Lenalidomide (hemihydrate),IMS,147,257000
+370,A549,Triclosan,IMS,147,257000
+345,A549,Quinestrol,IMS,147,257000
+1300,HEC-1-A,Sinomenine,IMS,147,257000
+738,C-33 A,Sulfisoxazole,IMS,147,257000
+1020,COLO 205,Sulfisoxazole,IMS,147,257000
+2722,NCI-H23,Trimetrexate,IMS,147,257000
+2415,NCI-H1573,Raltitrexed,IMS,148,258000
+1780,Hs 766T,Triclosan,IMS,148,258000
+544,AsPC-1,S-Adenosyl-L-methionine (disulfate tosylate),IMS,148,258000
+1233,HEC-1-A,Anethole trithione,IMS,148,258000
+1949,KATO III,Retinoic acid,IMS,149,259000
+1101,H4,Relugolix,IMS,149,259000
+2044,LOX-IMVI,Riluzole hydrochloride,IMS,149,259000
+1396,HOP62,Sulfisoxazole,IMS,149,259000
+2533,NCI-H1792,Trifluridine,IMS,150,262000
+3971,SW480,Ciclopirox,IMS,150,262000
+3193,RKO,Tucidinostat,IMS,150,262000
+3768,SW1417,Allantoin,IMS,150,262000
+3641,SNU-423,Retinoic acid,IMS,150,262000
+2225,LoVo,Quinestrol,IMS,150,262000
+2303,MIA PaCa-2,Lenalidomide (hemihydrate),IMS,150,262000
+1703,Hs 766T,Anethole trithione,IMS,150,262000
+1661,HepG2/C3A,Quinestrol,IMS,150,262000
+2831,NCI-H460,Anethole trithione,IMS,150,262000
+1903,KATO III,Ciclopirox,IMS,150,262000
+2820,NCI-H460,(R)-Verapamil (hydrochloride),IMS,151,263000
+3830,SW1417,Riluzole hydrochloride,IMS,151,263000
+960,COLO 205,Busulfan,IMS,151,263000
+2532,NCI-H1792,Triclosan,IMS,151,263000
+2612,NCI-H2030,S-Adenosyl-L-methionine (disulfate tosylate),IMS,152,264000
+2201,LoVo,Gemfibrozil,IMS,152,264000
+1672,HepG2/C3A,S-Adenosyl-L-methionine (disulfate tosylate),IMS,152,264000
+2710,NCI-H23,Sinomenine,IMS,152,264000
+572,BT-474,Allantoin,IMS,153,265000
+2702,NCI-H23,Riluzole hydrochloride,IMS,153,265000
+3595,SNU-423,Ciclopirox,IMS,153,265000
+4011,SW480,Quinestrol,IMS,153,265000
+2625,NCI-H2030,Triamcinolone,IMS,154,269000
+2334,MIA PaCa-2,Sinomenine,IMS,154,269000
+1880,KATO III,(R)-Verapamil (hydrochloride),IMS,154,269000
+1936,KATO III,Olanzapine,IMS,154,269000
+688,C-33 A,Diammonium Glycyrrhizinate,IMS,154,269000
+183,A-427,Trifluridine,IMS,154,269000
+3102,RKO,(R)-Verapamil (hydrochloride),IMS,154,269000
+2712,NCI-H23,Sulfisoxazole,IMS,154,269000
+2328,MIA PaCa-2,Ritonavir,IMS,154,269000
+2065,LOX-IMVI,Tucidinostat,IMS,154,269000
+3277,RPMI-7951,Temsirolimus,IMS,154,269000
+3189,RKO,Triamcinolone,IMS,154,269000
+1662,HepG2/C3A,Radotinib,IMS,154,269000
+1394,HOP62,Sinomenine,IMS,154,269000
+1028,COLO 205,Triclosan,IMS,154,269000
+900,CFPAC-1,Neratinib (maleate),IMS,154,269000
+375,A549,Vinblastine (sulfate),IMS,155,271000
+318,A549,Fusidic acid,IMS,155,271000
+521,AsPC-1,Medroxyprogesterone acetate,IMS,155,271000
+1923,KATO III,Idarubicin (hydrochloride),IMS,155,271000
+2221,LoVo,Pentagastrin,IMS,155,271000
+870,CFPAC-1,Clonidine (hydrochloride),IMS,156,272000
+1782,Hs 766T,Trimetrexate,IMS,156,272000
+2644,NCI-H23,Artesunate,IMS,156,272000
+3757,SW 900,Tucidinostat,IMS,156,272000
+1983,LOX-IMVI,Almonertinib (hydrochloride),IMS,157,276000
+1318,HOP62,8-Hydroxyquinoline,IMS,157,276000
+1036,H4,8-Hydroxyquinoline,IMS,157,276000
+361,A549,Sodium Salicylate,IMS,157,276000
+109,A-427,Balsalazide (sodium hydrate),IMS,157,276000
+2495,NCI-H1792,Medroxyprogesterone acetate,IMS,157,276000
+3111,RKO,Almonertinib (hydrochloride),IMS,157,276000
+2418,NCI-H1573,Resveratrol,IMS,157,276000
+4077,hTERT-HPNE,Furosemide,IMS,157,276000
+4058,hTERT-HPNE,Berbamine,IMS,157,276000
+4038,SW480,Trimetrexate,IMS,158,277000
+3113,RKO,Anethole trithione,IMS,158,277000
+1665,HepG2/C3A,Relugolix,IMS,158,277000
+725,C-33 A,Relugolix,IMS,158,277000
+2669,NCI-H23,Gallic acid,IMS,159,278000
+30,A-172,Diammonium Glycyrrhizinate,IMS,159,278000
+309,A549,Cysteamine (hydrochloride),IMS,159,278000
+2173,LoVo,Anethole trithione,IMS,160,279000
+2043,LOX-IMVI,Retinoic acid,IMS,160,279000
+2600,NCI-H2030,Pyridoxine (hydrochloride),IMS,160,279000
+2671,NCI-H23,Gemfibrozil,IMS,160,279000
+4113,hTERT-HPNE,Rimonabant,IMS,161,280000
+498,AsPC-1,Darinaparsin,IMS,161,280000
+3785,SW1417,Clotrimazole,IMS,161,280000
+3849,SW1417,Trifluridine,IMS,162,281000
+526,AsPC-1,Olanzapine,IMS,162,281000
+2786,NCI-H2347,Pentamidine (isethionate),IMS,163,283000
+3276,RPMI-7951,Sulfisoxazole,IMS,163,283000
+2833,NCI-H460,Azithromycin (hydrate),IMS,163,283000
+2223,LoVo,Pyridoxine,IMS,163,283000
+1621,HepG2/C3A,Ciclopirox,IMS,163,283000
+611,BT-474,Lenalidomide (hemihydrate),IMS,163,283000
+4133,hTERT-HPNE,Tucidinostat,IMS,164,284000
+4106,hTERT-HPNE,Radotinib,IMS,164,284000
+2224,LoVo,Pyridoxine (hydrochloride),IMS,164,284000
+883,CFPAC-1,Gallic acid,IMS,164,284000
+332,A549,Lumateperone (tosylate),IMS,165,285000
+1287,HEC-1-A,Raltitrexed,IMS,165,285000
+2271,MIA PaCa-2,Balsalazide (sodium hydrate),IMS,165,285000
+2326,MIA PaCa-2,Riluzole hydrochloride,IMS,166,287000
+4030,SW480,Terfenadine,IMS,166,287000
+719,C-33 A,Pyridoxine,IMS,166,287000
+1710,Hs 766T,Bergenin,IMS,166,287000
+1377,HOP62,Pyridoxine,IMS,166,287000
+2203,LoVo,Hexylresorcinol,IMS,166,287000
+917,CFPAC-1,Rimonabant,IMS,167,292000
+479,AsPC-1,Almonertinib (hydrochloride),IMS,167,292000
+568,BT-474,Adagrasib,IMS,167,292000
+2402,NCI-H1573,Megestrol,IMS,167,292000
+971,COLO 205,Docetaxel,IMS,167,292000
+1093,H4,Pentagastrin,IMS,167,292000
+2799,NCI-H2347,Ropivacaine (hydrochloride monohydrate),IMS,167,292000
+3159,RKO,Palmatine (chloride),IMS,167,292000
+3137,RKO,Furosemide,IMS,167,292000
+300,A549,Bergenin,IMS,167,292000
+2631,NCI-H2030,Vinblastine (sulfate),IMS,167,292000
+2484,NCI-H1792,Goserelin (acetate),IMS,167,292000
+4026,SW480,Sinomenine,IMS,168,293000
+2420,NCI-H1573,Riluzole hydrochloride,IMS,168,293000
+2355,NCI-H1573,Adenine,IMS,168,293000
+2249,LoVo,Triamcinolone,IMS,168,293000
+894,CFPAC-1,Lidocaine (hydrochloride),IMS,169,296000
+3998,SW480,Lumateperone (tosylate),IMS,169,296000
+32,A-172,Elagolix sodium,IMS,169,296000
+36,A-172,Fusidic acid,IMS,169,296000
+44,A-172,Isocorydine,IMS,169,296000
+1409,HOP62,Vinblastine (sulfate),IMS,169,296000
+2700,NCI-H23,Resveratrol,IMS,169,296000
+2873,NCI-H460,Mitoxantrone (dihydrochloride),IMS,170,299000
+616,BT-474,Megestrol,IMS,170,299000
+339,A549,Palmatine (chloride),IMS,170,299000
+362,A549,Sulfisoxazole,IMS,170,299000
+2234,LoVo,Ritonavir,IMS,170,299000
+2538,NCI-H2030,(R)-Verapamil (hydrochloride),IMS,170,299000
+2592,NCI-H2030,Neratinib (maleate),IMS,170,299000
+2617,NCI-H2030,Sodium Salicylate,IMS,170,299000
+2760,NCI-H2347,Folic acid,IMS,170,299000
+928,CFPAC-1,Terfenadine,IMS,171,300000
+1234,HEC-1-A,Artesunate,IMS,171,300000
+321,A549,Gemfibrozil,IMS,171,300000
+475,AsPC-1,Adenine,IMS,171,300000
+659,C-33 A,18β-Glycyrrhetinic acid,IMS,172,301000
+989,COLO 205,Lipoic acid,IMS,172,301000
+2575,NCI-H2030,Gallic acid,IMS,172,301000
+777,C32,Clotrimazole,IMS,173,302000
+1763,Hs 766T,Rimonabant,IMS,173,302000
+1810,J82,Clonidine (hydrochloride),IMS,173,302000
+3662,SNU-423,Trimetrexate,IMS,173,302000
+58,A-172,Pasireotide (acetate),IMS,174,303000
+645,BT-474,Temsirolimus,IMS,174,303000
+2690,NCI-H23,Pasireotide (acetate),IMS,174,303000
+1622,HepG2/C3A,Clonidine (hydrochloride),IMS,174,303000
+824,C32,Ritonavir,IMS,175,304000
+2936,PANC-1,Chlorhexidine (diacetate),IMS,175,304000
+73,A-172,Ropivacaine (hydrochloride monohydrate),IMS,175,304000
+354,A549,Ritonavir,IMS,175,304000
+2307,MIA PaCa-2,Medroxyprogesterone acetate,IMS,176,307000
+1265,HEC-1-A,Idarubicin (hydrochloride),IMS,176,307000
+692,C-33 A,Folic acid,IMS,176,307000
+1408,HOP62,Vilanterol,IMS,176,307000
+1271,HEC-1-A,Lipoic acid,IMS,176,307000
+1691,HepG2/C3A,Vinblastine (sulfate),IMS,176,307000
+12,A-172,Artesunate,IMS,177,308000
+293,A549,Anethole trithione,IMS,177,308000
+3661,SNU-423,Trifluridine,IMS,177,308000
+1733,Hs 766T,Hexylresorcinol,IMS,177,308000
+2481,NCI-H1792,Gallic acid,IMS,178,309000
+3996,SW480,Lidocaine (hydrochloride),IMS,178,309000
+343,A549,Pyridoxine,IMS,178,309000
+1329,HOP62,Azithromycin (hydrate),IMS,179,310000
+3715,SW 900,Lipoic acid,IMS,179,310000
+3825,SW1417,Raltitrexed,IMS,180,311000
+3848,SW1417,Triclosan,IMS,180,311000
+996,COLO 205,Olanzapine,IMS,180,311000
+634,BT-474,Riluzole hydrochloride,IMS,180,311000
+494,AsPC-1,Clonidine (hydrochloride),IMS,181,313000
+4122,hTERT-HPNE,Sulfisoxazole,IMS,181,313000
+2679,NCI-H23,Lenalidomide (hemihydrate),IMS,181,313000
+2440,NCI-H1573,Trimetrexate,IMS,181,313000
+1383,HOP62,Relugolix,IMS,181,313000
+1731,Hs 766T,Gemfibrozil,IMS,181,313000
+1960,KATO III,Sulfisoxazole,IMS,181,313000
+966,COLO 205,Cloxacillin (sodium),IMS,181,313000
+257,A498,Retinoic acid,IMS,182,314000
+3006,PANC-1,Vilanterol,IMS,182,314000
+3196,RPMI-7951,(R)-Verapamil (hydrochloride),IMS,182,314000
+92,A-172,Vilanterol,IMS,182,314000
+1007,COLO 205,Relugolix,IMS,183,315000
+1313,HEC-1-A,Tucidinostat,IMS,183,315000
+2910,NCI-H460,Trimetrexate,IMS,183,315000
+730,C-33 A,Ritonavir,IMS,183,315000
+1342,HOP62,Cloxacillin (sodium),IMS,184,316000
+2038,LOX-IMVI,Radotinib,IMS,184,316000
+3827,SW1417,Relugolix,IMS,184,316000
+712,C-33 A,Neratinib (maleate),IMS,184,316000
+2900,NCI-H460,Sulfisoxazole,IMS,185,318000
+4022,SW480,S-Adenosyl-L-methionine (disulfate tosylate),IMS,185,318000
+591,BT-474,Cysteamine (hydrochloride),IMS,185,318000
+934,CFPAC-1,Triclosan,IMS,185,318000
+1947,KATO III,Relugolix,IMS,185,318000
+2391,NCI-H1573,Hexylresorcinol,IMS,185,318000
+3650,SNU-423,Sinomenine,IMS,185,318000
+497,AsPC-1,Cysteamine (hydrochloride),IMS,185,318000
+260,A498,Ritonavir,IMS,186,319000
+2193,LoVo,Docetaxel,IMS,186,319000
+2952,PANC-1,Gallic acid (hydrate),IMS,186,319000
+81,A-172,Temsirolimus,IMS,186,319000
+603,BT-474,Gemfibrozil,IMS,187,320000
+740,C-33 A,Terfenadine,IMS,187,320000
+1353,HOP62,Gallic acid,IMS,187,320000
+528,AsPC-1,Pasireotide (acetate),IMS,187,320000
+1934,KATO III,Neratinib (maleate),IMS,188,321000
+720,C-33 A,Pyridoxine (hydrochloride),IMS,188,321000
+168,A-427,S-Adenosyl-L-methionine (disulfate tosylate),IMS,188,321000
+23,A-172,Ciclopirox,IMS,188,321000
+3822,SW1417,Pyridoxine (hydrochloride),IMS,189,322000
+351,A549,Retinoic acid,IMS,189,322000
+3580,SNU-423,Allantoin,IMS,189,322000
+951,COLO 205,Anethole trithione,IMS,189,322000
+1685,HepG2/C3A,Triamcinolone,IMS,190,323000
+2457,NCI-H1792,Azithromycin (hydrate),IMS,190,323000
+2406,NCI-H1573,Olanzapine,IMS,190,323000
+2720,NCI-H23,Triclosan,IMS,191,325000
+3619,SNU-423,Lenalidomide (hemihydrate),IMS,191,325000
+2825,NCI-H460,Adenine,IMS,191,325000
+507,AsPC-1,Gallic acid,IMS,191,325000
+1970,KATO III,Trimetrexate,IMS,191,325000
+911,CFPAC-1,Raltitrexed,IMS,191,325000
+866,CFPAC-1,Busulfan,IMS,191,325000
+26,A-172,Cloxacillin (sodium),IMS,191,325000
+1356,HOP62,Goserelin (acetate),IMS,192,326000
+59,A-172,Pentagastrin,IMS,192,326000
+3707,SW 900,Hexylresorcinol,IMS,193,328000
+3677,SW 900,Anethole trithione,IMS,193,328000
+3960,SW480,Artesunate,IMS,193,328000
+148,A-427,Neratinib (maleate),IMS,193,328000
+854,CFPAC-1,Allantoin,IMS,193,328000
+532,AsPC-1,Pyridoxine (hydrochloride),IMS,193,328000
+2652,NCI-H23,Busulfan,IMS,193,328000
+2925,PANC-1,Anethole trithione,IMS,194,329000
+3180,RKO,Sinomenine,IMS,194,329000
+3198,RPMI-7951,8-Hydroxyquinoline,IMS,194,329000
+313,A549,Docetaxel,IMS,194,329000
+908,CFPAC-1,Pyridoxine (hydrochloride),IMS,195,333000
+794,C32,Homoharringtonine,IMS,195,333000
+926,CFPAC-1,Sulfisoxazole,IMS,195,333000
+1308,HEC-1-A,Tolcapone,IMS,195,333000
+2460,NCI-H1792,Berbamine,IMS,195,333000
+2581,NCI-H2030,Idarubicin (hydrochloride),IMS,195,333000
+2608,NCI-H2030,Riluzole hydrochloride,IMS,195,333000
+1314,HEC-1-A,Vilanterol,IMS,195,333000
+552,AsPC-1,Terfenadine,IMS,195,333000
+698,C-33 A,Goserelin (acetate),IMS,195,333000
+2719,NCI-H23,Triamcinolone,IMS,195,333000
+3734,SW 900,Resveratrol,IMS,196,334000
+701,C-33 A,Idarubicin (hydrochloride),IMS,196,334000
+67,A-172,Relugolix,IMS,197,336000
+2470,NCI-H1792,Cloxacillin (sodium),IMS,197,336000
+360,A549,Sinomenine,IMS,197,336000
+910,CFPAC-1,Radotinib,IMS,197,336000
+2808,NCI-H2347,Terfenadine,IMS,197,336000
+47,A-172,Lenalidomide (hemihydrate),IMS,197,336000
+3208,RPMI-7951,Artesunate,IMS,197,336000
+3287,RPMI-7951,Tucidinostat,IMS,197,336000
+3795,SW1417,Furosemide,IMS,198,340000
+3230,RPMI-7951,Folic acid,IMS,198,340000
+939,CFPAC-1,Vinblastine (sulfate),IMS,198,340000
+3977,SW480,Demeclocycline,IMS,198,340000
+2523,NCI-H1792,Sodium Salicylate,IMS,198,340000
+2386,NCI-H1573,Fusidic acid,IMS,198,340000
+715,C-33 A,Palmatine (chloride),IMS,198,340000
+1724,Hs 766T,Elagolix sodium,IMS,198,340000
+1714,Hs 766T,Chlorhexidine (diacetate),IMS,198,340000
+1664,HepG2/C3A,Rapamycin,IMS,198,340000
+1370,HOP62,Neratinib (maleate),IMS,199,341000
+916,CFPAC-1,Riluzole hydrochloride,IMS,199,341000
+945,COLO 205,Adenine,IMS,199,341000
+4018,SW480,Riluzole hydrochloride,IMS,199,341000
+2240,LoVo,Sinomenine,IMS,200,344000
+2816,NCI-H2347,Trimetrexate,IMS,200,344000
+316,A549,Folic acid,IMS,200,344000
+336,A549,Neratinib (maleate),IMS,200,344000
+2640,NCI-H23,Allantoin,IMS,200,344000
+3797,SW1417,Gallic acid,IMS,200,344000
+1614,HepG2/C3A,Berbamine,IMS,200,344000
+3747,SW 900,Temsirolimus,IMS,201,345000
+542,AsPC-1,Ritonavir,IMS,201,345000
+63,A-172,Quinestrol,IMS,201,345000
+925,CFPAC-1,Sodium Salicylate,IMS,202,347000
+3165,RKO,Quinestrol,IMS,202,347000
+4005,SW480,Palmatine (chloride),IMS,202,347000
+1847,J82,Pyridoxine,IMS,202,347000
+2319,MIA PaCa-2,Quinestrol,IMS,202,347000
+2558,NCI-H2030,Busulfan,IMS,202,347000
+2401,NCI-H1573,Medroxyprogesterone acetate,IMS,203,349000
+2009,LOX-IMVI,Furosemide,IMS,203,349000
+4134,hTERT-HPNE,Vilanterol,IMS,203,349000
+4135,hTERT-HPNE,Vinblastine (sulfate),IMS,203,349000
+71,A-172,Rimonabant,IMS,203,349000
+2385,NCI-H1573,Furosemide,IMS,204,350000
+3803,SW1417,Idarubicin (hydrochloride),IMS,204,350000
+154,A-427,Pentamidine (isethionate),IMS,205,351000
+727,C-33 A,Retinoic acid,IMS,205,351000
+1252,HEC-1-A,Diammonium Glycyrrhizinate,IMS,206,352000
+3128,RKO,Cloxacillin (sodium),IMS,206,352000
+944,COLO 205,Adagrasib,IMS,206,352000
+2062,LOX-IMVI,Triclosan,IMS,207,354000
+1971,KATO III,Tucidinostat,IMS,207,354000
+2345,MIA PaCa-2,Trifluridine,IMS,207,354000
+372,A549,Trimetrexate,IMS,207,354000
+4035,SW480,Triamcinolone,IMS,207,354000
+1031,COLO 205,Tucidinostat,IMS,207,354000
+2013,LOX-IMVI,Gemfibrozil,IMS,207,354000
+765,C32,Azithromycin (hydrate),IMS,208,355000
+1904,KATO III,Clonidine (hydrochloride),IMS,208,355000
+1264,HEC-1-A,Homoharringtonine,IMS,208,355000
+1679,HepG2/C3A,Temsirolimus,IMS,209,356000
+3985,SW480,Gallic acid,IMS,209,356000
+670,C-33 A,Artesunate,IMS,209,356000
+3975,SW480,Cysteamine (hydrochloride),IMS,209,356000
+1273,HEC-1-A,Medroxyprogesterone acetate,IMS,210,358000
+487,AsPC-1,Berberine (chloride hydrate),IMS,210,358000
+2407,NCI-H1573,Palmatine (chloride),IMS,210,358000
+3828,SW1417,Resveratrol,IMS,210,358000
+2832,NCI-H460,Artesunate,IMS,211,363000
+902,CFPAC-1,Olanzapine,IMS,211,363000
+1002,COLO 205,Pyridoxine (hydrochloride),IMS,211,363000
+927,CFPAC-1,Temsirolimus,IMS,211,363000
+1014,COLO 205,S-Adenosyl-L-methionine (disulfate tosylate),IMS,211,363000
+1294,HEC-1-A,Ritonavir,IMS,211,363000
+2362,NCI-H1573,Artesunate,IMS,211,363000
+185,A-427,Tucidinostat,IMS,211,363000
+356,A549,S-Adenosyl-L-methionine (disulfate tosylate),IMS,211,363000
+575,BT-474,Anethole trithione,IMS,211,363000
+535,AsPC-1,Raltitrexed,IMS,211,363000
+3126,RKO,Clonidine (hydrochloride),IMS,211,363000
+2894,NCI-H460,S-Adenosyl-L-methionine (disulfate tosylate),IMS,211,363000
+2438,NCI-H1573,Triclosan,IMS,211,363000
+2404,NCI-H1573,Neratinib (maleate),IMS,211,363000
+3634,SNU-423,Pyridoxine (hydrochloride),IMS,211,363000
+3671,SW 900,Adenine,IMS,211,363000
+3974,SW480,Cloxacillin (sodium),IMS,211,363000
+4083,hTERT-HPNE,Hexylresorcinol,IMS,211,363000
+135,A-427,Hexylresorcinol,IMS,212,365000
+1746,Hs 766T,Neratinib (maleate),IMS,212,365000
+1340,HOP62,Clonidine (hydrochloride),IMS,212,365000
+1357,HOP62,Hexylresorcinol,IMS,212,365000
+312,A549,Diammonium Glycyrrhizinate,IMS,212,365000
+918,CFPAC-1,Ritonavir,IMS,212,365000
+904,CFPAC-1,Pasireotide (acetate),IMS,212,365000
+3670,SW 900,Adagrasib,IMS,213,367000
+3265,RPMI-7951,Retinoic acid,IMS,213,367000
+4057,hTERT-HPNE,Balsalazide (sodium hydrate),IMS,213,367000
+781,C32,Demeclocycline,IMS,213,367000
+2041,LOX-IMVI,Relugolix,IMS,213,367000
+2019,LOX-IMVI,L-Thyroxine (sodium salt pentahydrate),IMS,213,367000
+3801,SW1417,Hexylresorcinol,IMS,214,369000
+4012,SW480,Radotinib,IMS,214,369000
+601,BT-474,Gallic acid,IMS,214,369000
+2840,NCI-H460,Busulfan,IMS,214,369000
+1610,HepG2/C3A,Artesunate,IMS,214,369000
+1246,HEC-1-A,Clonidine (hydrochloride),IMS,214,369000
+3182,RKO,Sulfisoxazole,IMS,214,369000
+4068,hTERT-HPNE,Cloxacillin (sodium),IMS,215,370000
+1289,HEC-1-A,Relugolix,IMS,215,370000
+642,BT-474,Sinomenine,IMS,215,370000
+3722,SW 900,Olanzapine,IMS,215,370000
+2655,NCI-H23,Ciclopirox,IMS,216,371000
+2516,NCI-H1792,Ritonavir,IMS,216,371000
+184,A-427,Trimetrexate,IMS,216,371000
+0,A-172,(R)-Verapamil (hydrochloride),IMS,217,373000
+3746,SW 900,Sulfisoxazole,IMS,217,373000
+2688,NCI-H23,Olanzapine,IMS,217,373000
+2424,NCI-H1573,S-Adenosyl-L-methionine (disulfate tosylate),IMS,217,373000
+2231,LoVo,Retinoic acid,IMS,217,373000
+1609,HepG2/C3A,Anethole trithione,IMS,217,373000
+721,C-33 A,Quinestrol,IMS,217,373000
+1736,Hs 766T,Isocorydine,IMS,218,374000
+3978,SW480,Diammonium Glycyrrhizinate,IMS,218,374000
+2616,NCI-H2030,Sinomenine,IMS,218,374000
+2579,NCI-H2030,Hexylresorcinol,IMS,219,376000
+682,C-33 A,Clonidine (hydrochloride),IMS,219,376000
+2907,NCI-H460,Triamcinolone,IMS,219,376000
+2546,NCI-H2030,Allantoin,IMS,219,376000
+37,A-172,Gallic acid,IMS,219,376000
+2039,LOX-IMVI,Raltitrexed,IMS,219,376000
+2021,LOX-IMVI,Lenalidomide (hemihydrate),IMS,219,376000
+1312,HEC-1-A,Trimetrexate,IMS,219,376000
+732,C-33 A,S-Adenosyl-L-methionine (disulfate tosylate),IMS,220,378000
+1837,J82,Medroxyprogesterone acetate,IMS,220,378000
+2794,NCI-H2347,Resveratrol,IMS,220,378000
+1376,HOP62,Pentamidine (isethionate),IMS,220,378000
+1328,HOP62,Artesunate,IMS,220,378000
+299,A549,Berberine (chloride hydrate),IMS,220,378000
+2432,NCI-H1573,Terfenadine,IMS,220,378000
+699,C-33 A,Hexylresorcinol,IMS,221,380000
+174,A-427,Sulfisoxazole,IMS,221,380000
+1379,HOP62,Quinestrol,IMS,221,380000
+2216,LoVo,Neratinib (maleate),IMS,221,380000
+3635,SNU-423,Quinestrol,IMS,221,380000
+3191,RKO,Trifluridine,IMS,221,380000
+1292,HEC-1-A,Riluzole hydrochloride,IMS,221,380000
+3994,SW480,Larotrectinib,IMS,222,381000
+627,BT-474,Quinestrol,IMS,223,382000
+3956,SW480,Allantoin,IMS,223,382000
+87,A-172,Triamcinolone,IMS,223,382000
+2643,NCI-H23,Anethole trithione,IMS,223,382000
+302,A549,Busulfan,IMS,224,384000
+2244,LoVo,Terfenadine,IMS,224,384000
+1762,Hs 766T,Riluzole hydrochloride,IMS,224,384000
+2793,NCI-H2347,Relugolix,IMS,224,384000
+2814,NCI-H2347,Triclosan,IMS,224,384000
+3686,SW 900,Busulfan,IMS,224,384000
+3987,SW480,Gemfibrozil,IMS,224,384000
+793,C32,Hexylresorcinol,IMS,225,385000
+831,C32,Sodium Salicylate,IMS,225,385000
+1333,HOP62,Berberine (chloride hydrate),IMS,225,385000
+152,A-427,Pasireotide (acetate),IMS,225,385000
+2521,NCI-H1792,Selinexor ,IMS,226,386000
+3597,SNU-423,Clotrimazole,IMS,226,386000
+1985,LOX-IMVI,Anethole trithione,IMS,227,391000
+2226,LoVo,Radotinib,IMS,227,391000
+2310,MIA PaCa-2,Neratinib (maleate),IMS,227,391000
+1386,HOP62,Riluzole hydrochloride,IMS,227,391000
+3172,RKO,Riluzole hydrochloride,IMS,227,391000
+2909,NCI-H460,Trifluridine,IMS,227,391000
+2330,MIA PaCa-2,S-Adenosyl-L-methionine (disulfate tosylate),IMS,227,391000
+166,A-427,Ritonavir,IMS,227,391000
+646,BT-474,Terfenadine,IMS,227,391000
+594,BT-474,Diammonium Glycyrrhizinate,IMS,227,391000
+681,C-33 A,Ciclopirox,IMS,227,391000
+1075,H4,Hexylresorcinol,IMS,227,391000
+1248,HEC-1-A,Cloxacillin (sodium),IMS,227,391000
+1378,HOP62,Pyridoxine (hydrochloride),IMS,227,391000
+3959,SW480,Anethole trithione,IMS,227,391000
+4096,hTERT-HPNE,Neratinib (maleate),IMS,227,391000
+80,A-172,Sulfisoxazole,IMS,227,391000
+56,A-172,Olanzapine,IMS,228,392000
+654,BT-474,Trimetrexate,IMS,228,392000
+1961,KATO III,Temsirolimus,IMS,228,392000
+3972,SW480,Clonidine (hydrochloride),IMS,228,392000
+4128,hTERT-HPNE,Tolcapone,IMS,229,393000
+348,A549,Rapamycin,IMS,229,393000
+3587,SNU-423,Balsalazide (sodium hydrate),IMS,230,396000
+61,A-172,Pyridoxine,IMS,230,396000
+985,COLO 205,L-Thyroxine (sodium salt pentahydrate),IMS,230,396000
+3264,RPMI-7951,Resveratrol,IMS,230,396000
+2764,NCI-H2347,Gallic acid (hydrate),IMS,230,396000
+2395,NCI-H1573,L-Thyroxine (sodium salt pentahydrate),IMS,230,396000
+830,C32,Sinomenine,IMS,231,397000
+1846,J82,Pentamidine (isethionate),IMS,231,397000
+1975,LOX-IMVI,18β-Glycyrrhetinic acid,IMS,231,397000
+3724,SW 900,Pasireotide (acetate),IMS,231,397000
+2280,MIA PaCa-2,Clonidine (hydrochloride),IMS,232,399000
+3611,SNU-423,Gemfibrozil,IMS,232,399000
+4131,hTERT-HPNE,Trifluridine,IMS,232,399000
+106,A-427,Artesunate,IMS,232,399000
+338,A549,Olanzapine,IMS,232,399000
+1969,KATO III,Trifluridine,IMS,232,399000
+1998,LOX-IMVI,Clonidine (hydrochloride),IMS,232,399000
+1761,Hs 766T,Retinoic acid,IMS,233,401000
+1266,HEC-1-A,Isocorydine,IMS,233,401000
+1363,HOP62,Lenalidomide (hemihydrate),IMS,233,401000
+478,AsPC-1,Allantoin,IMS,233,401000
+584,BT-474,Busulfan,IMS,233,401000
+4107,hTERT-HPNE,Raltitrexed,IMS,233,401000
+1877,J82,Tucidinostat,IMS,233,401000
+213,A498,Clotrimazole,IMS,234,402000
+3851,SW1417,Tucidinostat,IMS,234,402000
+3175,RKO,Ropivacaine (hydrochloride monohydrate),IMS,234,402000
+3004,PANC-1,Trimetrexate,IMS,234,402000
+120,A-427,Cloxacillin (sodium),IMS,235,403000
+2807,NCI-H2347,Temsirolimus,IMS,235,403000
+1242,HEC-1-A,Busulfan,IMS,235,403000
+1858,J82,Ritonavir,IMS,235,403000
+319,A549,Gallic acid,IMS,236,404000
+3754,SW 900,Triclosan,IMS,236,404000
+3701,SW 900,Furosemide,IMS,236,404000
+2171,LoVo,Almonertinib (hydrochloride),IMS,237,407000
+2604,NCI-H2030,Rapamycin,IMS,237,407000
+2783,NCI-H2347,Palmatine (chloride),IMS,237,407000
+882,CFPAC-1,Fusidic acid,IMS,237,407000
+751,C-33 A,Vinblastine (sulfate),IMS,237,407000
+703,C-33 A,L-Thyroxine (sodium salt pentahydrate),IMS,237,407000
+3275,RPMI-7951,Sodium Salicylate,IMS,238,408000
+3771,SW1417,Anethole trithione,IMS,238,408000
+684,C-33 A,Cloxacillin (sodium),IMS,238,408000
+2412,NCI-H1573,Pyridoxine (hydrochloride),IMS,239,410000
+2664,NCI-H23,Elagolix sodium,IMS,239,410000
+2305,MIA PaCa-2,Lipoic acid,IMS,239,410000
+1954,KATO III,S-Adenosyl-L-methionine (disulfate tosylate),IMS,239,410000
+1096,H4,Pyridoxine (hydrochloride),IMS,239,410000
+705,C-33 A,Lenalidomide (hemihydrate),IMS,239,410000
+1888,KATO III,Allantoin,IMS,240,411000
+94,A-427,(R)-Verapamil (hydrochloride),IMS,240,411000
+3278,RPMI-7951,Terfenadine,IMS,240,411000
+1706,Hs 766T,Baicalin,IMS,241,412000
+805,C32,Mitoxantrone (dihydrochloride),IMS,241,412000
+269,A498,Temsirolimus,IMS,241,412000
+2174,LoVo,Artesunate,IMS,241,412000
+1979,LOX-IMVI,Adenine,IMS,242,414000
+2185,LoVo,Ciclopirox,IMS,242,414000
+2293,MIA PaCa-2,Gallic acid,IMS,242,414000
+2658,NCI-H23,Cloxacillin (sodium),IMS,242,414000
+3235,RPMI-7951,Gemfibrozil,IMS,242,414000
+3243,RPMI-7951,Lenalidomide (hemihydrate),IMS,242,414000
+3692,SW 900,Cloxacillin (sodium),IMS,242,414000
+3628,SNU-423,Olanzapine,IMS,243,415000
+1824,J82,Gallic acid (hydrate),IMS,243,415000
+1851,J82,Raltitrexed,IMS,243,415000
+1611,HepG2/C3A,Azithromycin (hydrate),IMS,243,415000
+3003,PANC-1,Trifluridine,IMS,244,416000
+2329,MIA PaCa-2,Ropivacaine (hydrochloride monohydrate),IMS,244,416000
+1607,HepG2/C3A,Almonertinib (hydrochloride),IMS,244,416000
+2033,LOX-IMVI,Pentagastrin,IMS,245,420000
+1757,Hs 766T,Raltitrexed,IMS,245,420000
+1284,HEC-1-A,Pyridoxine (hydrochloride),IMS,245,420000
+1015,COLO 205,Salicylic acid,IMS,245,420000
+1004,COLO 205,Radotinib,IMS,245,420000
+2854,NCI-H460,Folic acid,IMS,245,420000
+3219,RPMI-7951,Ciclopirox,IMS,245,420000
+2628,NCI-H2030,Trimetrexate,IMS,245,420000
+64,A-172,Radotinib,IMS,245,420000
+2957,PANC-1,Idarubicin (hydrochloride),IMS,246,421000
+2976,PANC-1,Pyridoxine (hydrochloride),IMS,246,421000
+3777,SW1417,Berberine (chloride hydrate),IMS,246,421000
+4124,hTERT-HPNE,Terfenadine,IMS,246,421000
+978,COLO 205,Gallic acid (hydrate),IMS,247,422000
+1798,J82,Artesunate,IMS,247,422000
+2927,PANC-1,Azithromycin (hydrate),IMS,247,422000
+3780,SW1417,Busulfan,IMS,247,422000
+675,C-33 A,Berberine (chloride hydrate),IMS,248,424000
+1598,HepG2/C3A,(R)-Verapamil (hydrochloride),IMS,248,424000
+2850,NCI-H460,Diammonium Glycyrrhizinate,IMS,248,424000
+3586,SNU-423,Baicalin,IMS,248,424000
+595,BT-474,Docetaxel,IMS,249,425000
+811,C32,Pentagastrin,IMS,249,425000
+4129,hTERT-HPNE,Triamcinolone,IMS,249,425000
+114,A-427,Busulfan,IMS,250,427000
+1729,Hs 766T,Gallic acid,IMS,250,427000
+1910,KATO III,Diammonium Glycyrrhizinate,IMS,250,427000
+2697,NCI-H23,Raltitrexed,IMS,250,427000
+2784,NCI-H2347,Pasireotide (acetate),IMS,250,427000
+2267,MIA PaCa-2,Anethole trithione,IMS,250,427000
+3188,RKO,Tolcapone,IMS,251,430000
+2742,NCI-H2347,Berbamine,IMS,251,430000
+1613,HepG2/C3A,Balsalazide (sodium hydrate),IMS,251,430000
+3775,SW1417,Balsalazide (sodium hydrate),IMS,251,430000
+1927,KATO III,Lenalidomide (hemihydrate),IMS,252,431000
+2378,NCI-H1573,Darinaparsin,IMS,252,431000
+2474,NCI-H1792,Diammonium Glycyrrhizinate,IMS,253,435000
+3110,RKO,Allantoin,IMS,253,435000
+3838,SW1417,Sinomenine,IMS,253,435000
+2000,LOX-IMVI,Cloxacillin (sodium),IMS,253,435000
+2032,LOX-IMVI,Pasireotide (acetate),IMS,253,435000
+2276,MIA PaCa-2,Busulfan,IMS,253,435000
+2387,NCI-H1573,Gallic acid,IMS,253,435000
+470,AsPC-1,(R)-Verapamil (hydrochloride),IMS,253,435000
+658,C-33 A,(R)-Verapamil (hydrochloride),IMS,253,435000
+851,CFPAC-1,Adenine,IMS,253,435000
+1997,LOX-IMVI,Ciclopirox,IMS,253,435000
+1688,HepG2/C3A,Trimetrexate,IMS,253,435000
+1222,HEC-1-A,(R)-Verapamil (hydrochloride),IMS,253,435000
+2483,NCI-H1792,Gemfibrozil,IMS,254,436000
+1748,Hs 766T,Olanzapine,IMS,254,436000
+182,A-427,Triclosan,IMS,254,436000
+2834,NCI-H460,Baicalin,IMS,255,439000
+1257,HEC-1-A,Furosemide,IMS,255,439000
+2002,LOX-IMVI,Darinaparsin,IMS,255,439000
+2008,LOX-IMVI,Folic acid,IMS,255,439000
+783,C32,Docetaxel,IMS,256,440000
+2968,PANC-1,Neratinib (maleate),IMS,256,440000
+3153,RKO,Medroxyprogesterone acetate,IMS,256,440000
+3596,SNU-423,Clonidine (hydrochloride),IMS,256,440000
+3962,SW480,Baicalin,IMS,257,442000
+3816,SW1417,Olanzapine,IMS,257,442000
+2064,LOX-IMVI,Trimetrexate,IMS,257,442000
+2001,LOX-IMVI,Cysteamine (hydrochloride),IMS,257,442000
+933,CFPAC-1,Triamcinolone,IMS,257,442000
+872,CFPAC-1,Cloxacillin (sodium),IMS,257,442000
+2731,NCI-H2347,Adenine,IMS,258,444000
+2656,NCI-H23,Clonidine (hydrochloride),IMS,258,444000
+2242,LoVo,Sulfisoxazole,IMS,258,444000
+967,COLO 205,Cysteamine (hydrochloride),IMS,258,444000
+669,C-33 A,Anethole trithione,IMS,258,444000
+2589,NCI-H2030,Medroxyprogesterone acetate,IMS,259,445000
+3706,SW 900,Goserelin (acetate),IMS,259,445000
+766,C32,Baicalin,IMS,260,446000
+832,C32,Sulfisoxazole,IMS,260,446000
+1245,HEC-1-A,Ciclopirox,IMS,260,446000
+2735,NCI-H2347,Almonertinib (hydrochloride),IMS,260,446000
+3807,SW1417,Lenalidomide (hemihydrate),IMS,261,447000
+1994,LOX-IMVI,Busulfan,IMS,261,447000
+163,A-427,Retinoic acid,IMS,261,447000
+3179,RKO,Selinexor ,IMS,262,450000
+1074,H4,Goserelin (acetate),IMS,262,450000
+1331,HOP62,Balsalazide (sodium hydrate),IMS,262,450000
+2895,NCI-H460,Salicylic acid,IMS,262,450000
+2534,NCI-H1792,Trimetrexate,IMS,263,451000
+876,CFPAC-1,Diammonium Glycyrrhizinate,IMS,263,451000
+3223,RPMI-7951,Cysteamine (hydrochloride),IMS,263,451000
+4053,hTERT-HPNE,Anethole trithione,IMS,264,453000
+2037,LOX-IMVI,Quinestrol,IMS,264,453000
+716,C-33 A,Pasireotide (acetate),IMS,264,453000
+1402,HOP62,Tolcapone,IMS,264,453000
+3204,RPMI-7951,Allantoin,IMS,264,453000
+2619,NCI-H2030,Temsirolimus,IMS,265,456000
+2883,NCI-H460,Quinestrol,IMS,265,456000
+2753,NCI-H2347,Cysteamine (hydrochloride),IMS,265,456000
+4081,hTERT-HPNE,Gemfibrozil,IMS,265,456000
+4105,hTERT-HPNE,Quinestrol,IMS,265,456000
+2471,NCI-H1792,Cysteamine (hydrochloride),IMS,265,456000
+2467,NCI-H1792,Ciclopirox,IMS,265,456000
+1380,HOP62,Radotinib,IMS,265,456000
+2491,NCI-H1792,Lenalidomide (hemihydrate),IMS,266,458000
+1754,Hs 766T,Pyridoxine (hydrochloride),IMS,266,458000
+2847,NCI-H460,Cysteamine (hydrochloride),IMS,266,458000
+3798,SW1417,Gallic acid (hydrate),IMS,266,458000
+1345,HOP62,Demeclocycline,IMS,266,458000
+3141,RKO,Gemfibrozil,IMS,266,458000
+4025,SW480,Selinexor ,IMS,267,460000
+86,A-172,Tolcapone,IMS,267,460000
+2482,NCI-H1792,Gallic acid (hydrate),IMS,267,460000
+1360,HOP62,Isocorydine,IMS,268,461000
+1321,HOP62,Adenine,IMS,268,461000
+1315,HEC-1-A,Vinblastine (sulfate),IMS,269,462000
+1716,Hs 766T,Clonidine (hydrochloride),IMS,269,462000
+3200,RPMI-7951,Adagrasib,IMS,270,465000
+286,A549,Adagrasib,IMS,270,465000
+1749,Hs 766T,Palmatine (chloride),IMS,270,465000
+2228,LoVo,Rapamycin,IMS,270,465000
+144,A-427,Lumateperone (tosylate),IMS,270,465000
+27,A-172,Cysteamine (hydrochloride),IMS,271,466000
+2843,NCI-H460,Ciclopirox,IMS,271,466000
+2279,MIA PaCa-2,Ciclopirox,IMS,271,466000
+2042,LOX-IMVI,Resveratrol,IMS,272,467000
+2455,NCI-H1792,Anethole trithione,IMS,273,468000
+2618,NCI-H2030,Sulfisoxazole,IMS,273,468000
+3184,RKO,Terfenadine,IMS,273,468000
+1048,H4,Baicalin,IMS,274,469000
+2950,PANC-1,Fusidic acid,IMS,274,469000
+935,CFPAC-1,Trifluridine,IMS,274,469000
+266,A498,Sinomenine,IMS,274,469000
+2535,NCI-H1792,Tucidinostat,IMS,275,470000
+204,A498,Berbamine,IMS,275,470000
+1654,HepG2/C3A,Olanzapine,IMS,275,470000
+576,BT-474,Artesunate,IMS,276,472000
+622,BT-474,Pasireotide (acetate),IMS,276,472000
+2670,NCI-H23,Gallic acid (hydrate),IMS,276,472000
+4059,hTERT-HPNE,Berberine (chloride hydrate),IMS,276,472000
+349,A549,Relugolix,IMS,276,472000
+674,C-33 A,Berbamine,IMS,277,475000
+3808,SW1417,Lidocaine (hydrochloride),IMS,277,475000
+3711,SW 900,L-Thyroxine (sodium salt pentahydrate),IMS,277,475000
+2290,MIA PaCa-2,Folic acid,IMS,277,475000
+2179,LoVo,Berberine (chloride hydrate),IMS,277,475000
+3718,SW 900,Megestrol,IMS,277,475000
+2550,NCI-H2030,Artesunate,IMS,278,477000
+62,A-172,Pyridoxine (hydrochloride),IMS,278,477000
+1302,HEC-1-A,Sulfisoxazole,IMS,278,477000
+4112,hTERT-HPNE,Riluzole hydrochloride,IMS,278,477000
+2568,NCI-H2030,Diammonium Glycyrrhizinate,IMS,278,477000
+2414,NCI-H1573,Radotinib,IMS,278,477000
+1603,HepG2/C3A,Adenine,IMS,279,478000
+2662,NCI-H23,Diammonium Glycyrrhizinate,IMS,279,478000
+2633,NCI-H23,18β-Glycyrrhetinic acid,IMS,280,481000
+3574,SNU-423,8-Hydroxyquinoline,IMS,280,481000
+907,CFPAC-1,Pyridoxine,IMS,280,481000
+4094,hTERT-HPNE,Megestrol,IMS,280,481000
+4006,SW480,Pasireotide (acetate),IMS,281,482000
+2229,LoVo,Relugolix,IMS,281,482000
+1071,H4,Gallic acid,IMS,281,482000
+28,A-172,Darinaparsin,IMS,282,485000
+2,A-172,8-Hydroxyquinoline,IMS,282,485000
+1056,H4,Chlorhexidine (diacetate),IMS,282,485000
+1758,Hs 766T,Rapamycin,IMS,282,485000
+3260,RPMI-7951,Radotinib,IMS,283,486000
+871,CFPAC-1,Clotrimazole,IMS,283,486000
+3233,RPMI-7951,Gallic acid,IMS,284,487000
+1892,KATO III,Artesunate,IMS,284,487000
+1637,HepG2/C3A,Gemfibrozil,IMS,284,487000
+3684,SW 900,Bergenin,IMS,285,488000
+981,COLO 205,Hexylresorcinol,IMS,285,488000
+2437,NCI-H1573,Triamcinolone,IMS,286,493000
+2373,NCI-H1573,Ciclopirox,IMS,286,493000
+4123,hTERT-HPNE,Temsirolimus,IMS,286,493000
+2337,MIA PaCa-2,Temsirolimus,IMS,286,493000
+2312,MIA PaCa-2,Olanzapine,IMS,286,493000
+2004,LOX-IMVI,Diammonium Glycyrrhizinate,IMS,286,493000
+1907,KATO III,Cysteamine (hydrochloride),IMS,286,493000
+1770,Hs 766T,Sinomenine,IMS,286,493000
+631,BT-474,Relugolix,IMS,286,493000
+534,AsPC-1,Radotinib,IMS,286,493000
+156,A-427,Pyridoxine (hydrochloride),IMS,286,493000
+2746,NCI-H2347,Busulfan,IMS,286,493000
+2629,NCI-H2030,Tucidinostat,IMS,286,493000
+14,A-172,Baicalin,IMS,287,495000
+70,A-172,Riluzole hydrochloride,IMS,287,495000
+3254,RPMI-7951,Pasireotide (acetate),IMS,287,495000
+958,COLO 205,Bergenin,IMS,288,496000
+1624,HepG2/C3A,Cloxacillin (sodium),IMS,288,496000
+371,A549,Trifluridine,IMS,289,498000
+994,COLO 205,Neratinib (maleate),IMS,289,498000
+2561,NCI-H2030,Ciclopirox,IMS,289,498000
+4015,SW480,Relugolix,IMS,289,498000
+117,A-427,Ciclopirox,IMS,289,498000
+1625,HepG2/C3A,Cysteamine (hydrochloride),IMS,290,500000
+1285,HEC-1-A,Quinestrol,IMS,290,500000
+3786,SW1417,Cloxacillin (sodium),IMS,290,500000
+3690,SW 900,Clonidine (hydrochloride),IMS,290,500000
+2607,NCI-H2030,Retinoic acid,IMS,290,500000
+2522,NCI-H1792,Sinomenine,IMS,290,500000
