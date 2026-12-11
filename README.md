@@ -28,7 +28,7 @@ Final plots (PNG/PDF): [Figure S1](figure_S1/output/) · [Figure 2](figure_2_S4_
 
 ## Figure 3 and S16–S21
 
-[T-cell pipeline](figure_3_S16_S21/README.md): full analysis code in nine stages, plus a fast renderer that writes only Figure 3 and S16–S21 from compact saved plotting data.
+[T-cell pipeline](figure_3_S16_S21/README.md): full analysis code in nine stages, plus a fast renderer that writes Figure 3 panels B–E, the consolidated S16 (replacing S16–S20), and the scVI S21 from compact saved plotting data.
 
 The package has four folders: `analysis/`, `data/`, `final/`, and `scripts/`. Numbered analysis filenames preserve the nine-stage order described in the [T-cell README](figure_3_S16_S21/README.md).
 

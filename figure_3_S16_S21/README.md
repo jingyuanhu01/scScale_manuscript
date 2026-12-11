@@ -7,7 +7,7 @@ python -m pip install -r figure_3_S16_S21/requirements.txt
 python figure_3_S16_S21/scripts/render.py
 ```
 
-The output is `final/Figure3B.pdf` through `Figure3E.pdf` and `final/FigureS16.pdf` through `FigureS21.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16-S20`, or `--figure S21` to render a subset.
+The output is `final/Figure3B.pdf` through `Figure3E.pdf` and the consolidated `final/FigureS16.pdf` and scVI `final/FigureS21.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16`, or `--figure S21` to render a subset.
 
 Figure 3 panels B–E are exported separately for assembly with your manual panel A. The final rank-one pseudotime fit is used in panel B; the main network uses the saved 0.20 edge threshold. S21 preserves its separate 0.25 decoded-network threshold.
 
@@ -17,7 +17,7 @@ Figure 3 panels B–E are exported separately for assembly with your manual pane
 figure_3_S16_S21/
   analysis/       Full analysis scripts and configuration; numbered 01–09
   data/           Compact saved plotting tables; same stage prefixes
-  final/          Figure3B–E.pdf and FigureS16–S21.pdf
+  final/          Figure3B–E.pdf, FigureS16.pdf, FigureS21.pdf
   scripts/        Rendering, export, restoration, and validation utilities
 ```
 
@@ -52,3 +52,9 @@ python figure_3_S16_S21/scripts/verify.py
 [ANALYSIS_SOURCES.tsv](ANALYSIS_SOURCES.tsv) records source paths, hashes and the small final-output changes. [PLOT_DATA.json](PLOT_DATA.json) records the source hashes and the 36 retained plotting tables. [render_receipt.json](render_receipt.json) gives the measured PDF-only rendering time; [validation.json](validation.json) gives package and figure checks. The full raw-data analyses were not rerun during minimization.
 
 Only final PDFs are stored. Raw counts, intermediate matrices, model checkpoints, training exports, review plots, and duplicate PNGs remain outside the upload package. The previous larger bundle is archived outside the repository.
+
+## Consolidated task-metric figure
+
+Figure S16 now replaces the former Figures S16–S20: five task rows and four metrics per row (20 panels). The scVI figure keeps its existing S21 label pending manuscript-wide renumbering. All 56 metrics remain in the source tables; `scripts/plot_metrics.py` records the displayed selection.
+
+**Suggested caption.** Relationship between global RNA information and downstream task performance. Rows show clustering (A–D), cell-type separation (E–H), differential expression (I–L), trajectory (M–P), and coexpression-network preservation (Q–T). Each point is a saved depth-level summary; lines connect increasing sequencing depths. The horizontal axis is global RNA information divided by its value at the highest depth in the matching design. Vertical axes retain original metric units and use panel-specific ranges. Annotations report Pearson correlation between the displayed x and y values across depths, not independent biological replicates. NRMSE is lower-is-better and therefore has a negative correlation. Panels A, B, D, M–R use the current 12-depth design; the other panels use the earlier 14-depth design. Selection emphasizes complementary task properties rather than correlation strength. No analyses were rerun.

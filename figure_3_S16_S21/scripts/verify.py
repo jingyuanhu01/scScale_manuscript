@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check compact plot data, retained analysis source, and the ten final PDFs."""
+"""Check compact plot data, retained analysis source, and the six final PDFs."""
 import ast,csv,hashlib,json,re,sys
 from pathlib import Path
 import numpy as np
@@ -39,7 +39,7 @@ def main():
  q=read('02','05_pseudotime_parameters.csv').set_index('parameter').estimate
  c=read('02','05_pseudotime_curve.csv');points=read('02','05_pseudotime_mi_points.csv')
  ratio=float(q.I_infinity/np.interp(points.U.max(),c.U,c.I_fitted));assert 1.18<ratio<1.20
- expected={f'Figure3{panel}.pdf' for panel in 'BCDE'}|{f'FigureS{i}.pdf' for i in range(16,22)}
+ expected={f'Figure3{panel}.pdf' for panel in 'BCDE'}|{'FigureS16.pdf','FigureS21.pdf'}
  actual={p.name for p in (root/'final').iterdir() if p.is_file()}
  assert actual==expected,(actual,expected)
  for name in expected:assert (root/'final'/name).read_bytes().startswith(b'%PDF-')

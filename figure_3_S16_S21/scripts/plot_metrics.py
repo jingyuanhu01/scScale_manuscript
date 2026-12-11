@@ -1,30 +1,46 @@
-"""Render only the five final task-metric figures."""
-import math, textwrap
+"""Render the 20 selected metrics as one five-by-four supplementary figure."""
 from plot_style import *
 
+# Selection reflects complementary task properties, not correlation strength.
+SELECTION = [
+ ('Clustering', ['01_02','01_04','01_08','01_01'],
+  ['Adjusted Rand index','Cell-type purity','kNN balanced accuracy','Representation information']),
+ ('Cell-type separation', ['02_02','02_07','02_11','02_12'],
+  ['TCM–TEMRA AUROC','TCM–TEM AUROC','TN–TCM AUROC','TEM–TEMRA AUROC']),
+ ('Differential expression', ['03_02','03_04','03_05','03_06'],
+  ['Marker-effect Pearson r','Marker average precision','Direction agreement','Top-50 marker recall']),
+ ('Trajectory', ['04_02','04_03','04_04','04_01'],
+  ['DPT Spearman ρ','DPT concordance index','DPT NRMSE ↓','Representation information']),
+ ('Coexpression network', ['05_02','05_04','05_09','05_10'],
+  ['All-edge Spearman ρ','Top-edge overlap','Intramodular connectivity r','Module preservation Zsummary']),
+]
+
 def main(out,png=False):
-    cards=read('08','05_all_metric_pearson_cards.csv').sort_values(['task_order','card_order'])
+    cards=read('08','05_all_metric_pearson_cards.csv').set_index('metric_id')
     series=read('08','05_all_metric_depth_series.csv.gz')
-    names=['Clustering','Cell-type separation','Differential expression','Trajectory','Coexpression networks']
-    slugs=['clustering','cell_type_separation','differential_expression','trajectory','coexpression_networks']
-    manifest=[]
-    for k,(task,group) in enumerate(cards.groupby('task',sort=False)):
-     rows=math.ceil(len(group)/4)
-     fig,axes=plt.subplots(rows,4,figsize=(16,rows*3.5+1.0),squeeze=False)
-     for i,card in enumerate(group.itertuples(index=False)):
-      ax=axes.flat[i]; d=series[series.metric_id==card.metric_id].sort_values('umi_level')
-      for col,color,marker,ls,label in [('global_rna_information','#B2182B','o','-','Global RNA information'),('metric_value_oriented','#263238','s','--','Task metric')]:
-       y=d[col].to_numpy(); y=(y-y.min())/np.ptp(y)
-       ax.plot(d.umi_level,y,color=color,marker=marker,ls=ls,lw=1.6,ms=3.5,mfc='white' if marker=='s' else color,mew=.7)
-      ax.set_title('\n'.join(textwrap.wrap(card.metric_full_name,32))+f'\nPearson r = {card.pearson_r:.2f}',fontsize=10.5,pad=7)
-      ax.text(-.16,1.22,chr(97+i),transform=ax.transAxes,fontweight='bold',fontsize=12)
-      ax.set(xlim=(0,460),ylim=(-.04,1.04),xticks=[0,100,200,300,400],yticks=[0,.5,1],xlabel='Median UMI/cell',ylabel='Normalized value')
-      ax.tick_params(labelsize=9); ax.grid(axis='y',color='#D9D9D9',lw=.6,alpha=.8)
-      ax.spines[['top','right']].set_visible(False)
-     for ax in list(axes.flat)[len(group):]: ax.axis('off')
-     fig.suptitle(names[k],fontsize=16,y=.985)
-     fig.legend(handles=[Line2D([0],[0],color='#B2182B',marker='o',lw=1.6,label='Global RNA information'),Line2D([0],[0],color='#263238',marker='s',mfc='white',ls='--',lw=1.6,label='Task metric')],loc='upper center',bbox_to_anchor=(.5,.95),ncol=2,frameon=False)
-     fig.subplots_adjust(left=.06,right=.985,bottom=.065,top=1-1.85/(rows*3.5+1),wspace=.36,hspace=.85)
-     stem=f'{k+1:02d}_{slugs[k]}_4col'
-     save(fig,out,f'FigureS{k+16}',png)
-     manifest.append(dict(task=task,title=names[k],panels=len(group),columns=4,rows=rows,file=stem,metric_ids=group.metric_id.tolist()))
+    fig,axes=plt.subplots(5,4,figsize=(12,13.5),sharex=True)
+    colors=['#2864A8','#17869E','#B85C43','#7D62A3','#568044']
+    for row,(task,ids,titles) in enumerate(SELECTION):
+        for col,(metric_id,title) in enumerate(zip(ids,titles)):
+            ax=axes[row,col]
+            d=series[series.metric_id==metric_id].sort_values('umi_level')
+            assert len(d)==int(cards.loc[metric_id,'n_depths'])
+            x=d.global_rna_information.to_numpy();x=x/x[-1]
+            y=d.metric_value.to_numpy()
+            ax.plot(x,y,color=colors[row],marker='o',ms=3.8,lw=1.25,mfc='white',mew=.9)
+            correlation=float(np.corrcoef(x,y)[0,1])
+            ax.text(.97,.88 if metric_id=='04_04' else .07,f'$r = {correlation:.2f}$',ha='right',transform=ax.transAxes,fontsize=9,
+                    bbox=dict(facecolor='white',edgecolor='none',alpha=.85,pad=1.5))
+            ax.set_title(title,loc='left',fontsize=10,pad=9)
+            ax.text(-.14,1.08,chr(65+row*4+col),transform=ax.transAxes,fontweight='bold',fontsize=11)
+            ax.set_xlim(0,1.03);ax.set_xticks([0,.25,.5,.75,1],['0','.25','.5','.75','1'])
+            ax.tick_params(labelsize=8,length=3)
+            ax.grid(axis='y',color='#E5E7EB',lw=.6)
+            ax.yaxis.set_major_locator(matplotlib.ticker.MaxNLocator(4))
+            ax.margins(y=.16)
+    fig.subplots_adjust(left=.08,right=.985,bottom=.07,top=.94,wspace=.34,hspace=.85)
+    for row,(task,_,_) in enumerate(SELECTION):
+        pos=axes[row,0].get_position()
+        fig.text(.06,pos.y1+.037,task,color=colors[row],fontsize=12,fontweight='bold')
+    fig.supxlabel(r'Global RNA information / full-depth information ($I/I^*$)',y=.025,fontsize=12)
+    save(fig,Path(out),'FigureS16',png)
