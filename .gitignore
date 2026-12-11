@@ -16,7 +16,15 @@ figure_2_S4_S15/04_fit_models/results/
 figure_2_S4_S15/04_fit_models/supplementary/results/
 figure_2_S4_S15/05_generate_plots/plot_data/
 figure_2_S4_S15/05_generate_plots/*session.txt
-figure_2_S4_S15/output/
+figure_2_S4_S15/output/*
+!figure_2_S4_S15/output/Figure2/
+!figure_2_S4_S15/output/Supplementary/
+figure_2_S4_S15/output/Figure2/*
+figure_2_S4_S15/output/Supplementary/*
+!figure_2_S4_S15/output/Figure2/*.png
+!figure_2_S4_S15/output/Figure2/*.pdf
+!figure_2_S4_S15/output/Supplementary/*.png
+!figure_2_S4_S15/output/Supplementary/*.pdf
 figure_2_S4_S15/validation/latest.json
 
 figure_2_S4_S15/upstream_work/
