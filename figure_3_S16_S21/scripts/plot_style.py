@@ -32,11 +32,14 @@ def cell_legend(ax,fontsize=7):
  for i,label in enumerate(TYPES):
   for k in range(4):ax.scatter(.08+k*.18,.80-i*.15,s=15,color=COLORS[label][k],transform=ax.transAxes)
   ax.text(.8,.80-i*.15,label,va='center',fontsize=fontsize,transform=ax.transAxes)
-def network(ax,nodes,edges,size=12):
+def network(ax,nodes,edges,size=12,opacity_cutoff=None):
  xy=nodes.set_index('gene')[['network_x','network_y']]
  for positive,color,width,alpha in [(True,'#2e8b57',.55,.22),(False,'#d1495b',.65,.35)]:
   e=edges[(edges.correlation>=0)==positive]
   segments=np.stack([xy.loc[e.source_gene].to_numpy(),xy.loc[e.target_gene].to_numpy()],axis=1) if len(e) else []
+  if opacity_cutoff is not None and len(e):
+   # One absolute-correlation mapping, shared by every depth and both signs.
+   alpha=.15+.70*np.clip((e.correlation.abs().to_numpy()-opacity_cutoff)/(1-opacity_cutoff),0,1)
   ax.add_collection(LineCollection(segments,colors=color,linewidths=width,alpha=alpha))
  for module in sorted(PALETTE):
   p=nodes[nodes.module==module];ax.scatter(p.network_x,p.network_y,s=size,color=PALETTE[module],edgecolor='white',lw=.25,alpha=.94,zorder=3)

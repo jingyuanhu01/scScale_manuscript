@@ -972,5 +972,23 @@
       "depth_index": 12,
       "value": 0.2157
     }
-  ]
+  ],
+  "network_visualization": {
+    "full_depth_fraction": 0.1,
+    "absolute_correlation_cutoff": 0.5709657565298056,
+    "possible_pairs": 4656,
+    "retained_edges": {
+      "0.15": 770,
+      "0.5": 540,
+      "0.8": 467,
+      "1.0": 466
+    },
+    "opacity": "0.15 + 0.70 * clip((abs(r)-cutoff)/(1-cutoff), 0, 1)",
+    "sign_colors": {
+      "positive": "green",
+      "negative": "red"
+    },
+    "recovery_metric_unchanged": true,
+    "recovery_table_sha256": "f865fbb7fcb1d303fab4138c3366e6eaf32278fd6f7b5109ecb0c2731f708637"
+  }
 }
