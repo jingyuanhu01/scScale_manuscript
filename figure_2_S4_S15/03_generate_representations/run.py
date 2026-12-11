@@ -29,4 +29,8 @@ else:
 if a.overwrite:
     if a.dataset=='combat-fixed-batch':p.error('The archived Figure 2F exporter overwrites its specified prefix; omit --overwrite.')
     command+=['--overwrite']
+# Preserve overrides from the manuscript launchers, not just parser defaults.
+launch_batch_sizes={'cellplm':32,'nicheformer':32,'state':64,'scprint2':16,'transcriptformer':32}
+if a.method in launch_batch_sizes and not any(x=='--batch-size' or x.startswith('--batch-size=') for x in extra):
+    command+=['--batch-size',launch_batch_sizes[a.method]]
 invoke(command+extra,root,a.dry_run)

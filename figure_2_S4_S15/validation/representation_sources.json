@@ -1,0 +1,19 @@
+{
+  "scope": "DOGMA and COMBAT representation code only",
+  "saved_metadata_files": 60,
+  "saved_representation_records": 4680,
+  "methods_per_dataset": 30,
+  "original_launchers_syntax_checked": 13,
+  "encoders_rerun": false,
+  "default_launcher_batch_sizes": {
+    "cellplm": 32,
+    "nicheformer": 32,
+    "state": 64,
+    "scprint2": 16,
+    "transcriptformer": 32
+  },
+  "launcher_defaults_dry_run_checks": 10,
+  "explicit_override_checks": 2,
+  "all_method_index_links_resolve": true,
+  "shared_runner_hashes_match_saved_metadata": 6
+}

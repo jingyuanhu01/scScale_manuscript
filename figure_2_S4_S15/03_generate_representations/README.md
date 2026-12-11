@@ -1,5 +1,7 @@
 # 03 — Generate representations
 
+[All 30 methods: source code and recorded parameters](METHODS.md).
+
 The original preprocessing and encoder runners for all 30 manuscript methods are included under [upstream_sources](../upstream_sources/). Run one method/view at a time in the appropriate software environment:
 
 ```sh
@@ -10,7 +12,7 @@ python figure_2_S4_S15/03_generate_representations/run.py combat \
   --python /path/to/scgpt-environment/bin/python
 ```
 
-DOGMA indices are 0–45; COMBAT indices are 0–109. Use `--dry-run` to inspect dispatch without loading a model. Extra arguments such as `--batch-size` are forwarded to the original runner. GPU methods need an allocated CUDA GPU; this entry point does not submit jobs or reserve hardware.
+DOGMA indices are 0–45; COMBAT indices are 0–109. Use `--dry-run` to inspect dispatch without loading a model. Original launcher batch sizes are applied automatically; explicit extra arguments such as `--batch-size` override them. GPU methods need an allocated CUDA GPU; this entry point does not submit jobs or reserve hardware.
 
 Outputs are method-specific `.npz` files containing representations, cell IDs and metadata under the workspace's original experiment directories. Preprocessing and training parameters remain in the original source files. scGPT, Geneformer and scimilarity retain their original implementations; the other methods use the shared 30-method runner/adapters.
 
