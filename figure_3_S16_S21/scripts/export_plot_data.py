@@ -11,7 +11,7 @@ from sklearn.cluster import KMeans
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--source-root',type=Path,required=True)
 args=parser.parse_args()
-R=args.source_root.resolve(); HERE=Path(__file__).resolve().parent
+R=args.source_root.resolve(); HERE=Path(__file__).resolve().parent.parent
 A=R/'jingyuan/figure3_final_audit'; N=A/'01_information_scaling'; G=A/'02_mi_level_task_grid'; M=A/'03_metric_relationship'; V=R/'jingyuan/figure3_scvi'; P=R/'jingyuan/tcell_pathway_pilot'
 FRACTIONS=(.15,.5,.8,1.);SEED=20260819
 sources={}; exports={}

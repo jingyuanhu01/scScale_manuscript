@@ -25,7 +25,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--destination', type=Path, required=True, help='New directory; must not already exist')
     args = parser.parse_args()
-    package = Path(__file__).resolve().parent
+    package = Path(__file__).resolve().parent.parent
     target = args.destination.expanduser().resolve()
     if target.exists() or target == package or package in target.parents:
         parser.error('Use a new directory outside this package; existing destinations are never overwritten')

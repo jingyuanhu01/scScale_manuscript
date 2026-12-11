@@ -13,7 +13,7 @@ The original analysis layout expects:
 - Full pseudobulk counts under `jingyuan/tcell_pathway_pilot/work/`, and the original Hallmark gene-set file at the path in its configs.
 - scVI inputs, trained models and per-model outputs under `jingyuan/figure3_scvi/` for a full companion rerun.
 
-These inputs and their large intermediate results are not bundled. `prepare_analysis.py` restores source files and configs only; it does not supply missing scientific inputs or constitute a new end-to-end orchestration layer. The original shared preparation sources and retained source paths make the data contracts inspectable. Keep the distinct main-panel, 16h separation, balanced-network and full-cohort pseudobulk cohorts separate.
+These inputs and their large intermediate results are not bundled. `scripts/prepare_analysis.py` restores source files and configs only; it does not supply missing scientific inputs or constitute a new end-to-end orchestration layer. The original shared preparation sources and retained source paths make the data contracts inspectable. Keep the distinct main-panel, 16h separation, balanced-network and full-cohort pseudobulk cohorts separate.
 
 The analysis order is: download/prepare, molecular views, native clustering/trajectory/network representations, scaling fits, snapshots and task metrics, DEG/pathway analysis, then scVI companion. Stage numbers organize methods rather than imposing an independent linear execution order. A full rerun needs Python scientific packages (including scanpy, scikit-learn and scvi-tools), R/scScale, edgeR, limma, fgsea, WGCNA and the original trajectory dependencies. The three packages in `requirements.txt` cover the fast renderer only.
 

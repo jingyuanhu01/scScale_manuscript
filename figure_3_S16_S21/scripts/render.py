@@ -5,10 +5,10 @@ from pathlib import Path
 
 def main():
  p=argparse.ArgumentParser(description=__doc__)
- p.add_argument('--output-dir',type=Path,default=Path(__file__).resolve().parent/'final')
+ p.add_argument('--output-dir',type=Path,default=Path(__file__).resolve().parent.parent/'final')
  p.add_argument('--png',action='store_true',help='Also write optional PNG review copies')
  p.add_argument('--figure',choices=['all','3','S16-S20','S21'],default='all')
- a=p.parse_args();root=Path(__file__).resolve().parent
+ a=p.parse_args();root=Path(__file__).resolve().parent.parent
  manifest=json.loads((root/'PLOT_DATA.json').read_text())
  for name,record in manifest['exports'].items():
   if hashlib.sha256((root/name).read_bytes()).hexdigest()!=record['sha256']:raise ValueError('Plot data changed: '+name)

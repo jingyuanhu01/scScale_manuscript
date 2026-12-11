@@ -4,7 +4,7 @@ Generate **only the final panels and supplementary figures** from compact saved 
 
 ```sh
 python -m pip install -r figure_3_S16_S21/requirements.txt
-python figure_3_S16_S21/render.py
+python figure_3_S16_S21/scripts/render.py
 ```
 
 The output is `final/Figure3B.pdf` through `Figure3E.pdf` and `final/FigureS16.pdf` through `FigureS21.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16-S20`, or `--figure S21` to render a subset.
@@ -18,8 +18,7 @@ figure_3_S16_S21/
   analysis/       Full analysis scripts and configuration; numbered 01–09
   data/           Compact saved plotting tables; same stage prefixes
   final/          Figure3B–E.pdf and FigureS16–S21.pdf
-  render.py       Render final figures from saved data
-  plot_*.py       Shared plotting code
+  scripts/        Rendering, export, restoration, and validation utilities
 ```
 
 ## Analysis order
@@ -39,15 +38,15 @@ All retained full-analysis code is in `analysis/`, with its stage number at the 
 The original scripts have historical paths and prerequisites. To inspect or adapt them in their original layout, use a **new** destination:
 
 ```sh
-python figure_3_S16_S21/prepare_analysis.py --destination /path/to/new/tcell_analysis
+python figure_3_S16_S21/scripts/prepare_analysis.py --destination /path/to/new/tcell_analysis
 ```
 
-This only copies code/configuration files and rewrites the historical root paths. It does not run code, download raw inputs, install environments, or submit jobs. Follow [DATA.md](DATA.md) for the omitted inputs and analysis order. After completing analyses in that layout, `export_plot_data.py --source-root /path/to/tcell_analysis` refreshes the compact plotting inputs; it is not part of normal figure rendering.
+This only copies code/configuration files and rewrites the historical root paths. It does not run code, download raw inputs, install environments, or submit jobs. Follow [DATA.md](DATA.md) for the omitted inputs and analysis order. After completing analyses in that layout, `scripts/export_plot_data.py --source-root /path/to/tcell_analysis` refreshes the compact plotting inputs; it is not part of normal figure rendering.
 
 ## Checks and provenance
 
 ```sh
-python figure_3_S16_S21/verify.py
+python figure_3_S16_S21/scripts/verify.py
 ```
 
 [ANALYSIS_SOURCES.tsv](ANALYSIS_SOURCES.tsv) records source paths, hashes and the small final-output changes. [PLOT_DATA.json](PLOT_DATA.json) records the source hashes and the 36 retained plotting tables. [render_receipt.json](render_receipt.json) gives the measured PDF-only rendering time; [validation.json](validation.json) gives package and figure checks. The full raw-data analyses were not rerun during minimization.

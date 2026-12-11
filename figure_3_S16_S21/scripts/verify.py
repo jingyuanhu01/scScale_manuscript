@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 def main():
- root=Path(__file__).resolve().parent;errors=[]
+ root=Path(__file__).resolve().parent.parent;errors=[]
  rows=list(csv.DictReader((root/'ANALYSIS_SOURCES.tsv').open(),delimiter='\t'))
  meta=json.loads((root/'PLOT_DATA.json').read_text())
  for row in rows:

@@ -30,11 +30,11 @@ Final plots (PNG/PDF): [Figure S1](figure_S1/output/) · [Figure 2](figure_2_S4_
 
 [T-cell pipeline](figure_3_S16_S21/README.md): full analysis code in nine stages, plus a fast renderer that writes only Figure 3 and S16–S21 from compact saved plotting data.
 
-The package has three folders: `analysis/`, `data/`, and `final/`. Numbered analysis filenames preserve the nine-stage order described in the [T-cell README](figure_3_S16_S21/README.md).
+The package has four folders: `analysis/`, `data/`, `final/`, and `scripts/`. Numbered analysis filenames preserve the nine-stage order described in the [T-cell README](figure_3_S16_S21/README.md).
 
 ```sh
-python figure_3_S16_S21/render.py
-python figure_3_S16_S21/verify.py
+python figure_3_S16_S21/scripts/render.py
+python figure_3_S16_S21/scripts/verify.py
 ```
 
 [Final figures](figure_3_S16_S21/final/) · [Measured rendering time](figure_3_S16_S21/render_receipt.json)

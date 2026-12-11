@@ -7,7 +7,7 @@ from matplotlib.collections import LineCollection
 from matplotlib.lines import Line2D
 import numpy as np
 import pandas as pd
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parent.parent
 FRACTIONS=(.15,.5,.8,1.)
 SEED=20260819
 TYPES=('TN','TCM','TEM','TEMRA','nTreg')
