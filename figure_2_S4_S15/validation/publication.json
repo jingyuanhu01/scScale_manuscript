@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "fits": 473,
+  "maximum_absolute_difference": {
+    "r_squared": 0.0,
+    "rmse": 0.0
+  },
+  "figure2_files": 16,
+  "supplementary_files": 24,
+  "representations_rerun": false,
+  "scscale_version": "0.1.1",
+  "scscale_commit": "3313be47e0b805bd676155af42db2b737798a5b3",
+  "R_CMD_check": "Status: OK",
+  "png_comparison": [
+    {
+      "file": "Figure2/Figure2_B_PCA_ADT.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Figure2/Figure2_C_UMI.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Figure2/Figure2_D_PCA_ADT.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Figure2/Figure2_E_cell_number.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Figure2/Figure2_F_fixed_batch_cell_number.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Figure2/Figure2_G_batch_number.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Figure2/Figure2_H_R2_heatmap.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Figure2/Figure2_H_legend.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S10.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S11.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S12.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S13.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S14.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S15.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S4.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S5.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S6.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S7.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S8.png",
+      "pixel_identical": true
+    },
+    {
+      "file": "Supplementary/Figure_S9.png",
+      "pixel_identical": true
+    }
+  ],
+  "S1_maximum_numeric_differences": {
+    "calibration_fits.csv": 0.0,
+    "fit_summary.csv": 0.0
+  }
+}

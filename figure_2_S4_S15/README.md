@@ -1,0 +1,38 @@
+# Figure 2 and S4–S15
+
+Run from the repository root:
+
+```sh
+Rscript figure_2_S4_S15/04_fit_models/run.R
+python figure_2_S4_S15/05_generate_plots/run.py
+```
+
+The bundled score inputs are sufficient: no raw-data download, representation training, GPU, or lab filesystem is needed. Fitting uses R/scScale; plotting uses Python and R/ggplot2.
+
+| Step | Procedure | This reproduction |
+|---|---|---|
+| 01 | Download data and install software | Install the pinned scScale version and plotting dependencies |
+| 02 | Downsample and generate replicates | Reuse the included observations |
+| 03 | Generate representations | Reuse scores from the saved representations |
+| 04 | Fit models | Run `04_fit_models/run.R` |
+| 05 | Generate plots | Run `05_generate_plots/run.py` |
+
+Steps 02–03 document the historical upstream stages; they are not raw-data or representation-generation runners. Raw data, embeddings and checkpoints are deliberately not bundled.
+
+## Models
+
+UMI and cell number are fitted independently. Batch laws use scores calculated after participant-wise centering of the native RNA representations; ADT normalization is unchanged. Figure 2F retains the original fixed-batch cell-number observations.
+
+S4–S12 reuse the Figure 2 fits. S13–S15 vary scoring dimension: PCA, scGPT, Geneformer and Autoencoder use 5/10/20/30/50; scVI uses 5/10. UMI/cell target ranks remain fixed; S15 varies RNA and ADT ranks together. No joint fit is used.
+
+## Outputs
+
+- `output/Figure2/`: plots B–H plus the separate H legend; 8 PNG/PDF pairs.
+- `output/Supplementary/`: S4–S15; 12 PNG/PDF pairs.
+- `04_fit_models/results/` and `04_fit_models/supplementary/results/`: fitted models, coefficients and diagnostics.
+
+Step 05 verifies input checksums, 473 fitted-score comparisons, convergence, and the output inventory. It writes `validation/latest.json`. Figure 2A is a manually assembled schematic and is not generated here. Other manuscript figures retain their original pipelines.
+
+Points/error bars show means ± SD. UMI/cell plots mark the largest observed resource value and dash the upper extrapolation. Cell plots begin at 100 cells (Figure 2F: 500). Some Autoencoder UMI asymptotes reach the configured ceiling, and Diffusion maps can predict negative values below the measured cell range; these are limitations of extrapolation, not modified observations. Parameter-identifiability diagnostics are retained.
+
+Tested with R 4.4.3, ggplot2 4.0.3, and the Python versions in `../requirements.txt`. The exact scScale commit is recorded in `scscale-version.txt`.

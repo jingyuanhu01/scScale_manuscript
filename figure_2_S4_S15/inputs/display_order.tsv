@@ -1,0 +1,31 @@
+method	label	display_class	featured
+pca	PCA	Linear / statistical	TRUE
+factor_analysis	Factor analysis	Linear / statistical	FALSE
+ica	ICA	Linear / statistical	FALSE
+nmf	NMF	Linear / statistical	FALSE
+glmpca	GLM-PCA	Linear / statistical	FALSE
+umap	UMAP	Manifold learning	TRUE
+tsne	t-SNE	Manifold learning	FALSE
+phate	PHATE	Manifold learning	FALSE
+diffusion_maps	Diffusion maps	Manifold learning	FALSE
+spectral_embedding	Spectral embedding	Manifold learning	FALSE
+autoencoder	Autoencoder	Neural networks	FALSE
+scvi	scVI	Neural networks	TRUE
+ldvae	LDVAE	Neural networks	FALSE
+dca	DCA	Neural networks	FALSE
+scdha	scDHA	Neural networks	FALSE
+scscope	scScope	Neural networks	FALSE
+saucie	SAUCIE	Neural networks	FALSE
+simclr	SimCLR	Neural networks	FALSE
+graph_sc	GraphSC	Neural networks	FALSE
+concerto	Concerto	Neural networks	FALSE
+scgpt	scGPT	Foundation models	TRUE
+geneformer	Geneformer	Foundation models	TRUE
+scimilarity	scimilarity	Foundation models	FALSE
+uce	UCE	Foundation models	FALSE
+scfoundation	scFoundation	Foundation models	FALSE
+cellplm	CellPLM	Foundation models	FALSE
+nicheformer	Nicheformer	Foundation models	FALSE
+state	STATE	Foundation models	FALSE
+scprint2	scPrint	Foundation models	FALSE
+transcriptformer	TranscriptFormer	Foundation models	FALSE
