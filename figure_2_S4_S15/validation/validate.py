@@ -32,6 +32,6 @@ names=['Figure2_B_PCA_ADT','Figure2_C_UMI','Figure2_D_PCA_ADT','Figure2_E_cell_n
 expected_names={f'{name}.{ext}' for name in names for ext in ['png','pdf']}
 actual_names={f.name for f in (w/'output/Figure2').iterdir() if f.suffix in ['.png','.pdf']}
 assert actual_names==expected_names,(actual_names,expected_names)
-assert {f.name for f in (w/'output/Supplementary').iterdir() if f.suffix in ['.png','.pdf']}=={f'Figure_S{i}.{ext}' for i in range(4,16) for ext in ['png','pdf']}
+assert {f.name for f in (w/'output/Supplementary').iterdir() if f.suffix in ['.png','.pdf']}=={f'{name}.{ext}' for name in pd.read_csv(w/'05_generate_plots/supplementary_filenames.tsv',sep='\t').basename for ext in ['png','pdf']}
 result=dict(status='passed',fits=473,maximum_absolute_difference=errors,figure2_files=16,supplementary_files=24,representations_rerun=False)
 (w/'validation/latest.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))

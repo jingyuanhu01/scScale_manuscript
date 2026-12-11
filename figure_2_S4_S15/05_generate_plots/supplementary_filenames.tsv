@@ -1,0 +1,13 @@
+figure	basename
+4	linear_umi
+5	manifold_umi
+6	neural_networks_umi
+7	foundation_models_umi
+8	linear_cell
+9	manifold_cell
+10	neural_networks_cell
+11	foundation_models_cell
+12	batch_scaling
+13	scoring_dimension_umi
+14	scoring_dimension_cell
+15	scoring_dimension_batch

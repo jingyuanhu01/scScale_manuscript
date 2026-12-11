@@ -2,6 +2,8 @@
 # Step 05: S4–S15, reusing finalized Figure 2 and independent sensitivity models.
 suppressPackageStartupMessages(library(ggplot2))
 w<-normalizePath(commandArgs(TRUE)[1]);out<-file.path(w,'output','Supplementary');dir.create(out,showWarnings=FALSE)
+filenames<-read.delim(file.path(w,'05_generate_plots/supplementary_filenames.tsv'))
+figure_names<-setNames(filenames$basename,filenames$figure)
 reg<-read.delim(file.path(w,'inputs/methods.tsv'));display<-read.delim(file.path(w,'inputs/display_order.tsv'))
 labels<-setNames(display$label,display$method);tasks<-c('ADT','ATAC','CellType','Stimulation');tl<-c(ADT='ADT',ATAC='ATAC',CellType='Cell type',Stimulation='Stimulation')
 cvmain<-read.delim(file.path(w,'05_generate_plots/plot_data/extended_curves.tsv'));cvmain<-subset(cvmain,group=='main')
@@ -36,7 +38,7 @@ plot_grid<-function(cv,pts,methods,axis,number,sensitivity=FALSE) {
  if(axis=='batch')p<-p+scale_x_continuous(limits=c(0,103),breaks=c(0,25,50,75,100),expand=expansion(mult=c(0,0)))
  nr<-if(axis=='batch')ceiling(length(methods)/5) else length(methods)
  width<-if(axis=='batch')9 else 7.2;height<-nr*1.35+if(sensitivity).5 else .3
- for(ext in c('png','pdf'))ggsave(file.path(out,paste0('Figure_S',number,'.',ext)),p,width=width,height=height,dpi=300,bg='white',device=if(ext=='pdf')grDevices::cairo_pdf else 'png',limitsize=FALSE)
+ for(ext in c('png','pdf'))ggsave(file.path(out,paste0(figure_names[[as.character(number)]],'.',ext)),p,width=width,height=height,dpi=300,bg='white',device=if(ext=='pdf')grDevices::cairo_pdf else 'png',limitsize=FALSE)
 }
 for(j in seq_along(unique(display$display_class))) {
  methods<-display$method[display$display_class==unique(display$display_class)[j]]
