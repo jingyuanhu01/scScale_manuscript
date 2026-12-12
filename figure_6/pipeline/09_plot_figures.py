@@ -2,7 +2,7 @@
 
 from pathlib import Path
 from importlib import import_module
-import hashlib, json
+import hashlib, json, shutil
 import pymupdf
 import figure6_plots, calibration_plots
 
@@ -22,6 +22,23 @@ def assemble(out, name, placements, width, height):
     doc.save(out / (name + ".pdf"), garbage=4, deflate=True)
     page.get_pixmap(matrix=pymupdf.Matrix(1.7, 1.7)).save(out / (name + ".png"))
     doc.close()
+
+
+def export_panels(out):
+    """Collect publication artwork in one flat folder for manual assembly."""
+    folder = out / "assembly"
+    folder.mkdir(exist_ok=True)
+    names = ([f"Figure6_{x}" for x in "BCDEFGH"]
+             + [f"FigureS22_{x}" for x in "ABCDE"] + ["Legend_D", "Legend_E"])
+    for name in names:
+        for ext in ["pdf", "svg", "png"]:
+            shutil.copy2(out / "panels" / f"{name}.{ext}", folder / f"{name}.{ext}")
+    (folder / "README.md").write_text(
+        "# Figure artwork\n\nFigure 6 B–H, Figure S22 A–E, and separate D/E legends.\n"
+        "PDF/SVG are vector artwork; PNG files are previews. Figure 6A is omitted.\n"
+        "D retains its original colors; E uses the updated colors.\n"
+    )
+    return folder
 
 
 def run(out):
@@ -67,6 +84,7 @@ def run(out):
         1270,
     )
     (panels / "preview.png").unlink(missing_ok=True)
+    export_panels(out)
     files = {
         str(p.relative_to(out)): hashlib.sha256(p.read_bytes()).hexdigest()
         for p in sorted(out.rglob("*"))

@@ -8,7 +8,7 @@
 | [acquisition](acquisition/) | Acquisition performance on observed combinations |
 | [virtual_cell](virtual_cell/) | Prediction evaluation across the full panel; panels B–H |
 
-[Figure 6](figures/Figure6.pdf) · [Figure S22](figures/FigureS22.pdf)
+[Assembly folder](figures/assembly/) · [Figure 6](figures/Figure6.pdf) · [Figure S22](figures/FigureS22.pdf)
 
 [Information and coverage](acquisition/Information_and_coverage_observed_only.pdf) · [Total information gain and RMSE](acquisition/Total_information_gain_and_RMSE_observed_only.pdf) · [Full-panel overview](virtual_cell/full_panel_B-H.pdf)
 
