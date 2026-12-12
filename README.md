@@ -39,7 +39,7 @@ python figure_3_S16_S21/scripts/verify.py
 
 [Final figures](figure_3_S16_S21/final/) · [Measured rendering time](figure_3_S16_S21/render_receipt.json)
 
-## Figure 6: virtual cell
+## Figure 6 and S22: virtual cell
 
 [Pipeline and commands](figure_6/README.md) · [Results](figure_6/results/README.md)
 

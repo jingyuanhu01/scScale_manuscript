@@ -1,0 +1,34 @@
+{
+  "panels_rendered": [
+    "Figure6_A.pdf",
+    "Figure6_B.pdf",
+    "Figure6_C.pdf",
+    "Figure6_D.pdf",
+    "Figure6_E.pdf",
+    "Figure6_F.pdf",
+    "Figure6_G.pdf",
+    "Figure6_H.pdf",
+    "FigureS22_A.pdf",
+    "FigureS22_B.pdf",
+    "FigureS22_C.pdf",
+    "FigureS22_D.pdf",
+    "FigureS22_E.pdf"
+  ],
+  "table_checks": {
+    "Figure6_B": 1.9992688060632702e-16,
+    "Figure6_D": 1.1102230246251565e-16,
+    "Figure6_E": 1.1102230246251565e-16,
+    "Figure6_C": 0.0,
+    "Figure6_H": "per-seed mean and SD verified",
+    "FigureS22_E": 0.0
+  },
+  "summary_checks": {
+    "threshold_mean_sd.csv": 0.0,
+    "deg_mean_sd.csv": 1.1102230246251565e-16
+  },
+  "all_pdf_text_within_page": true,
+  "models_trained": false,
+  "model_inference_run": false,
+  "from_saved_numerical_results": true,
+  "visual_review": "Final assembled Figure6.png and FigureS22.png inspected: labels, axes, legends and panel boundaries readable; no clipping or overlap observed."
+}

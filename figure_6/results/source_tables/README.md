@@ -1,0 +1,1 @@
+Numerical experiment outputs used by stages 08–09. These tables contain calibration trajectories and online evaluation metrics, not raw expression data. Source hashes and the calibration-panel definitions are in `../../provenance/FIGURE_INPUTS.json`.

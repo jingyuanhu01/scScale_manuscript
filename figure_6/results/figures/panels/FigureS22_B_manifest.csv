@@ -1,0 +1,7 @@
+burn_id,group,trajectory_id,fit_s,fit_rounds
+B01,random,B01_T13,224.39320321537252,10
+B02,random,B02_T13,224.39320321537252,10
+B01,new_line_new_drug,B01_T09,224.39320321537252,10
+B02,new_line_new_drug,B02_T09,224.39320321537252,10
+B01,new_line_old_drug,B01_T05,224.39320321537252,10
+B02,new_line_old_drug,B02_T05,224.39320321537252,10

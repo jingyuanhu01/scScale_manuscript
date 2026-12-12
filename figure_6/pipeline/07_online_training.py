@@ -37,7 +37,9 @@ def run(work, model, method, seed=0, save_cells=False, device="cpu"):
         curves = []
         training = []
         batches = []
-        design = hashlib.sha256((work / "fit/ITERATIVE_PLAN.csv").read_bytes()).hexdigest()
+        design = hashlib.sha256(
+            (work / "fit/ITERATIVE_PLAN.csv").read_bytes()
+        ).hexdigest()
 
         def snapshot():
             return dict(

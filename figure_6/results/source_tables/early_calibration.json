@@ -1,0 +1,56 @@
+{
+  "status": "selected_by_user",
+  "selected_on": "2026-11-15",
+  "scope": "Mixture-level finite-log decay calibration; first10 signed increments only",
+  "formula": "DeltaI_tk=C_t*log1p(100/((N_k+s)*(N_k+s+101)))",
+  "s": 224.39320321537252,
+  "A": 1,
+  "batch_cells": 100,
+  "fit_rounds": 10,
+  "pre_acquisition_counts": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900
+  ],
+  "total_acquired_cells_at_window_end": 1000,
+  "trajectories": 336,
+  "burnins": 12,
+  "observations": 3360,
+  "amplitudes": "One nonnegative C per trajectory, fitted using only rounds1-10",
+  "objective": "Equal-observation least squares of signed stepwise deltaI; shared s; amplitudes profiled analytically",
+  "SSE": 0.0005945494039334676,
+  "RMSE": 0.0004206533339475049,
+  "excluded_from_calibration": "48 familiar-line/familiar-drug trajectories, following existing calibration population",
+  "display_groups": [
+    "new_line_new_drug",
+    "new_line_old_drug",
+    "random"
+  ],
+  "leave_one_burnin_range": [
+    206.45625793753024,
+    236.29718384110808
+  ],
+  "block_resampling_sensitivity_range": [
+    169.8243652461743,
+    301.9951720402017
+  ],
+  "limitations": [
+    "Selected for early-phase fit priority; not a universal biological decay constant.",
+    "Held-out predictions were slightly worse than84-round calibration; see12_first10_fit_20261115 comparison.",
+    "Values after round10 in predictions.csv are extrapolations and excluded from all calibration.",
+    "The proposed similarity/coverage amplitude regression has not been refitted by this selection."
+  ],
+  "source_sha256": {
+    "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/12_first10_fit_20261115/shared_estimates.csv": "13b65340802f88cc6a5ca8f9cbc096b8dddc18a9db073db23aca72327294a842",
+    "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/12_first10_fit_20261115/group_estimates.csv": "1a555616416c7a2261c844f7abfc5e4921324a61853b2c9636709bc915f5bf01",
+    "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/12_first10_fit_20261115/burnin_estimates.csv": "5fb3309188b2dc175d96bab64cc90d5bc195049f462632f89e6d0470791f5ea8",
+    "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/06_final_model_20261115/predictions.csv": "c7ea5fd0e23151233a271b8c4840943f86748e1779a65295a5ef554473b45a9a"
+  }
+}

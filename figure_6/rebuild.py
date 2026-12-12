@@ -95,6 +95,9 @@ def main():
     t.add_argument("--seed", type=int, choices=[0, 1, 2], default=0)
     t.add_argument("--save-cells", action="store_true")
     t.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
+    for command in ["summarize", "figures"]:
+        f = sub.add_parser(command)
+        f.add_argument("--output", type=Path, default=ROOT / "results/figures")
     sub.add_parser("verify")
     a = parser.parse_args()
     if a.stage == "verify":
@@ -104,6 +107,10 @@ def main():
         run = import_module("01_download").run
 
         run(a.cache, a.source, a.dry_run, a.metadata_only)
+        return
+    if a.stage in ["summarize", "figures"]:
+        module = "08_generate_results" if a.stage == "summarize" else "09_plot_figures"
+        import_module(module).run(a.output)
         return
     work = initialize(a.work)
     if a.stage == "prepare":

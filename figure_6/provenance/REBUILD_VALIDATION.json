@@ -84,5 +84,13 @@
     ],
     "unchanged_config_and_result_files": 105,
     "scientific_reruns": false
+  },
+  "figure_generation": {
+    "passed": true,
+    "panels": 13,
+    "receipt": "FIGURE_VALIDATION.json",
+    "command": "python rebuild.py figures",
+    "new_model_training": false,
+    "new_model_inference": false
   }
 }

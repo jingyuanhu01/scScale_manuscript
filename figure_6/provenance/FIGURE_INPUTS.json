@@ -1,0 +1,57 @@
+{
+  "files": [
+    {
+      "file": "results/source_tables/online_curves.csv",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/results/curves_all.csv",
+      "sha256": "bcc51cb3a2246c226f361635d9092676603d01338d13892feb87abc05e29bffc"
+    },
+    {
+      "file": "results/source_tables/calibration_curves.csv",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::05_results/expanded384/measured_curves.csv",
+      "sha256": "b77cde012dc289a5051180f7abf9656f737fb210a64244832e3874a0a035a062"
+    },
+    {
+      "file": "results/source_tables/calibration_verified.json",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::05_results/expanded384/VERIFIED.json",
+      "sha256": "36e0d5d8b035f8b5505425c08e3fd6ddd2863d00804bf6ca0c6739ea4e0691fc"
+    },
+    {
+      "file": "results/source_tables/calibration_burnins.csv",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::02_simulation_design/design/burnins.csv",
+      "sha256": "27e1f70e7f7cb5d26f3aecc939ca572c09a606d05931d80505b3e15b9c834c82"
+    },
+    {
+      "file": "results/source_tables/increment_predictions.csv",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::13_final_early_calibration_20261115/predictions.csv",
+      "sha256": "6e710971824faead5a8c491ba936fa6e0db5dcbb7395138e978c06956f5ac771"
+    },
+    {
+      "file": "results/source_tables/trajectory_amplitudes.csv",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::13_final_early_calibration_20261115/trajectory_amplitudes.csv",
+      "sha256": "ba1eba78f6e6d06e5e113e8fd3eab97dfc99522862360af5276715e957d60eb2"
+    },
+    {
+      "file": "results/source_tables/early_calibration.json",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::13_final_early_calibration_20261115/CALIBRATION.json",
+      "sha256": "a234088bd890d7af8d6dcc946d3e88e4334d08e74c6e49676a23eef60cdcd403"
+    },
+    {
+      "file": "results/source_tables/trajectory_s.csv",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::13_final_early_calibration_20261115/trajectory_s_B01_B03.csv",
+      "sha256": "34c44d1cfd605d4dc13b466ea2fc28e94f915f922d461d0628f503064b9eca43"
+    },
+    {
+      "file": "results/source_tables/similarity_predictions.csv",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::26_prnet_min_similarity_20261116/trajectory_predictions.csv",
+      "sha256": "bf8e991fe4f3d45b04bfdd208be8950aec48bc532d3549496e03ca8204e5af3b"
+    },
+    {
+      "file": "results/source_tables/similarity_slopes.csv",
+      "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/fitting_provenance.tar.gz::27_group_specific_slopes_20261116/group_slopes.csv",
+      "sha256": "37d2eb6d2301e9c7fd84ca08f3602424e47d6fc13b1748e05309d9049c9591c0"
+    }
+  ],
+  "supplement": "Figure S22: acquisition-law calibration, panels A-E",
+  "calibration_note": "Panel D uses the cumulative-8000 coverage fit and endpoint amplitudes; Panel E retains the descriptive round-10 group-specific similarity regressions shown in the manuscript, not the final shared policy beta coefficients.",
+  "raw_expression_data_included": false
+}

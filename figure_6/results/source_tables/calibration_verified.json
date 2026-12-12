@@ -1,0 +1,25 @@
+{
+  "burnins": 12,
+  "trajectories": 384,
+  "pilot_only_references": 12,
+  "steps": 84,
+  "per_burn": {
+    "old_line_old_drug": 4,
+    "old_line_new_drug": 4,
+    "new_line_old_drug": 4,
+    "new_line_new_drug": 4,
+    "random": 16
+  },
+  "losses_finite": true,
+  "per_condition_information_reconstructed": true,
+  "cell_ledgers_and_seeds_verified": true,
+  "pilot_baselines_matched": true,
+  "no_parameter_fit": true,
+  "source_design": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/virtual_cell_fresh_start_20261112/04_trajectory_expansion/DESIGN.json",
+  "sha256": {
+    "endpoints.csv": "2b56b92b452908acb6734cf7fff78a4080eab62ec37addd1aa37d5b8e8ab8e03",
+    "group_mean_curves.csv": "adf76fce1dd486d049fe2a9281bdafb436ee5a039bda13eee33d99c686ff7386",
+    "measured_curves.csv": "b77cde012dc289a5051180f7abf9656f737fb210a64244832e3874a0a035a062",
+    "trajectory_counts.csv": "cbbe0a1e25b4c212c9741a2acdcb0405fd206c3baa87e55da67fc269ce645497"
+  }
+}
