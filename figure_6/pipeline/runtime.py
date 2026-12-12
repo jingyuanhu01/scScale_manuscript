@@ -2,7 +2,7 @@ from pathlib import Path
 from functools import lru_cache
 import os, sys, json, copy, hashlib, contextlib, io
 import numpy as np, torch, pandas as pd
-from models import Adapter
+from prnet import Adapter
 from sampling import NewBatchSampler, StateNewBatchSampler
 
 WORK = Path(os.environ["FIGURE6_WORK"])

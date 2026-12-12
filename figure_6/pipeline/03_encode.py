@@ -8,7 +8,8 @@ import torch
 from scipy import sparse
 from omegaconf import OmegaConf
 from safetensors.torch import load_file
-from prepare import seed
+from importlib import import_module
+seed = import_module("02_prepare").seed
 
 ROOT = Path(__file__).resolve().parents[1]
 

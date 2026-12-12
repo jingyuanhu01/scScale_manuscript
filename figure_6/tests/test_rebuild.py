@@ -10,7 +10,8 @@ from scipy import sparse
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "pipeline"), str(ROOT / "third_party")]
-import prepare
+from importlib import import_module
+prepare = import_module("02_prepare")
 from optimizer import Problem, knapsack
 
 
@@ -126,7 +127,7 @@ class RebuildTests(unittest.TestCase):
         from types import SimpleNamespace
         from unittest.mock import patch
         import torch
-        import online
+        online = import_module("07_online_training")
         created = []
         class Runtime:
             def __init__(self, *args):

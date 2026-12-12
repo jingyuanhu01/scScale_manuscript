@@ -48,7 +48,7 @@ def run(work, name):
     ids = np.unique(d.pairs.numpy())
     pair_rows = {int(j): np.flatnonzero(d.pairs.numpy() == j) for j in ids}
     if name == "PRnet":
-        from models import Adapter
+        from prnet import Adapter
 
         a = Adapter("prnet", d)
         model = a.model

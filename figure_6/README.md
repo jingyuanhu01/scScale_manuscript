@@ -6,35 +6,55 @@ The main result uses **153,338 pilot cells, then 500,000 cells selected entirely
 
 ```text
 figure_6/
-├── rebuild.py                 # Single command-line entry point
+├── rebuild.py                   # Command-line driver, dispatches numbered stages
 ├── pipeline/
-│   ├── download.py            # Anonymous public Tahoe and SE-600M downloads
-│   ├── prepare.py             # Fixed splits, gene axis, counts and normalization
-│   ├── encode.py              # Frozen SE-600M control embeddings
-│   ├── fit.py                 # Acquisition-law fit from saved pilot measurements
-│   ├── planner.py             # Optimize the 500k-cell IMS plan
-│   ├── optimizer.py           # Constrained allocation optimizer
-│   ├── pilot.py               # Pilot burn-in: PRnet / STATE
-│   ├── online.py              # Policy selection and online training
-│   ├── runtime.py             # Training state, acquisition and fixed pilot features
-│   ├── models.py              # PRnet model and adapter
-│   ├── sampling.py            # Training minibatch sampling
-│   ├── selection.py           # BADGE selection helpers
-│   ├── metrics.py             # Full-panel evaluation diagnostics
-│   └── gpu_adapter.py         # Optional backend adapter
-├── config/                    # Frozen final design, menu and reference IMS plan
-├── results/                   # All saved figures and result tables
+│   ├── 01_download.py           # Public Tahoe + SE-600M assets
+│   ├── 02_prepare.py            # Splits, counts and normalization
+│   ├── 03_encode.py             # Frozen control embeddings
+│   ├── 04_fit.py                # Acquisition-law fitting
+│   ├── 05_plan.py               # 500k-cell IMS optimization
+│   ├── 06_pilot_burnin.py       # PRnet / STATE pilot training
+│   ├── 07_online_training.py    # Policy selection and online training
+│   ├── prnet.py                # PRnet model and adapter
+│   ├── runtime.py              # Training state and method dispatch
+│   ├── selection.py            # BADGE feature and sampling helpers
+│   ├── optimizer.py            # IMS constrained allocation solver
+│   ├── sampling.py             # Training minibatch sampling
+│   ├── metrics.py              # Evaluation diagnostics
+│   └── gpu_adapter.py          # Optional GPU adapter
+├── third_party/state/          # Frozen STATE implementation (SE and ST)
+├── config/                     # Frozen design and reference IMS plan
+├── results/                    # All saved figures and tables
 │   ├── model_fitting/
 │   ├── pilot_burnin/
-│   ├── acquisition/           # Corrected observed-only acquisition results
-│   └── virtual_cell/          # Full-panel prediction results, panels B–H
-├── provenance/                # Audits, source hashes and validation receipts
-├── tests/                     # Small synthetic checks; no experiments
-├── third_party/               # Frozen STATE source and license; no weights
+│   ├── acquisition/
+│   └── virtual_cell/
+├── provenance/
+├── tests/
 └── requirements.txt
 ```
 
 The three scientific stages are **model fitting → pilot burn-in → online training**. Public-data preparation precedes them. Frozen ITERPERT uses features from the unchanged pilot, computed on CPU before any acquisition. Its representation is never updated during online training.
+
+## Included methods and models
+
+These are the implementations used by the final experiment, rather than installations of complete external benchmark repositories.
+
+| Acquisition method | Implementation |
+|---|---|
+| IMS (`iterative`) | [04_fit.py](pipeline/04_fit.py), [05_plan.py](pipeline/05_plan.py), [optimizer.py](pipeline/optimizer.py); planned-action dispatch in [runtime.py](pipeline/runtime.py) |
+| Random (`random`) | Uniform selection among currently feasible menu actions in [runtime.py](pipeline/runtime.py) |
+| BADGE (`badge`) | Regression-kernel features, posterior transform and D² selection in [runtime.py](pipeline/runtime.py) and [selection.py](pipeline/selection.py) |
+| Frozen ITERPERT (`iterpert_fixed`) | Pilot-feature freezing and distance-based selection in [runtime.py](pipeline/runtime.py); no representation updates during acquisition |
+
+| Virtual-cell model | Implementation |
+|---|---|
+| PRnet | Model classes and adapter in [prnet.py](pipeline/prnet.py) |
+| STATE | State Transition model in [state_transition.py](third_party/state/tx/models/state_transition.py), with frozen SE control embeddings from [model.py](third_party/state/emb/nn/model.py) |
+
+Both models are wired into pilot burn-in and online training, and both support all four acquisition methods. Experimental architecture is retained in `config/architecture.json`. The STATE source and license are vendored; trained PRnet/STATE checkpoints remain on lab storage, and pretrained SE assets are fetched by the public downloader.
+
+The numbered files contain the stage implementations. Use `rebuild.py` to run them with the correct imports and work-directory setup; the CLI commands below are unchanged. `prepare` runs stages 02–03 and `fit` runs stages 04–05. Shared helpers are unnumbered because they support several stages.
 
 ## Commands
 

@@ -119,6 +119,7 @@ def run(work):
         + "\n"
     )
 
-    from planner import run as plan
+    from importlib import import_module
+    plan = import_module("05_plan").run
 
     plan(work, parameters)

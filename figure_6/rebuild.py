@@ -2,6 +2,7 @@
 """Public inputs -> fixed preprocessing -> final fit -> pilot burn-in -> online training."""
 
 from pathlib import Path
+from importlib import import_module
 import argparse, ast, hashlib, json, os, shutil, sys
 
 ROOT = Path(__file__).resolve().parent
@@ -100,31 +101,31 @@ def main():
         verify()
         return
     if a.stage == "download":
-        from download import run
+        run = import_module("01_download").run
 
         run(a.cache, a.source, a.dry_run, a.metadata_only)
         return
     work = initialize(a.work)
     if a.stage == "prepare":
         if a.phase != "encode":
-            from prepare import run
+            run = import_module("02_prepare").run
 
             run(a.cache / "public_tahoe", work, a.phase)
         if a.phase in ["all", "encode"]:
-            from encode import run
+            run = import_module("03_encode").run
 
             run(work, a.cache / "se600m", a.device)
     elif a.stage == "fit":
-        from fit import run
+        run = import_module("04_fit").run
 
         run(work)
     elif a.stage == "burnin":
-        from pilot import run
+        run = import_module("06_pilot_burnin").run
 
         run(work, a.model)
     elif a.stage == "online":
         os.environ["RESTART_SEED"] = str(a.seed)
-        from online import run
+        run = import_module("07_online_training").run
 
         run(work, a.model, a.method, a.seed, a.save_cells, a.device)
 

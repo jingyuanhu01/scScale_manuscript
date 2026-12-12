@@ -35,5 +35,54 @@
     "observed-only acquisition summaries",
     "Mann-Whitney Panel G",
     "figure layouts"
-  ]
+  ],
+  "numbered_stages": {
+    "download": "01_download.py",
+    "prepare": "02_prepare.py",
+    "encode": "03_encode.py",
+    "fit": "04_fit.py",
+    "planner": "05_plan.py",
+    "pilot": "06_pilot_burnin.py",
+    "online": "07_online_training.py"
+  },
+  "numbering_update": "Source filenames/imports/docs only; saved configuration and results unchanged.",
+  "numbering_validation": {
+    "imports": [
+      "01_download",
+      "02_prepare",
+      "03_encode",
+      "04_fit",
+      "05_plan",
+      "06_pilot_burnin",
+      "07_online_training",
+      "prnet",
+      "runtime",
+      "selection",
+      "optimizer",
+      "sampling",
+      "metrics",
+      "gpu_adapter",
+      "StateTransitionPerturbationModel",
+      "StateEmbeddingModel"
+    ],
+    "checks": [
+      {
+        "command": "python rebuild.py verify",
+        "returncode": 0,
+        "output": "Static source/configuration checks passed. No scientific computation executed.\n"
+      },
+      {
+        "command": "python rebuild.py download --dry-run",
+        "returncode": 0,
+        "output": "{\n  \"repo_id\": \"tahoebio/Tahoe-100M\",\n  \"repo_type\": \"dataset\",\n  \"revision\": \"349e2a55f5538a3e73b32a06c6bdd8e9e87011e8\",\n  \"local_dir\": \"/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/figure6_pipeline_cleanup_20261211/numbered/figure_6/.cache/public_tahoe\",\n  \"token\": false,\n  \"max_workers\": 4\n}\n{\n  \"repo_id\": \"arcinstitute/SE-600M\",\n  \"repo_type\": \"model\",\n  \"revision\": \"5a9a80f44f7ce32ce57059933ef0d735d7c10ce5\",\n  \"local_dir\": \"/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/figure6_pipeline_cleanup_20261211/numbered/figure_6/.cache/se600m\",\n  \"allow_patterns\": [\n    \"model.safetensors\",\n    \"config.yaml\",\n    \"protein_embeddings.pt\"\n  ],\n  \"token\": false,\n  \"max_workers\": 4\n}\n"
+      },
+      {
+        "command": "python -m unittest discover -s tests -v",
+        "returncode": 0,
+        "output": "test_exact_budget_and_capacity_guard (test_rebuild.RebuildTests.test_exact_budget_and_capacity_guard) ... ok\ntest_frozen_design_capacity (test_rebuild.RebuildTests.test_frozen_design_capacity) ... ok\ntest_hash_is_order_independent_for_sets (test_rebuild.RebuildTests.test_hash_is_order_independent_for_sets) ... ok\ntest_normalization_limits (test_rebuild.RebuildTests.test_normalization_limits) ... ok\ntest_online_starts_at_pilot_and_spends_full_policy_budget (test_rebuild.RebuildTests.test_online_starts_at_pilot_and_spends_full_policy_budget) ... ok\ntest_raw_marker_and_encoder_gene_axis (test_rebuild.RebuildTests.test_raw_marker_and_encoder_gene_axis) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 7.629s\n\nOK\n"
+      }
+    ],
+    "unchanged_config_and_result_files": 105,
+    "scientific_reruns": false
+  }
 }
