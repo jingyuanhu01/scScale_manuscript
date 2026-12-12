@@ -17,6 +17,7 @@ from scipy.stats import pearsonr, spearmanr
 
 def panel_a(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
     I = root / "results/source_tables"
@@ -38,7 +39,7 @@ def panel_a(root, tables, out):
         "Random (16)",
     ]
     colors = ["#8C3F8D", "#D58A18", "#2878B5", "#555555", "#16816D"]
-    plt.rcParams.update({"font.size": 15, "xtick.labelsize": 15, "ytick.labelsize": 15})
+    plt.rcParams.update({"font.size": 21.0, "xtick.labelsize": 21.0, "ytick.labelsize": 21.0})
     fig, axes = plt.subplots(3, 4, figsize=(16, 10.5), sharex=True, sharey=True)
     for ax, bid in zip(axes.flat, sorted(meta.index)):
         for group, color, label in zip(groups, colors, labels):
@@ -57,7 +58,7 @@ def panel_a(root, tables, out):
             ax.plot(m.index, m.values, color=color, lw=2, label=label)
         ax.set_title(
             bid + "  |  " + meta.loc[bid, "cell_lines"].replace(";", " + "),
-            fontsize=15,
+            fontsize=21.0,
             pad=10,
         )
         ax.set_xlim(0, 8400)
@@ -67,8 +68,8 @@ def panel_a(root, tables, out):
         ax.axhline(0, color="#999999", lw=0.6)
         ax.grid(alpha=0.12)
         ax.spines[["top", "right"]].set_visible(False)
-    fig.supxlabel("Added cells per trajectory", y=0.185, fontsize=18)
-    fig.supylabel("Information gain from burn-in", x=0.012, fontsize=18)
+    fig.supxlabel("Added cells per trajectory", y=0.185, fontsize=25.2)
+    fig.supylabel("Information gain from burn-in", x=0.012, fontsize=25.2)
     handles, legend = axes.flat[0].get_legend_handles_labels()
     fig.legend(
         handles,
@@ -77,12 +78,12 @@ def panel_a(root, tables, out):
         bbox_to_anchor=(0.52, 0.058),
         ncol=3,
         frameon=False,
-        fontsize=15,
+        fontsize=21.0,
         columnspacing=1.6,
         labelspacing=0.6,
     )
     fig.subplots_adjust(
-        left=0.09, right=0.99, bottom=0.265, top=0.96, wspace=0.09, hspace=0.30
+        left=0.09, right=0.99, bottom=0.265, top=0.96, wspace=0.25, hspace=0.40
     )
     for ext in ["png", "pdf", "svg"]:
         fig.savefig(H / ("FigureS22_A." + ext), dpi=200)
@@ -92,6 +93,7 @@ def panel_a(root, tables, out):
 
 def panel_b(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
     I = root / "results/source_tables"
@@ -104,11 +106,11 @@ def panel_b(root, tables, out):
     colors = ["#2878B5", "#D1495B"]
     plt.rcParams.update(
         {
-            "font.size": 15,
-            "axes.labelsize": 18,
-            "xtick.labelsize": 15,
-            "ytick.labelsize": 15,
-            "legend.fontsize": 14,
+            "font.size": 21.0,
+            "axes.labelsize": 25.2,
+            "xtick.labelsize": 21.0,
+            "ytick.labelsize": 21.0,
+            "legend.fontsize": 19.6,
             "pdf.fonttype": 42,
         }
     )
@@ -148,16 +150,16 @@ def panel_b(root, tables, out):
             ax.spines[["top", "right"]].set_visible(False)
             ax.grid(alpha=0.12)
             if row == 0:
-                ax.set_title(bid, fontsize=18, pad=12)
+                ax.set_title(bid, fontsize=25.2, pad=12)
             if col == 0:
-                ax.set_ylabel(label, fontsize=16, labelpad=16)
+                ax.set_ylabel(label.replace(" / ", " /\n"), fontsize=22.4, labelpad=16)
             records.append(
                 dict(
                     burn_id=bid, group=group, trajectory_id=tid, fit_s=s, fit_rounds=10
                 )
             )
-    fig.supxlabel("Previously acquired mixture cells", fontsize=18, y=0.065)
-    fig.supylabel(r"$\Delta I$ per 100-cell batch", fontsize=18, x=0.015)
+    fig.supxlabel("Previously acquired mixture cells", fontsize=25.2, y=0.065)
+    fig.supylabel(r"$\Delta I$ per 100-cell batch", fontsize=25.2, x=0.015)
     fig.legend(
         [
             Line2D([], [], color="#555555", lw=0.8, marker="o", markersize=4),
@@ -178,6 +180,7 @@ def panel_b(root, tables, out):
 
 def panel_c(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
     I = root / "results/source_tables"
@@ -191,11 +194,11 @@ def panel_c(root, tables, out):
     stats.to_csv(H / "trajectory_s_B01_B03_variability.csv", index=False)
     plt.rcParams.update(
         {
-            "font.size": 15,
-            "axes.labelsize": 18,
-            "xtick.labelsize": 15,
-            "ytick.labelsize": 15,
-            "legend.fontsize": 14,
+            "font.size": 21.0,
+            "axes.labelsize": 25.2,
+            "xtick.labelsize": 21.0,
+            "ytick.labelsize": 21.0,
+            "legend.fontsize": 19.6,
             "pdf.fonttype": 42,
         }
     )
@@ -253,6 +256,7 @@ def panel_c(root, tables, out):
 
 def panel_d(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
     I = root / "results/source_tables"
@@ -277,11 +281,11 @@ def panel_d(root, tables, out):
     colors = ["#8C3F8D", "#D58A18", "#2878B5", "#555555", "#16816D"]
     plt.rcParams.update(
         {
-            "font.size": 15,
-            "axes.labelsize": 17,
-            "xtick.labelsize": 14,
-            "ytick.labelsize": 14,
-            "legend.fontsize": 13,
+            "font.size": 21.0,
+            "axes.labelsize": 23.8,
+            "xtick.labelsize": 19.6,
+            "ytick.labelsize": 19.6,
+            "legend.fontsize": 18.2,
             "pdf.fonttype": 42,
         }
     )
@@ -369,6 +373,7 @@ def panel_d(root, tables, out):
 
 def panel_e(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
     I = root / "results/source_tables"
@@ -392,10 +397,10 @@ def panel_e(root, tables, out):
     predrows = []
     plt.rcParams.update(
         {
-            "font.size": 14,
-            "axes.labelsize": 16,
-            "xtick.labelsize": 12,
-            "ytick.labelsize": 12,
+            "font.size": 19.6,
+            "axes.labelsize": 22.4,
+            "xtick.labelsize": 16.8,
+            "ytick.labelsize": 16.8,
             "pdf.fonttype": 42,
         }
     )
@@ -444,13 +449,13 @@ def panel_e(root, tables, out):
             ax.axhline(0, color="#AAAAAA", lw=0.5)
             ax.spines[["top", "right"]].set_visible(False)
             ax.grid(alpha=0.12)
-            ax.set_xlabel(title)
+            ax.set_xlabel(title.replace("PRnet ", "PRnet\n"))
             ax.ticklabel_format(axis="x", style="plain", useOffset=False)
             if j == 0:
-                ax.set_ylabel(label, fontsize=14)
-    fig.supylabel("Round-10 gain / coverage-predicted gain", fontsize=18, x=0.015)
+                ax.set_ylabel(label.replace(" / ", " /\n"), fontsize=19.6)
+    fig.supylabel("Round-10 gain / coverage-predicted gain", fontsize=25.2, x=0.015)
     fig.subplots_adjust(
-        left=0.17, right=0.98, bottom=0.05, top=0.98, hspace=0.5, wspace=0.16
+        left=0.17, right=0.98, bottom=0.05, top=0.98, hspace=0.75, wspace=0.25
     )
     for ext in ["png", "pdf", "svg"]:
         fig.savefig(H / f"FigureS22_E.{ext}", dpi=180, bbox_inches="tight")

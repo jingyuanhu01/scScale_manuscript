@@ -17,6 +17,7 @@ from scipy.stats import pearsonr, spearmanr
 
 def panel_b(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight"})
     plt.rcParams.update(
         {
             "axes.spines.top": False,
@@ -38,11 +39,11 @@ def panel_b(root, tables, out):
     plt.rcParams.update(
         {
             "font.family": "DejaVu Sans",
-            "font.size": 8,
-            "axes.titlesize": 10,
-            "axes.labelsize": 8,
-            "xtick.labelsize": 7,
-            "ytick.labelsize": 7,
+            "font.size": 11.2,
+            "axes.titlesize": 14.0,
+            "axes.labelsize": 11.2,
+            "xtick.labelsize": 9.8,
+            "ytick.labelsize": 9.8,
             "axes.spines.top": False,
             "axes.spines.right": False,
             "axes.edgecolor": "#A4ADB5",
@@ -56,7 +57,7 @@ def panel_b(root, tables, out):
     )
     fig, axes = plt.subplots(2, 3, figsize=(10.2, 5.2))
     fig.subplots_adjust(
-        left=0.09, right=0.985, bottom=0.12, top=0.97, wspace=0.4, hspace=0.52
+        left=0.11, right=0.985, bottom=0.16, top=0.97, wspace=0.65, hspace=0.65
     )
     summary = []
     audits = []
@@ -167,7 +168,7 @@ def panel_b(root, tables, out):
             if col == 0:
                 ax.set_ylim(bottom=0)
                 ax.text(
-                    -0.28,
+                    -0.43,
                     0.5,
                     model,
                     rotation=90,
@@ -175,14 +176,14 @@ def panel_b(root, tables, out):
                     va="center",
                     transform=ax.transAxes,
                     weight="bold",
-                    size=10,
+                    size=14.0,
                 )
             if col == 1:
                 ax.axhline(0, color="#A4ADB5", lw=0.5)
     axes[0, 0].legend(
         loc="lower right",
         frameon=False,
-        fontsize=6.6,
+        fontsize=9.24,
         handlelength=1.7,
         labelspacing=0.23,
     )
@@ -198,6 +199,7 @@ def panel_b(root, tables, out):
 
 def panel_c(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight"})
     plt.rcParams.update(
         {
             "axes.spines.top": False,
@@ -235,13 +237,13 @@ def panel_c(root, tables, out):
     plt.rcParams.update(
         {
             "font.family": "DejaVu Sans",
-            "font.size": 10,
+            "font.size": 14.0,
             "svg.fonttype": "none",
             "pdf.fonttype": 42,
         }
     )
-    fig = plt.figure(figsize=(11.2, 18.8))
-    ax = fig.add_axes([0.37, 0.17, 0.57, 0.78])
+    fig = plt.figure(figsize=(13.5, 23.0))
+    ax = fig.add_axes([0.43, 0.17, 0.52, 0.78])
     palette = ["#FFFFFF", "#E4E7EA", "#DF8278", "#DDD4EA"]
     ax.imshow(
         base,
@@ -259,8 +261,8 @@ def panel_c(root, tables, out):
         aspect="auto",
         interpolation="nearest",
     )
-    ax.set_xticks(range(nl), lines, rotation=90, fontsize=10)
-    ax.set_yticks(range(nd), drugs, fontsize=10)
+    ax.set_xticks(range(nl), lines, rotation=90, fontsize=14.0)
+    ax.set_yticks(range(nd), drugs, fontsize=14.0)
     ax.tick_params(length=0, pad=3)
     ax.set_xticks(np.arange(-0.5, nl, 1), minor=True)
     ax.set_yticks(np.arange(-0.5, nd, 1), minor=True)
@@ -297,7 +299,7 @@ def panel_c(root, tables, out):
             va="center",
             color="white",
             weight="bold",
-            fontsize=8,
+            fontsize=11.2,
             zorder=6,
         )
     for lo, hi, label in [
@@ -320,7 +322,7 @@ def panel_c(root, tables, out):
             transform=ax.transAxes,
             ha="center",
             va="bottom",
-            fontsize=20,
+            fontsize=28.0,
             color="#C74B43" if label == "Pilot" else "black",
         )
     for lo, hi, label in [
@@ -344,17 +346,17 @@ def panel_c(root, tables, out):
             rotation=90,
             ha="left",
             va="center",
-            fontsize=20,
+            fontsize=28.0,
             color="#C74B43" if label == "Pilot drugs" else "black",
         )
-    cax = fig.add_axes([0.37, 0.095, 0.57, 0.012])
+    cax = fig.add_axes([0.43, 0.095, 0.52, 0.012])
     cb = fig.colorbar(im, cax=cax, orientation="horizontal")
     cb.set_ticks(
         [0, 100, 200, 300, 400, 500],
         labels=["0", "100k", "200k", "300k", "400k", "500k"],
     )
-    cb.set_label("Added cells at first acquisition", labelpad=8, fontsize=20)
-    cb.ax.tick_params(labelsize=20)
+    cb.set_label("Added cells at first acquisition", labelpad=8, fontsize=28.0)
+    cb.ax.tick_params(labelsize=28.0)
     cb.outline.set_visible(False)
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
@@ -387,6 +389,7 @@ def panel_c(root, tables, out):
 
 def panel_f(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight"})
     plt.rcParams.update(
         {
             "axes.spines.top": False,
@@ -405,7 +408,7 @@ def panel_f(root, tables, out):
         ("iterpert_fixed", "Frozen ITERPERT", "#009E73"),
     ]
     fig, axes = plt.subplots(1, 2, figsize=(5.61, 3.8), sharey=True)
-    fig.subplots_adjust(left=0.16, right=0.98, bottom=0.32, top=0.88, wspace=0.22)
+    fig.subplots_adjust(left=0.20, right=0.98, bottom=0.38, top=0.88, wspace=0.30)
     ymax = float((stats["mean"] + stats["std"]).max() / 1000) * 1.12
     for ax, model in zip(axes, ["PRnet", "STATE"]):
         for i, (method, label, color) in enumerate(methods):
@@ -420,16 +423,16 @@ def panel_f(root, tables, out):
                 capsize=3,
                 lw=1,
             )
-        ax.set_title(model, fontsize=12)
+        ax.set_title(model, fontsize=16.8)
         ax.set_xticks(
-            range(4), [m[1] for m in methods], rotation=45, ha="right", fontsize=9
+            range(4), [m[1] for m in methods], rotation=45, ha="right", fontsize=12.6
         )
         ax.set_ylim(0, ymax)
         ax.set_xlim(-0.6, 3.6)
         ticks = np.arange(0, ymax, 50000 / 1000)
         ax.set_yticks(ticks, [f"{v:g}k" if v else "0" for v in ticks])
         ax.tick_params(axis="x", length=0)
-    axes[0].set_ylabel("Added cells required", fontsize=11)
+    axes[0].set_ylabel("Added cells required", fontsize=15.4)
     for ext in ["pdf", "svg", "png"]:
         fig.savefig(O / f"Figure6_F.{ext}", dpi=400, facecolor="white")
     fig.savefig(O / "preview.png", dpi=180, facecolor="white")
@@ -439,6 +442,7 @@ def panel_f(root, tables, out):
 
 def panel_g(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight"})
     plt.rcParams.update(
         {
             "axes.spines.top": False,
@@ -453,7 +457,7 @@ def panel_g(root, tables, out):
     plt.rcParams.update(
         {
             "font.family": "DejaVu Sans",
-            "font.size": 10,
+            "font.size": 14.0,
             "axes.spines.top": False,
             "axes.spines.right": False,
             "axes.edgecolor": "#A4ADB5",
@@ -484,8 +488,8 @@ def panel_g(root, tables, out):
         )
     ax.axhline(0, color="#777777", lw=0.65)
     ax.set_xticks(range(5), ["100k", "200k", "300k", "400k", "500k"])
-    ax.set_xlabel("Added cells", fontsize=12.5)
-    ax.set_ylabel("DEG precision\n− Random", fontsize=12.5)
+    ax.set_xlabel("Added cells", fontsize=17.5)
+    ax.set_ylabel("DEG precision\n− Random", fontsize=17.5)
     ax.yaxis.set_major_formatter(FuncFormatter(lambda value, pos: f"{value:.1f}%"))
     fig.legend(
         handles=[Patch(facecolor=c, label=l) for m, l, c in styles],
@@ -493,7 +497,7 @@ def panel_g(root, tables, out):
         bbox_to_anchor=(0.57, 0.99),
         ncol=3,
         frameon=False,
-        fontsize=9,
+        fontsize=12.6,
         handlelength=1.2,
         columnspacing=1,
     )
@@ -506,6 +510,7 @@ def panel_g(root, tables, out):
 
 def panel_h(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight"})
     plt.rcParams.update(
         {
             "axes.spines.top": False,
@@ -535,13 +540,13 @@ def panel_h(root, tables, out):
     plt.rcParams.update(
         {
             "font.family": "DejaVu Sans",
-            "font.size": 11,
+            "font.size": 15.4,
             "svg.fonttype": "none",
             "pdf.fonttype": 42,
         }
     )
-    fig, axes = plt.subplots(1, 3, figsize=(13.2, 5.4))
-    fig.subplots_adjust(left=0.14, right=0.86, bottom=0.39, top=0.85, wspace=0.16)
+    fig, axes = plt.subplots(1, 3, figsize=(14.5, 7.0))
+    fig.subplots_adjust(left=0.18, right=0.86, bottom=0.48, top=0.83, wspace=0.22)
     for i, (ax, grid, title) in enumerate(
         zip(axes, grids, ["100k added cells", "200k added cells", "500k added cells"])
     ):
@@ -555,9 +560,9 @@ def panel_h(root, tables, out):
         )
         ax.axvline(9.5, color="#D34E4E", lw=0.8)
         ax.axhline(9.5, color="#D34E4E", lw=0.8)
-        ax.set_title(title, fontsize=12, pad=28)
-        ax.set_xticks(range(20), drugs, rotation=90, ha="center", fontsize=6.5)
-        ax.set_yticks(range(20), lines if i == 0 else [""] * 20, fontsize=7)
+        ax.set_title(title, fontsize=16.8, pad=28)
+        ax.set_xticks(range(20), drugs, rotation=90, ha="center", fontsize=9.1)
+        ax.set_yticks(range(20), lines if i == 0 else [""] * 20, fontsize=9.8)
         ax.tick_params(length=0, pad=3)
         for x, label in [(0.25, "Seen"), (0.75, "Unseen")]:
             ax.text(
@@ -567,35 +572,35 @@ def panel_h(root, tables, out):
                 transform=ax.transAxes,
                 ha="center",
                 va="bottom",
-                fontsize=8,
+                fontsize=11.2,
             )
         if i == 2:
             ax.text(
                 1.06,
                 0.75,
-                "Seen cell lines",
+                "Seen\ncell lines",
                 transform=ax.transAxes,
                 rotation=90,
                 ha="center",
                 va="center",
-                fontsize=9,
+                fontsize=12.6,
             )
             ax.text(
                 1.06,
                 0.25,
-                "Unseen cell lines",
+                "Unseen\ncell lines",
                 transform=ax.transAxes,
                 rotation=90,
                 ha="center",
                 va="center",
-                fontsize=9,
+                fontsize=12.6,
             )
         for sp in ax.spines.values():
             sp.set_visible(False)
     cax = fig.add_axes([0.93, 0.42, 0.012, 0.40])
     cb = fig.colorbar(im, cax=cax)
-    cb.set_label("RMSE", fontsize=11, labelpad=8)
-    cb.ax.tick_params(labelsize=9, length=2)
+    cb.set_label("RMSE", fontsize=15.4, labelpad=8)
+    cb.ax.tick_params(labelsize=12.6, length=2)
     cb.outline.set_visible(False)
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
@@ -626,6 +631,7 @@ def panel_h(root, tables, out):
 
 def panel_a(root, tables, out):
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight"})
     plt.rcParams.update(
         {
             "axes.spines.top": False,
@@ -637,7 +643,7 @@ def panel_a(root, tables, out):
     fig, ax = plt.subplots(figsize=(6.5, 5.2))
     ax.set(xlim=(0, 10), ylim=(0, 10))
     ax.axis("off")
-    ax.text(5, 9.65, "Fixed cell budget", ha="center", weight="bold", fontsize=15)
+    ax.text(5, 9.65, "Fixed cell budget", ha="center", weight="bold", fontsize=21.0)
     for row in range(4):
         for col in range(6):
             color = (
@@ -655,7 +661,7 @@ def panel_a(root, tables, out):
                     lw=0.8,
                 )
             )
-    ax.text(4.6, 5.35, "Cell lines × drugs", ha="center", fontsize=12)
+    ax.text(4.6, 5.35, "Cell lines × drugs", ha="center", fontsize=16.8)
     for xy, text, color in [
         ((0.3, 2.9), "Pilot training\n153,338 cells", "#DCEADF"),
         ((3.8, 2.9), "Virtual-cell\nmodel", "#DEEAF4"),
@@ -671,7 +677,7 @@ def panel_a(root, tables, out):
                 edgecolor="#607080",
             )
         )
-        ax.text(xy[0] + 1.15, xy[1] + 0.65, text, ha="center", va="center", fontsize=10)
+        ax.text(xy[0] + 1.15, xy[1] + 0.65, text, ha="center", va="center", fontsize=14.0)
     for start, end in [
         ((2.65, 3.55), (3.65, 3.55)),
         ((6.25, 3.55), (7.15, 3.55)),
@@ -682,7 +688,7 @@ def panel_a(root, tables, out):
                 start, end, arrowstyle="-|>", mutation_scale=13, color="#566575", lw=1.4
             )
         )
-    ax.text(8.2, 5.0, "Select batch", ha="center", fontsize=10, color="#A65327")
+    ax.text(8.2, 5.0, "Select batch", ha="center", fontsize=14.0, color="#A65327")
     ax.add_patch(
         FancyArrowPatch(
             (8.45, 4.3),
@@ -699,9 +705,9 @@ def panel_a(root, tables, out):
         1.7,
         "Acquire selected cells → update model → repeat",
         ha="center",
-        fontsize=11,
+        fontsize=15.4,
     )
-    ax.text(5, 0.85, "500,000 acquired cells", ha="center", weight="bold", fontsize=12)
+    ax.text(5, 0.85, "500,000 acquired cells", ha="center", weight="bold", fontsize=16.8)
     for ext in ["pdf", "svg", "png"]:
         fig.savefig(
             out / f"Figure6_A.{ext}", dpi=220, facecolor="white", bbox_inches="tight"
@@ -733,6 +739,7 @@ def plot_groups(tables, out, metric, letter):
     t = a.pivot(index="added_cells", columns="group", values=metric)
     x = t.index.to_numpy() / 1000
     plt.rcdefaults()
+    plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight"})
     plt.rcParams.update(
         {
             "axes.spines.top": False,
@@ -743,7 +750,7 @@ def plot_groups(tables, out, metric, letter):
     )
     plt.rcParams.update(
         {
-            "font.size": 12,
+            "font.size": 16.8,
             "axes.spines.top": False,
             "axes.spines.right": False,
             "pdf.fonttype": 42,
@@ -751,7 +758,7 @@ def plot_groups(tables, out, metric, letter):
         }
     )
     fig, ax = plt.subplots(figsize=(5.61, 3))
-    fig.subplots_adjust(left=0.18, right=0.96, bottom=0.23, top=0.97)
+    fig.subplots_adjust(left=0.22, right=0.96, bottom=0.29, top=0.97)
     positive = np.zeros(len(x))
     negative = positive.copy()
     for key, label, color in groups:
@@ -780,12 +787,12 @@ def plot_groups(tables, out, metric, letter):
     for ext in ["pdf", "svg", "png"]:
         fig.savefig(out / f"Figure6_{letter}.{ext}", dpi=300, facecolor="white")
     plt.close(fig)
-    fig = plt.figure(figsize=(5.61, 1.2))
+    fig = plt.figure(figsize=(5.61, 1.65))
     handles = [Patch(facecolor=c, label=l) for k, l, c in groups] + [
         Line2D([0], [0], color=total_color, lw=total_width, label="Total")
     ]
     fig.legend(handles=handles, loc="center", ncol=1, frameon=False,
-               fontsize=9, labelspacing=0.15)
+               fontsize=12.6, labelspacing=0.15)
     for ext in ["pdf", "svg", "png"]:
         fig.savefig(out / f"Legend_{letter}.{ext}", dpi=220, facecolor="white")
     plt.close(fig)

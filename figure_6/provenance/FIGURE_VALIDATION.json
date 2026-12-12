@@ -46,5 +46,10 @@
     "all_62_csv_files_byte_identical": true,
     "visual_review": "Updated Figure 6 composite inspected: D original colors restored, separate legends match D and E, axes and labels readable.",
     "panel_D": "Original group palette and charcoal total restored; separate D/E legends."
+  },
+  "text_update": {
+    "font_scale": 1.4,
+    "numerical_csv_files_unchanged": 62,
+    "visual_review": "All Figure 6 and S22 panel PDFs and legends inspected. Expanded margins and wrapped long labels prevent clipping and overlap. Assembly files match the rendered panels."
   }
 }

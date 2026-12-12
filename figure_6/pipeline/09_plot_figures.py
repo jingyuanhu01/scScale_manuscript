@@ -15,7 +15,7 @@ def assemble(out, name, placements, width, height):
     for label, filename, rect in placements:
         with pymupdf.open(out / filename) as panel:
             page.show_pdf_page(pymupdf.Rect(rect), panel, 0)
-        page.insert_text((rect[0], rect[1] + 13), label, fontsize=14, fontname="hebo")
+        page.insert_text((rect[0], rect[1] + 19), label, fontsize=19.6, fontname="hebo")
     doc.set_metadata(
         {"title": name, "subject": "Regenerated from preserved numerical results"}
     )
