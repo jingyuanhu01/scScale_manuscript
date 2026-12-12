@@ -50,8 +50,8 @@ Outputs: `results/figures/` and `results/supplementary_figures/`. Use `--output 
 
 ## Results
 
-[Figures](results/figures/) · [Supplementary figures](results/supplementary_figures/) · [Configuration](config/) · [Provenance](provenance/README.md)
+[Figures](results/figures/) · [Supplementary figures](results/supplementary_figures/) · [Configuration](config/)
 
-Static, import and synthetic checks passed; the full raw-data-to-training rebuild remains untested. Figure generation uses preserved numerical outputs and does not run model training or prediction. [Validation details](provenance/REBUILD_VALIDATION.json).
+Static, import and synthetic checks passed; the full raw-data-to-training rebuild remains untested. Figure generation uses preserved numerical outputs and does not run model training or prediction.
 
 Numerical reproduction inputs are in `inputs/`. [Fitted model coefficients](model/coefficients.json) and their [equation](model/README.md) are included.

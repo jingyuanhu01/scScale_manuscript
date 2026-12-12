@@ -1,5 +1,0 @@
-{
-  "prior_evaluation_uids_present_in_final_new_holdout": true,
-  "retained_cells": 169000,
-  "audit": "set comparison of existing metadata ledgers; no reconstruction or training"
-}

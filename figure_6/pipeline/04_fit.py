@@ -102,7 +102,7 @@ def run(work):
         beta[0] + beta[1] * d.similarity_cell + beta[2] * d.similarity_drug
     )
     d.to_csv(out / "calibration_predictions.csv", index=False)
-    reference = json.loads((ROOT / "config/PARAMETERS.json").read_text())
+    reference = json.loads((ROOT / "model/coefficients.json").read_text())
     (out / "FIT_RECEIPT.json").write_text(
         json.dumps(
             {

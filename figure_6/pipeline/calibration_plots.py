@@ -261,7 +261,7 @@ def panel_d(root, tables, out):
     O = out
     I = root / "inputs/source_tables"
     r = pd.read_csv(root / "inputs/model_fitting/calibration_endpoints.csv")
-    fit = json.loads((root / "config/PARAMETERS.json").read_text())
+    fit = json.loads((root / "model/coefficients.json").read_text())
     A = fit["A"]
     theta = np.array([fit["theta_cell_per_1000"], fit["theta_drug_per_1000"]])
     groups = [
