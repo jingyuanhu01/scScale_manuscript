@@ -724,6 +724,11 @@ def plot_groups(tables, out, metric, letter):
         ("newxold", "Non-pilot-treated line + pilot drug", "#CCBB44"),
         ("newxnew", "Non-pilot-treated line + non-pilot drug", "#AA66AA"),
     ]
+    if letter == "D":
+        colors = ["#5F91B7", "#78B8C4", "#D9B65F", "#CB8B7C"]
+        groups = [(key, label, color) for (key, label, _), color in zip(groups, colors)]
+    total_color = "#333333" if letter == "D" else "#B2182B"
+    total_width = 1.2 if letter == "D" else 1.6
     a = pd.read_csv(tables / "pilot_group_means.csv")
     t = a.pivot(index="added_cells", columns="group", values=metric)
     x = t.index.to_numpy() / 1000
@@ -760,7 +765,7 @@ def plot_groups(tables, out, metric, letter):
             negative += neg
         else:
             ax.plot(x, y, color=color, lw=1.2)
-    ax.plot(x, t.total, color="#B2182B", lw=1.6, zorder=5)
+    ax.plot(x, t.total, color=total_color, lw=total_width, zorder=5)
     if metric == "gain":
         assert np.allclose(t[[g[0] for g in groups]].sum(axis=1), t.total, atol=1e-12)
         ax.axhline(0, color="#999999", lw=0.6)
@@ -775,15 +780,15 @@ def plot_groups(tables, out, metric, letter):
     for ext in ["pdf", "svg", "png"]:
         fig.savefig(out / f"Figure6_{letter}.{ext}", dpi=300, facecolor="white")
     plt.close(fig)
-    if letter == "E":
-        fig = plt.figure(figsize=(11.22, 0.85))
-        handles = [Patch(facecolor=c, label=l) for k, l, c in groups] + [
-            Line2D([0], [0], color="#B2182B", lw=1.6, label="Total")
-        ]
-        fig.legend(handles=handles, loc="center", ncol=2, frameon=False, fontsize=10)
-        for ext in ["pdf", "svg", "png"]:
-            fig.savefig(out / f"Legend_DE.{ext}", dpi=220, facecolor="white")
-        plt.close(fig)
+    fig = plt.figure(figsize=(5.61, 1.2))
+    handles = [Patch(facecolor=c, label=l) for k, l, c in groups] + [
+        Line2D([0], [0], color=total_color, lw=total_width, label="Total")
+    ]
+    fig.legend(handles=handles, loc="center", ncol=1, frameon=False,
+               fontsize=9, labelspacing=0.15)
+    for ext in ["pdf", "svg", "png"]:
+        fig.savefig(out / f"Legend_{letter}.{ext}", dpi=220, facecolor="white")
+    plt.close(fig)
 
 
 def acquisition(root, tables, out):

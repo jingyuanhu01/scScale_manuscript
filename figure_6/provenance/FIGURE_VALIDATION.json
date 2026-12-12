@@ -44,6 +44,7 @@
     "IMS_linewidth": 1.5,
     "total_linewidth": 1.6,
     "all_62_csv_files_byte_identical": true,
-    "visual_review": "Updated B and E PDFs and assembled Figure 6 inspected; axes and legends readable, highlight curves distinct. D colors match the shared D/E legend."
+    "visual_review": "Updated Figure 6 composite inspected: D original colors restored, separate legends match D and E, axes and labels readable.",
+    "panel_D": "Original group palette and charcoal total restored; separate D/E legends."
   }
 }
