@@ -41,8 +41,8 @@
       500000
     ],
     "emphasis_color": "#B2182B",
-    "IMS_linewidth": 2.5,
-    "total_linewidth": 2.8,
+    "IMS_linewidth": 1.5,
+    "total_linewidth": 1.6,
     "all_62_csv_files_byte_identical": true,
     "visual_review": "Updated B and E PDFs and assembled Figure 6 inspected; axes and legends readable, highlight curves distinct. D colors match the shared D/E legend."
   }

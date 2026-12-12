@@ -138,7 +138,7 @@ def panel_b(root, tables, out):
                     xx[visible] / 1000,
                     mean[visible],
                     color=color,
-                    lw=2.5 if method == "iterative" else 1.1,
+                    lw=1.5 if method == "iterative" else 1.1,
                     label=label,
                     zorder=4 if method == "iterative" else 3,
                 )
@@ -760,7 +760,7 @@ def plot_groups(tables, out, metric, letter):
             negative += neg
         else:
             ax.plot(x, y, color=color, lw=1.2)
-    ax.plot(x, t.total, color="#B2182B", lw=2.8, zorder=5)
+    ax.plot(x, t.total, color="#B2182B", lw=1.6, zorder=5)
     if metric == "gain":
         assert np.allclose(t[[g[0] for g in groups]].sum(axis=1), t.total, atol=1e-12)
         ax.axhline(0, color="#999999", lw=0.6)
@@ -778,7 +778,7 @@ def plot_groups(tables, out, metric, letter):
     if letter == "E":
         fig = plt.figure(figsize=(11.22, 0.85))
         handles = [Patch(facecolor=c, label=l) for k, l, c in groups] + [
-            Line2D([0], [0], color="#B2182B", lw=2.8, label="Total")
+            Line2D([0], [0], color="#B2182B", lw=1.6, label="Total")
         ]
         fig.legend(handles=handles, loc="center", ncol=2, frameon=False, fontsize=10)
         for ext in ["pdf", "svg", "png"]:
