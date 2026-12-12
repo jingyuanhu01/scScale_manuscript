@@ -576,7 +576,7 @@ def panel_h(root, tables, out):
             )
         if i == 2:
             ax.text(
-                1.06,
+                1.16,
                 0.75,
                 "Seen\ncell lines",
                 transform=ax.transAxes,
@@ -586,7 +586,7 @@ def panel_h(root, tables, out):
                 fontsize=12.6,
             )
             ax.text(
-                1.06,
+                1.16,
                 0.25,
                 "Unseen\ncell lines",
                 transform=ax.transAxes,

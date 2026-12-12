@@ -59,5 +59,9 @@
     "D_E_colors": "original D palette",
     "total": "charcoal dashed",
     "group_definition": "fixed treated-pilot membership"
+  },
+  "panel_H_right_labels": {
+    "axes_x": 1.16,
+    "previous_axes_x": 1.06
   }
 }
