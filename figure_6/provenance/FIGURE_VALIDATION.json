@@ -51,5 +51,13 @@
     "font_scale": 1.4,
     "numerical_csv_files_unchanged": 62,
     "visual_review": "All Figure 6 and S22 panel PDFs and legends inspected. Expanded margins and wrapped long labels prevent clipping and overlap. Assembly files match the rendered panels."
+  },
+  "shared_legend_update": {
+    "layout": "two rows, three columns, matching supplied reference",
+    "font_size_pt": 14,
+    "scale_vs_original_shared_legend": 1.4,
+    "D_E_colors": "original D palette",
+    "total": "charcoal dashed",
+    "group_definition": "fixed treated-pilot membership"
   }
 }

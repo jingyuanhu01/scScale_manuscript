@@ -28,15 +28,19 @@ def export_panels(out):
     """Collect publication artwork in one flat folder for manual assembly."""
     folder = out / "assembly"
     folder.mkdir(exist_ok=True)
+    for directory in [folder, out / "panels"]:
+        for name in ["Legend_D", "Legend_E"]:
+            for ext in ["pdf", "svg", "png"]:
+                (directory / f"{name}.{ext}").unlink(missing_ok=True)
     names = ([f"Figure6_{x}" for x in "BCDEFGH"]
-             + [f"FigureS22_{x}" for x in "ABCDE"] + ["Legend_D", "Legend_E"])
+             + [f"FigureS22_{x}" for x in "ABCDE"] + ["Legend_DE"])
     for name in names:
         for ext in ["pdf", "svg", "png"]:
             shutil.copy2(out / "panels" / f"{name}.{ext}", folder / f"{name}.{ext}")
     (folder / "README.md").write_text(
-        "# Figure artwork\n\nFigure 6 B–H, Figure S22 A–E, and separate D/E legends.\n"
+        "# Figure artwork\n\nFigure 6 B–H, Figure S22 A–E, and a shared D/E legend.\n"
         "PDF/SVG are vector artwork; PNG files are previews. Figure 6A is omitted.\n"
-        "D retains its original colors; E uses the updated colors.\n"
+        "D/E use the shared palette. Existing/new refers to treated-pilot membership.\n"
     )
     return folder
 
@@ -61,8 +65,7 @@ def run(out):
             ("C", "panels/Figure6_C.pdf", (10, 270, 310, 940)),
             ("D", "panels/Figure6_D.pdf", (315, 300, 550, 465)),
             ("E", "panels/Figure6_E.pdf", (555, 300, 790, 465)),
-            ("", "panels/Legend_D.pdf", (315, 465, 550, 520)),
-            ("", "panels/Legend_E.pdf", (555, 465, 790, 520)),
+            ("", "panels/Legend_DE.pdf", (315, 465, 790, 520)),
             ("F", "panels/Figure6_F.pdf", (315, 520, 545, 710)),
             ("G", "panels/Figure6_G.pdf", (550, 520, 790, 710)),
             ("H", "panels/Figure6_H.pdf", (310, 720, 790, 960)),

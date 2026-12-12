@@ -1,5 +1,5 @@
 # Figure artwork
 
-Figure 6 B–H, Figure S22 A–E, and separate D/E legends.
+Figure 6 B–H, Figure S22 A–E, and a shared D/E legend.
 PDF/SVG are vector artwork; PNG files are previews. Figure 6A is omitted.
-D retains its original colors; E uses the updated colors.
+D/E use the shared palette. Existing/new refers to treated-pilot membership.
