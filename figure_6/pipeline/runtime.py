@@ -371,7 +371,7 @@ class Runtime(BaseRuntime):
         self.plan = pd.read_csv(WORK / "fit/ITERATIVE_PLAN.csv")
         ix = {b: i for i, b in enumerate(self.catalog.batch_id)}
         self.actions = self.plan.batch_id.map(ix).to_numpy(dtype=int)
-        assert self.plan.total_cells.sum() == 496000
+        assert self.plan.total_cells.sum() == 500000
         self.menu_weights = csr_matrix(
             self.bundle[:, self.ids].astype(float) / self.cost[:, None]
         )

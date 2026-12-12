@@ -1,0 +1,25 @@
+round,batch_id,pair_id,cell_name,drug,cells,added_cells
+1,B01518,488,AsPC-1,Bergenin,250,2000
+1,B01518,1008,COLO 205,Resveratrol,250,2000
+1,B01518,1630,HepG2/C3A,Elagolix sodium,250,2000
+1,B01518,1933,KATO III,Mitoxantrone (dihydrochloride),250,2000
+1,B01518,2313,MIA PaCa-2,Palmatine (chloride),250,2000
+1,B01518,2398,NCI-H1573,Lidocaine (hydrochloride),250,2000
+1,B01518,2423,NCI-H1573,Ropivacaine (hydrochloride monohydrate),250,2000
+1,B01518,2663,NCI-H23,Docetaxel,250,2000
+2,B00576,162,A-427,Resveratrol,250,3000
+2,B00576,3147,RKO,L-Thyroxine (sodium salt pentahydrate),250,3000
+2,B00576,3811,SW1417,Medroxyprogesterone acetate,250,3000
+2,B00576,3992,SW480,Isocorydine,250,3000
+3,B00578,726,C-33 A,Resveratrol,250,4000
+3,B00578,1361,HOP62,L-Thyroxine (sodium salt pentahydrate),250,4000
+3,B00578,2547,NCI-H2030,Almonertinib (hydrochloride),250,4000
+3,B00578,2893,NCI-H460,Ropivacaine (hydrochloride monohydrate),250,4000
+4,B00588,45,A-172,L-Thyroxine (sodium salt pentahydrate),250,5000
+4,B00588,1247,HEC-1-A,Clotrimazole,250,5000
+4,B00588,2425,NCI-H1573,Salicylic acid,250,5000
+4,B00588,2494,NCI-H1792,Lumateperone (tosylate),250,5000
+5,B00559,687,C-33 A,Demeclocycline,250,6000
+5,B00559,1911,KATO III,Docetaxel,250,6000
+5,B00559,2235,LoVo,Ropivacaine (hydrochloride monohydrate),250,6000
+5,B00559,2771,NCI-H2347,L-Thyroxine (sodium salt pentahydrate),250,6000

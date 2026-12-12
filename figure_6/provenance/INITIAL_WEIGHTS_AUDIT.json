@@ -1,0 +1,222 @@
+{
+  "passed": true,
+  "runs": 24,
+  "checks": [
+    {
+      "model": "PRnet",
+      "method": "random",
+      "seed": 0,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "iterative",
+      "seed": 0,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "badge",
+      "seed": 0,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "iterpert_fixed",
+      "seed": 0,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "random",
+      "seed": 1,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "iterative",
+      "seed": 1,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "badge",
+      "seed": 1,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "iterpert_fixed",
+      "seed": 1,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "random",
+      "seed": 2,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "iterative",
+      "seed": 2,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "badge",
+      "seed": 2,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "PRnet",
+      "method": "iterpert_fixed",
+      "seed": 2,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "random",
+      "seed": 0,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "iterative",
+      "seed": 0,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "badge",
+      "seed": 0,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "iterpert_fixed",
+      "seed": 0,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "random",
+      "seed": 1,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "iterative",
+      "seed": 1,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "badge",
+      "seed": 1,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "iterpert_fixed",
+      "seed": 1,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "random",
+      "seed": 2,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "iterative",
+      "seed": 2,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "badge",
+      "seed": 2,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    },
+    {
+      "model": "STATE",
+      "method": "iterpert_fixed",
+      "seed": 2,
+      "model_exact": true,
+      "optimizer_exact": true,
+      "added_cells": 0,
+      "online_updates": 0
+    }
+  ]
+}

@@ -41,11 +41,13 @@ python figure_3_S16_S21/scripts/verify.py
 
 ## Figure 6: virtual cell
 
-[Minimal rebuild and saved results](figure_6/README.md): public Tahoe download and fixed preprocessing, then acquisition-law fitting, pilot burn-in, and online training. The manuscript protocol uses a shared 4,000-cell warm-up followed by 496,000 policy-selected cells; later zero-warm-up results are retained separately.
+[Code structure and rebuild](figure_6/README.md) · [All saved results](figure_6/results/README.md)
+
+The main result uses **zero shared warm-up and 500,000 policy-selected cells**, after burn-in on the fixed 153,338-cell pilot. The pipeline comprises public-data preparation, acquisition-law fitting, pilot burn-in, and online training. All results are in `figure_6/results/`; observed-only acquisition results and full-panel virtual-cell evaluations have separate, clearly labeled subfolders.
 
 ```sh
 python figure_6/rebuild.py verify
 python figure_6/rebuild.py download --dry-run
 ```
 
-Use the [stage commands](figure_6/README.md#commands) to rebuild. Raw data and model checkpoints remain outside Git. The cleanup passed static, import and synthetic checks without rerunning experiments; [validation and boundaries](figure_6/README.md#validation-and-boundaries) describe what remains unverified. Historical exploration is preserved in Git history and durable lab storage.
+See the [stage commands](figure_6/README.md#commands) and [validation boundaries](figure_6/README.md#validation-and-boundaries). Raw data and model checkpoints remain outside Git. No experiments were rerun during cleanup. The former shared-4k version is retained in Git history and durable lab storage.

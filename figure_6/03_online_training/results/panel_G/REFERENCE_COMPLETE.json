@@ -1,7 +1,0 @@
-{
-  "passed": true,
-  "pairs": 4136,
-  "original_3561_truth_labels_identical": true,
-  "measured_cells_min": 29,
-  "pairs_below128": 11
-}

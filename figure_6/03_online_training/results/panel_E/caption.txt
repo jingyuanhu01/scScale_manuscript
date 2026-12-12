@@ -1,1 +1,0 @@
-Panel E. PRnet–IMS RMSE within each fixed pilot-defined group, with dashed total across all 4,136 measured combinations. Mean of three seeds. Groups refer to treated pilot membership, not current training exposure. Non-pilot-treated lines include pilot control-exposed lines; non-pilot groups include both subsequently acquired and held-out identities. Seeds 0–1 CPU, seed 2 GPU.

@@ -48,8 +48,8 @@ def verify():
             ):
                 errors.append("Hash mismatch: " + str(path))
     cfg = json.loads((ROOT / "config/protocol.json").read_text())
-    assert cfg["common_prefix_cells"] == 4000 and cfg["policy_plan_cells"] == 496000
-    assert sum(e["cells"] for e in cfg["common_prefix"]) == 4000
+    assert cfg["common_prefix_cells"] == 0 and cfg["policy_plan_cells"] == 500000
+    assert cfg["common_prefix"] == []
     if errors:
         raise RuntimeError("\n".join(errors))
     print(

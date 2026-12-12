@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "immutable_training_and_metric_files": {
+    "run_restart.py": "03edb0148007e930973ec0275540c99dc649f6d5d3447c1e22f361b5cf2b464f",
+    "task_restart.py": "e1de111743c79b1c8c3c945cc0d04f8f0f6354850a16061d0471ced7f281d008",
+    "runtime.py": "baa7784f97e7a04cf2979e08b0d7a04349bc8c0815d9f81b09025d40b7d7ae61",
+    "runtime_fixed.py": "becee4cc74177bd0a3fbf2f4f56c78d585b5d6eba8116a4403ba35c1e2213c31",
+    "runtime_variant.py": "1d746ae78c90264e8cf4fdba2a9a9a687f7e3f3e3fc14cc9db428d9f36740ebd",
+    "runtime_baselines.py": "500c04eb2ade8305a481fe04ae42ac238bfd09c0f1fe8a92ede2387af2d87876",
+    "gpu_adapter.py": "68eab0cf340f9549565d1d10e2333f6a1885f13c6987633c6c87dfc1957e7c85",
+    "prnet_models.py": "c5ebbdbbc94afbc532398e5af442ebc13e37630d67197aa70b65f57e7336535c",
+    "native_PRnet.py": "024f39a07e2887fea45a42f60b07b3ba17dc7501f134285ff72798eacb8bea3e",
+    "new_batch_sampler.py": "50001b5e881911686428efcab1233ce4b460df638d457781245594af1a3c0d95",
+    "state_new_batch_sampler.py": "c4eb225bacde0ff6ea2d9b8e3fc7733d8fcf669272c0d430ce06922f3d2a7c0b",
+    "menu_baselines.py": "ec18d7b29693eb1cdca5a024071b7e49446963efbc699ad6995640200c3dc010",
+    "frozen_policy.py": "1b71cc9b85809e9de623f9f193ad5d3e2279cb96a04f3d9710d5850cc94950f4",
+    "metrics_restart.py": "eed62e943d0051d709807006f2456a34e1720ea05559c0ee5cc3711178f8018c",
+    "ITERATIVE_PLAN.csv": "c88b17ca5ddb73bbf5c011dae96cb3fc85406c18f6705453a9316ba44dea5d0c",
+    "batch_catalog.csv": "97eb2f7de027c5fcb260224581a314e3934374a2a15f5d5c7d4371a2b4bc3677",
+    "batch_allocations.csv": "5ad58177bf2832512d505fd5ba74c40989f63bc6d2fbb13ab0eb5f3056cc70ff"
+  },
+  "resource_and_figure_metadata_updated_separately": true
+}

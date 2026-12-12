@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def run(work):
     out = Path(work) / "fit"
     out.mkdir(parents=True, exist_ok=True)
-    inputs = ROOT / "01_model_fitting/results"
+    inputs = ROOT / "results/model_fitting"
     b = pd.read_csv(inputs / "burnin_estimates.csv")
     b = b[b.group.eq("new_line_new_drug") & b.fit_rounds.eq(10)]
     assert len(b) == 12 and b.burn_id.nunique() == 12 and b.bound.eq("none").all()

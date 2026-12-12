@@ -1,0 +1,5 @@
+{
+  "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_restart_20261122/panel_g_original/truth.npz",
+  "sha256": "5ca0bb36512656d0478b560f1730981245936e3cd494e496390aef1a59f03fc6",
+  "reuse": "Fixed measured heldout truth only; all predicted DEG sets recomputed from new no-warmup runs"
+}

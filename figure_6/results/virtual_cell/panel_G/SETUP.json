@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "selftest_errors": [
+    1.3877787807814457e-16,
+    1.1102230246251565e-16
+  ],
+  "prediction_tasks": 332,
+  "reference_tasks": 0,
+  "reference_strategy": "reuse unchanged audited measured truth",
+  "controls": "750 original query controls per line, inference/reference use only; no training changed",
+  "reference": "First min(128, available) fixed measured heldout rows per pair; all available rows retained for low-count pairs",
+  "deg": "two-sided asymptotic Mann\u2013Whitney, ties+continuity, BH q<.05 and abs mean log-expression delta>=.1",
+  "precision": "intersection(predicted significant, measured significant)/predicted significant; no sign requirement; no top-k",
+  "undefined": "NaN when no predicted DEGs; common finite pair mask across four methods within seed/budget",
+  "cpu_concurrency": 64
+}

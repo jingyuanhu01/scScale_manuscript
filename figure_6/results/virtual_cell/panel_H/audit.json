@@ -1,0 +1,116 @@
+{
+  "model": "PRnet",
+  "method": "IMS",
+  "orientation": "Rows: cell lines; columns: drugs",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "budgets": [
+    100000,
+    200000,
+    500000
+  ],
+  "shared_color_limits": [
+    0,
+    0.3
+  ],
+  "clipped_values": 0,
+  "panel_selection": "Deterministic identity ranking conditional only on actual exposure at all displayed checkpoints and all endpoints, never model errors. Same rows and columns at all budgets; no forced acquisitions.",
+  "seen_definition": "Present in pilot OR online training by evaluated budget, including pilot control exposure. Checked at both brackets.",
+  "pretraining": "Adaptation holdout only; evaluation control-conditioned, no claim of never seen in model pretraining.",
+  "reference_counts_range": [
+    242,
+    250
+  ],
+  "low_count_raw_pairs": 103,
+  "interpolation": "Per-pair RMSE interpolated only when a target falls between saved complete-batch checkpoints; exact brackets are recorded in plotted_rmse.csv. References unchanged.",
+  "aggregation": "Arithmetic mean of per-pair RMSE over three seeds",
+  "sources": [
+    {
+      "seed": 0,
+      "target_budget": 100000,
+      "saved_budget": 100000,
+      "sha256": "11dec521286c3e1fb4dd6e1bf6b670c08527e9d92a341a5c3dd2390a75b2996e",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 1,
+      "target_budget": 100000,
+      "saved_budget": 100000,
+      "sha256": "711b87c88a9bd115fafac9a0228a62ace8b6e4415ea9fa33ae80b1a64cb77872",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 2,
+      "target_budget": 100000,
+      "saved_budget": 100000,
+      "sha256": "2dff6ed72dcb4a39184957427125ba93fe6a2239d87278c1d41d527942e448b4",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 0,
+      "target_budget": 200000,
+      "saved_budget": 199000,
+      "sha256": "9565dcbe15ff004af9d29756f4e643f96e50c13306ba74c9cd3dde4ba01ca89f",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 0,
+      "target_budget": 200000,
+      "saved_budget": 201000,
+      "sha256": "9ea2471c7667147ebce7f625bb34a4bd3b265baac186145161a975117ddb0e46",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 1,
+      "target_budget": 200000,
+      "saved_budget": 199000,
+      "sha256": "372cfba8bd6227a182a4cd1fef7d756f09feb88a75751a7e999e34153fb54bea",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 1,
+      "target_budget": 200000,
+      "saved_budget": 201000,
+      "sha256": "253370154bf1253c0c71a9c66a855139f394c5b27698fdcbefe406a4efff34cc",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 2,
+      "target_budget": 200000,
+      "saved_budget": 199000,
+      "sha256": "5c89e7118fdb14629472603bb40a5c9479622001aaaf1ef0905c2304e2fb12f7",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 2,
+      "target_budget": 200000,
+      "saved_budget": 201000,
+      "sha256": "9840c5e9d3f3a1075eb4fb55502c69818788a4024da3069cde92465ee7d149fe",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 0,
+      "target_budget": 500000,
+      "saved_budget": 500000,
+      "sha256": "cd10204909d14b7da51d867458c75a851ab2bd20cf14c47e530be94aa88a71b2",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 1,
+      "target_budget": 500000,
+      "saved_budget": 500000,
+      "sha256": "19ac0bfc8551cc45a44f318f75d0f09096f1245b1d04e47fbd7f47fc54cc006d",
+      "seen_unseen_verified": true
+    },
+    {
+      "seed": 2,
+      "target_budget": 500000,
+      "saved_budget": 500000,
+      "sha256": "3f313248d446fea3a2740ef3f73f821d4dbf86738e2756e7a1a200e4d8fa6174",
+      "seen_unseen_verified": true
+    }
+  ]
+}

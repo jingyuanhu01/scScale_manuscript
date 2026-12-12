@@ -113,11 +113,68 @@ class RebuildTests(unittest.TestCase):
             .reindex(q.pair_id, fill_value=0)
             .to_numpy(copy=True)
         )
-        for event in protocol["common_prefix"]:
-            chosen[event["pair_id"]] += event["cells"]
+        self.assertEqual(protocol["common_prefix"], [])
+        self.assertEqual(protocol["common_prefix_cells"], 0)
+        self.assertEqual(protocol["policy_plan_cells"], 500000)
+        self.assertEqual(int(plan.total_cells.sum()), 500000)
+        self.assertTrue(plan.batch_id.is_unique)
         self.assertEqual(int(chosen.sum()), 500000)
         self.assertTrue(np.all(chosen <= q.candidate_cells.to_numpy()))
         self.assertFalse(np.any(chosen[~q.identity_training_allowed.to_numpy()]))
+
+    def test_online_starts_at_pilot_and_spends_full_policy_budget(self):
+        from types import SimpleNamespace
+        from unittest.mock import patch
+        import torch
+        import online
+        created = []
+        class Runtime:
+            def __init__(self, *args):
+                self.n0 = self.n = 2
+                self.events = []; self.used_actions = set(); self.steps = 0
+                self.taken = np.array([0]); self.counts = np.array([0])
+                self.available = np.array([500000]); self.allowed_pair_mask = np.array([True])
+                self.model = SimpleNamespace(state_dict=lambda: {})
+                created.append(self)
+            def freeze_features(self):
+                self.freeze_at = (self.n - self.n0, self.steps)
+                self.fixed_features = torch.zeros((1, 1))
+            def initialize_menu(self):
+                self.cost = np.array([500000])
+                self.catalog = pd.DataFrame({'batch_id': ['synthetic']})
+            def select_bundle(self, method):
+                assert self.freeze_at == (0, 0) and self.steps == 0 and not self.events
+                return 0, 1.
+            def acquire_bundle(self, action):
+                self.n += 500000; self.taken[:] = 500000; self.counts[:] = 500000
+                self.events.append({'batch_id': 'synthetic', 'cells': 500000})
+                self.used_actions.add(action)
+            def reset_new_batch(self, rows):
+                self.new_batch = SimpleNamespace(exposure=np.array([10]))
+            def train_step(self, rows):
+                self.steps += 1
+                return 1.
+            def snapshot(self): return {}
+        class Evaluator:
+            def __init__(self, rt): pass
+            def compute(self, rt, out, budget, *args, **kwargs):
+                return [{'added_cells': budget, 'group': 'all'}], out / 'unused.npz'
+        with tempfile.TemporaryDirectory() as directory:
+            work = Path(directory); (work/'fit').mkdir(); (work/'config').mkdir()
+            (work/'fit/ITERATIVE_PLAN.csv').write_text('synthetic plan')
+            (work/'config/architecture.json').write_text('{}')
+            runtime = SimpleNamespace(Runtime=Runtime, CFG={'common_prefix': [], 'common_prefix_cells': 0},
+                H=work/'config', atomic_save=lambda path, value: torch.save(value, path))
+            metrics = SimpleNamespace(Evaluator=Evaluator, reference=lambda: None)
+            with patch.dict(sys.modules, {'runtime': runtime, 'metrics': metrics}), \
+                 patch.object(torch, 'set_num_threads'), patch.object(torch, 'set_num_interop_threads'), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                online.run(work, 'PRnet', 'iterative')
+            final = torch.load(work/'runs/seed_0/PRnet_iterative/model.pt', weights_only=False)
+            self.assertEqual(created[0].freeze_at, (0, 0))
+            self.assertEqual(created[0].steps, 40000)
+            self.assertEqual(final['shared_prefix_cells'], 0)
+            self.assertEqual(final['policy_cells'], 500000)
 
 
 if __name__ == "__main__":

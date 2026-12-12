@@ -22,9 +22,7 @@ def run(work, parameters):
     mat[a.batch_id.map(ix), a.pair_id] = a.cells
     initial = q.pilot_cells.to_numpy().copy()
     available = q.candidate_cells.to_numpy().copy()
-    for event in cfg["common_prefix"]:
-        initial[event["pair_id"]] += event["cells"]
-        available[event["pair_id"]] -= event["cells"]
+    assert cfg["common_prefix"] == [] and cfg["policy_plan_cells"] == 500000
     sc = features.groupby("line_index").Sc.first().reindex(range(44)).to_numpy()
     sd = features.groupby("drug_index").Sd.first().reindex(range(94)).to_numpy()
     p = parameters
@@ -45,14 +43,14 @@ def run(work, parameters):
         p["theta_cell_per_1000"],
         p["theta_drug_per_1000"],
     )
-    starts = [problem.greedy(496, k, 0) for k in [1, 0, 0.5]]
-    _, plans = knapsack(problem.costs, problem.marginals(), 496)
-    candidate = plans[496]
+    starts = [problem.greedy(500, k, 0) for k in [1, 0, 0.5]]
+    _, plans = knapsack(problem.costs, problem.marginals(), 500)
+    candidate = plans[500]
     starts.append(candidate if np.isfinite(problem.score(candidate)) else starts[0])
     best = None
     for i, start in enumerate(starts):
         plan, score, accepted = problem.improve(
-            start, 496, 202611220 + i, iterations=30000
+            start, 500, 202611220 + i, iterations=30000
         )
         if best is None or score > best[1]:
             best = (plan, score)
@@ -76,13 +74,13 @@ def run(work, parameters):
         rows.append(row)
         counts += delta
     result = pd.DataFrame(rows)
-    assert result.total_cells.sum() == 496000 and np.all(counts - initial <= available)
+    assert result.total_cells.sum() == 500000 and np.all(counts - initial <= available)
     result.to_csv(out / "ITERATIVE_PLAN.csv", index=False)
     (out / "PLAN_RECEIPT.json").write_text(
         json.dumps(
             {
-                "prefix_cells": 4000,
-                "selected_cells": 496000,
+                "prefix_cells": 0,
+                "selected_cells": 500000,
                 "optimizer": "four starts,30000 proposals each",
                 "fixed_menu": True,
                 "fixed_pilot_similarity_covariates": True,
