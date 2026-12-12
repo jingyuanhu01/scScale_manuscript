@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check compact plot data, retained analysis source, and the seven final PDFs."""
+"""Check compact plot data, retained analysis source, and the eight final PDFs."""
 import ast,csv,hashlib,json,re,sys
 from pathlib import Path
 import numpy as np
@@ -43,7 +43,31 @@ def main():
  q=read('02','05_pseudotime_parameters.csv').set_index('parameter').estimate
  c=read('02','05_pseudotime_curve.csv');points=read('02','05_pseudotime_mi_points.csv')
  ratio=float(q.I_infinity/np.interp(points.U.max(),c.U,c.I_fitted));assert 1.18<ratio<1.20
- expected={f'Figure3{panel}.pdf' for panel in 'BCDE'}|{'FigureS16.pdf','FigureS21.pdf','FigureS21_scGPT.pdf'}
+ # BBP: validate saved scientific relationships independently of plotting.
+ calls=read('11','B_spike_calls_by_matrix.csv');counts=read('11','B_count_depth_summary.csv')
+ assert len(calls)==136 and len(counts)==28 and counts.loc[counts.target_umi.lt(881),'n'].eq(5).all()
+ phase=read('11','C_monotone_detection_curves.csv.gz').pivot(index='rank',columns='U',values='monotone_detection').sort_index()
+ countcurve=read('11','B_monotone_count_curve.csv')
+ assert phase.shape==(32,1200) and np.all(np.diff(phase.to_numpy(),axis=1)>=-1e-10)
+ assert np.allclose(phase.columns,countcurve.U) and np.allclose(phase.sum(axis=0),countcurve.monotone_mean,atol=1e-10)
+ smoothcount=read('11','B_smooth_monotone_count_curve.csv')
+ assert np.all(np.diff(smoothcount.smooth_monotone_count)>=-1e-9) and np.isclose(smoothcount.smooth_monotone_count.iloc[-1],32)
+ spectrum=read('11','A_displayed_spectrum.csv');call=calls.set_index('matrix_id').loc['u0400_r1']
+ assert len(spectrum)==1979 and (spectrum.eigenvalue>call.gap_cutoff).sum()==22
+ assert spectrum.classification.eq('uncertain').sum()==36
+ qq=read('11','A_displayed_bulk_QQ.csv');assert np.allclose(np.sort(spectrum.loc[spectrum.eigenvalue<=call.mp_edge,'eigenvalue']),qq.empirical_quantile)
+ hist=read('11','A_hybrid_histogram.csv');assert hist.total.sum()==1979 and hist['conservative spike'].sum()==22
+ info=read('11','D_raw_information_and_noise_smooth_curves.csv')
+ assert np.allclose(info.information_raw_smooth-info.null_mean_smooth,info.information_excess_smooth,atol=1e-12)
+ assert len(read('11','D_information_by_matrix_all32.csv.gz'))==136*32
+ transitions=read('11','D_transition_markers.csv');assert transitions.left_censored.sum()==3
+ enrichment=read('11','E_enrichment_all625_by_PC.csv.gz');display=read('11','E_displayed_enrichment.csv')
+ assert len(enrichment)==625*32 and len(display)==20*32
+ joined=display.merge(enrichment,on=['pathway_key','rank'],suffixes=('_display','_all'),validate='one_to_one')
+ assert np.allclose(joined.q_detection_matched_either_global_display,joined.q_detection_matched_either_global_all)
+ provenance=json.loads((root/'BBP_PROVENANCE.json').read_text())
+ assert provenance['original_validation']['all_numeric_checks_passed']
+ expected={f'Figure3{panel}.pdf' for panel in 'BCDE'}|{'FigureS16.pdf','FigureS21.pdf','FigureS21_scGPT.pdf','BBP.pdf'}
  actual={p.name for p in (root/'final').iterdir() if p.is_file() and not p.name.startswith('.')}
  assert actual==expected,(actual,expected)
  for name in expected:assert (root/'final'/name).read_bytes().startswith(b'%PDF-')

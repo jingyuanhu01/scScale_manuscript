@@ -57,7 +57,26 @@
     "jingyuan/figure3_scgpt_pretrained/plot_data/recovery.csv": "ba798411eab347872d3376113329a45474db58db566c8deb8d234fd77bdcf156",
     "jingyuan/figure3_scgpt_pretrained/plot_data/snapshot_depths.csv": "bb9d156c2389cdb0c7fb80241f8e852a4a4940d6ffaf07fb6bc202dd9ac07ec0",
     "jingyuan/figure3_scvi/03_metric_relationship/companion_recovery.csv": "812286f84673020045462368fc27bcbb9d620a2550c13507591081c4f6001723",
-    "jingyuan/figure3_scvi/02_mi_level_task_grid/companion_network_edges.csv.gz": "338dc529839207267e74632d854aff22c9d25a40fd6ba06a7a1fa3f625974658"
+    "jingyuan/figure3_scvi/02_mi_level_task_grid/companion_network_edges.csv.gz": "338dc529839207267e74632d854aff22c9d25a40fd6ba06a7a1fa3f625974658",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/A_displayed_MP_density.csv": "813dd7574a86e7478a4155ebfe242af16cf26ebf752fe6417f7358bfec2e1b8a",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/A_displayed_bulk_QQ.csv": "d5348120dc0f3391f5e30c1a0dafcf3e659ead773d2411dd3a785adb71d339da",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/A_displayed_spectrum.csv": "de0593896a147c49470f92443a6f040bb5f6f16677adcb72e4f82187cf6a6962",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/A_hybrid_histogram.csv": "02746442dcd7661ed4491f16b2ab03463bdb743c2def332f4f4fac7d3589ca7b",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/A_original_MP_fit_diagnostics.csv": "e7ff896d16f123e27b46e7cade1816c95af708e8ab0d95c2be68f833d7b833bf",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/B_count_depth_summary.csv": "e360bb9b8b281588f5bdff47f6b4740137b924c2e9f79f1bd1ff6f001fd02760",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/B_cutoff_curves_all_rules.csv": "e56e39e6eddc381314024622a88c7b89dd0476b0ed327d4a299566a70e68dd0a",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/B_monotone_count_curve.csv": "3f6f29b0620d069527255f1b9357831cd4b62856cbc76a5468246349cc730e4f",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/B_raw_MP_estimates.csv": "6c373f266fa9773e97c87f597b533f09f49b78982144f5395636f56f655e0f5c",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/B_smooth_monotone_count_curve.csv": "5932fd3810fffda7bc9e679121829b4d320f2ae0e6bb0e90c745b9f8b2e4b04c",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/B_spike_calls_by_matrix.csv": "37d74cd7132b99ea9d2419f2624b6bf62af1fbaefe6ecaae7616bbeccea143cd",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/C_monotone_detection_curves.csv.gz": "194ee94b7dab9122acd19d6965e6965cebc948296d455452224b59289243bfa3",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/D_information_by_matrix_all32.csv.gz": "7e18977edb3fb441f4d8dc2950423e76e3d5267398a2ecc000e3ee7cc98789d4",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/D_raw_information_and_noise_depth_summary.csv": "d7cea53c76405c1af2bd4143b28cc1859942094c194f689ea0649d8c940a3c75",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/D_raw_information_and_noise_smooth_curves.csv": "618bd8e2b8db6fd6ebace2e1f9e7d3b0d89fff001f2caa00906eba7e4f0284eb",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/D_transition_markers.csv": "cea3cf57b516d23dd9905b7b411c7db46e8361bd81e05c1401c7d24b10c82e5b",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/E_displayed_enrichment.csv": "bfc18f16214e0014752c8481d7768a7c1332966a49d4ef16c0b34fbaaaaeee44",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/E_enrichment_all625_by_PC.csv.gz": "8483e304e92efb68e76f7bef768600c8f576d01372a49d620dfa16017ba13b3b",
+    "jingyuan/tcell_supplementary_figure_20261105/revision2/source_data/E_pathway_display_order.csv": "894130b3469cbebd5e66dbfd6dcad7d7f3fff57504b9c8595c2196007adc7ec5"
   },
   "exports": {
     "data/02_07_empirical_umi_summary.csv": {
@@ -665,6 +684,350 @@
         "fitted_information_fraction_realized",
         "global_rna_information_fitted_at_realized_umi",
         "global_recoverable_information_fraction_realized"
+      ]
+    },
+    "data/11_A_displayed_MP_density.csv": {
+      "sha256": "813dd7574a86e7478a4155ebfe242af16cf26ebf752fe6417f7358bfec2e1b8a",
+      "rows": 3000,
+      "columns": [
+        "matrix_id",
+        "eigenvalue",
+        "density"
+      ]
+    },
+    "data/11_A_displayed_bulk_QQ.csv": {
+      "sha256": "d5348120dc0f3391f5e30c1a0dafcf3e659ead773d2411dd3a785adb71d339da",
+      "rows": 1921,
+      "columns": [
+        "matrix_id",
+        "probability",
+        "mp_quantile",
+        "empirical_quantile"
+      ]
+    },
+    "data/11_A_displayed_spectrum.csv": {
+      "sha256": "de0593896a147c49470f92443a6f040bb5f6f16677adcb72e4f82187cf6a6962",
+      "rows": 1979,
+      "columns": [
+        "matrix_id",
+        "rank",
+        "eigenvalue",
+        "classification"
+      ]
+    },
+    "data/11_A_hybrid_histogram.csv": {
+      "sha256": "02746442dcd7661ed4491f16b2ab03463bdb743c2def332f4f4fac7d3589ca7b",
+      "rows": 100,
+      "columns": [
+        "left",
+        "right",
+        "MP bulk",
+        "uncertain",
+        "conservative spike",
+        "total"
+      ]
+    },
+    "data/11_A_original_MP_fit_diagnostics.csv": {
+      "sha256": "e7ff896d16f123e27b46e7cade1816c95af708e8ab0d95c2be68f833d7b833bf",
+      "rows": 5,
+      "columns": [
+        "matrix_id",
+        "target_umi",
+        "U",
+        "replicate",
+        "seed",
+        "fraction",
+        "n",
+        "p_original",
+        "p_positive",
+        "active_genes",
+        "zero_umi_cells",
+        "c_X",
+        "smooth_mp_edge",
+        "conservative_cutoff",
+        "smooth_tau2",
+        "mp_lower",
+        "n_bulk",
+        "n_above_edge",
+        "n_conservative",
+        "n_borderline",
+        "qq_rmse_log",
+        "central_qq_rmse_log",
+        "below_mp_lower"
+      ]
+    },
+    "data/11_B_count_depth_summary.csv": {
+      "sha256": "e360bb9b8b281588f5bdff47f6b4740137b924c2e9f79f1bd1ff6f001fd02760",
+      "rows": 28,
+      "columns": [
+        "target_umi",
+        "U",
+        "n",
+        "raw_mean",
+        "raw_sd",
+        "raw_min",
+        "raw_max",
+        "monotone_mean",
+        "monotone_majority_count",
+        "mean_adjustment"
+      ]
+    },
+    "data/11_B_cutoff_curves_all_rules.csv": {
+      "sha256": "e56e39e6eddc381314024622a88c7b89dd0476b0ed327d4a299566a70e68dd0a",
+      "rows": 3000,
+      "columns": [
+        "rule",
+        "U",
+        "mp_edge",
+        "cutoff"
+      ]
+    },
+    "data/11_B_monotone_count_curve.csv": {
+      "sha256": "3f6f29b0620d069527255f1b9357831cd4b62856cbc76a5468246349cc730e4f",
+      "rows": 1200,
+      "columns": [
+        "U",
+        "monotone_mean",
+        "monotone_majority_count"
+      ]
+    },
+    "data/11_B_raw_MP_estimates.csv": {
+      "sha256": "6c373f266fa9773e97c87f597b533f09f49b78982144f5395636f56f655e0f5c",
+      "rows": 131,
+      "columns": [
+        "matrix_id",
+        "target_umi",
+        "fraction",
+        "replicate",
+        "U",
+        "n",
+        "p_original",
+        "p_positive",
+        "active_genes",
+        "zero_umi_cells",
+        "seed",
+        "design",
+        "native_K",
+        "raw_edge",
+        "raw_tau2",
+        "c_X",
+        "raw_edge_count",
+        "native_qq_rmse_log",
+        "smooth_mp_edge",
+        "conservative_cutoff"
+      ]
+    },
+    "data/11_B_smooth_monotone_count_curve.csv": {
+      "sha256": "5932fd3810fffda7bc9e679121829b4d320f2ae0e6bb0e90c745b9f8b2e4b04c",
+      "rows": 1200,
+      "columns": [
+        "U",
+        "smooth_monotone_count",
+        "accepted_C_probability_sum",
+        "difference_from_C"
+      ]
+    },
+    "data/11_B_spike_calls_by_matrix.csv": {
+      "sha256": "37d74cd7132b99ea9d2419f2624b6bf62af1fbaefe6ecaae7616bbeccea143cd",
+      "rows": 136,
+      "columns": [
+        "matrix_id",
+        "target_umi",
+        "U",
+        "replicate",
+        "mp_edge",
+        "gap_cutoff",
+        "n_mp",
+        "raw_k",
+        "raw_cutoff",
+        "n_99",
+        "n_975",
+        "n_95",
+        "n_99a",
+        "n_99b",
+        "n_loo1",
+        "n_loo2",
+        "n_loo3",
+        "n_loo4",
+        "n_loo5",
+        "n_gap",
+        "n_uncertain"
+      ]
+    },
+    "data/11_C_monotone_detection_curves.csv.gz": {
+      "sha256": "194ee94b7dab9122acd19d6965e6965cebc948296d455452224b59289243bfa3",
+      "rows": 38400,
+      "columns": [
+        "rank",
+        "U",
+        "monotone_detection"
+      ]
+    },
+    "data/11_D_information_by_matrix_all32.csv.gz": {
+      "sha256": "7e18977edb3fb441f4d8dc2950423e76e3d5267398a2ecc000e3ee7cc98789d4",
+      "rows": 4352,
+      "columns": [
+        "matrix_id",
+        "target_umi",
+        "U",
+        "replicate",
+        "rank",
+        "eigenvalue",
+        "gap_cutoff",
+        "detected",
+        "rho_conditional",
+        "rho_marginal",
+        "information_raw",
+        "information_null",
+        "information_excess",
+        "null_q025",
+        "null_q975",
+        "information_prefix_raw",
+        "information_prefix_null",
+        "information_16_to_rank_raw",
+        "information_16_to_rank_null",
+        "information_16_to_rank_excess"
+      ]
+    },
+    "data/11_D_raw_information_and_noise_depth_summary.csv": {
+      "sha256": "d7cea53c76405c1af2bd4143b28cc1859942094c194f689ea0649d8c940a3c75",
+      "rows": 168,
+      "columns": [
+        "rank",
+        "target_umi",
+        "U",
+        "n",
+        "raw_mean",
+        "raw_sd",
+        "null_mean",
+        "null_mean_sd"
+      ]
+    },
+    "data/11_D_raw_information_and_noise_smooth_curves.csv": {
+      "sha256": "618bd8e2b8db6fd6ebace2e1f9e7d3b0d89fff001f2caa00906eba7e4f0284eb",
+      "rows": 7200,
+      "columns": [
+        "rank",
+        "U",
+        "null_mean_smooth",
+        "information_excess_smooth",
+        "information_raw_smooth"
+      ]
+    },
+    "data/11_D_transition_markers.csv": {
+      "sha256": "cea3cf57b516d23dd9905b7b411c7db46e8361bd81e05c1401c7d24b10c82e5b",
+      "rows": 6,
+      "columns": [
+        "rank",
+        "estimated_UMI",
+        "left_censored",
+        "fitted_information_at_marker",
+        "definition"
+      ]
+    },
+    "data/11_E_displayed_enrichment.csv": {
+      "sha256": "bfc18f16214e0014752c8481d7768a7c1332966a49d4ef16c0b34fbaaaaeee44",
+      "rows": 640,
+      "columns": [
+        "rank",
+        "top_n_positive",
+        "collection",
+        "pathway",
+        "pathway_id",
+        "background_n_positive",
+        "pathway_in_background_positive",
+        "overlap_positive",
+        "fold_enrichment_positive",
+        "p_hypergeom_positive",
+        "p_detection_matched_positive",
+        "pathway_loading_mass_positive",
+        "overlap_genes_positive",
+        "q_hypergeom_global_positive",
+        "q_detection_matched_global_positive",
+        "supported_both_nulls_positive",
+        "pathway_key",
+        "top_n_negative",
+        "background_n_negative",
+        "pathway_in_background_negative",
+        "overlap_negative",
+        "fold_enrichment_negative",
+        "p_hypergeom_negative",
+        "p_detection_matched_negative",
+        "pathway_loading_mass_negative",
+        "overlap_genes_negative",
+        "q_hypergeom_global_negative",
+        "q_detection_matched_global_negative",
+        "supported_both_nulls_negative",
+        "p_detection_matched_either",
+        "q_detection_matched_either_global",
+        "best_direction_detection_matched",
+        "p_hypergeom_either",
+        "q_hypergeom_either_global",
+        "best_direction_hypergeom",
+        "p_supported_either",
+        "q_supported_either_global",
+        "supported_either",
+        "supported_direction",
+        "display_label"
+      ]
+    },
+    "data/11_E_enrichment_all625_by_PC.csv.gz": {
+      "sha256": "8483e304e92efb68e76f7bef768600c8f576d01372a49d620dfa16017ba13b3b",
+      "rows": 20000,
+      "columns": [
+        "rank",
+        "top_n_positive",
+        "collection",
+        "pathway",
+        "pathway_id",
+        "background_n_positive",
+        "pathway_in_background_positive",
+        "overlap_positive",
+        "fold_enrichment_positive",
+        "p_hypergeom_positive",
+        "p_detection_matched_positive",
+        "pathway_loading_mass_positive",
+        "overlap_genes_positive",
+        "q_hypergeom_global_positive",
+        "q_detection_matched_global_positive",
+        "supported_both_nulls_positive",
+        "pathway_key",
+        "top_n_negative",
+        "background_n_negative",
+        "pathway_in_background_negative",
+        "overlap_negative",
+        "fold_enrichment_negative",
+        "p_hypergeom_negative",
+        "p_detection_matched_negative",
+        "pathway_loading_mass_negative",
+        "overlap_genes_negative",
+        "q_hypergeom_global_negative",
+        "q_detection_matched_global_negative",
+        "supported_both_nulls_negative",
+        "p_detection_matched_either",
+        "q_detection_matched_either_global",
+        "best_direction_detection_matched",
+        "p_hypergeom_either",
+        "q_hypergeom_either_global",
+        "best_direction_hypergeom",
+        "p_supported_either",
+        "q_supported_either_global",
+        "supported_either",
+        "supported_direction"
+      ]
+    },
+    "data/11_E_pathway_display_order.csv": {
+      "sha256": "894130b3469cbebd5e66dbfd6dcad7d7f3fff57504b9c8595c2196007adc7ec5",
+      "rows": 20,
+      "columns": [
+        "pathway_key",
+        "collection",
+        "pathway_id",
+        "pathway",
+        "display_label",
+        "first_supported_PC",
+        "early_PC1_5",
+        "q_at_first_supported_PC"
       ]
     }
   },

@@ -1,0 +1,7 @@
+rank,estimated_UMI,left_censored,fitted_information_at_marker,definition
+5,46.0,True,0.18421221390254022,50% of accepted monotone spectral detection frequency in panel C
+10,46.0,True,0.008626036115899353,50% of accepted monotone spectral detection frequency in panel C
+15,46.0,True,0.022614868219120836,50% of accepted monotone spectral detection frequency in panel C
+20,193.4826129837113,False,0.011512181876448004,50% of accepted monotone spectral detection frequency in panel C
+25,522.2095965697864,False,0.015558972861400096,50% of accepted monotone spectral detection frequency in panel C
+30,727.1973778276217,False,0.012418428116892833,50% of accepted monotone spectral detection frequency in panel C

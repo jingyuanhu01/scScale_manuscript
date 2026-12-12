@@ -6,5 +6,15 @@
     "S21": 3.134
   },
   "output": "final/",
-  "mode": "saved final plot data; no training or refitting"
+  "mode": "saved final plot data; no training or refitting",
+  "historical_receipt_scope": "Original Figure 3/S16/S21 rendering; timings above predate the companion and BBP additions.",
+  "BBP_validation": {
+    "seconds": 12.139,
+    "png_review_included": true,
+    "saved_data_only": true,
+    "pixel_identical_to_accepted_original": true,
+    "original_final_pdf_preserved": true,
+    "source_restoration_files": 159,
+    "analysis_executed": false
+  }
 }

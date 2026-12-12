@@ -7,7 +7,7 @@ python -m pip install -r figure_3_S16_S21/requirements.txt
 python figure_3_S16_S21/scripts/render.py
 ```
 
-The output is `final/Figure3B.pdf` through `Figure3E.pdf` and the consolidated `final/FigureS16.pdf` and scVI `final/FigureS21.pdf`, plus the pretrained scGPT comparison `final/FigureS21_scGPT.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16`, `--figure S21`, or `--figure scGPT` to render a subset.
+The output is `final/Figure3B.pdf` through `Figure3E.pdf` and the consolidated `final/FigureS16.pdf` and scVI `final/FigureS21.pdf`, plus the pretrained scGPT comparison `final/FigureS21_scGPT.pdf` and `final/BBP.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16`, `--figure S21`, `--figure scGPT`, or `--figure BBP` to render a subset.
 
 Figure 3 panels B–E are exported separately for assembly with your manual panel A. The final rank-one pseudotime fit is used in panel B; the main network uses the saved 0.20 edge threshold. Both model companions use a 0.20 decoded-network display threshold with continuous edge opacity.
 
@@ -15,9 +15,9 @@ Figure 3 panels B–E are exported separately for assembly with your manual pane
 
 ```text
 figure_3_S16_S21/
-  analysis/       Full analysis scripts and configuration; numbered 01–10
+  analysis/       Full analysis scripts and configuration; numbered 01–11
   data/           Compact saved plotting tables; same stage prefixes
-  final/          Figure3B–E.pdf, FigureS16.pdf, FigureS21.pdf, FigureS21_scGPT.pdf
+  final/          Figure3B–E.pdf, FigureS16.pdf, FigureS21.pdf, FigureS21_scGPT.pdf, BBP.pdf
   scripts/        Rendering, export, restoration, and validation utilities
 ```
 
@@ -33,6 +33,7 @@ figure_3_S16_S21/
 08. Additional task-specific metrics
 09. scVI companion
 10. Pretrained scGPT companion
+11. BBP spectral analysis
 
 All retained full-analysis code is in `analysis/`, with its stage number at the beginning of each filename. `ANALYSIS_SOURCES.tsv` maps each file to its original location. Use the restoration utility before running the original scripts, because their imports and paths follow that historical layout.
 
@@ -50,7 +51,7 @@ This only copies code/configuration files and rewrites the historical root paths
 python figure_3_S16_S21/scripts/verify.py
 ```
 
-[ANALYSIS_SOURCES.tsv](ANALYSIS_SOURCES.tsv) records source paths, hashes and the small final-output changes. [PLOT_DATA.json](PLOT_DATA.json) records the source hashes and the 46 retained plotting tables. [render_receipt.json](render_receipt.json) gives the measured PDF-only rendering time; [validation.json](validation.json) gives package and figure checks. The full raw-data analyses were not rerun during minimization.
+[ANALYSIS_SOURCES.tsv](ANALYSIS_SOURCES.tsv) records source paths, hashes and the small final-output changes. [PLOT_DATA.json](PLOT_DATA.json) records the source hashes and the 65 retained result and plotting tables. [render_receipt.json](render_receipt.json) gives the measured PDF-only rendering time; [validation.json](validation.json) gives package and figure checks. The full raw-data analyses were not rerun during minimization.
 
 Only final PDFs are stored. Raw counts, intermediate matrices, model checkpoints, training exports, review plots, and duplicate PNGs remain outside the upload package. The previous larger bundle is archived outside the repository.
 
@@ -62,7 +63,7 @@ Figure S16 now replaces the former Figures S16–S20: five task rows and four me
 
 ## scVI and pretrained scGPT companions
 
-The final companions are `final/FigureS21.pdf` (scVI) and `final/FigureS21_scGPT.pdf` (scGPT). Render them with `--figure S21` or `--figure scGPT`. Full analysis code and compact plotting data use prefixes `09_` and `10_`, respectively. scGPT uses one frozen pretrained human checkpoint across all 43 views, with no training or fine-tuning.
+The final companions are `final/FigureS21.pdf` (scVI) and `final/FigureS21_scGPT.pdf` (scGPT). Render them with `--figure S21` `--figure scGPT`, or `--figure BBP`. Full analysis code and compact plotting data use prefixes `09_` and `10_`, respectively. scGPT uses one frozen pretrained human checkpoint across all 43 views, with no training or fine-tuning.
 
 Panel A shows model representation information alone versus median HVG UMI/cell. All three recovery metrics compare model-derived outputs with the same model's full-depth scaling view (`umi_12_rep_01`), matching training seeds for scVI. Full-depth recovery is 1 by construction; top-10,000-edge overlap is not Jaccard. Snapshot columns use the original input-RNA information levels, and trajectory colors show published activation pseudotime. Network displays use a fixed $|r|\geq0.20$ cutoff, with sign encoded by color and opacity increasing from 0.15 at the cutoff to 0.85 at $|r|=1$. This display cutoff does not affect recovery metrics. The top legend and bottom annotations are omitted.
 
@@ -91,3 +92,19 @@ These information-scaling relationships were also observed using scVI-generated 
 (B) Clustering ARI, pseudotime Spearman correlation, and top-10,000-edge overlap relative to full-depth scGPT outputs, with snapshots at the indicated input-RNA information levels. The pretrained model remains frozen across depths; error bars show standard deviations across thinning replicates. Trajectories are colored by published activation pseudotime. Network edges satisfy $|r|\geq0.20$, with color indicating sign and opacity increasing with $|r|$.}
 \label{fig:supp-scgpt}
 ```
+
+## BBP spectral analysis
+
+`final/BBP.pdf` is the accepted five-panel T-cell supplementary figure, copied unchanged from the final source revision. Reproduce only this figure with:
+
+```sh
+python figure_3_S16_S21/scripts/render.py --figure BBP
+```
+
+The fast renderer reads saved spectra, MP fits, spike counts, detection frequencies, information curves and pathway results from `data/11_*`. It does not refit spectra, thresholds, smoothing curves, information scores or enrichment tests. Only one final PDF is retained; `--png` optionally produces a review image.
+
+The 26 original calculation/assembly scripts are retained byte-for-byte under `analysis/11_bbp_*` and mapped back to their historical paths by `ANALYSIS_SOURCES.tsv`. These cover the full-depth spectrum and depth sweep, MP fits, conservative gap calibration, monotone emergence, conditional information and permutation baseline, loading-gene enrichment, and final assembly. Shared helper modules and combined calculation/plot scripts are retained where downstream calculations depend on them. Use the restoration utility and the prerequisites in [DATA.md](DATA.md) for full recomputation. [BBP_PROVENANCE.json](BBP_PROVENANCE.json) records the accepted source revision, original figure checksum, source measurements and numerical validation.
+
+This analysis uses 5,868 cells, 2,000 frozen HVGs, and 136 matrices across 28 depths (five thinnings at each lower depth and one original 881-HVG-UMI endpoint). Calls use the conservative spectral-gap cutoff above the MP edge, even though the cutoff curve is hidden in panel B. Panel C shows fitted rank-detection frequencies; ranks are recalculated at each depth. The smoother count line in B is not exactly the sum of C between sampled points.
+
+Panel D uses raw conditional information against a rank-8 full-depth RNA reference, together with the saved 100-permutation baseline. Query and reference share molecules, unlike the independent molecular views in the main Figure 3 information analysis. Transition markers are fitted 50% spectral-detection depths, with left censoring for early ranks. Panel E is signed top-loading-gene over-representation with detection-matched adjustment, not preranked GSEA. Monotone fits do not independently establish a sharp BBP threshold, and these measurements do not establish an information plateau.

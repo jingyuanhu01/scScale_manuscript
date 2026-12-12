@@ -108,5 +108,12 @@ save('09_scvi_companion','recovery.csv',recovery)
 scgpt=R/'jingyuan/figure3_scgpt_pretrained/plot_data'
 for name in ['snapshot_depths.csv','information.csv.gz','curves.csv','coordinates.csv.gz','centres.csv','edges.csv','network_nodes.csv','network_edges.csv.gz','recovery.csv']:
  save('10_scgpt_companion',name,read(scgpt/name))
+
+# Accepted BBP revision: copy saved results without refitting.
+bbp=R/'jingyuan/tcell_supplementary_figure_20261105/revision2/source_data'
+for name in ['A_displayed_MP_density.csv', 'A_displayed_bulk_QQ.csv', 'A_displayed_spectrum.csv', 'A_hybrid_histogram.csv', 'A_original_MP_fit_diagnostics.csv', 'B_count_depth_summary.csv', 'B_cutoff_curves_all_rules.csv', 'B_monotone_count_curve.csv', 'B_raw_MP_estimates.csv', 'B_smooth_monotone_count_curve.csv', 'B_spike_calls_by_matrix.csv', 'C_monotone_detection_curves.csv.gz', 'D_information_by_matrix_all32.csv.gz', 'D_raw_information_and_noise_depth_summary.csv', 'D_raw_information_and_noise_smooth_curves.csv', 'D_transition_markers.csv', 'E_displayed_enrichment.csv', 'E_enrichment_all625_by_PC.csv.gz', 'E_pathway_display_order.csv']:
+ frame=read(bbp/name);dest=HERE/'data'/('11_'+name)
+ dest.write_bytes((bbp/name).read_bytes())
+ exports[str(dest.relative_to(HERE))]={'sha256':hashlib.sha256(dest.read_bytes()).hexdigest(),'rows':len(frame),'columns':list(frame.columns)}
 (HERE/'PLOT_DATA.json').write_text(json.dumps({'sources':sources,'exports':exports,'source_root':str(R),'note':'Final display values only. No model training, information estimation, or scaling refit. scVI density curves and KMeans display centres extracted with original settings.'},indent=2)+'\n')
 print('Exported',len(exports),'final plotting tables')

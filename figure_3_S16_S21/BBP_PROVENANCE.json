@@ -1,0 +1,303 @@
+{
+  "source": "jingyuan/tcell_supplementary_figure_20261105/revision2",
+  "original_figure_sha256": "47a8dc2a76ea1e7be2b17fa3d9b3b03d1358258886f68c9b2df10dd8806c70b2",
+  "original_validation": {
+    "all_numeric_checks_passed": true,
+    "n_cells": 5868,
+    "n_HVGs": 2000,
+    "original_median_HVG_UMI": 881,
+    "n_matrices": 136,
+    "n_depths": 28,
+    "lower_depth_replicates": 5,
+    "original_endpoint_replicates": 1,
+    "full_depth_conservative_spikes": 32,
+    "displayed_target_UMI": 400,
+    "displayed_observed_UMI": 402.0,
+    "displayed_MP_edge": 2.27334391028009,
+    "displayed_conservative_cutoff": 2.59274020323131,
+    "displayed_positive_eigenvalues": 1979,
+    "displayed_conservative_spikes": 22,
+    "displayed_uncertain_eigenvalues": 36,
+    "maximum_displayed_eigenvalue": 38.49141065672384,
+    "MP_fit_parameters_unchanged": true,
+    "MP_QQ_log_RMSE": 0.0406542812967856,
+    "panel_C_unchanged": true,
+    "panel_C_sums_to_original_count_curve": true,
+    "panel_B_count_is_smoother_summary_not_exact_panel_C_sum": true,
+    "count_fit": {
+      "degree": 5,
+      "parameterization": "Nondecreasing Bernstein coefficients in scaled log UMI",
+      "maximum_difference_from_panel_C": 1.3623839430897746,
+      "weighted_RMSE_to_accepted_depth_means": 0.4945131637785651,
+      "minimum_fine_grid_increment": 2.94334916155492e-05,
+      "endpoint": 32.0
+    },
+    "conservative_cutoff_hidden_but_calls_unchanged": true,
+    "selected_information_PCs": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "information_measurements_and_excess_fits_unchanged": true,
+    "information_main_axes": "linear UMI and logarithmic raw-information y axis",
+    "noise_baseline": "Mean100 row-permutation information per matrix; means across thinnings; smooth with lambda0.1",
+    "transitions": [
+      {
+        "rank": 5,
+        "estimated_UMI": 46.0,
+        "left_censored": true,
+        "fitted_information_at_marker": 0.18421221390254022,
+        "definition": "50% of accepted monotone spectral detection frequency in panel C"
+      },
+      {
+        "rank": 10,
+        "estimated_UMI": 46.0,
+        "left_censored": true,
+        "fitted_information_at_marker": 0.008626036115899353,
+        "definition": "50% of accepted monotone spectral detection frequency in panel C"
+      },
+      {
+        "rank": 15,
+        "estimated_UMI": 46.0,
+        "left_censored": true,
+        "fitted_information_at_marker": 0.022614868219120836,
+        "definition": "50% of accepted monotone spectral detection frequency in panel C"
+      },
+      {
+        "rank": 20,
+        "estimated_UMI": 193.4826129837113,
+        "left_censored": false,
+        "fitted_information_at_marker": 0.011512181876448004,
+        "definition": "50% of accepted monotone spectral detection frequency in panel C"
+      },
+      {
+        "rank": 25,
+        "estimated_UMI": 522.2095965697864,
+        "left_censored": false,
+        "fitted_information_at_marker": 0.015558972861400096,
+        "definition": "50% of accepted monotone spectral detection frequency in panel C"
+      },
+      {
+        "rank": 30,
+        "estimated_UMI": 727.1973778276217,
+        "left_censored": false,
+        "fitted_information_at_marker": 0.012418428116892833,
+        "definition": "50% of accepted monotone spectral detection frequency in panel C"
+      }
+    ],
+    "finite_information_plateau_established": false,
+    "information_reference": "Original full881-UMI, unscaled log1pCP10K rank8 PCA; overlapping molecules",
+    "enrichment_method": "Top50 signed loading-tail over-representation, not preranked GSEA",
+    "n_displayed_pathways": 20,
+    "n_all_supported_pathways": 138,
+    "n_enrichment_tests": 20000,
+    "displayed_supported_cells_in_source": 88,
+    "pathway_grid_and_significance_outlines_removed": true,
+    "pathway_order": "Earliest conservatively supported PC, then smaller q at that PC; PC1\u20135 first",
+    "spectrum_scale": "x linear through3, then 3+log(x/3); density in original eigenvalue units; confident-spike rug",
+    "render_checks": [
+      {
+        "figure": "figures/supplementary_figure_A_E",
+        "axes": 14,
+        "pathway_or_rank_tick_overlap_checked": true
+      },
+      {
+        "figure": "figures/panels/B_MP_edge_and_spike_count",
+        "axes": 2,
+        "pathway_or_rank_tick_overlap_checked": false
+      },
+      {
+        "figure": "figures/panels/A_MP_spectrum_and_QQ_400",
+        "axes": 2,
+        "pathway_or_rank_tick_overlap_checked": false
+      },
+      {
+        "figure": "figures/additional/A_spectrum_log_density",
+        "axes": 1,
+        "pathway_or_rank_tick_overlap_checked": false
+      },
+      {
+        "figure": "figures/panels/C_PC1_32_phase_heatmap",
+        "axes": 2,
+        "pathway_or_rank_tick_overlap_checked": true
+      },
+      {
+        "figure": "figures/panels/D_selected_PC_information_linear_UMI",
+        "axes": 6,
+        "pathway_or_rank_tick_overlap_checked": false
+      },
+      {
+        "figure": "figures/additional/D_cumulative_information_linear_UMI",
+        "axes": 1,
+        "pathway_or_rank_tick_overlap_checked": false
+      },
+      {
+        "figure": "figures/additional/D_selected_PC_information_log_UMI",
+        "axes": 6,
+        "pathway_or_rank_tick_overlap_checked": false
+      },
+      {
+        "figure": "figures/additional/D_cumulative_information_log_UMI",
+        "axes": 1,
+        "pathway_or_rank_tick_overlap_checked": false
+      },
+      {
+        "figure": "figures/panels/E_PC1_32_pathway_enrichment",
+        "axes": 2,
+        "pathway_or_rank_tick_overlap_checked": true
+      }
+    ]
+  },
+  "analysis_scripts_added": 26,
+  "tables_added": 19,
+  "analysis_rerun": false,
+  "renderer": "Saved display values only; original drawing functions and layout retained. No fitting or information estimation.",
+  "original_manifest": {
+    "created_utc": "2026-11-05T20:28:59.745189+00:00",
+    "canonical_root": "/n/holylabs/rongma_lab/Lab/scaling_law",
+    "sources": [
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_gap_cutoff_20261105/tables/spike_counts.csv",
+        "sha256": "37d74cd7132b99ea9d2419f2624b6bf62af1fbaefe6ecaae7616bbeccea143cd",
+        "package_path": "B_spike_calls_by_matrix.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_gap_cutoff_20261105/tables/cutoff_curves.csv",
+        "sha256": "e56e39e6eddc381314024622a88c7b89dd0476b0ed327d4a299566a70e68dd0a",
+        "package_path": "B_cutoff_curves_all_rules.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_gap_cutoff_20261105/tables/raw_gap_cutoffs.csv",
+        "sha256": "846e2f5e638f4a35dd9fe20f785d9ab10cf21ea23282e146149e23da6bc1b277",
+        "package_path": "B_raw_gap_cutoffs.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_conservative_mp_edge_20261105/tables/matrix_edges.csv",
+        "sha256": "6c373f266fa9773e97c87f597b533f09f49b78982144f5395636f56f655e0f5c",
+        "package_path": "B_raw_MP_estimates.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_gap_emergence_20261105/tables/count_depth_summary.csv",
+        "sha256": "e360bb9b8b281588f5bdff47f6b4740137b924c2e9f79f1bd1ff6f001fd02760",
+        "package_path": "B_count_depth_summary.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_gap_emergence_20261105/tables/monotone_count_curve.csv",
+        "sha256": "3f6f29b0620d069527255f1b9357831cd4b62856cbc76a5468246349cc730e4f",
+        "package_path": "B_monotone_count_curve.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_conservative_mp_edge_20261105/clean_400/tables/fit_diagnostics.csv",
+        "sha256": "e7ff896d16f123e27b46e7cade1816c95af708e8ab0d95c2be68f833d7b833bf",
+        "package_path": "A_original_MP_fit_diagnostics.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_conservative_mp_edge_20261105/clean_400/tables/spectra_400.csv.gz",
+        "sha256": "4335a54000e77e27981f5c5c5b7a56258b1638dd3db08d477720290b3dc83988",
+        "package_path": null
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_conservative_mp_edge_20261105/clean_400/tables/mp_density.csv.gz",
+        "sha256": "25abb1adc8dfaa3cd6eb253373b98e5a08e82e0e3bef517e77f43b969dfdd402",
+        "package_path": null
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_conservative_mp_edge_20261105/clean_400/tables/qq.csv.gz",
+        "sha256": "71eae5fd1513157701e86f879f43c6ece673ecaa3aeac583257439e0f85f5bf2",
+        "package_path": null
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_gap_emergence_20261105/tables/monotone_detection_curves.csv.gz",
+        "sha256": "194ee94b7dab9122acd19d6965e6965cebc948296d455452224b59289243bfa3",
+        "package_path": "C_monotone_detection_curves.csv.gz"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_gap_emergence_20261105/tables/rank_phase_summary.csv",
+        "sha256": "ce79f34d486a7ddeaf1a7b69ecfcfab83e534ddcf708eabf0c557c97a82f430e",
+        "package_path": "C_detection_depth_summary.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_smooth_information_selected_20261105/tables/depth_summary_selected.csv",
+        "sha256": "e5effd8300696b9dfaa5393a4fe9ac6741067a71a19296135f290850991e2a93",
+        "package_path": "D_information_depth_summary.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_smooth_information_selected_20261105/tables/smoothed_information_selected.csv",
+        "sha256": "69e6eb76e9859e3d4bc50bdd3c06d8c2a07eb138e06ff9966c8c971b37379aa9",
+        "package_path": "D_information_smooth_curves.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_smooth_information_selected_20261105/tables/smoothing_selection.csv",
+        "sha256": "8b664135470b668e7f89fe9109aef55f88f16e0f1da9ebc602424e7c296114fb",
+        "package_path": "D_smoothing_selection_all32.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_pc16_32_information_20261105/tables/ordered_pc_information.csv.gz",
+        "sha256": "7e18977edb3fb441f4d8dc2950423e76e3d5267398a2ecc000e3ee7cc98789d4",
+        "package_path": "D_information_by_matrix_all32.csv.gz"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_gap_emergence_20261105/tables/rank_crossings.csv",
+        "sha256": "0d2afb34649b21ac8a6c7912cef0c4c27984badf56ad732d8f45452fab9a77f2",
+        "package_path": "D_spectral_transition_estimates_all32.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_all32_heatmaps_20261105/tables/pathway_enrichment_merged_all625.csv.gz",
+        "sha256": "8483e304e92efb68e76f7bef768600c8f576d01372a49d620dfa16017ba13b3b",
+        "package_path": "E_enrichment_all625_by_PC.csv.gz"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_all32_heatmaps_20261105/tables/heatmap_overview_pathway_selection.csv",
+        "sha256": "4f6b0e6f8b9911ba594a1c278f1d006b75b607d6c1008491b7ab559ec393c9ec",
+        "package_path": "E_pathway_display_order.csv"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_all32_heatmaps_20261105/tables/top_gene_loadings.csv",
+        "package_path": "E_top_gene_loadings.csv",
+        "sha256": "a21db6c3cae578e6c76228995b8ed1edcebb2dfa71c8c669b331ce93c00755ea"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_all32_heatmaps_20261105/tables/pathway_enrichment_top50.csv",
+        "package_path": "E_direction_specific_top50_enrichment.csv",
+        "sha256": "54dbc2b0a1d1b9e9a0de4de3d7ab3274423a45a673c5167b8965b65c38828c7a"
+      },
+      {
+        "path": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/tcell_all32_heatmaps_20261105/tables/gene_enrichment_background.csv",
+        "package_path": "E_gene_background.csv",
+        "sha256": "dc8e6081405527b29f650ee9acac979c183863a8b314d7a907ddaea06f162d6c"
+      }
+    ],
+    "revision": 2,
+    "changed": [
+      "A/B swapped; A hybrid linear/log spectrum plus QQ",
+      "B hides conservative cutoff and uses smooth monotone degree5 count trend",
+      "D raw-information log scale, empirical permutation baseline and spectral50% markers",
+      "E warm sequential palette, no grid or significance boxes, earliest-supported-PC ordering"
+    ],
+    "unchanged": [
+      "MP fit parameters and spectra",
+      "Conservative cutoff and individual spike calls",
+      "Panel C data and rendering",
+      "Information measurements, reference and excess fits",
+      "Pathway p/q values and20 displayed pathway identities"
+    ]
+  },
+  "render_comparison": {
+    "shape": [
+      4140,
+      4200,
+      4
+    ],
+    "render_shape": [
+      4140,
+      4200,
+      4
+    ],
+    "identical_pixels": true,
+    "changed_pixels": 0,
+    "mean_absolute_pixel_difference": 0.0
+  }
+}

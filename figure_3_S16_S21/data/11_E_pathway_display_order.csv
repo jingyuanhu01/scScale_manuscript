@@ -1,0 +1,21 @@
+pathway_key,collection,pathway_id,pathway,display_label,first_supported_PC,early_PC1_5,q_at_first_supported_PC
+Reactome::R-HSA-927802,Reactome,R-HSA-927802,Nonsense-Mediated Decay (NMD),Nonsense-mediated decay,1,True,0.0405207084491833
+Hallmark::TNF-alpha Signaling via NF-kB,Hallmark,TNF-alpha Signaling via NF-kB,TNF-alpha Signaling via NF-kB,TNF-α via NF-κB (Hallmark),2,True,8.889655722292114e-05
+Reactome::R-HSA-877300,Reactome,R-HSA-877300,Interferon gamma signaling,Interferon-γ signaling,3,True,2.4843847363205752e-05
+Reactome::R-HSA-380108,Reactome,R-HSA-380108,Chemokine receptors bind chemokines,Chemokine receptor–ligand binding,4,True,0.0040892672839591
+Reactome::R-HSA-72766,Reactome,R-HSA-72766,Translation,Translation,4,True,0.0089510325575064
+Reactome::R-HSA-72312,Reactome,R-HSA-72312,rRNA processing,rRNA processing,4,True,0.0146803523111308
+Reactome::R-HSA-2132295,Reactome,R-HSA-2132295,MHC class II antigen presentation,MHC II antigen presentation,6,False,0.0131432998710763
+Reactome::R-HSA-3371556,Reactome,R-HSA-3371556,Cellular response to heat stress,Heat-stress response,6,False,0.0147276044015425
+Hallmark::Allograft Rejection,Hallmark,Allograft Rejection,Allograft Rejection,Allograft rejection (Hallmark),7,False,1.7831947039931974e-07
+Reactome::R-HSA-6783783,Reactome,R-HSA-6783783,Interleukin-10 signaling,Interleukin-10 signaling,7,False,0.0007299341989793
+Reactome::R-HSA-9031628,Reactome,R-HSA-9031628,NGF-stimulated transcription,NGF-stimulated transcription,8,False,2.527895418544236e-05
+Reactome::R-HSA-187037,Reactome,R-HSA-187037,Signaling by NTRK1 (TRKA),NTRK1 signaling,8,False,0.0001933289268192
+Reactome::R-HSA-389948,Reactome,R-HSA-389948,Co-inhibition by PD-1,PD-1 co-inhibition,9,False,0.0010686703847006
+Reactome::R-HSA-202403,Reactome,R-HSA-202403,TCR signaling,TCR signaling,9,False,0.002275900822992
+Hallmark::UV Response Up,Hallmark,UV Response Up,UV Response Up,UV response up (Hallmark),16,False,0.0071280496765173
+Hallmark::IL-2/STAT5 Signaling,Hallmark,IL-2/STAT5 Signaling,IL-2/STAT5 Signaling,IL-2/STAT5 (Hallmark),18,False,0.0050201660417188
+Reactome::R-HSA-8877330,Reactome,R-HSA-8877330,RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs),RUNX1/FOXP3 regulation of Tregs,20,False,0.0024190729646871
+Reactome::R-HSA-9711097,Reactome,R-HSA-9711097,Cellular response to starvation,Cellular response to starvation,21,False,0.0048378170751479
+Reactome::R-HSA-9976102,Reactome,R-HSA-9976102,Differentiation of naive CD4+ T cells to T helper 2 cells (Th2 cells),Th2 differentiation,31,False,0.0021833645601272
+Reactome::R-HSA-75893,Reactome,R-HSA-75893,TNF signaling,TNF signaling,31,False,0.0053592569576185
