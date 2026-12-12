@@ -3,8 +3,8 @@
 Generate **only the final panels and supplementary figures** from compact saved plotting data:
 
 ```sh
-python -m pip install -r figure_3_S16_S21/requirements.txt
-python figure_3_S16_S21/scripts/render.py
+python -m pip install -r figure_3_S2_S16_S18/requirements.txt
+python figure_3_S2_S16_S18/scripts/render.py
 ```
 
 The output is `final/Figure3B.pdf` through `Figure3E.pdf` and the consolidated `final/FigureS16.pdf` and scVI `final/FigureS21.pdf`, plus the pretrained scGPT comparison `final/FigureS21_scGPT.pdf` and `final/BBP.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16`, `--figure S21`, `--figure scGPT`, or `--figure BBP` to render a subset.
@@ -14,7 +14,7 @@ Figure 3 panels B–E are exported separately for assembly with your manual pane
 ## Structure
 
 ```text
-figure_3_S16_S21/
+figure_3_S2_S16_S18/
   analysis/       Full analysis scripts and configuration; numbered 01–11
   data/           Compact saved plotting tables; same stage prefixes
   final/          Figure3B–E.pdf, FigureS16.pdf, FigureS21.pdf, FigureS21_scGPT.pdf, BBP.pdf
@@ -40,7 +40,7 @@ All retained full-analysis code is in `analysis/`, with its stage number at the 
 The original scripts have historical paths and prerequisites. To inspect or adapt them in their original layout, use a **new** destination:
 
 ```sh
-python figure_3_S16_S21/scripts/prepare_analysis.py --destination /path/to/new/tcell_analysis
+python figure_3_S2_S16_S18/scripts/prepare_analysis.py --destination /path/to/new/tcell_analysis
 ```
 
 This only copies code/configuration files and rewrites the historical root paths. It does not run code, download raw inputs, install environments, or submit jobs. Follow [DATA.md](DATA.md) for the omitted inputs and analysis order. After completing analyses in that layout, `scripts/export_plot_data.py --source-root /path/to/tcell_analysis` refreshes the compact plotting inputs; it is not part of normal figure rendering.
@@ -48,7 +48,7 @@ This only copies code/configuration files and rewrites the historical root paths
 ## Checks and provenance
 
 ```sh
-python figure_3_S16_S21/scripts/verify.py
+python figure_3_S2_S16_S18/scripts/verify.py
 ```
 
 [ANALYSIS_SOURCES.tsv](ANALYSIS_SOURCES.tsv) records source paths, hashes and the small final-output changes. [PLOT_DATA.json](PLOT_DATA.json) records the source hashes and the 65 retained result and plotting tables. [render_receipt.json](render_receipt.json) gives the measured PDF-only rendering time; [validation.json](validation.json) gives package and figure checks. The full raw-data analyses were not rerun during minimization.
@@ -98,7 +98,7 @@ These information-scaling relationships were also observed using scVI-generated 
 `final/BBP.pdf` is the accepted five-panel T-cell supplementary figure, copied unchanged from the final source revision. Reproduce only this figure with:
 
 ```sh
-python figure_3_S16_S21/scripts/render.py --figure BBP
+python figure_3_S2_S16_S18/scripts/render.py --figure BBP
 ```
 
 The fast renderer reads saved spectra, MP fits, spike counts, detection frequencies, information curves and pathway results from `data/11_*`. It does not refit spectra, thresholds, smoothing curves, information scores or enrichment tests. Only one final PDF is retained; `--png` optionally produces a review image.

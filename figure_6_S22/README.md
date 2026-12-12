@@ -26,7 +26,7 @@ Methods: [IMS optimizer](pipeline/optimizer.py) · [Random, BADGE and frozen ITE
 Use Python 3.12. `rebuild.py` runs the numbered stages with the required setup; `prepare` includes encoding and `fit` includes planning.
 
 ```sh
-cd figure_6
+cd figure_6_S22
 pip install -r requirements.txt
 python rebuild.py verify
 python rebuild.py download --cache /path/to/cache

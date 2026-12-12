@@ -28,19 +28,19 @@ Final plots (PNG/PDF): [Figure S1](figure_S1/output/) · [Figure 2](figure_2_S4_
 
 ## Figure 3 and S16–S21
 
-[T-cell pipeline](figure_3_S16_S21/README.md): full analysis code in nine stages, plus a fast renderer that writes Figure 3 panels B–E, the consolidated S16 (replacing S16–S20), and the scVI S21 from compact saved plotting data.
+[T-cell pipeline](figure_3_S2_S16_S18/README.md): full analysis code in nine stages, plus a fast renderer that writes Figure 3 panels B–E, the consolidated S16 (replacing S16–S20), and the scVI S21 from compact saved plotting data.
 
-The package has four folders: `analysis/`, `data/`, `final/`, and `scripts/`. Numbered analysis filenames preserve the nine-stage order described in the [T-cell README](figure_3_S16_S21/README.md).
+The package has four folders: `analysis/`, `data/`, `final/`, and `scripts/`. Numbered analysis filenames preserve the nine-stage order described in the [T-cell README](figure_3_S2_S16_S18/README.md).
 
 ```sh
-python figure_3_S16_S21/scripts/render.py
-python figure_3_S16_S21/scripts/verify.py
+python figure_3_S2_S16_S18/scripts/render.py
+python figure_3_S2_S16_S18/scripts/verify.py
 ```
 
-[Final figures](figure_3_S16_S21/final/) · [Measured rendering time](figure_3_S16_S21/render_receipt.json)
+[Final figures](figure_3_S2_S16_S18/final/) · [Measured rendering time](figure_3_S2_S16_S18/render_receipt.json)
 
 ## Figure 6 and S22: virtual cell
 
-[Pipeline and commands](figure_6/README.md) · [Figures](figure_6/results/figures/) · [Supplementary figures](figure_6/results/supplementary_figures/)
+[Pipeline and commands](figure_6_S22/README.md) · [Figures](figure_6_S22/results/figures/) · [Supplementary figures](figure_6_S22/results/supplementary_figures/)
 
 PRnet and STATE: acquisition-law fitting, pilot burn-in, and online training with IMS, Random, BADGE and frozen ITERPERT.
