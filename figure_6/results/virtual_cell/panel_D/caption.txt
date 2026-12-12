@@ -1,1 +1,0 @@
-Panel D. PRnet–IMS information gain contributions weighted by each fixed group's share of all 4,136 measured combinations. Mean of three seeds. Groups refer to treated pilot membership, not current training exposure. Non-pilot-treated lines include pilot control-exposed lines; non-pilot groups include both subsequently acquired and held-out identities. All three seeds: CPU.

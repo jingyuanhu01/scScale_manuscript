@@ -274,7 +274,7 @@ def panel_c(root, tables, out):
         ax.axvline(pos, color="#555555", lw=0.65)
     for pos in [len(pilot_drugs) - 0.5]:
         ax.axhline(pos, color="#555555", lw=0.65)
-    early = pd.read_csv(root / "results/virtual_cell/panel_C/first_five_batches.csv")
+    early = pd.read_csv(root / "inputs/virtual_cell/panel_C/first_five_batches.csv")
     assert set(early["round"]) == {1, 2, 3, 4, 5}
     for pair, rows in early.groupby("pair_id"):
         r = rows.iloc[0]
@@ -521,12 +521,12 @@ def panel_h(root, tables, out):
     )
     H = out
     O = out
-    data = pd.read_csv(root / "results/virtual_cell/panel_H/plotted_rmse.csv")
+    data = pd.read_csv(root / "inputs/virtual_cell/panel_H/plotted_rmse.csv")
     lines = pd.read_csv(
-        root / "results/virtual_cell/panel_H/row_order.csv"
+        root / "inputs/virtual_cell/panel_H/row_order.csv"
     ).cell_line.tolist()
     drugs = pd.read_csv(
-        root / "results/virtual_cell/panel_H/column_order.csv"
+        root / "inputs/virtual_cell/panel_H/column_order.csv"
     ).drug.tolist()
     grids = [
         data[data.added_cells.eq(b)]
@@ -793,45 +793,4 @@ def plot_groups(tables, out, metric, letter):
                    fontsize=14, labelspacing=0.45, columnspacing=1.8)
         for ext in ["pdf", "svg", "png"]:
             fig.savefig(out / f"Legend_DE.{ext}", dpi=300, facecolor="white")
-        plt.close(fig)
-
-
-def acquisition(root, tables, out):
-    d = pd.read_csv(root / "results/acquisition/plotted_curves.csv")
-    # Source table already contains the documented interpolation and seed aggregation.
-    needed = {"model", "method", "metric", "added_cells", "mean"}
-    if not needed <= set(d):
-        raise ValueError(
-            "Unexpected acquisition plotting table columns: " + str(list(d))
-        )
-    styles = [
-        ("iterative", "IMS", "#0072B2"),
-        ("random", "Random", "#777777"),
-        ("badge", "BADGE", "#E69F00"),
-        ("iterpert_fixed", "Frozen ITERPERT", "#009E73"),
-    ]
-    for name, metrics in [
-        ("Acquisition_information_coverage", ["information_nats", "observed_pairs"]),
-        ("Acquisition_total_gain_RMSE", ["total_gain_nats", "rmse"]),
-        ("Acquisition_mean_gain_RMSE", ["gain_nats", "rmse"]),
-    ]:
-        fig, axes = plt.subplots(2, 2, figsize=(10, 6), layout="constrained")
-        for row, model in enumerate(["PRnet", "STATE"]):
-            for col, metric in enumerate(metrics):
-                ax = axes[row, col]
-                for method, label, color in styles:
-                    q = d[
-                        (d.model == model) & (d.method == method) & (d.metric == metric)
-                    ].sort_values("added_cells")
-                    assert len(q) > 0
-                    ax.plot(q.added_cells / 1000, q["mean"], color=color, label=label)
-                ax.set(
-                    title=model,
-                    xlabel="Added cells (thousands)",
-                    ylabel=metric.replace("_", " "),
-                )
-                ax.spines[["top", "right"]].set_visible(False)
-        axes[0, 0].legend(frameon=False)
-        for ext in ["pdf", "svg", "png"]:
-            fig.savefig(out / f"{name}.{ext}", dpi=220)
         plt.close(fig)

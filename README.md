@@ -41,6 +41,6 @@ python figure_3_S16_S21/scripts/verify.py
 
 ## Figure 6 and S22: virtual cell
 
-[Pipeline and commands](figure_6/README.md) · [Results](figure_6/results/README.md)
+[Pipeline and commands](figure_6/README.md) · [Figures](figure_6/results/figures/) · [Supplementary figures](figure_6/results/supplementary_figures/)
 
 PRnet and STATE: acquisition-law fitting, pilot burn-in, and online training with IMS, Random, BADGE and frozen ITERPERT.

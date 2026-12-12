@@ -40,16 +40,18 @@ Repeat for models `PRnet`/`STATE`, methods `iterative` (IMS), `random`, `badge`,
 
 ## Figures
 
-Regenerate Figure 6 A–H and Figure S22 A–E from the included numerical results:
+Regenerate Figure 6 B–H and Figure S22 from the saved numerical inputs:
 
 ```sh
 python rebuild.py figures
 ```
 
-PDF, PNG, SVG panels and assembled figures are written to `results/figures/`. Use `--output PATH` for another destination.
+Outputs: `results/figures/` and `results/supplementary_figures/`. Use `--output PATH` for another destination. The assembled Figure 6 retains the manuscript PowerPoint layout.
 
 ## Results
 
-[All figures and tables](results/README.md) · [Configuration](config/) · [Provenance](provenance/README.md)
+[Figures](results/figures/) · [Supplementary figures](results/supplementary_figures/) · [Configuration](config/) · [Provenance](provenance/README.md)
 
 Static, import and synthetic checks passed; the full raw-data-to-training rebuild remains untested. Figure generation uses preserved numerical outputs and does not run model training or prediction. [Validation details](provenance/REBUILD_VALIDATION.json).
+
+Numerical reproduction inputs are in `inputs/`. [Fitted model coefficients](model/coefficients.json) and their [equation](model/README.md) are included.

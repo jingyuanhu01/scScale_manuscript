@@ -1,281 +1,76 @@
 [
   {
-    "file": "results/virtual_cell/panel_B/Figure_B_identity_holdout_500k.pdf",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_b/Figure_B_identity_holdout_500k.pdf",
-    "sha256": "ce874b4136b35d3271b6e2575f19f842c3f8a8c1d5ffc25061bf1c4039c2a2c9"
-  },
-  {
-    "file": "results/virtual_cell/panel_B/Figure_B_identity_holdout_500k.png",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_b/Figure_B_identity_holdout_500k.png",
-    "sha256": "7cf5a8396cf642f6064b2b9998eae07502470b11ff7aa4ad9999861125853c0c"
-  },
-  {
-    "file": "results/virtual_cell/panel_B/Figure_B_identity_holdout_500k.svg",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_b/Figure_B_identity_holdout_500k.svg",
-    "sha256": "1d54fee6598878824d7cdcdc9602f94b8e0d9006e041dae6c1f926712a18d64f"
-  },
-  {
-    "file": "results/virtual_cell/panel_B/caption.txt",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_b/caption.txt",
-    "sha256": "e8aa23ae90da988f69999b1e0ce08574667a0645d6ded2d507b0dddc9a4bfe7e"
-  },
-  {
-    "file": "results/virtual_cell/panel_B/endpoints.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_b/endpoints.csv",
-    "sha256": "fe6720c18d1175605031604711bc73821dc58ff58778c8c797948edf264cc3cb"
-  },
-  {
-    "file": "results/virtual_cell/panel_B/figure_audit.json",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_b/figure_audit.json",
-    "sha256": "3fce1f507ddb2a5e67c5572414247deca3fc7c58c6f1829c2cce6f08522ca364"
-  },
-  {
-    "file": "results/virtual_cell/panel_B/plotted_mean_sd.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_b/plotted_mean_sd.csv",
-    "sha256": "33eb30884586f70f8e58d1d5c9246470da7b01ac511ac15dfe5460c6da54ef90"
-  },
-  {
-    "file": "results/virtual_cell/panel_C/Figure_C_identity_holdout_500k.pdf",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_c/Figure_C_identity_holdout_500k.pdf",
-    "sha256": "614f82d68544de00da75d1e7989361c1b1b48a94ad9b3440e7c9dadfec4bbf50"
-  },
-  {
-    "file": "results/virtual_cell/panel_C/Figure_C_identity_holdout_500k.png",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_c/Figure_C_identity_holdout_500k.png",
-    "sha256": "1628b9792a9f110b284800223eab1d4d2f21fb2f3e0947d19c2a8e4d64c05086"
-  },
-  {
-    "file": "results/virtual_cell/panel_C/Figure_C_identity_holdout_500k.svg",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_c/Figure_C_identity_holdout_500k.svg",
-    "sha256": "698851d882061dbf172a3bbc891608d487aad890a0537118e4536b0e939e6334"
-  },
-  {
-    "file": "results/virtual_cell/panel_C/all_acquisitions.csv",
+    "file": "inputs/virtual_cell/panel_C/all_acquisitions.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_c/all_acquisitions.csv",
     "sha256": "1731ef4db0d1b87c8b4f98863faf83820a9b23095fa283436ba8891a4324d57a"
   },
   {
-    "file": "results/virtual_cell/panel_C/audit.json",
+    "file": "inputs/virtual_cell/panel_C/audit.json",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_c/audit.json",
     "sha256": "ae24f5dd94e184dc8ae2d8825033f034124cca3fde6692ea342d8d89aa03b18f"
   },
   {
-    "file": "results/virtual_cell/panel_C/caption.txt",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_c/caption.txt",
-    "sha256": "ecfbf4b0c12281ae058b7b0a8ac1305cda0579b917f999439893236285ca70e6"
-  },
-  {
-    "file": "results/virtual_cell/panel_C/first_acquisitions.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_c/first_acquisitions.csv",
-    "sha256": "78c1dafafd59b053001b2169f1c8027745fdb2a250c39bacc0bfceb462b7676e"
-  },
-  {
-    "file": "results/virtual_cell/panel_C/first_five_batches.csv",
+    "file": "inputs/virtual_cell/panel_C/first_five_batches.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_c/first_five_batches.csv",
     "sha256": "44a279152ba8242ed7d50d087e3dab0a916e6c8fb6444a76bccc50280b5f336a"
   },
   {
-    "file": "results/virtual_cell/panel_D/Figure_D_PRnet_identity_holdout_500k.pdf",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_d/Figure_D_PRnet_identity_holdout_500k.pdf",
-    "sha256": "392a7028fe75575725db4e578d2caa75b07e7efec07823b3a305376f006322a0"
-  },
-  {
-    "file": "results/virtual_cell/panel_D/Figure_D_PRnet_identity_holdout_500k.png",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_d/Figure_D_PRnet_identity_holdout_500k.png",
-    "sha256": "21754cb67b0c68f018e9645a33d3e8cd88edb748d5275677600794868b292f76"
-  },
-  {
-    "file": "results/virtual_cell/panel_D/Figure_D_PRnet_identity_holdout_500k.svg",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_d/Figure_D_PRnet_identity_holdout_500k.svg",
-    "sha256": "49574a9062b943654ec46e252ea4ff931c27c91bfbf5c71bcb8bcf2e8264ab89"
-  },
-  {
-    "file": "results/virtual_cell/panel_D/audit.json",
+    "file": "inputs/virtual_cell/panel_D/audit.json",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_d/audit.json",
     "sha256": "db213af6d26d7df62918f8c5180eda455683b01ccfc12a40b2c9645e91b48a54"
   },
   {
-    "file": "results/virtual_cell/panel_D/caption.txt",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_d/caption.txt",
-    "sha256": "fc6c114d3bb2446f066abba2f2aa65a5f1c05d7d296f02982f8af4b9ecf3109b"
-  },
-  {
-    "file": "results/virtual_cell/panel_D/per_seed_group_curves.csv",
+    "file": "inputs/virtual_cell/panel_D/per_seed_group_curves.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_d/per_seed_group_curves.csv",
     "sha256": "a4847a63238d30e99f717228d3ac4720563c6b6a3b4a17bc29d92d800ad5c6ca"
   },
   {
-    "file": "results/virtual_cell/panel_D/plotted_mean_curves.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_d/plotted_mean_curves.csv",
-    "sha256": "5ce4042735a50a33788726703c70b1a631900fb704af6ee6d92b7e9802be73c4"
-  },
-  {
-    "file": "results/virtual_cell/panel_E/Figure_E_PRnet_identity_holdout_500k.pdf",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_e/Figure_E_PRnet_identity_holdout_500k.pdf",
-    "sha256": "d754f7fc3454e9190f486c80066114fce0253a434956cc09ba544a98a810d851"
-  },
-  {
-    "file": "results/virtual_cell/panel_E/Figure_E_PRnet_identity_holdout_500k.png",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_e/Figure_E_PRnet_identity_holdout_500k.png",
-    "sha256": "6312bfac3e76acd53f252d4c5f3236daa7f2a4157040f1aef961ca2f826747c3"
-  },
-  {
-    "file": "results/virtual_cell/panel_E/Figure_E_PRnet_identity_holdout_500k.svg",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_e/Figure_E_PRnet_identity_holdout_500k.svg",
-    "sha256": "c5c8d3a22c41d21c8198e911e7f4e01cccdc8cdbcb4ebaf47f302935e9730af1"
-  },
-  {
-    "file": "results/virtual_cell/panel_E/audit.json",
+    "file": "inputs/virtual_cell/panel_E/audit.json",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_e/audit.json",
     "sha256": "db213af6d26d7df62918f8c5180eda455683b01ccfc12a40b2c9645e91b48a54"
   },
   {
-    "file": "results/virtual_cell/panel_E/caption.txt",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_e/caption.txt",
-    "sha256": "7b38bab05b762d8abd97ab2dfd6a448104444aa04f1ad45aa6677412d6865d08"
-  },
-  {
-    "file": "results/virtual_cell/panel_E/per_seed_group_curves.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_e/per_seed_group_curves.csv",
-    "sha256": "a4847a63238d30e99f717228d3ac4720563c6b6a3b4a17bc29d92d800ad5c6ca"
-  },
-  {
-    "file": "results/virtual_cell/panel_E/plotted_mean_curves.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_e/plotted_mean_curves.csv",
-    "sha256": "d6f1e95d5bdbf60d9ed7c80f60ac9fb33180a561ca7773bb7dad1d617e629132"
-  },
-  {
-    "file": "results/virtual_cell/panel_F/Figure_F_identity_holdout_500k.pdf",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_f/Figure_F_identity_holdout_500k.pdf",
-    "sha256": "24ca6d6a6f34d5d5e328398037184f731a326fafdc40c59cfaeb5b17948cfc99"
-  },
-  {
-    "file": "results/virtual_cell/panel_F/Figure_F_identity_holdout_500k.png",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_f/Figure_F_identity_holdout_500k.png",
-    "sha256": "8c1dd239a4a6bfaa392e178d1fbbed35a55f67b9bb7db7f74bca90319104513e"
-  },
-  {
-    "file": "results/virtual_cell/panel_F/Figure_F_identity_holdout_500k.svg",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_f/Figure_F_identity_holdout_500k.svg",
-    "sha256": "e4a845742e225d65d0f6256f9523200a38ebb687496f635b1ac4dc0cb6e8cfff"
-  },
-  {
-    "file": "results/virtual_cell/panel_F/audit.json",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_f/audit.json",
-    "sha256": "f69389a905e8ec8d85bb9fe124d6f62bea8c2648c705dd0bebce7d9a5b5d45fd"
-  },
-  {
-    "file": "results/virtual_cell/panel_F/caption.txt",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_f/caption.txt",
-    "sha256": "3806eb5f9b1bfe65638c15a28b04bac226c65a544abb3cc4bca2ab7af0aa5071"
-  },
-  {
-    "file": "results/virtual_cell/panel_F/mean_sd.csv",
+    "file": "inputs/virtual_cell/panel_F/mean_sd.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_f/mean_sd.csv",
     "sha256": "2f04ec34bef3bff8c0fa5264a85b2d4acbdb6a5e60725ed0bf87a84d147cb67c"
   },
   {
-    "file": "results/virtual_cell/panel_F/threshold_crossings.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_f/threshold_crossings.csv",
-    "sha256": "e5ffa1c060e542309aac668a24b231bd7b720350fa5e59ef5327f5bab83151d8"
-  },
-  {
-    "file": "results/virtual_cell/panel_G/COMPLETE.json",
+    "file": "inputs/virtual_cell/panel_G/COMPLETE.json",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/COMPLETE.json",
     "sha256": "c42f1237608e8ec29d799fc87d083cdb04b6403db4db59d71c5c1c0c5b4da945"
   },
   {
-    "file": "results/virtual_cell/panel_G/Figure_G_identity_holdout_500k.pdf",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/Figure_G_identity_holdout_500k.pdf",
-    "sha256": "83a1d343d4f8ca01cdd399d01839df37096b089b1c4842295813cfc1612f9831"
-  },
-  {
-    "file": "results/virtual_cell/panel_G/Figure_G_identity_holdout_500k.png",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/Figure_G_identity_holdout_500k.png",
-    "sha256": "f1b2feac55f0b264dbc6eb272b5aae82ce7c4e0eeea0ab2370f43e08cce5900b"
-  },
-  {
-    "file": "results/virtual_cell/panel_G/Figure_G_identity_holdout_500k.svg",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/Figure_G_identity_holdout_500k.svg",
-    "sha256": "06111b6deed6fa509895e419d80376d3e0658cf3f804d13690b95da25ce9a125"
-  },
-  {
-    "file": "results/virtual_cell/panel_G/REFERENCE_REUSE.json",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/REFERENCE_REUSE.json",
-    "sha256": "464b37a465d9e2f7fa2a1bccbf75078681a6ae088e2f8eb41fb3edc52f802b4f"
-  },
-  {
-    "file": "results/virtual_cell/panel_G/SETUP.json",
+    "file": "inputs/virtual_cell/panel_G/SETUP.json",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/SETUP.json",
     "sha256": "a3351bbb199e561e1d01adc5ce23b18383f5e5e50b0b42208a863f0dc0268804"
   },
   {
-    "file": "results/virtual_cell/panel_G/budget_alignment.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/budget_alignment.csv",
-    "sha256": "1cc334f70fcbee4177f98e49bb807842fc31503b3e085df25226bd971ea1cd29"
-  },
-  {
-    "file": "results/virtual_cell/panel_G/caption.txt",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/caption.txt",
-    "sha256": "0b37ab9eeb09981642b243bfe0de2646dcfd36f7a4cdc9f9221c61929e3ae5a5"
-  },
-  {
-    "file": "results/virtual_cell/panel_G/finite_pair_counts.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/finite_pair_counts.csv",
-    "sha256": "dbea04f1e62c4a6fef011f649037239a819b1a421f340a2e2da974e1db5b5b1d"
-  },
-  {
-    "file": "results/virtual_cell/panel_G/mean_sd.csv",
+    "file": "inputs/virtual_cell/panel_G/mean_sd.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/mean_sd.csv",
     "sha256": "f9fc5b060eaeb594b8f8331c0b79437445e09a0c7c7b7f2a80af33f826ddd503"
   },
   {
-    "file": "results/virtual_cell/panel_G/paired_conditions.csv",
+    "file": "inputs/virtual_cell/panel_G/paired_conditions.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/paired_conditions.csv",
     "sha256": "d16bc5b0b82dc568088720f5311ddc10124c862450f9a2634a5bc4f2bf2b6d44"
   },
   {
-    "file": "results/virtual_cell/panel_G/seed_means.csv",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_g_original/seed_means.csv",
-    "sha256": "740e96678bdc9f68fb321e059eefaab90da360f4d58297f9fbf33e3ab16f7516"
-  },
-  {
-    "file": "results/virtual_cell/panel_H/Figure_H_PRnet_identity_holdout_500k.pdf",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_h/Figure_H_PRnet_identity_holdout_500k.pdf",
-    "sha256": "fbd57a7ae3f2b996e41a4077b911fa380c50579abef8acbc2ed37a67ddc39863"
-  },
-  {
-    "file": "results/virtual_cell/panel_H/Figure_H_PRnet_identity_holdout_500k.png",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_h/Figure_H_PRnet_identity_holdout_500k.png",
-    "sha256": "73f743c8d5ead78627cd4c82e78c7eaef5423675bd089635126e2af264107e98"
-  },
-  {
-    "file": "results/virtual_cell/panel_H/Figure_H_PRnet_identity_holdout_500k.svg",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_h/Figure_H_PRnet_identity_holdout_500k.svg",
-    "sha256": "8637271f42c951b880e68a5df24321c07815603853ccb7dd08c88b0f54107a7a"
-  },
-  {
-    "file": "results/virtual_cell/panel_H/audit.json",
+    "file": "inputs/virtual_cell/panel_H/audit.json",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_h/audit.json",
     "sha256": "1a8d6529809b3bd6d4d27309061f015ec79b18e36cce833029144e086296c5e9"
   },
   {
-    "file": "results/virtual_cell/panel_H/caption.txt",
-    "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_h/caption.txt",
-    "sha256": "44560a94ff1a3cb81ef25db2d268c32e22cf32e9053293c460f78ed773d060dc"
-  },
-  {
-    "file": "results/virtual_cell/panel_H/column_order.csv",
+    "file": "inputs/virtual_cell/panel_H/column_order.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_h/column_order.csv",
     "sha256": "5bea2db4d80a35ff6a1571e187423ee83ef9b8c1b3c77fe8c3207f064ef76849"
   },
   {
-    "file": "results/virtual_cell/panel_H/plotted_rmse.csv",
+    "file": "inputs/virtual_cell/panel_H/plotted_rmse.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_h/plotted_rmse.csv",
     "sha256": "6e7266e469a538c3e391bf6e93ea336fb6ba901d78148009efbef66a4a6d2fd5"
   },
   {
-    "file": "results/virtual_cell/panel_H/row_order.csv",
+    "file": "inputs/virtual_cell/panel_H/row_order.csv",
     "source": "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/identity_holdout_no_warmup_20261122/panel_h/row_order.csv",
     "sha256": "abefca48ba9850b4acc1fd52de54c9e782d64f770b440354ca09175895033590"
   }

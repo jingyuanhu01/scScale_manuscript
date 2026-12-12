@@ -1,0 +1,8 @@
+{
+  "archive": "/n/lab_storage/rongma_lab/Lab/jingyuan/figure6_virtual_cell_20261211/archive/pre_results_simplification/figure_6",
+  "final_assembly": "Slide 15 of scaling_law_figures.pptx, outer whitespace trimmed, panel letters A-H set in Aptos; 600 dpi PNG.",
+  "numerical_inputs": "inputs/",
+  "main": "results/figures/",
+  "supplement": "results/supplementary_figures/",
+  "training_rerun": false
+}

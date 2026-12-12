@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def run(out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    r = ROOT / "results"
+    r = ROOT / "inputs"
     curves = pd.read_csv(r / "source_tables/online_curves.csv")
     d = curves[curves.group.eq("all")].copy()
     assert (

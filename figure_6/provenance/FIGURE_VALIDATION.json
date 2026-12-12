@@ -63,5 +63,15 @@
   "panel_H_right_labels": {
     "axes_x": 1.16,
     "previous_axes_x": 1.06
+  },
+  "simplified_layout": {
+    "folders": [
+      "results/figures",
+      "results/supplementary_figures"
+    ],
+    "render_from_relocated_inputs": "PASS; all PNGs byte-identical",
+    "numerical_summary_checks": "PASS",
+    "main_panel_font": "Aptos, all A-H verified in exported PDF",
+    "linear_model": "model/coefficients.json"
   }
 }

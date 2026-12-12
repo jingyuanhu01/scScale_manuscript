@@ -97,7 +97,7 @@ def main():
     t.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     for command in ["summarize", "figures"]:
         f = sub.add_parser(command)
-        f.add_argument("--output", type=Path, default=ROOT / "results/figures")
+        f.add_argument("--output", type=Path, default=ROOT / ("results" if command == "figures" else ".work/summaries"))
     sub.add_parser("verify")
     a = parser.parse_args()
     if a.stage == "verify":

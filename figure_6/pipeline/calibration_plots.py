@@ -20,7 +20,7 @@ def panel_a(root, tables, out):
     plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
-    I = root / "results/source_tables"
+    I = root / "inputs/source_tables"
     a = json.loads((I / "calibration_verified.json").read_text())
     d = pd.read_csv(I / "calibration_curves.csv")
     meta = pd.read_csv(I / "calibration_burnins.csv").set_index("burn_id")
@@ -96,7 +96,7 @@ def panel_b(root, tables, out):
     plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
-    I = root / "results/source_tables"
+    I = root / "inputs/source_tables"
     d = pd.read_csv(I / "increment_predictions.csv")
     a = pd.read_csv(I / "trajectory_amplitudes.csv").set_index("trajectory_id")
     s = json.loads((I / "early_calibration.json").read_text())["s"]
@@ -183,7 +183,7 @@ def panel_c(root, tables, out):
     plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
-    I = root / "results/source_tables"
+    I = root / "inputs/source_tables"
     r = pd.read_csv(I / "trajectory_s.csv")
     groups = ["random", "new_line_new_drug", "new_line_old_drug"]
     burns = ["B01", "B02", "B03"]
@@ -259,8 +259,8 @@ def panel_d(root, tables, out):
     plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
-    I = root / "results/source_tables"
-    r = pd.read_csv(root / "results/model_fitting/calibration_endpoints.csv")
+    I = root / "inputs/source_tables"
+    r = pd.read_csv(root / "inputs/model_fitting/calibration_endpoints.csv")
     fit = json.loads((root / "config/PARAMETERS.json").read_text())
     A = fit["A"]
     theta = np.array([fit["theta_cell_per_1000"], fit["theta_drug_per_1000"]])
@@ -376,7 +376,7 @@ def panel_e(root, tables, out):
     plt.rcParams.update({"font.size": 14, "savefig.bbox": "tight", "savefig.pad_inches": 0.25})
     H = out
     O = out
-    I = root / "results/source_tables"
+    I = root / "inputs/source_tables"
     r = pd.read_csv(I / "similarity_predictions.csv")
     groups = [
         "new_line_new_drug",

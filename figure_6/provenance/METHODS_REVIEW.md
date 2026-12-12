@@ -28,6 +28,6 @@ The existing fitted parameter values, pilot/pool/evaluation sizes, model archite
 
 - `config/protocol.json`, `batch_catalog.csv`, `PARAMETERS.json`, `SPLIT_MANIFEST.json`
 - `pipeline/02_prepare.py`, `04_fit.py`, `05_plan.py`, `06_pilot_burnin.py`, `08_generate_results.py`, `figure6_plots.py`
-- `results/virtual_cell/panel_C/audit.json`, `panel_D/audit.json`, `panel_E/audit.json`, `panel_H/audit.json`
-- `results/virtual_cell/panel_G/SETUP.json`, `COMPLETE.json`
+- `inputs/virtual_cell/panel_C/audit.json`, `panel_D/audit.json`, `panel_E/audit.json`, `panel_H/audit.json`
+- `inputs/virtual_cell/panel_G/SETUP.json`, `COMPLETE.json`
 - `provenance/FIGURE_INPUTS.json`

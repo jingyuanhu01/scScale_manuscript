@@ -1,0 +1,7 @@
+{
+  "file": "model/coefficients.json",
+  "sha256": "e7ac31269203633b9ac84e5286391999d2f95690a4dd5d449f618cbf4b9ca7eb",
+  "durable_directory": "/n/lab_storage/rongma_lab/Lab/jingyuan/figure6_virtual_cell_20261211/linear_model",
+  "source": "config/PARAMETERS.json",
+  "fit_stage": "pipeline/04_fit.py"
+}
