@@ -1,6 +1,6 @@
 {
   ".gitignore": "31c6d5df9ed8e6928924563e259bbacb6a573bec127a489d53eacbb791213a22",
-  "README.md": "2ee8aa3b3cfc2a5990c04381e897ebb594f8c9eead28314b1fa5b4b4b234735d",
+  "README.md": "d2d81bcf8486f9f13aa8a65a9b0a9ee2d7237ea2aeba759fc2c0a401ecd13700",
   "config/ITERATIVE_PLAN.csv": "c88b17ca5ddb73bbf5c011dae96cb3fc85406c18f6705453a9316ba44dea5d0c",
   "config/PARAMETERS.json": "e7ac31269203633b9ac84e5286391999d2f95690a4dd5d449f618cbf4b9ca7eb",
   "config/SHA256.json": "172bab3d64315b399211e881fd9e46b4aba88fc21f076790d033879a23e115c6",
@@ -47,7 +47,7 @@
   "provenance/historical_environment.json": "5ceac1877b8d8df8b1ac3580861c6c9141548cb0dbbd75542e85bfcfd5c923de",
   "rebuild.py": "a74e7ea17b17be0835ef5df50c3185f776f4df6fef5851621fab795f4e6a24f8",
   "requirements.txt": "4b3710f4ad5465ab7c2272b747dd012ca27646f357456a73cc19d0af74edd9fe",
-  "results/README.md": "8bc470e30fb6aec49cb01a3f8c8107fb7691728ae78c6846546aab348fca5311",
+  "results/README.md": "6c530ee7c4e96d6f3fff9bbf5a77c13df649f8b4af73851a374bef91ddfe21d5",
   "results/acquisition/AUDIT.json": "9fe6f64c39b4836c3240f5caf4d45142068c4475cdd23efcaeb4345a2aa31245",
   "results/acquisition/Information_and_coverage_observed_only.pdf": "8a38ce3d4ef3676f655b855247e65379b75ed2ae674955ee1314d8d71bcc3b46",
   "results/acquisition/Information_and_coverage_observed_only.png": "cfb9c0bd6ac121a5c649b76d80c264835f3864078d900787032147b823840e07",

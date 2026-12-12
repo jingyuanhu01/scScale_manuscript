@@ -41,13 +41,6 @@ python figure_3_S16_S21/scripts/verify.py
 
 ## Figure 6: virtual cell
 
-[Code structure and rebuild](figure_6/README.md) · [All saved results](figure_6/results/README.md)
+[Pipeline and commands](figure_6/README.md) · [Results](figure_6/results/README.md)
 
-The main result uses **zero shared warm-up and 500,000 policy-selected cells**, after burn-in on the fixed 153,338-cell pilot. The pipeline comprises public-data preparation, acquisition-law fitting, pilot burn-in, and online training. All results are in `figure_6/results/`; observed-only acquisition results and full-panel virtual-cell evaluations have separate, clearly labeled subfolders.
-
-```sh
-python figure_6/rebuild.py verify
-python figure_6/rebuild.py download --dry-run
-```
-
-See the [stage commands](figure_6/README.md#commands) and [validation boundaries](figure_6/README.md#validation-and-boundaries). Raw data and model checkpoints remain outside Git. No experiments were rerun during cleanup. The former shared-4k version is retained in Git history and durable lab storage.
+PRnet and STATE: acquisition-law fitting, pilot burn-in, and online training with IMS, Random, BADGE and frozen ITERPERT.
