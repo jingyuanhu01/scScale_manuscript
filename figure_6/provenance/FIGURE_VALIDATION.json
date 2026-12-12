@@ -30,5 +30,20 @@
   "models_trained": false,
   "model_inference_run": false,
   "from_saved_numerical_results": true,
-  "visual_review": "Final assembled Figure6.png and FigureS22.png inspected: labels, axes, legends and panel boundaries readable; no clipping or overlap observed."
+  "visual_review": "Final assembled Figure6.png and FigureS22.png inspected: labels, axes, legends and panel boundaries readable; no clipping or overlap observed.",
+  "display_update": {
+    "growth_rate_added_cells_range": [
+      0,
+      100000
+    ],
+    "information_and_rmse_added_cells_range": [
+      0,
+      500000
+    ],
+    "emphasis_color": "#B2182B",
+    "IMS_linewidth": 2.5,
+    "total_linewidth": 2.8,
+    "all_62_csv_files_byte_identical": true,
+    "visual_review": "Updated B and E PDFs and assembled Figure 6 inspected; axes and legends readable, highlight curves distinct. D colors match the shared D/E legend."
+  }
 }

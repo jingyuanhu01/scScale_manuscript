@@ -30,10 +30,10 @@ def panel_b(root, tables, out):
     data = pd.read_csv(tables / "full_panel_curves.csv")
     smooth = pd.read_csv(tables / "smoothed_curve_grid.csv")
     methods = [
-        ("iterative", "IMS", "#0072B2"),
-        ("random", "Random", "#777777"),
-        ("badge", "BADGE", "#E69F00"),
-        ("iterpert_fixed", "Frozen ITERPERT", "#009E73"),
+        ("iterative", "IMS", "#B2182B"),
+        ("random", "Random", "#8A8A8A"),
+        ("badge", "BADGE", "#4477AA"),
+        ("iterpert_fixed", "Frozen ITERPERT", "#228833"),
     ]
     plt.rcParams.update(
         {
@@ -133,11 +133,12 @@ def panel_b(root, tables, out):
                 v = np.asarray(values)
                 mean = v.mean(0)
                 sd = v.std(0, ddof=1)
+                visible = xx <= 100000 if col == 1 else np.ones(len(xx), dtype=bool)
                 axes[row, col].plot(
-                    xx / 1000,
-                    mean,
+                    xx[visible] / 1000,
+                    mean[visible],
                     color=color,
-                    lw=1.15,
+                    lw=2.5 if method == "iterative" else 1.1,
                     label=label,
                     zorder=4 if method == "iterative" else 3,
                 )
@@ -154,10 +155,10 @@ def panel_b(root, tables, out):
                     for t, m, s in zip(xx, mean, sd)
                 )
         for col, ax in enumerate(axes[row]):
-            ax.set_xlim(0, 500)
-            ax.set_xticks(
-                np.arange(0, 501, 100), ["0", "100k", "200k", "300k", "400k", "500k"]
-            )
+            limit, step = (100, 20) if col == 1 else (500, 100)
+            ax.set_xlim(0, limit)
+            ticks = np.arange(0, limit + 1, step)
+            ax.set_xticks(ticks, ["0" if t == 0 else f"{t}k" for t in ticks])
             ax.set_xlabel("Added cells")
             ax.grid(False)
             ax.tick_params(length=2.5, width=0.6, pad=3)
@@ -718,10 +719,10 @@ def panel_e(root, tables, out):
 
 def plot_groups(tables, out, metric, letter):
     groups = [
-        ("oldxold", "Pilot-treated line + pilot drug", "#5F91B7"),
-        ("oldxnew", "Pilot-treated line + non-pilot drug", "#78B8C4"),
-        ("newxold", "Non-pilot-treated line + pilot drug", "#D9B65F"),
-        ("newxnew", "Non-pilot-treated line + non-pilot drug", "#CB8B7C"),
+        ("oldxold", "Pilot-treated line + pilot drug", "#4477AA"),
+        ("oldxnew", "Pilot-treated line + non-pilot drug", "#228833"),
+        ("newxold", "Non-pilot-treated line + pilot drug", "#CCBB44"),
+        ("newxnew", "Non-pilot-treated line + non-pilot drug", "#AA66AA"),
     ]
     a = pd.read_csv(tables / "pilot_group_means.csv")
     t = a.pivot(index="added_cells", columns="group", values=metric)
@@ -759,7 +760,7 @@ def plot_groups(tables, out, metric, letter):
             negative += neg
         else:
             ax.plot(x, y, color=color, lw=1.2)
-    ax.plot(x, t.total, color="#333333", lw=1.2, ls="-" if metric == "gain" else "--")
+    ax.plot(x, t.total, color="#B2182B", lw=2.8, zorder=5)
     if metric == "gain":
         assert np.allclose(t[[g[0] for g in groups]].sum(axis=1), t.total, atol=1e-12)
         ax.axhline(0, color="#999999", lw=0.6)
@@ -777,7 +778,7 @@ def plot_groups(tables, out, metric, letter):
     if letter == "E":
         fig = plt.figure(figsize=(11.22, 0.85))
         handles = [Patch(facecolor=c, label=l) for k, l, c in groups] + [
-            Line2D([0], [0], color="#333333", label="Total")
+            Line2D([0], [0], color="#B2182B", lw=2.8, label="Total")
         ]
         fig.legend(handles=handles, loc="center", ncol=2, frameon=False, fontsize=10)
         for ext in ["pdf", "svg", "png"]:
