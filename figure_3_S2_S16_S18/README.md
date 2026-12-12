@@ -1,4 +1,4 @@
-# Figure 3 and S16–S21
+# Figure 3, S2, and S16–S18
 
 Generate **only the final panels and supplementary figures** from compact saved plotting data:
 
@@ -7,7 +7,17 @@ python -m pip install -r figure_3_S2_S16_S18/requirements.txt
 python figure_3_S2_S16_S18/scripts/render.py
 ```
 
-The output is `final/Figure3B.pdf` through `Figure3E.pdf` and the consolidated `final/FigureS16.pdf` and scVI `final/FigureS21.pdf`, plus the pretrained scGPT comparison `final/FigureS21_scGPT.pdf` and `final/BBP.pdf`. No raw-data download, scScale refit, UMAP calculation, scVI loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted, or `--figure 3`, `--figure S16`, `--figure S21`, `--figure scGPT`, or `--figure BBP` to render a subset.
+The manuscript figure mapping is:
+
+| Manuscript figure | Content | Existing output in `final/` | Render selection |
+|---|---|---|---|
+| Figure 3B–E | T-cell information scaling and task analysis | `Figure3B.pdf`–`Figure3E.pdf` | `--figure 3` |
+| Figure S2 | BBP spectral analysis | `BBP.pdf` | `--figure BBP` |
+| Figure S16 | Global RNA information and task metrics | `FigureS16.pdf` | `--figure S16` |
+| Figure S17 | scVI companion | `FigureS21.pdf` | `--figure S21` |
+| Figure S18 | Pretrained scGPT companion | `FigureS21_scGPT.pdf` | `--figure scGPT` |
+
+Existing output filenames and command selections are retained for compatibility; `S21` in those names is a historical label, not the current manuscript number. No raw-data download, scScale refit, UMAP calculation, model loading, or training occurs in this fast path. Use `--png` only when PNG review copies are wanted.
 
 Figure 3 panels B–E are exported separately for assembly with your manual panel A. The final rank-one pseudotime fit is used in panel B; the main network uses the saved 0.20 edge threshold. Both model companions use a 0.20 decoded-network display threshold with continuous edge opacity.
 
@@ -55,15 +65,15 @@ python figure_3_S2_S16_S18/scripts/verify.py
 
 Only final PDFs are stored. Raw counts, intermediate matrices, model checkpoints, training exports, review plots, and duplicate PNGs remain outside the upload package. The previous larger bundle is archived outside the repository.
 
-## Consolidated task-metric figure
+## Figure S16: task-metric summary
 
-Figure S16 now replaces the former Figures S16–S20: five task rows and four metrics per row (20 panels). The scVI figure keeps its existing S21 label pending manuscript-wide renumbering. All 56 metrics remain in the source tables; `scripts/plot_metrics.py` records the displayed selection.
+Figure S16 contains five task rows and four metrics per row (20 panels). All 56 metrics remain in the source tables; `scripts/plot_metrics.py` records the displayed selection.
 
 **Suggested caption.** Relationship between global RNA information and downstream task performance. Rows show clustering, cell-type separation, differential expression, trajectory, and coexpression-network preservation. Each point is a saved depth-level summary; lines connect increasing sequencing depths. The horizontal axis is median UMI/cell. Global RNA information (red solid circles) and each task metric (dark dashed squares) are independently min–max normalized across the matching depth design to the range 0–1. For DPT NRMSE, the task metric is first transformed to 2 − NRMSE, then min–max normalized; the shift alone does not place the raw values in 0–1. Annotations report Pearson correlation between global RNA information and the oriented task metric across depths, not independent biological replicates. Clustering ARI, cell-type purity, clustering representation information, all four trajectory metrics, all-edge correlation, and top-edge overlap use the current 12-depth design; the other metrics use the earlier 14-depth design. Selection emphasizes complementary task properties rather than correlation strength. No analyses were rerun.
 
-## scVI and pretrained scGPT companions
+## Figures S17–S18: scVI and pretrained scGPT companions
 
-The final companions are `final/FigureS21.pdf` (scVI) and `final/FigureS21_scGPT.pdf` (scGPT). Render them with `--figure S21` `--figure scGPT`, or `--figure BBP`. Full analysis code and compact plotting data use prefixes `09_` and `10_`, respectively. scGPT uses one frozen pretrained human checkpoint across all 43 views, with no training or fine-tuning.
+Figure S17 is the scVI companion (`final/FigureS21.pdf`), and Figure S18 is the pretrained scGPT companion (`final/FigureS21_scGPT.pdf`). Render them with `--figure S21` and `--figure scGPT`, respectively. Full analysis code and compact plotting data use prefixes `09_` and `10_`, respectively. scGPT uses one frozen pretrained human checkpoint across all 43 views, with no training or fine-tuning.
 
 Panel A shows model representation information alone versus median HVG UMI/cell. All three recovery metrics compare model-derived outputs with the same model's full-depth scaling view (`umi_12_rep_01`), matching training seeds for scVI. Full-depth recovery is 1 by construction; top-10,000-edge overlap is not Jaccard. Snapshot columns use the original input-RNA information levels, and trajectory colors show published activation pseudotime. Network displays use a fixed $|r|\geq0.20$ cutoff, with sign encoded by color and opacity increasing from 0.15 at the cutoff to 0.85 at $|r|=1$. This display cutoff does not affect recovery metrics. The top legend and bottom annotations are omitted.
 
@@ -93,9 +103,9 @@ These information-scaling relationships were also observed using scVI-generated 
 \label{fig:supp-scgpt}
 ```
 
-## BBP spectral analysis
+## Figure S2: BBP spectral analysis
 
-`final/BBP.pdf` is the accepted five-panel T-cell supplementary figure, copied unchanged from the final source revision. Reproduce only this figure with:
+`final/BBP.pdf` is Figure S2, the accepted five-panel BBP figure, copied unchanged from the final source revision. Reproduce only this figure with:
 
 ```sh
 python figure_3_S2_S16_S18/scripts/render.py --figure BBP

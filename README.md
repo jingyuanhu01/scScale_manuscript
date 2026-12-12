@@ -26,11 +26,11 @@ python figure_2_S4_S15/05_generate_plots/run.py
 
 Final plots (PNG/PDF): [Figure S1](figure_S1/output/) · [Figure 2](figure_2_S4_S15/output/Figure2/) · [Figures S4–S15](figure_2_S4_S15/output/Supplementary/).
 
-## Figure 3 and S16–S21
+## Figure 3, S2, and S16–S18
 
-[T-cell pipeline](figure_3_S2_S16_S18/README.md): full analysis code in nine stages, plus a fast renderer that writes Figure 3 panels B–E, the consolidated S16 (replacing S16–S20), and the scVI S21 from compact saved plotting data.
+[T-cell pipeline](figure_3_S2_S16_S18/README.md): Figure 3 panels B–E, S2 (BBP), S16 (task-metric summary), S17 (scVI), and S18 (pretrained scGPT). Full analysis code is organized in eleven stages, with a fast renderer using compact saved results.
 
-The package has four folders: `analysis/`, `data/`, `final/`, and `scripts/`. Numbered analysis filenames preserve the nine-stage order described in the [T-cell README](figure_3_S2_S16_S18/README.md).
+The package has four folders: `analysis/`, `data/`, `final/`, and `scripts/`. Numbered analysis filenames preserve the eleven-stage order described in the [T-cell README](figure_3_S2_S16_S18/README.md).
 
 ```sh
 python figure_3_S2_S16_S18/scripts/render.py
