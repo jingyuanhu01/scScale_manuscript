@@ -1,0 +1,22 @@
+% Add this line once after loading caption in the preamble:
+% \DeclareCaptionFont{slecaption}{\fontsize{9.5}{11}\selectfont}
+
+\begin{figure}[p]
+    \captionsetup{font=slecaption,skip=4pt}
+    \centering
+    \includegraphics[width=\linewidth,height=0.76\textheight,keepaspectratio]{figures/F5_SLE_updated.pdf}
+    \caption{
+\textbf{Minimum budget design for an SLE cohort.}
+\textcolor{green}{\textbf{(A)} Pilot-based selection of $(s^*,R^*)$ and retrospective evaluation across all donors; $s$, cells per donor; $R$, raw GEX read pairs per cell.}
+\textcolor{green}{\textbf{(B)} Schematic global (purple) and local (orange) retention surfaces showing pilot coverage and extrapolation; horizontal planes mark requirements and curves mark their intersections with the surfaces.}
+\textcolor{green}{\textbf{(C)} Joint preparation and sequencing cost minimization: solid curves mark requirements, shading indicates predicted feasibility, gray curves connect equal-cost designs, and the green dashed curve marks the minimum feasible cost attained at the star.}
+\textcolor{green}{\textbf{(D)} RMT, Deeper, and More cells compared with full data at equal planned reference cost; bars and error bars show means and SDs across 20 sampling repeats (dots), with arrows indicating the favorable direction.}
+\textcolor{green}{\textbf{(E)} Cell abundances and IFN module scores in healthy ($n=98$) and SLE ($n=158$) donors, with covariate-adjusted $P$ values.}
+\textcolor{green}{\textbf{(F)} IFN--abundance associations in SLE donors (83 Asian and 75 European American); points represent donors, lines show ancestry-specific fits, and $r_{\mathrm{meta}}$ combines correlations across ancestries.}
+\textcolor{green}{\textbf{(G)} Recovery of 24 representative differential expression (DE) associations across retention requirements; filled/open circles indicate recovered/unrecovered associations and color indicates $\log_2$ fold change.}
+\textcolor{green}{E and F compare full data with the selected design; E--G show the first repeat. Gene groups follow Perez et al.~\cite{Perez2022}.}
+B, B cells; cDC, conventional dendritic cells; cM/ncM, classical/nonclassical monocytes; NK, natural killer cells; T4/T8, CD4$^{+}$/CD8$^{+}$ T cells; EA, European American; NRMSE, normalized root mean squared error.
+\textcolor{green}{See STAR Methods for metric definitions.}
+    }
+    \label{fig51}
+\end{figure}

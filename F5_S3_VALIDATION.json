@@ -1,0 +1,155 @@
+{
+  "checked_at_utc": "2026-12-13T21:19:57.603810+00:00",
+  "input_archive_sha256": "e5d0d8a224a540065446b93e91e426c297afa0c0ad67937a6cb0c34e7fb3b41b",
+  "manuscript_sha256": "2cee3d0ae5ec3c21e2e9e604a0244053b6d2e068fc71d1d9056d957991da5a9d",
+  "figure_5_reference_sha256": "c87b4cee374ec88defd746da5320b5f9849720a10ec683a2c2f340cbb40b9d8f",
+  "environment": {
+    "python": "3.10.13",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "scipy": "1.15.3",
+    "PIL": "12.3.0",
+    "anndata": "0.11.4",
+    "h5py": "3.16.0",
+    "sklearn": "1.7.2"
+  },
+  "commands_passed": [
+    "python3 figure_5/verify.py",
+    "python3 figure_5/render.py compose --out <fresh-directory>",
+    "python figure_5/render.py redraw --out <fresh-directory>",
+    "python3 figure_S3/verify.py",
+    "python figure_S3/render.py --out <fresh-directory>"
+  ],
+  "figure_5_source_hashes_verified": 170,
+  "figure_S3_source_hashes_verified": 79,
+  "figure_5_DE_recovery_mean_sample_sd_percent": {
+    "RMT": [
+      75.9562,
+      1.2911
+    ],
+    "Deeper": [
+      71.7131,
+      1.1398
+    ],
+    "More cells": [
+      50.7869,
+      1.6086
+    ]
+  },
+  "figure_5_panel_G_states_verified": 240,
+  "figure_S3_RMT_prediction_rows_verified": 396,
+  "syntax_parsing_python": "3.10.13",
+  "syntax_file_counts": {
+    "figure_5": 82,
+    "figure_S3": 43
+  },
+  "raster_comparison_dpi": 144,
+  "raster_comparison": {
+    "f5_composed": {
+      "reference_shape": [
+        1800,
+        1600,
+        3
+      ],
+      "rendered_shape": [
+        1800,
+        1600,
+        3
+      ],
+      "pixel_identical": true,
+      "changed_pixels": 0,
+      "total_pixels": 2880000
+    },
+    "f5_redrawn": {
+      "reference_shape": [
+        1800,
+        1600,
+        3
+      ],
+      "rendered_shape": [
+        1800,
+        1600,
+        3
+      ],
+      "pixel_identical": false,
+      "changed_pixels": 76154,
+      "total_pixels": 2880000
+    },
+    "s3": {
+      "S3_ABC": {
+        "reference_shape": [
+          525,
+          1655,
+          3
+        ],
+        "redrawn_shape": [
+          525,
+          1656,
+          3
+        ],
+        "pixel_identical": false,
+        "changed_pixels": null
+      },
+      "S3_DEF": {
+        "reference_shape": [
+          525,
+          1654,
+          3
+        ],
+        "redrawn_shape": [
+          525,
+          1654,
+          3
+        ],
+        "pixel_identical": false,
+        "changed_pixels": 12482
+      },
+      "S3_G": {
+        "reference_shape": [
+          1203,
+          1008,
+          3
+        ],
+        "redrawn_shape": [
+          1203,
+          1008,
+          3
+        ],
+        "pixel_identical": false,
+        "changed_pixels": 6462
+      },
+      "S3_H": {
+        "reference_shape": [
+          543,
+          916,
+          3
+        ],
+        "redrawn_shape": [
+          539,
+          913,
+          3
+        ],
+        "pixel_identical": false,
+        "changed_pixels": null
+      }
+    }
+  },
+  "limits": [
+    "Full raw-data reruns require external counts and historical checkpoints.",
+    "Redraws under this environment are not pixel identical to archived references.",
+    "Figure S3 final page assembly and its G rearrangement are outside the selected scope.",
+    "Declared pins match the tested existing runtime; installation into a fresh environment has not been tested."
+  ],
+  "experiment_jobs_submitted": false,
+  "scientific_analysis_rerun": false,
+  "github_uploaded": false,
+  "packaging_revision": 2,
+  "dependency_review": {
+    "default_requirements_conflicts": false,
+    "all_declared_pins_match_verified_runtime": true,
+    "original_F5_server_pins_preserved_in": "figure_5/requirements-original-server.txt",
+    "fresh_package_index_install_tested": false,
+    "scientific_sources_or_inputs_changed": false
+  }
+}

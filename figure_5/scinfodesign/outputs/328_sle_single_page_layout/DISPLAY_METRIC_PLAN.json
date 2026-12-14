@@ -1,0 +1,84 @@
+{
+  "scope": "D: eight displayed endpoints; population-specific abundance effects",
+  "analysis_model_prices_designs_and_sampling_changed": false,
+  "designs": [
+    "T_S871_U2126.869771",
+    "T_S669_U2657.684487",
+    "T_S1339_U252.195552"
+  ],
+  "display_names": [
+    "RMT",
+    "Deeper",
+    "More cells"
+  ],
+  "repeats": 20,
+  "definition_timing": "Specified before computing this expanded display; existing outcomes have been observed; not an independent preregistration",
+  "main_metrics": [
+    {
+      "id": "DE_recovery",
+      "source": "DE_METRICS_ALL_TEN_REPEATS.csv",
+      "definition": "100 * fixed-502 same-sign association recovery",
+      "direction": "higher"
+    },
+    {
+      "id": "DE_effect_error",
+      "source": "DE_METRICS_ALL_TEN_REPEATS.csv",
+      "definition": "Existing strict logFC NRMSE over the fixed 502 associations; unavailable effects are not silently omitted",
+      "direction": "lower"
+    },
+    {
+      "id": "abundance_effect_error",
+      "source": "BIOLOGICAL_SENTINEL_EFFECTS.csv (fixed Full donor weights)",
+      "definition": "Mean absolute deviation of the three adjusted abundance effects from paired Full effects, in percentage points",
+      "direction": "lower"
+    },
+    {
+      "id": "IFN_effect_error",
+      "source": "BIOLOGICAL_SENTINEL_EFFECTS.csv (fixed Full donor weights)",
+      "definition": "Mean absolute deviation of the two adjusted IFN module effects from paired Full effects",
+      "direction": "lower"
+    },
+    {
+      "id": "IFN_association_error",
+      "source": "BIOLOGICAL_SENTINEL_EFFECTS.csv (Fisher-z combined correlations)",
+      "definition": "Mean absolute deviation of the two combined IFN-abundance correlations from paired Full correlations",
+      "direction": "lower"
+    },
+    {
+      "id": "information_error",
+      "source": "INFORMATION_AND_FIXED_SCORE_METRICS.csv",
+      "definition": "100 * mean absolute deviation of the four observed information ratios to Full from one, without clipping ratios above one",
+      "direction": "lower"
+    }
+  ],
+  "supplement": "All individual three abundance effects, two IFN effects, two correlations, four information ratios and four fixed-pilot AUCs, plus unaggregated errors and resource attainment",
+  "anti_selection_rule": "Display all six specified families and all three allocations, including outcomes in which RMT is not best; no outcome-selected weights or post hoc composite score",
+  "clinical_weighting_note": "Cross-strategy error comparisons use the existing fixed-Full-weight evaluation for the three abundance and two IFN effects; E/F continue to show their unchanged arm-weighted clinical plots",
+  "interpretation": "Descriptive fixed-cohort retrospective preservation; source-depth caps and common planned rather than achieved cost remain explicit",
+  "metric_definitions_unchanged_from_ten_repeat_display": true,
+  "extension_requested_after_ten_repeat_results_observed": true,
+  "all_twenty_repeats_included": true,
+  "display_count": 8,
+  "abundance_disaggregation_requested_by_user": true,
+  "clinical_model_or_data_changed": false,
+  "population_endpoint_ids": [
+    "BIO1_NAIVE_CD4",
+    "BIO2_CLASSICAL_MONOCYTE",
+    "BIO3_GZMH_CD8"
+  ],
+  "main_displayed_metric_ids": [
+    "DE_recovery",
+    "DE_effect_error",
+    "IFN_effect_error",
+    "IFN_association_error",
+    "information_error"
+  ],
+  "main_display_count": 5,
+  "supplementary_population_errors": [
+    "abundance_naive_CD4",
+    "abundance_classical_mono",
+    "abundance_GZMH_cyto_T"
+  ],
+  "presentation_changed_after_population_results_observed": true,
+  "complete_abundance_results_preserved_and_reported": true
+}

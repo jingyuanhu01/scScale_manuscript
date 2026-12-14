@@ -1,0 +1,36 @@
+{
+  "at_utc": "2026-11-08T06:04:04.184775+00:00",
+  "reason": "Avoid recomputing already verified old bootstrap draws; parallelize independent new repeat loops",
+  "serial_repeat_zero_compared_with_old_1000_draws": true,
+  "maximum_absolute_replay_errors": {
+    "I": 0.0,
+    "AUC": 0.0,
+    "sentinel_effects": 0.0,
+    "NRMSE": 0.0
+  },
+  "original_first_ten_factor_and_gene_arrays_reused": true,
+  "bootstrap_assignments": [
+    [
+      10,
+      13,
+      16,
+      19
+    ],
+    [
+      11,
+      14,
+      17
+    ],
+    [
+      12,
+      15,
+      18
+    ]
+  ],
+  "model_prices_designs_QC_seeds_estimators_and_inference_rules_changed": false,
+  "original_statistical_source_sha256": "337d7ed3fef9a1393fbbfdda995d482d3c7ccabd12a5b81b177d5f839b75de15",
+  "fast_source_sha256": "ea0506ee13ea49d4d2719338d265ddb0dbd0e5cde664677f2e5a1d0937d4f81c",
+  "original_analysis_log_retained": true,
+  "edgeR_fits_continue_unchanged": true,
+  "source_sha256": "368a264aecdf531b09c7a3de1447a0079e6059a68d48fa4b917d6fa75b5408c5"
+}

@@ -44,3 +44,29 @@ python figure_3_S2_S16_S18/scripts/verify.py
 [Pipeline and commands](figure_6_S22/README.md) · [Figures](figure_6_S22/results/figures/) · [Supplementary figures](figure_6_S22/results/supplementary_figures/)
 
 PRnet and STATE: acquisition-law fitting, pilot burn-in, and online training with IMS, Random, BADGE and frozen ITERPERT.
+
+## Figure 5: SLE minimum-budget design
+
+[Analysis, inputs and panel provenance](figure_5/README.md) · [Original Figure 5](figure_5/scinfodesign/outputs/328_sle_single_page_layout/figures/F5_SLE_updated.pdf)
+
+For Figure 5 and S3, use a dedicated Python 3.10 environment and install their package-specific dependencies; the repository-root requirements serve the other figures.
+
+```sh
+python -m pip install -r figure_5/requirements.txt -r figure_S3/requirements.txt
+python figure_5/verify.py
+python figure_5/render.py compose --out figure_5/build/composed
+python figure_5/render.py redraw --out figure_5/build/redrawn
+```
+
+`compose` assembles the archived panels; `redraw` regenerates A–G from included frozen results. Both produce `F5_SLE_updated.pdf` and require pdfLaTeX. Use a new output directory for each run. Upstream analysis sources and instructions for restoring external raw-data inputs are included; raw-data reruns are outside the verified plotting workflow.
+
+## Figure S3: measurement noise and UMI depth
+
+[Analysis and commands](figure_S3/README.md) · [Original source blocks](figure_S3/reference/)
+
+```sh
+python figure_S3/verify.py
+python figure_S3/render.py --out figure_S3/build/redrawn
+```
+
+Exports four PDF/PNG blocks covering A–H from compact saved inputs, without raw counts, GPU jobs or new fitting. Final page assembly is omitted. G retains its source layout; the manuscript rearranges its axes. [Local validation and software versions](F5_S3_VALIDATION.json) document the checks and rendering differences across environments.

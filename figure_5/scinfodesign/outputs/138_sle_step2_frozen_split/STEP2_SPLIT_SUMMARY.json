@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "donor_roles_unique": true,
+    "eligible_primary_donors": true,
+    "no_treated_cells_in_primary_state": true,
+    "pilot_balanced_disease": true,
+    "pilot_has_two_or_more_per_disease_in_cohorts_2_to_4": true,
+    "pilot_total": true,
+    "validation_total": true
+  },
+  "eligible_population": {
+    "ancestries": [
+      "Asian",
+      "European American"
+    ],
+    "donors": 256
+  },
+  "forbidden_selection_inputs": [
+    "gene-specific expression",
+    "cell-type abundance",
+    "differential-expression effects or p-values",
+    "mutual information or q(U)",
+    "classifier/AUC results",
+    "hidden-validation performance"
+  ],
+  "input_h5ad": "/home/ubuntu/Project/Scaling law/scinfodesign/data/sle_science2022/sle_science2022_cellxgene.h5ad",
+  "input_sha256": "3c0b74d54c03838a49817edce95314e6a4fa048ef35b74d1e697b8b2fd07cc03",
+  "manifest_sha256": "e2f8c4c8b6680a8858d485ffa76e06a0f1556e8c2a646d56d156f62042eefc58",
+  "pilot": {
+    "ancestry_quotas_within_disease": {
+      "normal": {
+        "Asian": 10,
+        "European American": 29
+      },
+      "systemic lupus erythematosus": {
+        "Asian": 20,
+        "European American": 19
+      }
+    },
+    "disease_counts": {
+      "normal": 39,
+      "systemic lupus erythematosus": 39
+    },
+    "donors": 78,
+    "fraction_of_eligible": 0.3046875,
+    "reference_donors": 59,
+    "reference_fraction_target": 0.75,
+    "robustness_donors": 19
+  },
+  "primary_sample_rule": {
+    "SLE": "pre-treatment flare if present; otherwise managed",
+    "healthy": "state=na",
+    "same_state_technical_replicates": "combined; all records remain donor-blocked",
+    "treated": "excluded from primary; retained only for later supplementary work"
+  },
+  "sealed_validation": {
+    "disease_counts": {
+      "normal": 59,
+      "systemic lupus erythematosus": 119
+    },
+    "donors": 178
+  },
+  "selection_inputs": [
+    "disease label (quota only)",
+    "ancestry (quota only)",
+    "sex and age (robustness coverage only)",
+    "processing-cohort fractions (robustness coverage only)",
+    "primary-state cell yield and raw UMI/cell (technical information score)"
+  ],
+  "selection_rule_version": "SLE_STEP2_INFO_RICH_V1",
+  "status": "PASS"
+}

@@ -1,0 +1,6 @@
+"package","version","md5","repo","url"
+"statmod","1.5.2","7cb72ca8992c058178756d623139eb80","https://cloud.r-project.org/src/contrib/","https://cloud.r-project.org/src/contrib/statmod_1.5.2.tar.gz"
+"locfit","1.5-9.12","358f4fde91d135b36ec2a2331d75393b","https://cloud.r-project.org/src/contrib/","https://cloud.r-project.org/src/contrib/locfit_1.5-9.12.tar.gz"
+"Rcpp","1.1.2","353d35176db9c570705a0a324c06fdca","https://cloud.r-project.org/src/contrib/","https://cloud.r-project.org/src/contrib/Rcpp_1.1.2.tar.gz"
+"limma","3.58.1","f52a816d0d34b01f721654f90a1fb5f5","https://bioconductor.org/packages/3.18/bioc/src/contrib/","https://bioconductor.org/packages/3.18/bioc/src/contrib/limma_3.58.1.tar.gz"
+"edgeR","4.0.16","8fb1c6c67e29d299c991d16d0f6c5f5b","https://bioconductor.org/packages/3.18/bioc/src/contrib/","https://bioconductor.org/packages/3.18/bioc/src/contrib/edgeR_4.0.16.tar.gz"

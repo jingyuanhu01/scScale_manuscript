@@ -1,0 +1,5 @@
+# Plotting versions verified on this server, Python 3.10.13.
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.9
+scipy==1.15.3

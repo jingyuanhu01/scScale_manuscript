@@ -1,0 +1,46 @@
+\subsubsection*{Minimum budget design in SLE}
+We applied minimum budget design (Equation~\ref{eq:minimum_budget_design})
+to the SLE cohort of Perez et al.~\cite{Perez2022}, selecting cells per donor and sequencing depth with the donor cohort fixed. The analysis included 256 donors of Asian or European ancestry (158 SLE and 98 healthy; Table~\ref{tab:sle-optimal-design}). The European group corresponds to the ``European American'' label in the public metadata. Models were fitted to 78 pilot
+donors (39 SLE and 39 healthy) chosen to span cell number, sequencing
+depth, and donor characteristics, without using expression data or
+downstream results.
+
+The information target was donor disease status. Global information
+used donor means of 39 RNA RMT factors across all cells. Local
+information was computed for naive CD4 T cells, GZMH$^{+}$ cytotoxic
+T cells, and classical monocytes, each represented by its fraction in
+the donor and donor means of its RNA factors. Information was estimated
+with a regularized Gaussian proxy, $I=-\tfrac{1}{2}\ln(1-\rho)$, where
+$\rho$ is the squared multivariate association with disease status
+after adjustment for ancestry, sex, age, and processing cohort.
+For each representation, the ceiling $I_\infty$ was estimated from full depth pilot data by nested cross-validation across donors. Sequencing depth was converted to UMI depth with Equation~\ref{eq:design_reads_umi} ($U_{\max}=3{,}830.5$ UMIs per
+cell; $K=6{,}426.4$ read pairs per cell), fitted across eight
+libraries. We required retention of at least 0.75 for global
+information and at least 0.60 for each local population.
+
+\textcolor{green}{Reference preparation and sequencing costs based on scPower~\cite{Schmid2021} were $a=0.05519267$ USD per effective cell and $b=4.04771863\times10^{-6}$ USD per GEX read pair in the joint cost function. These full-utilization allocations used the 2021 average exchange rate of USD 1.1827 per EUR and excluded pilot expenditure and common fixed costs.}
+
+\textcolor{green}{We minimized joint cost subject to the predicted retention requirements within the depth-search range of 250--2,657.9 UMIs per cell. At the same planned cost, Deeper maximized depth and More cells maximized cell number within these bounds, without imposing the RMT retention requirements.}
+
+\textcolor{green}{Each donor contributed up to 871 cells sampled without replacement, followed by binomial thinning of UMI counts. All 256 donors remained included; donors unable to reach the target depth retained their available counts. Equal planned costs therefore do not imply equal attained resources. Main comparisons used 20 sampling repeats and the requirement grid used three; Figures~\ref{fig51}E--G show the first repeat.}
+
+Pan-IFN and monocyte IFN module scores were computed from classical monocyte pseudobulk profiles using the Up-Pan and Up-Monocyte gene sets of Perez et al.~\cite{Perez2022}, respectively, as the mean of gene $z$ scores standardized to
+the pilot donors. Differences in cell abundance and IFN module scores between
+SLE and healthy donors were tested within each ancestry by weighted
+least squares, adjusting for sex, age, and processing cohort
+composition, with HC3 robust standard errors. Ancestry effects were
+combined by inverse variance meta-analysis. Correlations between IFN module scores and naive CD4 T cell abundance were computed within each
+ancestry among SLE donors and combined by Fisher $z$ averaging with weights $n_a-3$, where $n_a$ is the number of SLE donors in ancestry group $a$ ($r_{\mathrm{meta}}$).
+
+For differential expression, we reanalyzed candidate associations
+reported by Perez et al.~\cite{Perez2022} using donor pseudobulk
+profiles and edgeR, separately for each cell type and ancestry and
+adjusting for age and processing cohort composition. Associations with
+FDR $<0.05$ and $|\log_{2}\mathrm{FC}|>0.5$ in the full data formed a
+reference set of 502 gene, cell type, and ancestry combinations. An
+association was counted as recovered in a design if it met both
+thresholds with the same direction of effect.
+
+\textcolor{green}{Figure~\ref{fig51}G shows 24 representative Full-defined associations spanning the range of effect sizes.}
+
+\textcolor{green}{For Figure~\ref{fig51}D, DE-effect NRMSE was $\sqrt{\sum_j(\widehat\beta_j-\beta_{j,\mathrm{Full}})^2/\sum_j\beta_{j,\mathrm{Full}}^2}$ across the 502 log-fold-change effects. IFN-effect and correlation errors were mean absolute deviations from full data across the two modules; cross-design effect errors used fixed Full-donor precision weights. Information deviation was $100\,\mathrm{mean}_t|I_t/I_{t,\mathrm{Full}}-1|$ across the four observed information targets, distinct from ceiling-normalized predicted retention. Results are means and SDs across sampling repeats. Observed information proxies did not establish that all planning thresholds were attained.}

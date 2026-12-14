@@ -1,0 +1,80 @@
+{
+  "primary_model": "scPower budgetCalculation.libPrepCell(rounding=FALSE)",
+  "author_repository_commit": "82039da57fb53839c7c88bdc6745aced4b7017b9",
+  "cost_formula": "C=256*S*(a+b*R); incremental modeled prep+GEX sequencing only",
+  "assumptions": {
+    "read_units": "Primary treats one author read-depth unit as one raw GEX template/read pair; x2 conversion sensitivity prespecified.",
+    "cell_units": "Standardized allocated price per effective cell, derived from full-utilization 20k measured-cell reference; not an empirically measured SLE post-QC yield or a new capture process.",
+    "retained_yield": "Primary effective-cell price convention; 0.85 retained-yield accounting sensitivity prespecified. No cells/QC/doublet probabilities are altered.",
+    "procurement": "Fractional allocated costs; no claim of reducing physical kit/flowcell purchases proportionally.",
+    "excluded_costs": "No claim to include donor acquisition/labor/storage/overhead. Already incurred pilot cost is not counted twice. Fixed identical costs omitted from optimization."
+  },
+  "price_or_seed_selection_after_biological_results": false,
+  "optimization_targets": {
+    "global_RI": 0.75,
+    "each_local_RI": 0.6
+  },
+  "biological_model_changed": false,
+  "new_mixing_or_batch_or_QC": false,
+  "sources": [
+    "https://raw.githubusercontent.com/heiniglab/scPower/82039da57fb53839c7c88bdc6745aced4b7017b9/R/power.R",
+    "https://raw.githubusercontent.com/heiniglab/scPower/82039da57fb53839c7c88bdc6745aced4b7017b9/vignettes/reproduce-paper-plots.Rmd",
+    "https://www.nature.com/articles/s41467-021-26779-7"
+  ],
+  "version": "SLE_REFERENCE_COST_USD_CONVERSION_V1",
+  "currency": "USD",
+  "a_USD_per_effective_cell": 0.055192666666666675,
+  "b_USD_per_raw_GEX_read_pair": 4.047718634146342e-06,
+  "reference_parameters": {
+    "kit_price_USD": 6623.120000000001,
+    "reactions_per_kit": 6,
+    "reference_cells_per_reaction": 20000,
+    "flowcell_price_USD": 16595.6464,
+    "reference_read_capacity": 4100000000.0
+  },
+  "sensitivities": [
+    {
+      "scenario": "primary",
+      "a_USD_per_effective_cell": 0.055192666666666675,
+      "b_USD_per_raw_GEX_read_pair": 4.047718634146342e-06
+    },
+    {
+      "scenario": "cell_half",
+      "a_USD_per_effective_cell": 0.027596333333333337,
+      "b_USD_per_raw_GEX_read_pair": 4.047718634146342e-06
+    },
+    {
+      "scenario": "cell_double",
+      "a_USD_per_effective_cell": 0.11038533333333335,
+      "b_USD_per_raw_GEX_read_pair": 4.047718634146342e-06
+    },
+    {
+      "scenario": "read_units_x2",
+      "a_USD_per_effective_cell": 0.055192666666666675,
+      "b_USD_per_raw_GEX_read_pair": 8.095437268292683e-06
+    },
+    {
+      "scenario": "retained_yield_085",
+      "a_USD_per_effective_cell": 0.06493254901960785,
+      "b_USD_per_raw_GEX_read_pair": 4.047718634146342e-06
+    }
+  ],
+  "currency_conversion": {
+    "rate_USD_per_EUR": 1.1827,
+    "period": "2021 annual average",
+    "source": "Deutsche Bundesbank, Exchange rate statistics, March 2022",
+    "source_date": "2022-03-15",
+    "source_URL": "https://www.bundesbank.de/resource/blob/887240/78bb252197856c3085ff0467e1caf36e/mL/2022-03-15-12-39-09-wechselkursstatistik-data.pdf",
+    "source_PDF_page": 26,
+    "reason": "Publication-year reference conversion for scPower (2021), not current US pricing",
+    "retrieved_at_UTC": "2026-11-07T23:30:11.959349+00:00",
+    "primary_machine_readable_evidence_URL": "https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?startPeriod=2021&endPeriod=2021&format=csvdata",
+    "evidence_file": "provenance/ECB_USD_per_EUR_annual_average_2021.csv",
+    "evidence_sha256": "be5d531c724aee4e6bd504f281f89204ebe751b98b7282186372f35c43601e93",
+    "ECB_unrounded_rate": 1.1827403100775,
+    "rounding": "Four decimal places, matching the published Bundesbank table",
+    "operation": "Multiply every monetary coefficient and amount by the same positive constant; no inflation adjustment",
+    "design_information_model_and_biology_changed": false
+  },
+  "source_EUR_manifest": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/309_sle_current_designs_only/COST_MODEL_LOCK.json"
+}

@@ -1,0 +1,64 @@
+{
+  "status": "PASS_RMT_REFERENCE",
+  "pilot_donors": 78,
+  "pilot_primary_cells": 446281,
+  "validation_expression_rows_read": 0,
+  "normalization": "all_gene_UMI",
+  "mode_results": [
+    {
+      "mode": "global",
+      "p_X": 2000,
+      "reference_donors": 78,
+      "reference_cells_per_donor": 450,
+      "reference_cells": 35100,
+      "batch_rank_b": 3,
+      "n_effective": 35097,
+      "c": 0.05698492748667977,
+      "MP_bulk_log_MAE": 0.029510444627424914,
+      "BBP_active_factors": 57,
+      "retained_stable_factors": 39
+    },
+    {
+      "mode": "local_T4_naive",
+      "p_X": 1000,
+      "reference_donors": 74,
+      "reference_cells_per_donor": 141,
+      "reference_cells": 10434,
+      "batch_rank_b": 3,
+      "n_effective": 10431,
+      "c": 0.09586808551433228,
+      "MP_bulk_log_MAE": 0.004354910050456562,
+      "BBP_active_factors": 17,
+      "retained_stable_factors": 13
+    },
+    {
+      "mode": "local_CytoT_GZMHplus",
+      "p_X": 1000,
+      "reference_donors": 74,
+      "reference_cells_per_donor": 51,
+      "reference_cells": 3774,
+      "batch_rank_b": 3,
+      "n_effective": 3771,
+      "c": 0.26518164942985945,
+      "MP_bulk_log_MAE": 0.004135263981098225,
+      "BBP_active_factors": 14,
+      "retained_stable_factors": 12
+    },
+    {
+      "mode": "local_cM",
+      "p_X": 1000,
+      "reference_donors": 74,
+      "reference_cells_per_donor": 300,
+      "reference_cells": 22200,
+      "batch_rank_b": 3,
+      "n_effective": 22197,
+      "c": 0.04505113303599585,
+      "MP_bulk_log_MAE": 0.01393370018713777,
+      "BBP_active_factors": 26,
+      "retained_stable_factors": 24
+    }
+  ],
+  "cell_labels": "unchanged published annotations; retrospective evaluation",
+  "annotation_audit": "not run; not used by the existing primary analysis",
+  "disease_label_used_for_protected_batch_basis": true
+}

@@ -1,0 +1,22 @@
+{
+  "DOGMA": {
+    "log_normalized": {
+      "min_retention": 0.5,
+      "screen_sha256": "bf5e57e90b8b7ab7b416e522e5338cf08cacf688f81168731ece1122488a521d"
+    },
+    "sqrt_normalized": {
+      "min_retention": 0.45,
+      "screen_sha256": "bf5e57e90b8b7ab7b416e522e5338cf08cacf688f81168731ece1122488a521d"
+    }
+  },
+  "COMBAT": {
+    "log_normalized": {
+      "min_retention": 0.25,
+      "screen_sha256": "3ac6a459e74660bd846a25064b1cfd7516d6ce8873dd5b10d30c1adcace4b9da"
+    },
+    "sqrt_normalized": {
+      "min_retention": 0.4,
+      "screen_sha256": "3ac6a459e74660bd846a25064b1cfd7516d6ce8873dd5b10d30c1adcace4b9da"
+    }
+  }
+}

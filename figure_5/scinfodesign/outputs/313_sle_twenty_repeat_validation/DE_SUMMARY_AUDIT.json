@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "reference_associations": 502,
+  "repeats": 20,
+  "reused_runs": 31,
+  "new_runs": 30,
+  "new_BH_families": 660,
+  "all_three_current_allocations_reported": true
+}

@@ -1,0 +1,104 @@
+{
+  "page_size_bp": [
+    800,
+    900
+  ],
+  "placements": [
+    {
+      "source": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/328_sle_single_page_layout/figures/Panel_A_workflow.pdf",
+      "x": 0,
+      "top": 0,
+      "width": 800,
+      "height": 80.0,
+      "crop": null
+    },
+    {
+      "source": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/328_sle_single_page_layout/figures/Panel_B_retention_surfaces.pdf",
+      "x": 10,
+      "top": 85,
+      "width": 320,
+      "height": 155.67567567567568,
+      "crop": null
+    },
+    {
+      "source": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/328_sle_single_page_layout/figures/Panel_C_minimum_cost.pdf",
+      "x": 335,
+      "top": 85,
+      "width": 455,
+      "height": 170.0,
+      "crop": null
+    },
+    {
+      "source": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/328_sle_single_page_layout/figures/Panel_D_RNA_comparisons.pdf",
+      "x": 0,
+      "top": 258,
+      "width": 800,
+      "height": 123.0,
+      "crop": null
+    },
+    {
+      "source": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/328_sle_single_page_layout/figures/Panel_E_abundance_IFN.pdf",
+      "x": 0,
+      "top": 386,
+      "width": 440,
+      "height": 260.0,
+      "crop": null
+    },
+    {
+      "source": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/328_sle_single_page_layout/figures/Panel_F_IFN_associations.pdf",
+      "x": 445,
+      "top": 386,
+      "width": 350,
+      "height": 260.0,
+      "crop": null
+    },
+    {
+      "source": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/328_sle_single_page_layout/figures/Panel_G_recovery.pdf",
+      "x": 0,
+      "top": 655,
+      "width": 800,
+      "height": 235.0,
+      "crop": null
+    }
+  ],
+  "panel_letters": [
+    [
+      20,
+      15,
+      "A"
+    ],
+    [
+      20,
+      96,
+      "B"
+    ],
+    [
+      391,
+      96,
+      "C"
+    ],
+    [
+      20,
+      260,
+      "D"
+    ],
+    [
+      20,
+      400,
+      "E"
+    ],
+    [
+      465,
+      400,
+      "F"
+    ],
+    [
+      20,
+      670,
+      "G"
+    ]
+  ],
+  "layout_only": true,
+  "data_and_statistics_unchanged": true,
+  "panel_order": "ABCDEFG"
+}

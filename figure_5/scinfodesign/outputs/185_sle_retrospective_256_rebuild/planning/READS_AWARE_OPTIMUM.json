@@ -1,0 +1,47 @@
+{
+  "status": "PASS_RETROSPECTIVE_256_OPTIMIZATION",
+  "selected_design": {
+    "S_cells_per_donor": 1465,
+    "U_UMI_per_cell": 1316.0563362601154,
+    "resource_per_donor_UMI": 1928022.532621069,
+    "total_resource_UMI": 493573768.3509937,
+    "RI_global": 0.8067189363090782,
+    "RI_local_T4_naive": 0.6842015858819425,
+    "RI_local_CytoT_GZMHplus": 0.6000000000002528,
+    "RI_local_cM": 0.7476401846622295,
+    "worst_local_RI": 0.6000000000002528,
+    "balanced_RI": 0.6000000000002528,
+    "bottleneck": "Local GZMH+ CD8 T",
+    "at_U_lower_boundary": false,
+    "at_U_upper_boundary": false,
+    "at_numerical_S_cap": false,
+    "R_raw_GEX_read_pairs_per_cell": 3363.5331953760938,
+    "raw_read_pairs_per_donor": 4927576.131225977,
+    "total_raw_GEX_read_pairs": 1261459489.5938501,
+    "target_donors_M": 256,
+    "active_constraint": "Local GZMH+ CD8 T",
+    "required_U_by_constraint": {
+      "global": 645.3858727032292,
+      "local_T4_naive": 250.0,
+      "local_CytoT_GZMHplus": 1316.0563362601154,
+      "local_cM": 250.0
+    },
+    "tau_G": 0.75,
+    "tau_L_each_local": 0.6
+  },
+  "target_scope": "all_eligible",
+  "classification": "retrospective within-study design",
+  "objective": "minimize M*S*R; raw GEX read pairs; pilot expenditure not added",
+  "integer_search_upper_bound": 4137,
+  "central_bridge": {
+    "u_infinity": 3830.519114417673,
+    "k_half_reads_per_cell": 6426.380687398581
+  },
+  "input_checksums": {
+    "manifest": "e2f8c4c8b6680a8858d485ffa76e06a0f1556e8c2a646d56d156f62042eefc58",
+    "step3_summary": "0ef056dbdd20dbf549d1afb56087bf96e7d2b01aad8f09137c263d51535ef3e7",
+    "step4_parameters": "6d4a36be86708d41d6c4af15f93b73c72b394bc3c1ebd6e8e30e3669f5459e1b",
+    "step5_summary": "7874413842e2a06cb18473fbeffd756f72025ce5a006d4875f16055069091088",
+    "bridge": "abc973123a0cf7fd6d31e928bb4ba3b2a96219f5038fff0aa87f3c6765639739"
+  }
+}

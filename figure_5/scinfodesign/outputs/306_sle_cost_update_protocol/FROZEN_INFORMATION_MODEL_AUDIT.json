@@ -1,0 +1,158 @@
+{
+  "status": "DESIGN_AUDIT_ONLY_NO_NEW_EXPERIMENT",
+  "original_input_checksums_match": {
+    "manifest": true,
+    "step3_summary": true,
+    "step4_parameters": true,
+    "step5_summary": true,
+    "bridge": true
+  },
+  "donors": 256,
+  "pilot_donors": 78,
+  "primary_thresholds": {
+    "global": 0.75,
+    "each_of_three_locals": 0.6
+  },
+  "original_design": {
+    "S_cells_per_donor": 1465,
+    "U_UMI_per_cell": 1316.0563362601154,
+    "resource_per_donor_UMI": 1928022.532621069,
+    "total_resource_UMI": 493573768.3509937,
+    "RI_global": 0.8067189363090782,
+    "RI_local_T4_naive": 0.6842015858819425,
+    "RI_local_CytoT_GZMHplus": 0.6000000000002528,
+    "RI_local_cM": 0.7476401846622295,
+    "worst_local_RI": 0.6000000000002528,
+    "balanced_RI": 0.6000000000002528,
+    "bottleneck": "Local GZMH+ CD8 T",
+    "at_U_lower_boundary": false,
+    "at_U_upper_boundary": false,
+    "at_numerical_S_cap": false,
+    "R_raw_GEX_read_pairs_per_cell": 3363.5331953760938,
+    "raw_read_pairs_per_donor": 4927576.131225977,
+    "total_raw_GEX_read_pairs": 1261459489.5938501,
+    "target_donors_M": 256,
+    "active_constraint": "Local GZMH+ CD8 T",
+    "required_U_by_constraint": {
+      "global": 645.3858727032292,
+      "local_T4_naive": 250.0,
+      "local_CytoT_GZMHplus": 1316.0563362601154,
+      "local_cM": 250.0
+    },
+    "tau_G": 0.75,
+    "tau_L_each_local": 0.6
+  },
+  "bridge": {
+    "u_infinity": 3830.519114417673,
+    "k_half_reads_per_cell": 6426.380687398581
+  },
+  "trusted_UMI_range": [
+    250.0,
+    2657.864501424501
+  ],
+  "original_feasible_frontier": {
+    "rows": 3414,
+    "S_min": 724,
+    "S_max": 4137,
+    "continuous_integer_coverage": true,
+    "old_optimum_replayed": true
+  },
+  "fixed_full_DE_associations": 502,
+  "raw_expression_matrix_opened": false,
+  "models_refitted": false,
+  "optimization_run": false,
+  "biological_evaluation_run": false,
+  "old_figures_overwritten": false,
+  "raw_H5AD_expected_sha256": "3c0b74d54c03838a49817edce95314e6a4fa048ef35b74d1e697b8b2fd07cc03",
+  "raw_H5AD_reverified_this_turn": false,
+  "source_files": {
+    "manifest": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/138_sle_step2_frozen_split/FROZEN_DONOR_ROLE_MANIFEST.csv",
+      "sha256": "e2f8c4c8b6680a8858d485ffa76e06a0f1556e8c2a646d56d156f62042eefc58"
+    },
+    "step3_summary": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step3_reference/STEP3_SUMMARY.json",
+      "sha256": "0ef056dbdd20dbf549d1afb56087bf96e7d2b01aad8f09137c263d51535ef3e7"
+    },
+    "step4_parameters": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step4_depth_law/Q_MODEL_PARAMETERS.csv",
+      "sha256": "6d4a36be86708d41d6c4af15f93b73c72b394bc3c1ebd6e8e30e3669f5459e1b"
+    },
+    "step5_summary": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step5_disease_mi/STEP5_SUMMARY.json",
+      "sha256": "7874413842e2a06cb18473fbeffd756f72025ce5a006d4875f16055069091088"
+    },
+    "bridge": {
+      "path": "/home/ubuntu/Project/Scaling law/case2_sle_case_level_20260909T151030Z/case_level/partial_pooling_michaelis_menten_summary.json",
+      "sha256": "abc973123a0cf7fd6d31e928bb4ba3b2a96219f5038fff0aa87f3c6765639739"
+    },
+    "basis_global": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step3_reference/FROZEN_GLOBAL_RMT_BASIS.npz",
+      "sha256": "25cbef23b89c80e894f813888c6767a8ac86f813fe726c6871302cecf541996f"
+    },
+    "disease_contract_global": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step5_disease_mi/DISEASE_MI_CONTRACT_GLOBAL.npz",
+      "sha256": "192c04089e9373a736dd75ef2de26f855f4cdba515737c743e35cd2d31b11a1d"
+    },
+    "basis_local_T4_naive": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step3_reference/FROZEN_LOCAL_T4_NAIVE_RMT_BASIS.npz",
+      "sha256": "b7795bf1f44d308aa183d96525d729caea433d74f9be083ae7a570030cb9ef43"
+    },
+    "disease_contract_local_T4_naive": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step5_disease_mi/DISEASE_MI_CONTRACT_LOCAL_T4_NAIVE.npz",
+      "sha256": "0bc5bdedbd1eed10d81efc36e9cb1820c991798be4af2b68e5ee17d9c91386ec"
+    },
+    "basis_local_CytoT_GZMHplus": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step3_reference/FROZEN_LOCAL_CYTOT_GZMHPLUS_RMT_BASIS.npz",
+      "sha256": "a2dedaf2864b537b783f5507ba773536e2f1c88761060f61119f8e8590e62bc5"
+    },
+    "disease_contract_local_CytoT_GZMHplus": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step5_disease_mi/DISEASE_MI_CONTRACT_LOCAL_CYTOT_GZMHPLUS.npz",
+      "sha256": "fe3cd502014c1a3b62585f91bf10ebd82e241fd578e4c82b675f63efe91db591"
+    },
+    "basis_local_cM": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step3_reference/FROZEN_LOCAL_CM_RMT_BASIS.npz",
+      "sha256": "b5f4f7630aded89c01e07335b1fe553a95ea9438cb7c114e4506c16238c0e8cb"
+    },
+    "disease_contract_local_cM": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step5_disease_mi/DISEASE_MI_CONTRACT_LOCAL_CM.npz",
+      "sha256": "cddcd117cda87fcaecd492fd7de08dd2ededb19a6e065c433d66fcb28c874959"
+    },
+    "pilot_support": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step5_disease_mi/PILOT_DONOR_CELL_SUPPORT.csv",
+      "sha256": "3fe4c01aee336302985893bb083263b73326e8bfc544ffa03c7c0a92dacfa8be"
+    },
+    "pilot_factor_summaries": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/step5_disease_mi/PILOT_DONOR_FACTOR_SUMMARIES.csv",
+      "sha256": "14cef8f2188b7cea21673d96cf7dbf585298bcfcde2f095f332717fdfbe5684b"
+    },
+    "local_support": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/planning/CONTINUOUS_LOCAL_SUPPORT_MODEL.csv",
+      "sha256": "f902d6d4fa517348ed8c62cc316308d9a9d7172cbdd9ce59fb0e8c0813f1fb37"
+    },
+    "original_optimum": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/planning/READS_AWARE_OPTIMUM.json",
+      "sha256": "fe0898947d779f7db055ad8d1817b9ce6de54d730a71b81f119a2870fd42dfe7"
+    },
+    "original_frontier": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/planning/INTEGER_OPTIMUM_AUDIT.csv",
+      "sha256": "47ca0b9dfeec2b265be9bd01a2b8708493f1b90a946024b372d52feb38dac44c"
+    },
+    "original_full_de_reference": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/203_sle_edger_detection_retention/FULL_DISCOVERIES_LOCK.csv",
+      "sha256": "5f820ef6c78f5675bfe0135f0b39ebfb440b98d4252c97a0213472f098af952e"
+    },
+    "original_de_protocol": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/203_sle_edger_detection_retention/DE_PROTOCOL_LOCK.json",
+      "sha256": "cfb5e4f64a4902d7d5fd508690c321f22fdffeb70ee89fe8675316aead317ea0"
+    },
+    "original_threshold_protocol": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/200_sle_threshold_retention/PROTOCOL_LOCK.json",
+      "sha256": "5b3ee21bc1a49bc7f6a0ac57efe8876efe2a1af69275f2fc0fb52262ee56c46e"
+    },
+    "original_execution": {
+      "path": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/185_sle_retrospective_256_rebuild/evaluation/STEP9_EXECUTION_LOCK.json",
+      "sha256": "fb2f337fa61f87b1cda642ce5fd6fe391b59cd866b833051eb6446db951dd023"
+    }
+  }
+}

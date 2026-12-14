@@ -1,0 +1,6 @@
+{
+  "scope": "Reference spectrum only, real frozen PBMC RNA matrix; no ADT scores used.",
+  "rank_selection": "Calculate relative boundary eigenvalue gap (lambda_r-lambda_{r+1})/lambda_r for ranks r=3 and 10; choose the larger-gap rank as primary (tie: 3). Report both ranks at all conditions.",
+  "noise_calibration": "Let residual variance tau be the mean eigenvalue after removing primary-rank eigenvalues from the covariance trace. Define weak-spike proxy s=lambda_r-tau. Add independent isotropic Gaussian noise to real log-normalized RNA with variance v=tau*m, m=[0,0.5,1,2,4,6,8], rescaled by one common cap if needed: max v <= max(0, s/0.8-tau), making proxy q_r=s/(tau+v) >=0.8. This is a conservative spectral calibration heuristic, not an assertion of a true spiked-white population.",
+  "analysis": "Primary estimate signed OLS -slope of held-out score vs 1/n over common n>=8000; sensitivity windows n>=4000 and n>=16000, dense n grid. No outcome-based choice of noise levels or rank."
+}

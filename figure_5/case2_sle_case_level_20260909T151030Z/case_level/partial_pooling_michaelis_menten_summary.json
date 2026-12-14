@@ -1,0 +1,76 @@
+{
+  "timestamp_utc": "2026-09-07T12:20:37.195339+00:00",
+  "case": "Case2",
+  "n_libraries": 8,
+  "n_anchors_per_library": 7,
+  "model": "U_l(R)=Uinf_l*R/(K_l+R)",
+  "model_lock": "/n/holylabs/rongma_lab/Lab/sijiazhu/scinfodesign/code/harvard_reads_umi_handoff/config/case2_case_level_model_lock.json",
+  "u_infinity": {
+    "case_estimate": 3830.519114417673,
+    "case_95ci_lower": 3396.7848740060094,
+    "case_95ci_upper": 4319.636724186967,
+    "case_log_se": 0.06131172146750647,
+    "between_library_tau_log": 0.17289400127836144,
+    "between_library_lognormal_cv": 0.1741941351966464
+  },
+  "k_half_reads_per_cell": {
+    "case_estimate": 6426.380687398581,
+    "case_95ci_lower": 5399.48949960189,
+    "case_95ci_upper": 7648.569136473816,
+    "case_log_se": 0.08883014728819627,
+    "between_library_tau_log": 0.24972117422028114,
+    "between_library_lognormal_cv": 0.2536654248408353
+  },
+  "observed_library_ranges": {
+    "u_infinity_min": 3103.8303973491907,
+    "u_infinity_max": 5218.7543656386915,
+    "k_half_min": 4588.578155702645,
+    "k_half_max": 10236.981626208342
+  },
+  "leave_one_library_out": {
+    "per_library": [
+      {
+        "held_out_library": "d4d2da4e-6580-479c-b5f6-77b109e72715",
+        "median_relative_error": 0.06691042009818048,
+        "p90_relative_error": 0.1081585177635106
+      },
+      {
+        "held_out_library": "15024b21-fb68-4bbe-92cf-0c9ab90f11a6",
+        "median_relative_error": 0.04009824502743731,
+        "p90_relative_error": 0.051476428791836414
+      },
+      {
+        "held_out_library": "39564abe-76f3-4a33-9f10-f574069834bc",
+        "median_relative_error": 0.14582693512427064,
+        "p90_relative_error": 0.15619217974186012
+      },
+      {
+        "held_out_library": "152e2bfd-e9ea-4d70-a999-6f37fb3fb96c",
+        "median_relative_error": 0.10454050081198807,
+        "p90_relative_error": 0.14993656721238335
+      },
+      {
+        "held_out_library": "34585dab-86cd-40a1-9780-83204c304046",
+        "median_relative_error": 0.09737961899152442,
+        "p90_relative_error": 0.2025986080846429
+      },
+      {
+        "held_out_library": "56b848af-d12b-4f9c-b605-947e296caa46",
+        "median_relative_error": 0.15901429906329623,
+        "p90_relative_error": 0.21561117531187352
+      },
+      {
+        "held_out_library": "cd2306bc-106c-4506-b778-d184713c463a",
+        "median_relative_error": 0.1489023118136476,
+        "p90_relative_error": 0.17335638489452704
+      },
+      {
+        "held_out_library": "e9ebbe1e-ce77-4c97-a04e-4a64befe98c8",
+        "median_relative_error": 0.025806058202232383,
+        "p90_relative_error": 0.029197424126988992
+      }
+    ],
+    "pooled_median_relative_error": 0.10069621000000001,
+    "pooled_p90_relative_error": 0.17427733
+  }
+}

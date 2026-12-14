@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "n_repeats": 20,
+  "n_datasets": 4,
+  "datasets": [
+    "T_S871_U2126.869771",
+    "T_S669_U2657.684487",
+    "T_S1339_U252.195552",
+    "C_FULL_CELLS_FULL_RNA"
+  ],
+  "all_first_ten_factor_arrays_exactly_preserved": true,
+  "arrays": [
+    {
+      "array": "global__mean",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256,
+        39
+      ]
+    },
+    {
+      "array": "global__cells",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256
+      ]
+    },
+    {
+      "array": "global__abundance",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256
+      ]
+    },
+    {
+      "array": "local_T4_naive__mean",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256,
+        13
+      ]
+    },
+    {
+      "array": "local_T4_naive__cells",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256
+      ]
+    },
+    {
+      "array": "local_T4_naive__abundance",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256
+      ]
+    },
+    {
+      "array": "local_CytoT_GZMHplus__mean",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256,
+        12
+      ]
+    },
+    {
+      "array": "local_CytoT_GZMHplus__cells",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256
+      ]
+    },
+    {
+      "array": "local_CytoT_GZMHplus__abundance",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256
+      ]
+    },
+    {
+      "array": "local_cM__mean",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256,
+        24
+      ]
+    },
+    {
+      "array": "local_cM__cells",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256
+      ]
+    },
+    {
+      "array": "local_cM__abundance",
+      "first_ten_exact": true,
+      "shape": [
+        20,
+        4,
+        256
+      ]
+    }
+  ]
+}

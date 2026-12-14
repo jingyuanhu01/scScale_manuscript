@@ -1,0 +1,17 @@
+{
+  "rate_USD_per_EUR": 1.1827,
+  "period": "2021 annual average",
+  "source": "Deutsche Bundesbank, Exchange rate statistics, March 2022",
+  "source_date": "2022-03-15",
+  "source_URL": "https://www.bundesbank.de/resource/blob/887240/78bb252197856c3085ff0467e1caf36e/mL/2022-03-15-12-39-09-wechselkursstatistik-data.pdf",
+  "source_PDF_page": 26,
+  "reason": "Publication-year reference conversion for scPower (2021), not current US pricing",
+  "retrieved_at_UTC": "2026-11-07T23:30:11.959349+00:00",
+  "primary_machine_readable_evidence_URL": "https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?startPeriod=2021&endPeriod=2021&format=csvdata",
+  "evidence_file": "provenance/ECB_USD_per_EUR_annual_average_2021.csv",
+  "evidence_sha256": "be5d531c724aee4e6bd504f281f89204ebe751b98b7282186372f35c43601e93",
+  "ECB_unrounded_rate": 1.1827403100775,
+  "rounding": "Four decimal places, matching the published Bundesbank table",
+  "operation": "Multiply every monetary coefficient and amount by the same positive constant; no inflation adjustment",
+  "design_information_model_and_biology_changed": false
+}

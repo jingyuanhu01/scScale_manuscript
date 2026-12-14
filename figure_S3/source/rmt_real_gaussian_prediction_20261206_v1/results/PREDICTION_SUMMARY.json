@@ -1,0 +1,58 @@
+{
+  "score_prediction": [
+    {
+      "mode": "matched",
+      "n_min": 25,
+      "count": 198,
+      "RMSE_bits": 0.11756421747080384,
+      "MAE_bits": 0.05213078744453696,
+      "bias_bits": 0.02811289575129807
+    },
+    {
+      "mode": "matched",
+      "n_min": 1000,
+      "count": 143,
+      "RMSE_bits": 0.015536846709089171,
+      "MAE_bits": 0.013720987997858234,
+      "bias_bits": -0.008609733011889392
+    },
+    {
+      "mode": "matched",
+      "n_min": 8000,
+      "count": 99,
+      "RMSE_bits": 0.015455581347631777,
+      "MAE_bits": 0.013667238093400971,
+      "bias_bits": -0.008608072962731606
+    },
+    {
+      "mode": "train_only",
+      "n_min": 25,
+      "count": 198,
+      "RMSE_bits": 0.2787663155962839,
+      "MAE_bits": 0.1195709555073938,
+      "bias_bits": -0.025709025306796217
+    },
+    {
+      "mode": "train_only",
+      "n_min": 1000,
+      "count": 143,
+      "RMSE_bits": 0.08144055609160393,
+      "MAE_bits": 0.029992326573878236,
+      "bias_bits": -0.029992326573878236
+    },
+    {
+      "mode": "train_only",
+      "n_min": 8000,
+      "count": 99,
+      "RMSE_bits": 0.02412552917443227,
+      "MAE_bits": 0.024115334824561407,
+      "bias_bits": -0.024115334824561407
+    }
+  ],
+  "K_RMSE": 4.806710706020092,
+  "K_CI_coverage": 11,
+  "K_levels": 11,
+  "K_r2": 0.9998330075067685,
+  "K_relative_error_highest": 0.010742112768915811,
+  "note": "No information-score learning curves used for numerical parameter calibration; training-only reference estimates; finite-grid K comparisons."
+}

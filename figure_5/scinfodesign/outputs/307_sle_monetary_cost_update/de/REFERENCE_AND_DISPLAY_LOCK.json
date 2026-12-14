@@ -1,0 +1,14 @@
+{
+  "locked_at_utc": "2026-09-22T16:25:31.266289+00:00",
+  "all_downsample_statistics_absent": true,
+  "reference_n": 502,
+  "display_n": 27,
+  "paper_direction_agree_n": 502,
+  "main_repeat": 0,
+  "files": {
+    "FULL_DISCOVERIES_LOCK.csv": "5f820ef6c78f5675bfe0135f0b39ebfb440b98d4252c97a0213472f098af952e",
+    "DISPLAY_ROWS_LOCK.csv": "32a1f8b503182705aa1843fdc929a29676ebe5f584e3b8029b16166b3484aa20",
+    "ORIGINAL_PANEL_FULL_SCREEN.csv": "d7dcb88d57ffcfd86ccb1820040cb9c685b8d0cc56e983ee214e7cd43fba0337",
+    "FULL_ALL_GENOME_DISCOVERIES.csv.gz": "51031202bb8dff3cd7bbcbca5881d209900b70c40ad51f6e332eeb3373dc3420"
+  }
+}

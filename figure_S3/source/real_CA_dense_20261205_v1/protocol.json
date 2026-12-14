@@ -1,0 +1,19 @@
+{
+  "id": "noise-cell-scaling-real-CA-dense-20261205-v1",
+  "purpose": "Evaluate real-data finite-cell sensitivity across denser RNA retention and cell-number grids; select a representative dataset by held-out predictive fit quality rather than the direction of the noise effect.",
+  "runtime": "/n/netscratch/rongma_lab/Lab/sijiazhu/noise_cell_real_CA_dense_20261205_v1",
+  "datasets": ["PBMC140k", "DOGMA", "COMBAT", "FlexV2"],
+  "dataset_selection": "Existing PBMC and DOGMA fixed datasets plus local COMBAT and independent 10x Flex v2 12k-cell RNA-ADT dataset; additional 10x datasets with fewer than 12 ADT features or fewer than 6,000 eligible training cells after the fixed 5,000 test cells excluded by metadata, not outcome. COMBAT independently sample up to 145,000 cells stratified by technical pool/channel, then cap eligible training pool at 128,000 and test at 5,000.",
+  "features": "Existing frozen 1902-gene scTab panel for PBMC/DOGMA; fixed intersection for new datasets (COMBAT 1902; FlexV2 1900). RNA 10 PCs, same full-depth frozen target ADT 12 PCs.",
+  "retention": [0.02,0.05,0.1,0.15,0.2,0.25,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0],
+  "n_grid": [25,50,100,200,350,500,750,1000,1250,1600,2000,3000,4000,6000,8000,12000,16000,24000,32000,48000,64000,96000,128000],
+  "max_training": 128000, "test_cells": 5000, "replicates": 20, "seed": 20261205,
+  "design": "Original frozen split for PBMC/DOGMA; fixed stratified split independent of thinning for new cohorts. Fixed genes and ADT target. Paired nested training cell sampling, independent binomial UMI thinning of RNA including off-panel counts; matched train/test depth as primary and full-depth test as secondary; same CCA Gaussian information as original. Separate PCA rank 10 for each n and depth; secondary top 3 loading directions recorded by design. Maximum-size shared full-depth test projections provide canonical subspace-overlap diagnostic against full depth.",
+  "analysis": {
+    "primary_rank":10, "primary_mode":"matched", "tail_min":1000, "sensitivity_min":[2000,4000],
+    "selection": "Rank datasets using discovery replicates 0-9 only: leave-one-size-out prediction of free-intercept 1/n law at all 14 retentions over the identical common n grid 1000,1250,1600,2000,3000,4000,6000. Pooled predictive R2 = 1 - sum squared held-out residuals / sum squared deviations from each depth's mean; choose maximum, never use sign/monotonicity for selection. Confirm on held-out replicates 10-19 including their own CV score and slopes, report all datasets and all retentions. Full 20-replicate estimates descriptive. Report negative slopes; do not force monotonicity. Primary estimate uses full measured tail n>=1000, common-window analysis reported separately. Rank-3 and training-only secondary, not used in selection.",
+    "bootstrap_replicates":4000, "reference":"full observed RNA retention",
+    "validation": "Bootstrap paired computational repeats at each noise and all n, conditional on fixed test cohorts. Interpret empirical K as finite-range sensitivity, not proved asymptotic C1A1; report overlap with full-depth representation and sensitivity to windows. No posthoc exclusion or rank changes."
+  },
+  "authorization": "User requested denser measurements and additional real data cohorts. CPU only; preserve original experiments and all outcomes."
+}

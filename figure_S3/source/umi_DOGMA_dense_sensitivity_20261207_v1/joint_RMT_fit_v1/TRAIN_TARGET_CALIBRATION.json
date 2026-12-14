@@ -1,0 +1,23 @@
+{
+  "q_native": [
+    386.9815843303005,
+    137.77296142147642,
+    91.210158159153
+  ],
+  "rho_squared": [
+    0.22842382334680364,
+    0.6003144917446367,
+    0.5752477565840818
+  ],
+  "theta": [
+    0.22901409387283422,
+    0.6046717653747515,
+    0.5815545952980365
+  ],
+  "p": 1902,
+  "n_pool": 14476,
+  "n_adt_train": 16524,
+  "data_sha256": "e6537cddd0cd4cba5f4c3bf44046869ec7c1943232443c72fdd2a6e86d5d1e65",
+  "calibration_sha256": "b67a62d10e9534e520456fbb0dca2b0b71bf7f35ac631288edaa22eb0d446454",
+  "note": "Training-only calibration of reference target recovery; no held-out scores used."
+}

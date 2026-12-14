@@ -1,0 +1,69 @@
+{
+  "workflow": {
+    "five_steps_preserved": true,
+    "old_display_height": 130.24086818422447,
+    "new_display_height": 80,
+    "original_instrument_artwork_reused": true,
+    "human_icons_are_schematic": true
+  },
+  "C": {
+    "all_curves_and_selected_point_from_frozen_CSV": true,
+    "selected_cells": 871,
+    "selected_depth": 8022.821642448793,
+    "native_size": [
+      455,
+      170
+    ],
+    "no_extra_design_markers": true
+  },
+  "Panel_E_abundance_IFN": {
+    "before_data_geometry_hash": "e1284041692a5fc2bcb4b7abc58b008c8a664c375bf3fedd47ee9b4c7dfdac79",
+    "after_data_geometry_hash": "e1284041692a5fc2bcb4b7abc58b008c8a664c375bf3fedd47ee9b4c7dfdac79",
+    "donors_points_violin_paths_regressions_and_estimates_unchanged": true,
+    "native_height": 260,
+    "row_major_axis_order_preserved": true,
+    "xlabels": [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "Panel_F_IFN_associations": {
+    "before_data_geometry_hash": "bfd3cd36ebfe8ae2cc966f69bfbb0f9c930930f661444e5532d03f16e7bdfc3e",
+    "after_data_geometry_hash": "bfd3cd36ebfe8ae2cc966f69bfbb0f9c930930f661444e5532d03f16e7bdfc3e",
+    "donors_points_violin_paths_regressions_and_estimates_unchanged": true,
+    "native_height": 260,
+    "row_major_axis_order_preserved": true,
+    "xlabels": [
+      "Pan-IFN score",
+      "Pan-IFN score",
+      "Monocyte IFN score",
+      "Monocyte IFN score"
+    ]
+  },
+  "G": {
+    "height_preserved": 235,
+    "row_spacing_old": 10,
+    "row_spacing_new": 11,
+    "gene_font_old": 9,
+    "gene_font_new": 9.7,
+    "all_240_points_and_effects_byte_identical": true
+  },
+  "status": "PASS",
+  "source": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/320_sle_more_space_panel_G",
+  "page_size_old": [
+    800,
+    1005
+  ],
+  "page_size_new": [
+    800,
+    900
+  ],
+  "all_result_CSVs_byte_identical": true,
+  "model_prices_designs_QC_seeds_or_statistics_changed": false,
+  "main_PDF_sha256": "c87b4cee374ec88defd746da5320b5f9849720a10ec683a2c2f340cbb40b9d8f",
+  "main_png_dpi": 600,
+  "ppt_separate_panel_images": 7,
+  "ppt_editable_letters": 7
+}

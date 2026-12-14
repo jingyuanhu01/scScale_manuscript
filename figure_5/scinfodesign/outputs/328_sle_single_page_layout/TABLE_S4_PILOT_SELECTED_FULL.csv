@@ -1,0 +1,4 @@
+design,donors,actual_cells,cells_per_donor_median,cells_per_donor_min,cells_per_donor_max,pooled_cell_median_UMI,actual_mean_UMI,planned_GEX_read_pairs_per_cell,planned_total_GEX_read_pairs,modeled_cost_USD,realization_scope
+Pilot,78,446281,4936.5,456,13543,2447.0,2695.7655266524903,,,,Frozen full-depth cells; historical raw read totals unavailable
+Selected,256,222451,871.0,456,871,1782.0,1953.390166823256,8022.821642448793,1788896678.5466628,19547.590462982487,Prespecified repeat 0; all twenty repeats supplied in RESOURCE_ATTAINMENT_TWENTY_REPEATS.csv
+Full,256,1208030,4013.5,456,13543,2121.0,2367.8674544506343,,,,Frozen full-depth cells; historical raw read totals unavailable

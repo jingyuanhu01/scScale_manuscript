@@ -1,0 +1,36 @@
+{
+  "dataset": "DOGMA",
+  "cells": 21524,
+  "train": 16524,
+  "test": 5000,
+  "n_grid": [
+    25,
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000,
+    12000,
+    16524
+  ],
+  "features": 1902,
+  "full_median_UMI": 2511.0,
+  "groups": {
+    "CTRL": 11053,
+    "STIM": 10471
+  },
+  "zero_RNA": 0,
+  "zero_ADT": 0,
+  "input_sources": [
+    "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/dogma_seq/representation_benchmark_v2/outputs/01_raw_count_matrices/01_umi_rho100_rep01.h5ad",
+    "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/dogma_seq/pca_scaling_pipeline/outputs/06_heldout_cell_scaling",
+    "/n/holylabs/rongma_lab/Lab/scaling_law/jingyuan/pretraining_cell_scaling/manifests/pca/sctab_hvg_2000.tsv"
+  ],
+  "hashes": {
+    "panel_counts.npz": "1ee467f1d1668b43c79b06cb96486b8aba86e1d0d2e370d28b00ca689a2f19ed",
+    "fixed.npz": "9501215be6b4a723d0490ac63198e38a3a7cf855d8a9757e6fc618c642315002"
+  }
+}

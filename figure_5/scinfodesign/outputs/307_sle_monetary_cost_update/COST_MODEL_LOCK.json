@@ -1,0 +1,62 @@
+{
+  "version": "SLE_COST_ONLY_LITERATURE_ACCOUNTING_V1",
+  "locked_at_utc": "2026-11-07T05:44:49.927632+00:00",
+  "primary_model": "scPower budgetCalculation.libPrepCell(rounding=FALSE)",
+  "author_repository_commit": "82039da57fb53839c7c88bdc6745aced4b7017b9",
+  "a_EUR_per_effective_cell": 0.04666666666666667,
+  "b_EUR_per_raw_GEX_read_pair": 3.422439024390244e-06,
+  "cost_formula": "C=256*S*(a+b*R); incremental modeled prep+GEX sequencing only",
+  "reference_parameters": {
+    "kit_price_EUR": 5600,
+    "reactions_per_kit": 6,
+    "reference_cells_per_reaction": 20000,
+    "flowcell_price_EUR": 14032,
+    "reference_read_capacity": 4100000000.0
+  },
+  "assumptions": {
+    "read_units": "Primary treats one author read-depth unit as one raw GEX template/read pair; x2 conversion sensitivity prespecified.",
+    "cell_units": "Standardized allocated price per effective cell, derived from full-utilization 20k measured-cell reference; not an empirically measured SLE post-QC yield or a new capture process.",
+    "retained_yield": "Primary effective-cell price convention; 0.85 retained-yield accounting sensitivity prespecified. No cells/QC/doublet probabilities are altered.",
+    "procurement": "Fractional allocated costs; no claim of reducing physical kit/flowcell purchases proportionally.",
+    "excluded_costs": "No claim to include donor acquisition/labor/storage/overhead. Already incurred pilot cost is not counted twice. Fixed identical costs omitted from optimization."
+  },
+  "sensitivities": [
+    {
+      "scenario": "primary",
+      "a": 0.04666666666666667,
+      "b": 3.422439024390244e-06
+    },
+    {
+      "scenario": "cell_half",
+      "a": 0.023333333333333334,
+      "b": 3.422439024390244e-06
+    },
+    {
+      "scenario": "cell_double",
+      "a": 0.09333333333333334,
+      "b": 3.422439024390244e-06
+    },
+    {
+      "scenario": "read_units_x2",
+      "a": 0.04666666666666667,
+      "b": 6.844878048780488e-06
+    },
+    {
+      "scenario": "retained_yield_085",
+      "a": 0.05490196078431373,
+      "b": 3.422439024390244e-06
+    }
+  ],
+  "price_or_seed_selection_after_biological_results": false,
+  "optimization_targets": {
+    "global_RI": 0.75,
+    "each_local_RI": 0.6
+  },
+  "biological_model_changed": false,
+  "new_mixing_or_batch_or_QC": false,
+  "sources": [
+    "https://raw.githubusercontent.com/heiniglab/scPower/82039da57fb53839c7c88bdc6745aced4b7017b9/R/power.R",
+    "https://raw.githubusercontent.com/heiniglab/scPower/82039da57fb53839c7c88bdc6745aced4b7017b9/vignettes/reproduce-paper-plots.Rmd",
+    "https://www.nature.com/articles/s41467-021-26779-7"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "summary": [
+    {
+      "dataset": "DOGMA",
+      "method": "log_normalized",
+      "rank": 3,
+      "depths": [
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "replicates": 80,
+      "mean_R2": 0.9923060642318222,
+      "ceiling_monotone": true,
+      "K_point_estimates_monotone": false,
+      "endpoint_delta_K": 1.478723950977086,
+      "endpoint_delta_CI": [
+        -1.5185353138690678,
+        5.611098107977066
+      ],
+      "minimum_measured_overlap": 0.8148241370269125,
+      "adjacent_positive": 7,
+      "adjacent_CI_positive": 0,
+      "n_adjacent": 10,
+      "diagnostic_stable_min_retention": 0.45,
+      "stable_delta_K": 1.6816078106974164,
+      "stable_delta_CI": [
+        -0.42410816939656837,
+        3.775072661009653
+      ],
+      "native_K": 11.087475321570246,
+      "minimum_retention_K": 12.566199272547331,
+      "native_ceiling": 1.3914774072936138,
+      "minimum_retention_ceiling": 0.7456563567475071
+    },
+    {
+      "dataset": "DOGMA",
+      "method": "sqrt_normalized",
+      "rank": 3,
+      "depths": [
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "replicates": 80,
+      "mean_R2": 0.9947108088587683,
+      "ceiling_monotone": true,
+      "K_point_estimates_monotone": false,
+      "endpoint_delta_K": -8.995585051769373,
+      "endpoint_delta_CI": [
+        -12.300207478691085,
+        -4.665597142378349
+      ],
+      "minimum_measured_overlap": 0.6726035343523702,
+      "adjacent_positive": 7,
+      "adjacent_CI_positive": 5,
+      "n_adjacent": 10,
+      "diagnostic_stable_min_retention": 0.45,
+      "stable_delta_K": 15.081053693889382,
+      "stable_delta_CI": [
+        8.306208305723334,
+        26.05842117393108
+      ],
+      "native_K": 12.858837379963559,
+      "minimum_retention_K": 3.863252328194186,
+      "native_ceiling": 1.0584678779887582,
+      "minimum_retention_ceiling": 0.46241181511952484
+    }
+  ]
+}

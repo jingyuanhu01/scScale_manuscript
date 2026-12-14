@@ -1,0 +1,21 @@
+{
+  "threshold_id": "G0.75_L0.60",
+  "tau_G": 0.75,
+  "tau_L": 0.6,
+  "role": "primary_cost_optimum",
+  "S_cells_per_donor": 871,
+  "U_UMI_per_cell": 2126.869771176393,
+  "R_read_pairs_per_cell": 8022.821642448793,
+  "planned_read_pairs": 1788896678.5466628,
+  "cost_EUR": 16527.93646992685,
+  "prep_cost_EUR": 10405.546666666667,
+  "sequencing_cost_EUR": 6122.389803260188,
+  "predicted_RI_global": 0.8399271172836246,
+  "predicted_RI_local_T4_naive": 0.7043808104313638,
+  "predicted_RI_local_CytoT_GZMHplus": 0.6000000000001499,
+  "predicted_RI_local_cM": 0.7680926951367277,
+  "dataset_id": "T_S871_U2126.869771",
+  "budget_fraction_of_original": 0.757497333527881,
+  "classification": "Exploratory retrospective within-study cost update; not independent validation or original preregistration",
+  "cost_model": "/home/ubuntu/Project/Scaling law/scinfodesign/outputs/307_sle_monetary_cost_update/COST_MODEL_LOCK.json"
+}

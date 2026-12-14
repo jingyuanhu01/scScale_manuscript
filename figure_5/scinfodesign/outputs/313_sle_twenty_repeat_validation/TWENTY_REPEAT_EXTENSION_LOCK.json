@@ -1,0 +1,40 @@
+{
+  "n_repeats": 20,
+  "new_repeats": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "n_current_allocations": 3,
+  "current_names": [
+    "RMT",
+    "Deeper",
+    "More cells"
+  ],
+  "reason": "User-requested increase after observing ten repeats; not preregistered independent validation",
+  "invariant": "Frozen information model, prices, three allocations, donor/QC universe, functions and statistical decisions",
+  "first_ten_reused": true,
+  "seed_rule": "20260822 + 100000 * zero_based_repeat; unchanged canonical-design molecule RNG",
+  "stopping_rule": "Finish all twenty repeats; no selection of repeats or tuning by outcomes",
+  "donor_bootstraps_per_repeat": 1000,
+  "main_clinical_and_example_repeat": 0,
+  "grid_and_price_sensitivity_repeats_unchanged": 3,
+  "display_change": "Remove only the cost-breakdown subplot in main D; cost breakdown remains in Table S4",
+  "currency": "USD; existing fixed conversion retained; internal historical checkpoints keep explicit EUR source fields",
+  "source_checksums": {
+    "GENE_CHECKPOINT.npz": "b2595197be58175f0092aa50795cfb585eaf97a51db804403d069f5e97013d14",
+    "FACTOR_CHECKPOINT.npz": "1715291e3759509d6c9c2136a95111d2726c27ca601d40ea3b890500855842d7",
+    "DE_METRICS_ALL_TEN_REPEATS.csv": "b2aab36d98c7f48f6b8ca38e6227dd96c3e6179e3f115907a2939e13a677b409",
+    "DE_ASSOCIATIONS_ALL_TEN_REPEATS.csv": "ef3d00207aeab33a21754ff2ff79560b4d6b88eca5798a31ac29f1862d69f67d",
+    "BIOLOGICAL_SENTINEL_EFFECTS.csv": "977e16792f67632ddb7038e9c0fc7c87c0b3f8b828f9bb8fd9221a1897c0e1f2",
+    "INFORMATION_AND_FIXED_SCORE_METRICS.csv": "0140b3b16938cf922fdffb648758d960d7ac8f0309b1a079340fbd9627c8d5d9"
+  },
+  "wrapper_sha256": "c9a1631bf12f7dbcb3207f62d9575eba43df088d0873ba6164b8674b98998b0b"
+}

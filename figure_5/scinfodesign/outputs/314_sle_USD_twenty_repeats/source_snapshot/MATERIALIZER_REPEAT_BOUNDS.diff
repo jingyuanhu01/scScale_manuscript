@@ -1,0 +1,65 @@
+--- original_10_repeat_materializer
++++ extended_20_repeat_materializer
+@@ -7,17 +7,17 @@
+     old_genes=np.load(OLD/'GENE_CHECKPOINT.npz',allow_pickle=False)
+     old_names=old_genes['datasets'].astype(str).tolist();old_indices=[old_names.index(d) for d in datasets]
+     previous=old_genes['values']
+-    genes=np.full((10,len(datasets),len(target),len(CELL_TYPES_S3),len(old_genes['genes'])),np.nan,np.float32)
+-    genes[:3]=previous[:,old_indices];genes[:,di[FULL]]=previous[0,old_names.index(FULL)]
++    genes=np.full((20,len(datasets),len(target),len(CELL_TYPES_S3),len(old_genes['genes'])),np.nan,np.float32)
++    genes[:10]=previous[:,old_indices];genes[:,di[FULL]]=previous[0,old_names.index(FULL)]
+     mapped=old_genes['mapped'].copy();gene_names=old_genes['genes'].astype(str).copy()
+     np.testing.assert_array_equal(old_genes['donor_ids'].astype(str),target.donor_id)
+     means={};cells={};abundance={}
+     with np.load(OLD/'FACTOR_CHECKPOINT.npz',allow_pickle=False) as f:
+         for m in run.MODES:
+-            z=f[m+'__mean'];means[m]=np.full((10,len(datasets),len(target),z.shape[-1]),np.nan)
+-            cells[m]=np.zeros((10,len(datasets),len(target)),int);abundance[m]=np.zeros_like(cells[m],float)
++            z=f[m+'__mean'];means[m]=np.full((20,len(datasets),len(target),z.shape[-1]),np.nan)
++            cells[m]=np.zeros((20,len(datasets),len(target)),int);abundance[m]=np.zeros_like(cells[m],float)
+             for part,obj in [('mean',means[m]),('cells',cells[m]),('abundance',abundance[m])]:
+-                old=f[m+'__'+part];obj[:3]=old[:,old_indices];obj[:,di[FULL]]=old[0,old_names.index(FULL)]
++                old=f[m+'__'+part];obj[:10]=old[:,old_indices];obj[:,di[FULL]]=old[0,old_names.index(FULL)]
+     old_bio=pd.read_csv(OLD/'DONOR_BIOLOGY_SUMMARIES.csv',dtype={'donor_id':str})
+     bio=old_bio[old_bio.dataset_id.isin(datasets)].to_dict('records')
+     full=old_bio[old_bio.dataset_id.eq(FULL)&old_bio['repeat'].eq(0)].to_dict('records')
+@@ -68,7 +68,7 @@
+                 rng_id=f'{ds}|cell_repeat={rep}'
+                 thin_seed=int((THINNING_SEED+stable_hash(f'{rng_id}|{donor}'))%(2**32-1))
+                 thin,thin_lib=run.thin_union(union[:take].tocsr(),lib[:take],p,thin_seed)
+-                if i in (0,127,255) and rep==3:
++                if i in (0,127,255) and rep==10:
+                     independent,ind_lib=prep.thin_union(union[:take].tocsr(),lib[:take],p,thin_seed)
+                     np.testing.assert_array_equal(ind_lib,thin_lib)
+                     assert (independent!=thin).nnz==0
+@@ -108,10 +108,10 @@
+                 slot=ri[ds,rep];counts[slot,i]=pb
+                 for c,ct in enumerate(CELL_TYPES_S3):metadata.append(dict(run_id=new_runs.iloc[slot].run_id,dataset_id=ds,repeat=rep,
+                     donor_id=donor,cell_type=ct,n_cells=int(ncells[c]),all_gene_library=int(libraries[c])))
+-        if (i+1)%8==0 or i+1==len(target):print(f'Combined extension: {i+1}/256 donors; 5 arms x 7 new repeats',flush=True)
++        if (i+1)%8==0 or i+1==len(target):print(f'Combined extension: {i+1}/256 donors; 3 arms x 10 new repeats',flush=True)
+     np.testing.assert_array_equal(np.sort(np.concatenate(seen_rows)),qc_rows)
+     del raw,counts;gc.collect()
+-    np.testing.assert_array_equal(genes[:3],previous[:,old_indices])
++    np.testing.assert_array_equal(genes[:10],previous[:,old_indices])
+     np.savez_compressed(OUT/'GENE_CHECKPOINT.npz',values=genes,datasets=np.array(datasets),donor_ids=target.donor_id.to_numpy(str),
+         genes=gene_names,mapped=mapped,cell_types=np.array(CELL_TYPES_S3))
+     payload=dict(datasets=np.array(datasets),donor_ids=target.donor_id.to_numpy(str))
+@@ -132,7 +132,7 @@
+             shutil.copy2(OLD/'de'/n,base/n)
+     pd.DataFrame(metadata).to_csv(EXT/'SAMPLE_AVAILABILITY.csv',index=False)
+     old_samples=pd.read_csv(OLD/'de/SAMPLE_AVAILABILITY.csv',dtype={'donor_id':str})
+-    reused_runs=pd.read_csv(DE/'RUN_MANIFEST.csv');oldids=reused_runs[reused_runs['repeat'].lt(3)].run_id
++    reused_runs=pd.read_csv(DE/'RUN_MANIFEST.csv');oldids=reused_runs[reused_runs['repeat'].lt(10)].run_id
+     pd.concat([old_samples[old_samples.run_id.isin(oldids)],pd.DataFrame(metadata)],ignore_index=True).to_csv(DE/'SAMPLE_AVAILABILITY.csv',index=False)
+     shape=(len(new_runs),256,len(CELL_TYPES_S3),len(raw_ids))
+     counts=np.memmap(work,dtype=np.int32,mode='r',shape=shape)
+@@ -141,6 +141,6 @@
+             with gzip.open(EXT/'counts'/f'{r.run_id}__{ct}.int32.gz','wb',compresslevel=3) as f:
+                 f.write(np.ascontiguousarray(counts[a,:,c,:],dtype='<i4').tobytes())
+         print('Saved new count run:',r.run_id,flush=True)
+-    json_out(OUT/'MATERIALIZATION_STATUS.json',dict(status='PASS',donors=256,first_three_repeats_exactly_reused=True,
+-        new_runs=35,repeats=10,scope_unchanged=True,conditional_completion_replay_max_error=max(x['max_logCPM_error'] for x in replays)))
++    json_out(OUT/'MATERIALIZATION_STATUS.json',dict(status='PASS',donors=256,first_ten_repeats_exactly_reused=True,
++        new_runs=30,repeats=20,scope_unchanged=True,conditional_completion_replay_max_error=max(x['max_logCPM_error'] for x in replays)))
+     print('PASS: all new counts, libraries, factors and fixed-gene expressions validated',flush=True)

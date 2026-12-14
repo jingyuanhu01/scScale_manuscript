@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "n_replicates": 80,
+  "n_depths": 12,
+  "n_added": 5,
+  "n_scores": 16320,
+  "max_original_score_replay_error": 1.9467792933269834e-09,
+  "max_original_fit_K_recompute_error": 3.552713678800501e-15,
+  "K_strict_monotone": true,
+  "I_ceiling_monotone": true,
+  "mean_R2": 0.9988280905507881,
+  "min_overlap": 0.970474597330868,
+  "adjacent_positive": 11,
+  "adjacent_CI_positive": 7
+}
