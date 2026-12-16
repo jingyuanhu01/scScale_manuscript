@@ -4,7 +4,7 @@
 
 Run `python figure_S20/render.py` from the manuscript repository with NumPy and Matplotlib. The script writes a PDF, SVG and PNG to `figure_S20/final/`.
 
-**A.** Cell2Sentence with Pythia-160M. Points and error bars show the original replicate means and standard deviations. The two archived logarithmic fits reach their parameter search boundaries. Use them as descriptive curves within the observed range.
+**A.** Cell2Sentence with Pythia-160M. Each dot shows one subsampling replicate at its training cell count or measured median RNA UMI. The 93 archived runs give 60 points on the left and 39 on the right. Both plots include the same six full-size, full-depth runs. Overlapping dots share coordinates. The two archived logarithmic fits reach their parameter search boundaries. Use them as descriptive curves within the observed range.
 
 **B.** The original reference and generated descriptions for one selected cell.
 

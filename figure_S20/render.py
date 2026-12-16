@@ -20,6 +20,8 @@ def rows(f):
 blue='#2866a0'
 label(.13,.08,'A',19,True)
 fits=json.loads((data/'A_fits.json').read_text())
+points=rows('mi_points.csv')
+assert len({(r['replicate'],r['n_cells'],r['retention_rate']) for r in points})==len(points)==93
 for j,key in enumerate(['cell_number','umi']):
     values=[r for r in rows('mi_summary.csv') if r['curve']==key]
     x,y,sd=np.array([[float(r[k]) for k in ['x','mean','sd']] for r in values]).T
@@ -29,7 +31,15 @@ for j,key in enumerate(['cell_number','umi']):
     ax=axes(.95+j*7.25,.22,6.35,2.11)
     gx=np.geomspace(x.min(),x.max(),500)
     ax.plot(gx,curve(gx),color=blue,lw=1.65)
-    ax.errorbar(x,y,sd,fmt='o',ms=5,color=blue,elinewidth=1,capsize=3)
+    # Six full-size, full-depth runs contribute to both axes.
+    for row,level,mean,spread in zip(values,x,y,sd):
+        group=[r for r in points if float(r['n_cells'])==(527450 if j else level)
+               and float(r['retention_rate'])==(float(row['retention_rate']) if j else 1.)]
+        px=[float(r['median_umi' if j else 'n_cells']) for r in group]
+        py=[float(r['mi_nats']) for r in group]
+        assert len(group)==int(row['replicates'])
+        assert np.allclose([np.mean(px),np.mean(py),np.std(py,ddof=1)],[level,mean,spread])
+        ax.scatter(px,py,s=17,color=blue,alpha=.72,edgecolors='white',linewidths=.35,zorder=3)
     ax.set_ylim(-.45,2.7)
     ax.set_ylabel('Information score',fontsize=12)
     ax.set_xlabel(['Training cells','Median training RNA UMI'][j],fontsize=12)

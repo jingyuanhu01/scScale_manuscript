@@ -48,11 +48,10 @@ set.seed(20260811L)
 ids <- sample.int(length(common_cells))
 writeLines(common_cells[ids[1:5000]],file.path(split_dir,"06_evaluation_cells.txt"))
 writeLines(common_cells[ids[-(1:5000)]],file.path(split_dir,"06_training_pool_cells.txt"))
-metadata <- read.csv(file.path(root, "dogma/cell_types.csv"))
-stopifnot(nrow(metadata)==length(common_cells), length(unique(metadata$cell_type))==9L)
-metadata$condition <- ifelse(startsWith(common_cells,"DIG_CTRL_"),"Control","Stimulated")
-if (anyNA(metadata$cell_type) || anyNA(metadata$condition)) stop("Missing task labels")
-
+source(commandArgs(trailingOnly = TRUE)[[1L]])
+cell_bank <- readRDS(file.path(root, "dogma/CellType.rds"))
+stopifnot(identical(cell_bank$cells, common_cells),
+          identical(rownames(cell_bank$targets$CellType), common_cells))
 sample_spec <- data.frame(
   sample = c("DIG_CTRL", "DIG_STIM"),
   prefix = c(
@@ -134,21 +133,10 @@ atac_lsi <- lsi_fit$v[, 2L:(atac_rank + 1L), drop = FALSE]
 rownames(atac_lsi) <- common_cells
 colnames(atac_lsi) <- paste0("ATAC_LSI_", seq_len(atac_rank))
 
-label_subspace <- function(values) {
-  values <- factor(values)
-  matrix <- stats::model.matrix(~ values - 1)
-  matrix <- sweep(matrix, 2L, colMeans(matrix), "-")
-  rank <- nlevels(values) - 1L
-  output <- qr.Q(qr(matrix))[, seq_len(rank), drop = FALSE]
-  rownames(output) <- names(values)
-  output
-}
-
-cell_type <- factor(metadata$cell_type)
-condition <- factor(metadata$condition)
-names(cell_type) <- names(condition) <- common_cells
+condition <- factor(ifelse(startsWith(common_cells,"DIG_CTRL_"), "Control", "Stimulated"))
+names(condition) <- common_cells
 targets <- list(
-  CellType = label_subspace(cell_type),
+  CellType = cell_bank$targets$CellType,
   Stimulation = label_subspace(condition),
   ATAC = atac_lsi
 )

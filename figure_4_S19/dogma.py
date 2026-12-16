@@ -85,12 +85,9 @@ def download(folder,files):
 def main(run,metadata):
     order=Path(__file__).resolve().parents[1]/'figure_2_S4_S15/02_downsample_replicates/dogma_ordered_cells.txt'
     assert digest(order)=='72eb33098dcd7762a115eec60a2ad4133010fa3e222e18eef8b40885ada71d53'
-    import pandas as pd
-    labels=pd.read_csv(metadata,index_col=0)
-    assert labels.index.is_unique and 'cell_type' in labels
-    labels=labels.loc[order.read_text().splitlines(),['cell_type']]
-    assert labels.cell_type.notna().all() and labels.cell_type.nunique()==9
-    labels.to_csv(run/'dogma/cell_types.csv',index=False)
+    helper=order.with_name('annotate_dogma.R')
+    target=run/'dogma/CellType.rds'
+    subprocess.run(['Rscript',helper,metadata,order,target],check=True)
     base=run/'work/dogma_seq'
     folder=base/'data/processed'
     out=base/'pca_scaling_pipeline/outputs'
@@ -99,7 +96,7 @@ def main(run,metadata):
     common.parent.mkdir(parents=True,exist_ok=True)
     common.write_bytes(order.read_bytes())
     prepare_rna(folder,order.read_text().splitlines(),out)
-    subprocess.run(['Rscript',run/'dogma.R'],check=True)
+    subprocess.run(['Rscript',run/'dogma.R',helper],check=True)
     for name,expected in [('evaluation','fd585e79a54b9b39cef91211325100f4e373343011fb1338aa3ea2b97b483959'),
                           ('training_pool','783ced1c3a4ba21618efbee3c10f9e818f0f39e15d2a5f0936904970e4f6b3ee')]:
         assert digest(out/f'06_heldout_cell_scaling/06_{name}_cells.txt')==expected,name
@@ -107,6 +104,6 @@ def main(run,metadata):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('run',type=Path)
-    parser.add_argument('--metadata',type=Path,required=True,help='External DOGMA annotation CSV, indexed by cell and containing cell_type')
+    parser.add_argument('--metadata',type=Path,required=True,help='External DOGMA annotation CSV, indexed by cell with original Seurat clusters or cell_type')
     args=parser.parse_args()
     main(args.run.resolve(),args.metadata)
