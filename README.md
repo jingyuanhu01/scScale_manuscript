@@ -39,6 +39,15 @@ python figure_3_S2_S16_S18/scripts/verify.py
 
 [Final figures](figure_3_S2_S16_S18/final/) · [Measured rendering time](figure_3_S2_S16_S18/render_receipt.json)
 
+## Figure 4 and S19
+
+[Cell-to-text pipeline](figure_4_S19/README.md) · [Pretraining, alignment and LoRA](figure_4_S19/UPSTREAM.md)
+
+```sh
+python figure_4_S19/render.py
+python figure_4_S19/verify.py
+```
+
 ## Figure 6 and S22: virtual cell
 
 [Pipeline and commands](figure_6_S22/README.md) · [Figures](figure_6_S22/results/figures/) · [Supplementary figures](figure_6_S22/results/supplementary_figures/)

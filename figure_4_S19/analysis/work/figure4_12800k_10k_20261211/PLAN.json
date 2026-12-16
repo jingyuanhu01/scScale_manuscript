@@ -1,0 +1,74 @@
+{
+  "scope": "Figure 4, 12.8M maximum encoder pretraining cells; 10,000 clean primary scoring cells",
+  "cell_scales": [
+    2220,
+    4440,
+    8880,
+    17760,
+    35520,
+    71040,
+    142080,
+    222000,
+    444000,
+    888000,
+    1600000,
+    3200000,
+    6400000,
+    12800000
+  ],
+  "encoder_seeds": [
+    0,
+    1,
+    2
+  ],
+  "encoders": [
+    "geneformer",
+    "scgpt",
+    "scvi"
+  ],
+  "language_model_families": [
+    "Mistral",
+    "Qwen",
+    "gpt-oss",
+    "Llama",
+    "Phi"
+  ],
+  "retain_umi_conditions": true,
+  "downstream_splits": {
+    "train": 8000,
+    "validation": 5000,
+    "test": 10000
+  },
+  "selection_seed": 2026121101,
+  "candidate_multiplier": 3,
+  "data_policy": {
+    "census_version": "2023-05-15",
+    "pretraining_exclusions": "All three 12.8M sets, exact cell ID and canonical full 19,331-gene expression profile; covers nested smaller sets by preserved assembly provenance",
+    "downstream_splits": "Preserve historical collection+donor group assignments; exclude unknown groups and prior pilot test IDs",
+    "profile_deduplication": "Across all selected splits",
+    "legacy_exam": "Prioritize eligible old 803 exam cells within test candidates; report common subset",
+    "shortfall": "Stop; never relax exclusion or silently reduce 10k target",
+    "candidate_selection": "Seeded random sampling within fixed groups, no generated outcomes used"
+  },
+  "alignment": {
+    "trainable": "cell-side adapter only",
+    "frozen": [
+      "cell encoder",
+      "BioBERT"
+    ],
+    "updates": 2000,
+    "head_seed": 2026092501,
+    "selection": "validation retrieval NLL",
+    "cohort_change": "fresh consistent alignment for all checkpoints"
+  },
+  "generation": {
+    "trainable": "chat adapter and attention LoRA",
+    "base_weights": "frozen",
+    "fresh_shared_generator_per_pair": true,
+    "checkpoint_sampling": "uniform",
+    "updates": 2000,
+    "adapter_only_updates": 200,
+    "selection": "validation answer NLL averaged across checkpoints",
+    "test_in_selection": false
+  }
+}

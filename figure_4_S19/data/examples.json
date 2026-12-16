@@ -1,0 +1,46 @@
+[
+  [
+    [
+      "endothelial cell",
+      "lung",
+      "normal"
+    ],
+    [
+      "pericyte",
+      "heart left ventricle",
+      "normal"
+    ],
+    [
+      "endothelial cell",
+      "heart left ventricle",
+      "normal"
+    ],
+    [
+      "endothelial cell",
+      "lung",
+      "normal"
+    ]
+  ],
+  [
+    [
+      "naive B cell",
+      "blood",
+      "COVID-19"
+    ],
+    [
+      "B cell",
+      "blood",
+      "COVID-19"
+    ],
+    [
+      "B cell",
+      "blood",
+      "COVID-19"
+    ],
+    [
+      "naive B cell",
+      "blood",
+      "COVID-19"
+    ]
+  ]
+]

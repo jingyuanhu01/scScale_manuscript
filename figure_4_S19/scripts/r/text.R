@@ -1,0 +1,15 @@
+d <- read.csv("scores.csv")
+stopifnot(nrow(d)==630, all(is.finite(d$I_nats)),length(unique(d$pair))==15, !anyDuplicated(d[c("pair","n","seed")]))
+grid <- exp(seq(log(min(d$n)),log(max(d$n)),length.out=501))
+fits <- lapply(split(d,d$pair), function(z) {
+ stopifnot(length(unique(z$n))==14, all(table(z$n,z$seed)==1),setequal(z$seed,0:2))
+ f <- scscale_empirical_fit(z, axis="cell", x_col="n", mi_col="I_nats", weighting="equal")
+ stopifnot(f$diagnostics$convergence==0, all(is.finite(coef(f))), all(diff(predict(f,grid))>=0))
+ f
+})
+combine <- function(fun) do.call(rbind,lapply(names(fits),function(k) data.frame(pair=k,fun(fits[[k]]))))
+pars <- combine(function(f) data.frame(as.list(coef(f)),f$metrics,B_boundary=f$diagnostics$B_boundary,weighting=f$weighting))
+write.csv(pars,"scScale_parameters.csv",row.names=FALSE)
+write.csv(combine(function(f) data.frame(n=grid,I_fitted=predict(f,grid))),"scScale_curves.csv",row.names=FALSE)
+write.csv(combine(function(f) f$calibration),"scScale_residuals.csv",row.names=FALSE)
+print(pars[,c("pair","I_infinity","B","r_squared","rmse","B_boundary")],row.names=FALSE)

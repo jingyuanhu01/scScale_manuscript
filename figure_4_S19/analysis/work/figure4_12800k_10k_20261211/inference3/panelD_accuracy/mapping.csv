@@ -1,0 +1,165 @@
+label,test_cells,historical,family
+B cell,383,B / plasma cells,B / plasma cells
+Bergmann glial cell,5,Other specified,Other specified
+"CD14-low, CD16-positive monocyte",25,Myeloid,Myeloid
+CD14-positive monocyte,150,Myeloid,Myeloid
+"CD14-positive, CD16-negative classical monocyte",108,Myeloid,Myeloid
+"CD14-positive, CD16-positive monocyte",4,Myeloid,Myeloid
+"CD16-negative, CD56-bright natural killer cell, human",21,NK / innate lymphoid,NK / innate lymphoid
+"CD16-positive, CD56-dim natural killer cell, human",138,NK / innate lymphoid,NK / innate lymphoid
+CD1c-positive myeloid dendritic cell,27,Myeloid,Myeloid
+CD4-positive helper T cell,27,T cells,T cells
+"CD4-positive, alpha-beta T cell",560,T cells,T cells
+"CD4-positive, alpha-beta cytotoxic T cell",21,T cells,T cells
+"CD4-positive, alpha-beta memory T cell",43,T cells,T cells
+"CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell",3,T cells,T cells
+"CD8-positive, alpha-beta T cell",551,T cells,T cells
+"CD8-positive, alpha-beta cytotoxic T cell",47,T cells,T cells
+"CD8-positive, alpha-beta memory T cell",78,T cells,T cells
+IgA plasma cell,26,B / plasma cells,B / plasma cells
+IgG plasma cell,2,B / plasma cells,B / plasma cells
+L2/3-6 intratelencephalic projecting glutamatergic cortical neuron,254,Neurons / glia,Neurons / glia
+L6b glutamatergic cortical neuron,5,Neurons / glia,Neurons / glia
+Schwann cell,2,Other specified,Other specified
+T cell,212,T cells,T cells
+T follicular helper cell,26,T cells,T cells
+T-helper 17 cell,4,T cells,T cells
+T-helper 22 cell,13,T cells,T cells
+"activated CD4-positive, alpha-beta T cell",9,T cells,T cells
+"activated CD8-positive, alpha-beta T cell",11,T cells,T cells
+alpha-beta T cell,13,T cells,T cells
+alternatively activated macrophage,2,Myeloid,Myeloid
+alveolar macrophage,115,Myeloid,Myeloid
+alveolar type 1 fibroblast cell,1,T cells,Stromal / muscle
+alveolar type 2 fibroblast cell,1,T cells,Stromal / muscle
+amacrine cell,78,Neurons / glia,Neurons / glia
+astrocyte,40,Neurons / glia,Neurons / glia
+astrocyte of the cerebral cortex,28,Neurons / glia,Neurons / glia
+basal cell,38,Epithelial,Epithelial
+basal cell of epithelium of trachea,18,Epithelial,Epithelial
+blood vessel endothelial cell,86,Endothelial,Endothelial
+bronchus fibroblast of lung,3,Stromal / muscle,Stromal / muscle
+capillary endothelial cell,31,Endothelial,Endothelial
+cardiac muscle cell,70,Stromal / muscle,Stromal / muscle
+cardiac neuron,4,Neurons / glia,Neurons / glia
+caudal ganglionic eminence derived GABAergic cortical interneuron,5,Neurons / glia,Neurons / glia
+"central memory CD4-positive, alpha-beta T cell",192,T cells,T cells
+"central memory CD8-positive, alpha-beta T cell",13,T cells,T cells
+central nervous system macrophage,46,Myeloid,Myeloid
+chandelier pvalb GABAergic cortical interneuron,2,Neurons / glia,Neurons / glia
+ciliated columnar cell of tracheobronchial tree,39,Epithelial,Epithelial
+class switched memory B cell,5,B / plasma cells,B / plasma cells
+classical monocyte,496,Myeloid,Myeloid
+club cell,30,B / plasma cells,Epithelial
+conventional dendritic cell,26,Myeloid,Myeloid
+corticothalamic-projecting glutamatergic cortical neuron,9,Neurons / glia,Neurons / glia
+dendritic cell,27,Myeloid,Myeloid
+double negative T regulatory cell,2,Other specified,Other specified
+double negative thymocyte,12,T cells,T cells
+"double-positive, alpha-beta thymocyte",45,T cells,T cells
+"effector CD8-positive, alpha-beta T cell",43,T cells,T cells
+"effector memory CD4-positive, alpha-beta T cell",49,T cells,T cells
+"effector memory CD8-positive, alpha-beta T cell",86,T cells,T cells
+"effector memory CD8-positive, alpha-beta T cell, terminally differentiated",27,T cells,T cells
+elicited macrophage,15,Myeloid,Myeloid
+endothelial cell,140,Endothelial,Endothelial
+endothelial cell of artery,14,Endothelial,Endothelial
+endothelial cell of lymphatic vessel,26,Endothelial,Endothelial
+enteric smooth muscle cell,3,Stromal / muscle,Stromal / muscle
+enterocyte,36,Epithelial,Epithelial
+enteroendocrine cell,2,Epithelial,Epithelial
+ependymal cell,3,Other specified,Other specified
+epithelial cell of proximal tubule,62,Epithelial,Epithelial
+erythroblast,4,Other specified,Other specified
+erythrocyte,15,Other specified,Other specified
+exhausted T cell,10,T cells,T cells
+fallopian tube secretory epithelial cell,127,Epithelial,Epithelial
+fibroblast of cardiac tissue,85,Stromal / muscle,Stromal / muscle
+foveolar cell of stomach,8,Epithelial,Epithelial
+gamma-delta T cell,48,T cells,T cells
+glutamatergic neuron,133,Neurons / glia,Neurons / glia
+goblet cell,14,T cells,Epithelial
+granulocyte,0,Myeloid,Myeloid
+granulosa cell,20,Other specified,Other specified
+hematopoietic stem cell,5,Other specified,Other specified
+immature B cell,8,B / plasma cells,B / plasma cells
+immature innate lymphoid cell,19,NK / innate lymphoid,NK / innate lymphoid
+inflammatory macrophage,7,Myeloid,Myeloid
+innate lymphoid cell,9,NK / innate lymphoid,NK / innate lymphoid
+intermediate monocyte,1,Myeloid,Myeloid
+intestine goblet cell,4,T cells,Epithelial
+intraepithelial lymphocyte,1,Epithelial,Other specified
+keratinocyte,8,Epithelial,Epithelial
+kidney collecting duct intercalated cell,11,Epithelial,Epithelial
+kidney collecting duct principal cell,24,Epithelial,Epithelial
+kidney connecting tubule epithelial cell,7,Epithelial,Epithelial
+kidney distal convoluted tubule epithelial cell,7,Epithelial,Epithelial
+kidney interstitial fibroblast,8,Stromal / muscle,Stromal / muscle
+kidney loop of Henle thick ascending limb epithelial cell,47,Epithelial,Epithelial
+kidney loop of Henle thin ascending limb epithelial cell,9,Epithelial,Epithelial
+kidney loop of Henle thin descending limb epithelial cell,5,Epithelial,Epithelial
+lamp5 GABAergic cortical interneuron,19,Neurons / glia,Neurons / glia
+leukocyte,29,Other specified,Other specified
+luminal epithelial cell of mammary gland,105,Epithelial,Epithelial
+lung macrophage,3,Myeloid,Myeloid
+lung pericyte,0,Stromal / muscle,Stromal / muscle
+lymphocyte,16,Other specified,Other specified
+lymphoid lineage restricted progenitor cell,4,Other specified,Other specified
+macrophage,262,Myeloid,Myeloid
+mast cell,20,Myeloid,Myeloid
+mature B cell,4,B / plasma cells,B / plasma cells
+mature NK T cell,26,T cells,T cells
+mature T cell,19,T cells,T cells
+mature alpha-beta T cell,125,T cells,T cells
+mature gamma-delta T cell,10,T cells,T cells
+megakaryocyte-erythroid progenitor cell,4,Other specified,Other specified
+memory B cell,94,B / plasma cells,B / plasma cells
+memory T cell,2,T cells,T cells
+mesothelial cell,4,Epithelial,Epithelial
+microglial cell,137,Myeloid,Myeloid
+monocyte,184,Myeloid,Myeloid
+mucosal invariant T cell,24,T cells,T cells
+mucous neck cell,0,Other specified,Other specified
+myoepithelial cell of mammary gland,23,Epithelial,Epithelial
+naive B cell,108,B / plasma cells,B / plasma cells
+naive T cell,6,T cells,T cells
+"naive thymus-derived CD4-positive, alpha-beta T cell",267,T cells,T cells
+"naive thymus-derived CD8-positive, alpha-beta T cell",81,T cells,T cells
+nasal mucosa goblet cell,24,T cells,Epithelial
+natural killer cell,295,NK / innate lymphoid,NK / innate lymphoid
+near-projecting glutamatergic cortical neuron,2,Neurons / glia,Neurons / glia
+neuron,1441,Neurons / glia,Neurons / glia
+neutrophil,40,Myeloid,Myeloid
+non-classical monocyte,79,Myeloid,Myeloid
+oligodendrocyte,304,Neurons / glia,Neurons / glia
+oligodendrocyte precursor cell,87,Neurons / glia,Neurons / glia
+paneth cell,0,Other specified,Other specified
+pericyte,69,Stromal / muscle,Stromal / muscle
+plasma cell,71,B / plasma cells,B / plasma cells
+plasmablast,19,B / plasma cells,B / plasma cells
+plasmacytoid dendritic cell,18,Myeloid,Myeloid
+platelet,18,Other specified,Other specified
+precursor B cell,6,B / plasma cells,B / plasma cells
+pro-B cell,4,B / plasma cells,B / plasma cells
+promonocyte,1,Myeloid,Myeloid
+pulmonary artery endothelial cell,3,Endothelial,Endothelial
+pvalb GABAergic cortical interneuron,32,Neurons / glia,Neurons / glia
+regulatory T cell,57,T cells,T cells
+renal interstitial pericyte,2,Stromal / muscle,Stromal / muscle
+respiratory basal cell,45,Epithelial,Epithelial
+respiratory hillock cell,4,Other specified,Other specified
+retina horizontal cell,8,Neurons / glia,Neurons / glia
+retinal cone cell,17,Neurons / glia,Neurons / glia
+retinal ganglion cell,14,Neurons / glia,Neurons / glia
+retinal rod cell,117,Neurons / glia,Neurons / glia
+smooth muscle cell,19,Stromal / muscle,Stromal / muscle
+sncg GABAergic cortical interneuron,10,Neurons / glia,Neurons / glia
+sst GABAergic cortical interneuron,25,Neurons / glia,Neurons / glia
+tracheal goblet cell,37,T cells,Epithelial
+tracheobronchial smooth muscle cell,3,Stromal / muscle,Stromal / muscle
+transitional stage B cell,19,B / plasma cells,B / plasma cells
+type I pneumocyte,14,Epithelial,Epithelial
+type II pneumocyte,45,Epithelial,Epithelial
+vascular associated smooth muscle cell,20,Stromal / muscle,Stromal / muscle
+vein endothelial cell,44,Endothelial,Endothelial
+vip GABAergic cortical interneuron,29,Neurons / glia,Neurons / glia
