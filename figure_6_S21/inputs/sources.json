@@ -51,7 +51,7 @@
       "sha256": "37d2eb6d2301e9c7fd84ca08f3602424e47d6fc13b1748e05309d9049c9591c0"
     }
   ],
-  "supplement": "Figure S22: acquisition-law calibration, panels A-E",
+  "supplement": "Figure S21: acquisition-law calibration, panels A-E",
   "calibration_note": "Panel D uses the cumulative-8000 coverage fit and endpoint amplitudes; Panel E retains the descriptive round-10 group-specific similarity regressions shown in the manuscript, not the final shared policy beta coefficients.",
   "raw_expression_data_included": false
 }

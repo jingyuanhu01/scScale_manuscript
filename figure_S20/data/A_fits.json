@@ -1,0 +1,34 @@
+{
+  "cell_number": {
+    "formula": "I(x)=I_inf-beta*ln(1+A/x)",
+    "I_inf": 6.229747946832802,
+    "beta": 0.3680308265409417,
+    "A": 65659969137.33051,
+    "rmse_means": 0.3103492069217683,
+    "boundary_hit": true,
+    "log_A_over_xmin": 18.0,
+    "fit_levels": 10,
+    "excluded_levels": [],
+    "objective": "Unweighted least squares on all saved replicate means",
+    "log_scale_bounds": [
+      -16,
+      18
+    ]
+  },
+  "umi": {
+    "formula": "I(x)=I_inf-beta*ln(1+A/x)",
+    "I_inf": 2.1437115437043386,
+    "beta": 3641582.9030248565,
+    "A": 1.2941545092714798e-05,
+    "rmse_means": 0.04365161332570574,
+    "boundary_hit": true,
+    "log_A_over_xmin": -16.0,
+    "fit_levels": 7,
+    "excluded_levels": [],
+    "objective": "Unweighted least squares on all saved replicate means",
+    "log_scale_bounds": [
+      -16,
+      18
+    ]
+  }
+}

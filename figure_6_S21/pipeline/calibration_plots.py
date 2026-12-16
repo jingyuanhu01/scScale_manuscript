@@ -86,7 +86,7 @@ def panel_a(root, tables, out):
         left=0.09, right=0.99, bottom=0.265, top=0.96, wspace=0.25, hspace=0.40
     )
     for ext in ["png", "pdf", "svg"]:
-        fig.savefig(H / ("FigureS22_A." + ext), dpi=200)
+        fig.savefig(H / ("FigureS21_A." + ext), dpi=200)
     plt.close(fig)
     plt.close("all")
 
@@ -173,8 +173,8 @@ def panel_b(root, tables, out):
     )
     fig.tight_layout(rect=[0.05, 0.11, 1, 1], h_pad=1.4, w_pad=1.3)
     for ext in ["png", "pdf", "svg"]:
-        fig.savefig(H / f"FigureS22_B.{ext}", dpi=200)
-    pd.DataFrame(records).to_csv(H / "FigureS22_B_manifest.csv", index=False)
+        fig.savefig(H / f"FigureS21_B.{ext}", dpi=200)
+    pd.DataFrame(records).to_csv(H / "FigureS21_B_manifest.csv", index=False)
     plt.close("all")
 
 
@@ -250,7 +250,7 @@ def panel_c(root, tables, out):
     )
     fig.tight_layout(rect=[0, 0.17, 1, 1])
     for ext in ["png", "pdf", "svg"]:
-        fig.savefig(H / f"FigureS22_C.{ext}", dpi=200)
+        fig.savefig(H / f"FigureS21_C.{ext}", dpi=200)
     plt.close("all")
 
 
@@ -367,7 +367,7 @@ def panel_d(root, tables, out):
         )
     fig.subplots_adjust(left=0.10, right=0.98, top=0.96, bottom=0.32, wspace=0.12)
     for ext in ["png", "pdf", "svg"]:
-        fig.savefig(H / f"FigureS22_D.{ext}", dpi=190, bbox_inches="tight")
+        fig.savefig(H / f"FigureS21_D.{ext}", dpi=190, bbox_inches="tight")
     plt.close("all")
 
 
@@ -458,7 +458,7 @@ def panel_e(root, tables, out):
         left=0.17, right=0.98, bottom=0.05, top=0.98, hspace=0.75, wspace=0.25
     )
     for ext in ["png", "pdf", "svg"]:
-        fig.savefig(H / f"FigureS22_E.{ext}", dpi=180, bbox_inches="tight")
+        fig.savefig(H / f"FigureS21_E.{ext}", dpi=180, bbox_inches="tight")
     pd.DataFrame(rows).to_csv(H / "group_slopes.csv", index=False)
     pd.DataFrame(predrows).to_csv(H / "predictions.csv", index=False)
     plt.close("all")

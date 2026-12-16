@@ -14,7 +14,7 @@ pipeline/
 ├── 06_pilot_burnin.py       # Pilot training
 ├── 07_online_training.py    # Acquisition and online training
 ├── 08_generate_results.py   # Numerical summaries
-└── 09_plot_figures.py       # Figure 6 and S22
+└── 09_plot_figures.py       # Figure 6 and S21
 ```
 
 Models: [PRnet](pipeline/prnet.py) · [STATE](third_party/state/tx/models/state_transition.py), with its [SE encoder](third_party/state/emb/nn/model.py).
@@ -26,7 +26,7 @@ Methods: [IMS optimizer](pipeline/optimizer.py) · [Random, BADGE and frozen ITE
 Use Python 3.12. `rebuild.py` runs the numbered stages with the required setup; `prepare` includes encoding and `fit` includes planning.
 
 ```sh
-cd figure_6_S22
+cd figure_6_S21
 pip install -r requirements.txt
 python rebuild.py verify
 python rebuild.py download --cache /path/to/cache
@@ -40,7 +40,7 @@ Repeat for models `PRnet`/`STATE`, methods `iterative` (IMS), `random`, `badge`,
 
 ## Figures
 
-Regenerate Figure 6 B–H and Figure S22 from the saved numerical inputs:
+Regenerate Figure 6 B–H and Figure S21 from the saved numerical inputs:
 
 ```sh
 python rebuild.py figures

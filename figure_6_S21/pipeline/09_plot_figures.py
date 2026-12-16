@@ -1,4 +1,4 @@
-"""Export Figure 6 panels and Figure S22 into two publication folders."""
+"""Export Figure 6 panels and Figure S21 into two publication folders."""
 from pathlib import Path
 from importlib import import_module
 from tempfile import TemporaryDirectory
@@ -39,21 +39,21 @@ def run(out):
             getattr(figure6_plots, "panel_" + letter)(ROOT, tables, panels)
         for letter in "abcde":
             getattr(calibration_plots, "panel_" + letter)(ROOT, tables, panels)
-        assemble(work, "FigureS22", [
-            ("A", "panels/FigureS22_A.pdf", (10, 15, 455, 310)),
-            ("B", "panels/FigureS22_B.pdf", (460, 15, 790, 330)),
-            ("C", "panels/FigureS22_C.pdf", (10, 335, 390, 535)),
-            ("D", "panels/FigureS22_D.pdf", (400, 335, 790, 535)),
-            ("E", "panels/FigureS22_E.pdf", (120, 550, 680, 1260)),
+        assemble(work, "FigureS21", [
+            ("A", "panels/FigureS21_A.pdf", (10, 15, 455, 310)),
+            ("B", "panels/FigureS21_B.pdf", (460, 15, 790, 330)),
+            ("C", "panels/FigureS21_C.pdf", (10, 335, 390, 535)),
+            ("D", "panels/FigureS21_D.pdf", (400, 335, 790, 535)),
+            ("E", "panels/FigureS21_E.pdf", (120, 550, 680, 1260)),
         ], 800, 1270)
         for name in [f"Figure6_{x}" for x in "BCDEFGH"] + ["Legend_DE"]:
             for ext in ["pdf", "png", "svg"]:
                 shutil.copy2(panels / f"{name}.{ext}", main / f"{name}.{ext}")
-        for name in [f"FigureS22_{x}" for x in "ABCDE"]:
+        for name in [f"FigureS21_{x}" for x in "ABCDE"]:
             for ext in ["pdf", "png", "svg"]:
                 shutil.copy2(panels / f"{name}.{ext}", supplement / f"{name}.{ext}")
         for ext in ["pdf", "png"]:
-            shutil.copy2(work / f"FigureS22.{ext}", supplement / f"FigureS22.{ext}")
+            shutil.copy2(work / f"FigureS21.{ext}", supplement / f"FigureS21.{ext}")
     # Preserve the user's final PowerPoint assembly, including its custom panel A.
     for ext in ["pdf", "png"]:
         source = ROOT / "results/figures" / f"Figure6.{ext}"

@@ -48,9 +48,13 @@ python figure_4_S19/render.py
 python figure_4_S19/verify.py
 ```
 
-## Figure 6 and S22: virtual cell
+## Figure S20
 
-[Pipeline and commands](figure_6_S22/README.md) · [Figures](figure_6_S22/results/figures/) · [Supplementary figures](figure_6_S22/results/supplementary_figures/)
+[Cell2Sentence scaling and scGPT–Mistral confusion matrices](figure_S20/README.md)
+
+## Figure 6 and S21: virtual cell
+
+[Pipeline and commands](figure_6_S21/README.md) · [Figures](figure_6_S21/results/figures/) · [Supplementary figures](figure_6_S21/results/supplementary_figures/)
 
 PRnet and STATE: acquisition-law fitting, pilot burn-in, and online training with IMS, Random, BADGE and frozen ITERPERT.
 
