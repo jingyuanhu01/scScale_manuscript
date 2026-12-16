@@ -25,7 +25,7 @@ for name in ['pretraining_cell_mi_points_all_methods','pretraining_umi_mi_points
 with np.load(root/'data/maps.npz',allow_pickle=False) as m:
     assert m['inv'].shape==(3,10000) and m['code'][int(m['i'])]==1
     assert all(np.isfinite(m[k]).all() for k in m.files)
-for panel in ['4'+x for x in 'ABCDEFG']+['S19']:
+for panel in ['4C','4DEFG','S19','S20']:
     for ext in ['pdf','svg','png']:
         assert (root/'final'/('Figure'+panel+'.'+ext)).stat().st_size>1000
 if '--refit' in sys.argv:
@@ -33,4 +33,4 @@ if '--refit' in sys.argv:
         a,b=[np.array([float(r[col]) if r[col]!='NA' else np.nan for r in table(name,d)]) for d in ['data','refit']]
         np.testing.assert_allclose(a,b,rtol=1e-5,atol=1e-7,equal_nan=True)
         print(name,len(a),'maximum absolute deviation',np.nanmax(abs(a-b)))
-print('Figure 4 and S19 checks passed')
+print('Figure 4, S19 and S20 checks passed')

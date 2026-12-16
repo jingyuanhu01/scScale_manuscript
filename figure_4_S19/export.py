@@ -13,13 +13,12 @@ w=root/'storage'/f.name
 inf=f/'inference3'
 pre=root/'work/pretraining_cell_scaling/outputs'
 fig=out/here.name
-s20=out/'figure_S20'
 data=fig/'data'
 data.mkdir(parents=True)
 shutil.copytree(here/'scripts',fig/'scripts')
-for file in ('render.py','refit.R','data/panelA_icons.png','data/panelFG.csv'):
+for file in ('render.py','refit.R','data/panelFG.csv'):
     shutil.copyfile(here/file,fig/file)
-shutil.copytree(here.parent/s20.name,s20,ignore=shutil.ignore_patterns('final','results','confusion.csv'))
+shutil.copytree(here/'data/s20',data/'s20',ignore=shutil.ignore_patterns('confusion.csv'))
 for src in [inf/'panelC_text12/scores.csv',inf/'accuracy_ceiling/accuracy.csv']:
     table=pd.read_csv(src)
     expected={(m+'-'+e,i,n,s) for e,levels in json.loads((root/'generation.json').read_text())['meta'].items()
@@ -30,19 +29,13 @@ cell=pd.read_csv(pre/'cell_extension_12800k/scscale_heldout_pretraining/scscale_
 cell.rename(columns={'pretraining_seed':'sampling_seed','model_id':'source_id'}).to_csv(data/'pretraining_cell_mi_points_all_methods.csv',index=False)
 umi='pretraining_umi_mi_points.csv'
 shutil.copyfile(pre/'pretraining_umi_scaling/scscale_heldout'/umi,data/umi)
-sys.path.insert(0,str(inf/'panelA_framework'))
-import examples
-cases=[examples.get(i) for i in (13762,13133)]
-assert all(cases),'Inspect unparsed responses for the two selected examples'
-(data/'examples.json').write_text(json.dumps(cases,indent=2))
 z=np.load(w/'panelB_triptych/coords.npz')
-assert list(z['ids'])==examples.d['ids']
+assert list(z['ids'])==json.loads((w/'inference3/inputs.json').read_text())['ids']
 families=['Neurons / glia','T cells','Myeloid','B / plasma cells','Epithelial','NK / innate lymphoid','Endothelial','Stromal / muscle','Other specified']
 with open(inf/'panelD_accuracy/mapping.csv') as handle:
     lookup={r['label']:families.index(r['family']) for r in csv.DictReader(handle)}
 np.savez_compressed(data/'maps.npz',code=[lookup[x] for x in z['labels'][:,0]],i=1668,
                     **{k:z[k] for k in ('low','high','xy','inv')})
 subprocess.run(['Rscript','refit.R'],cwd=fig,check=True)
+subprocess.run([sys.executable,'scripts/aggregate_s20.py',w/'accuracy_ceiling/counts.jsonl'],cwd=fig,check=True)
 subprocess.run([sys.executable,'render.py'],cwd=fig,env={**os.environ,'FIG4_TABLES':'refit'},check=True)
-subprocess.run([sys.executable,'aggregate.py',w/'accuracy_ceiling/counts.jsonl'],cwd=s20,check=True)
-subprocess.run([sys.executable,'render.py'],cwd=s20,check=True)

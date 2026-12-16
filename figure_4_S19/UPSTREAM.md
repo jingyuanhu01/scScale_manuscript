@@ -88,6 +88,6 @@ python "$P" score --run
 python export.py "$ROOT" "$ROOT/results"
 ```
 
-Export builds new Figure 4, S19 and S20 directories, refits the curves and checks the S20 confusion counts against accuracy. It preserves the schematic artwork and historical S20 Cell2Sentence panels. Examples use the two original test positions and stop if a response cannot be parsed. No model predictions are substituted from the published tables.
+Export creates a single figure directory for 4C, 4D–G, S19 and S20. It refits the curves and checks S20 confusion counts against accuracy. S20 retains the historical Cell2Sentence replicates and example.
 
 **Validation scope.** CPU checks used saved lab inputs for sampling, cohort assembly, conversations, scoring and export. The public download and full training sequence have not been rerun end to end. Newly trained weights can differ from the historical mixture of original and recovered checkpoints. Use a fresh run for changed inputs.

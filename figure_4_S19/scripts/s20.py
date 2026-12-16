@@ -6,8 +6,8 @@ import matplotlib as mpl
 mpl.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
-base=Path(__file__).resolve().parent
-data=base/'data'
+base=Path(__file__).resolve().parents[1]
+data=base/'data/s20'
 out=base/'final';out.mkdir(exist_ok=True)
 mpl.rcParams.update({'pdf.fonttype':42,'svg.fonttype':'none','font.family':'DejaVu Sans','font.size':10,'axes.spines.top':False,'axes.spines.right':False})
 fig=plt.figure(figsize=(15,13.65))

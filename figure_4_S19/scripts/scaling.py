@@ -83,20 +83,7 @@ def save(fig,name):
  for fmt in ['svg','pdf','png']:fig.savefig(out/(name+'.'+fmt),dpi=300)
  fig.savefig(out/(name+'_review.png'),dpi=90)
  plt.close(fig)
-for k in 'DEFG':
- h=3.24 if k in 'DF' else 3.55
- fig=plt.figure(figsize=(10.5 if k in 'DE' else 4.5,h))
- if k in 'DE':row(fig,k=='D',0)
- else:summary(fig,k=='F',0,0)
- save(fig,'Figure4'+k)
 fig=plt.figure(figsize=(15,6.79))
 row(fig,True,3.55);row(fig,False,0)
 summary(fig,True,10.5,3.55);summary(fig,False,10.5,0)
 save(fig,'Figure4DEFG')
-
-for j,title in enumerate(['Cell type','Tissue','Sample disease']):
- fig=plt.figure(figsize=(4.34,3.55))
- a=axis(fig,.71,.62,3.42,2.48,title)
- trend(a,j,False)
- a.set_ylabel('Balanced accuracy (%)')
- save(fig,'E_'+['cell','tissue','disease'][j])

@@ -1,12 +1,12 @@
-# Figure 4 and Figure S19
+# Figure 4, S19 and S20
 
 Figure 4 links the number of cells used to pretrain single-cell encoders to the information in generated descriptions and balanced prediction accuracy. Figure S19 combines both DOGMA-seq scaling experiments in one 32-panel figure. A varies pretraining cell count. B varies RNA depth at 222,000 cells.
 
 ## Published results
 
-[Figure 4A](results/figures/Figure4A.pdf) · [4B](results/figures/Figure4B.pdf) · [4C](results/figures/Figure4C.pdf) · [4D–G](results/figures/Figure4DEFG.pdf) · [Figure S19](results/figures/FigureS19.pdf) · [Figure S20](../figure_S20/results/figures/FigureS20.pdf)
+[Figure 4C](results/figures/Figure4C.pdf) · [4D–G](results/figures/Figure4DEFG.pdf) · [Figure S19](results/figures/FigureS19.pdf) · [Figure S20](results/figures/FigureS20.pdf)
 
-[Start from raw counts and prepare splits](UPSTREAM.md#1-prepare-the-data-before-training) or [browse all Figure 4 and S19 files](results/figures/).
+[Start from raw counts and prepare splits](UPSTREAM.md#1-prepare-the-data-before-training) or [browse the PDF and PNG exports](results/figures/).
 
 ## Reproduce the plots
 
@@ -18,17 +18,18 @@ python render.py
 python verify.py
 ```
 
-For S19 alone use `python render.py supplement`. Other selectors are `framework`, `examples_panel`, `maps`, and `scaling`. The scripts write PDF, SVG and PNG files in `final/`. The assembled quantitative rows are Figure4DEFG.pdf. The publication layout can use the individual exports.
+The default command writes Figure 4C, combined 4D–G, S19 and S20 to `final/`. Select individual outputs with `maps`, `scaling`, `supplement` or `s20`. The framework and example scripts remain available separately through `python render.py framework examples_panel`.
 
 | Output | Content | Source |
 |---|---|---|
-| 4A | Cell-to-text framework | [framework.py](scripts/framework.py) |
-| 4B | Two selected examples from scGPT and Mistral | [examples_panel.py](scripts/examples_panel.py) |
+| 4A (optional) | Cell-to-text framework | [framework.py](scripts/framework.py) |
+| 4B (optional) | Two selected examples from scGPT and Mistral | [examples_panel.py](scripts/examples_panel.py) |
 | 4C | UMAPs at 4,440 and 12.8M cells | [maps.py](scripts/maps.py) |
 | 4D | Information score by encoder and language model | [scaling.py](scripts/scaling.py) |
 | 4E | scGPT balanced accuracy for cell type, tissue and sample disease | [scaling.py](scripts/scaling.py) |
 | 4F and 4G | Fitted information ceiling and pretraining cells at 95% of that ceiling | [scaling.py](scripts/scaling.py) |
 | S19 | Cell count and RNA depth, matched vertical limits by task | [supplement.py](scripts/supplement.py) |
+| S20 | Cell2Sentence scaling and scGPT–Mistral confusion matrices | [s20.py](scripts/s20.py) |
 
 ### Refit from measurements
 
@@ -53,3 +54,13 @@ The last command writes plots from the new fits. Run `python render.py` to resto
 ## Training and generation source
 
 See [the upstream guide](UPSTREAM.md) for stage order, dependencies, commands and required external assets. The stage driver rebuilds the nested training sets, split assignments, checkpoint inventories and asset manifests. It prints commands by default. Only the plotting and numerical refitting paths are self-contained. Raw profiles, individual conversations, checkpoints, model weights, GPU launch controllers and environments are excluded. [Source checksums](sources.tsv) describe the originals before path substitution and packaging. Use the included artifact checksums to check the distributed files.
+
+## Figure S20
+
+**A.** Cell2Sentence with Pythia-160M. Each dot shows one subsampling replicate at its training cell count or measured median RNA UMI. The 93 archived runs give 60 points on the left and 39 on the right. Both plots include the same six full-size, full-depth runs. Overlapping dots share coordinates. The two archived logarithmic fits reach their parameter search boundaries. Use them as descriptive curves within the observed range.
+
+**B.** The original reference and generated descriptions for one selected cell.
+
+**C.** Cell type, tissue and sample disease predictions from scGPT + Mistral 7B on the same 10,000 test cells at each size. Each row is normalized over all predictions for that reference label, pooled across three seeds. Each task displays the eight most frequent labels, using identical ordering across sizes. Other includes all remaining and unparsed predictions. Values are percentages rounded independently. SLE denotes systemic lupus erythematosus. Values below 0.5% are unlabeled.
+
+The bundled aggregate counts include every reference label (160 cell types, 137 tissues, 43 sample disease labels). To rebuild them from the upstream Figure 4 run, use `python scripts/aggregate_s20.py /path/to/accuracy_ceiling/counts.jsonl`. This checks each selected seed and task against the Figure 4 accuracy table. No individual predictions are included.

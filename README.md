@@ -39,22 +39,16 @@ python figure_3_S2_S16_S18/scripts/verify.py
 
 [Final figures](figure_3_S2_S16_S18/final/) · [Measured rendering time](figure_3_S2_S16_S18/render_receipt.json)
 
-## Figure 4 and S19
+## Figure 4, S19 and S20
 
-[Figure 4 panels](figure_4_S19/results/figures/) · [Figure S19](figure_4_S19/results/figures/FigureS19.pdf) · [Raw counts and data splits](figure_4_S19/UPSTREAM.md#1-prepare-the-data-before-training)
+[Figure 4C](figure_4_S19/results/figures/Figure4C.pdf) · [Figure 4D–G](figure_4_S19/results/figures/Figure4DEFG.pdf) · [Figure S19](figure_4_S19/results/figures/FigureS19.pdf) · [Figure S20](figure_4_S19/results/figures/FigureS20.pdf)
 
-[Cell-to-text pipeline](figure_4_S19/README.md) · [Pretraining, alignment and LoRA](figure_4_S19/UPSTREAM.md)
+[Cell-to-text pipeline](figure_4_S19/README.md) · [Raw counts, training and generation](figure_4_S19/UPSTREAM.md)
 
 ```sh
 python figure_4_S19/render.py
 python figure_4_S19/verify.py
 ```
-
-## Figure S20
-
-[Figure S20 PDF](figure_S20/results/figures/FigureS20.pdf) · [PNG](figure_S20/results/figures/FigureS20.png)
-
-[Cell2Sentence scaling and scGPT–Mistral confusion matrices](figure_S20/README.md)
 
 ## Figure 6 and S21: virtual cell
 

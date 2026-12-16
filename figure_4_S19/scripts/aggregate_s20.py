@@ -3,8 +3,7 @@ import sys,csv,json,math,re
 from pathlib import Path
 from collections import Counter,defaultdict
 from functools import lru_cache
-base=Path(__file__).resolve().parent
-source=base.parent/'figure_4_S19'
+source=Path(__file__).resolve().parents[1]
 @lru_cache(None)
 def norm(s):return ' '.join(re.sub(r'[^\w\s-]',' ',s.casefold()).split())
 
@@ -36,7 +35,7 @@ for line in open(sys.argv[1]):
         assert math.isclose(hit/100,float(scores[n,seed][task]))
     for key,k in counts.items():out[(n,)+key]+=k
 assert seen=={(n,s) for n in levels for s in range(3)}
-with open(base/'data/confusion.csv','w') as h:
+with open(source/'data/s20/confusion.csv','w') as h:
     w=csv.writer(h,lineterminator='\n');w.writerow(['n','task','reference','prediction','count'])
     for key,k in sorted(out.items()):w.writerow([*key,k])
 for task in tasks:
