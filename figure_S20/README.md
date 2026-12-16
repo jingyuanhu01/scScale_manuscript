@@ -6,6 +6,6 @@ Run `python figure_S20/render.py` from the manuscript repository with NumPy and 
 
 **B.** The original reference and generated descriptions for one selected cell.
 
-**D.** Cell type, tissue and sample disease predictions from scGPT + Mistral 7B on the same 10,000 test cells at each size. Each row is normalized over all predictions for that reference label, pooled across three seeds. Each task displays the eight most frequent labels, using identical ordering across sizes. Other includes all remaining and unparsed predictions. Values are percentages rounded independently. SLE denotes systemic lupus erythematosus. The former panel C and accuracy curves are omitted.
+**C.** Cell type, tissue and sample disease predictions from scGPT + Mistral 7B on the same 10,000 test cells at each size. Each row is normalized over all predictions for that reference label, pooled across three seeds. Each task displays the eight most frequent labels, using identical ordering across sizes. Other includes all remaining and unparsed predictions. Values are percentages rounded independently. SLE denotes systemic lupus erythematosus. Values below 0.5% are unlabeled.
 
 The bundled aggregate counts include every reference label (160 cell types, 137 tissues, 43 sample disease labels). To rebuild them from the upstream Figure 4 run, use `python figure_S20/aggregate.py /path/to/accuracy_ceiling/counts.jsonl`. This checks each selected seed and task against the Figure 4 accuracy table. No individual predictions are included.

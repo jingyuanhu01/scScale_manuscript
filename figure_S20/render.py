@@ -10,18 +10,15 @@ base=Path(__file__).resolve().parent
 data=base/'data'
 out=base/'final';out.mkdir(exist_ok=True)
 mpl.rcParams.update({'pdf.fonttype':42,'svg.fonttype':'none','font.family':'DejaVu Sans','font.size':10,'axes.spines.top':False,'axes.spines.right':False})
-fig=plt.figure(figsize=(15,15.55))
+fig=plt.figure(figsize=(15,13.65))
 def label(x,y,s,size=11,bold=False,**kw):
-    fig.text(x/15,1-y/15.55,s,va='top',fontsize=size,weight='bold' if bold else 'normal',**kw)
+    fig.text(x/15,1-y/13.65,s,va='top',fontsize=size,weight='bold' if bold else 'normal',**kw)
 def axes(x,y,w,h):
-    return fig.add_axes([x/15,1-(y+h)/15.55,w/15,h/15.55])
+    return fig.add_axes([x/15,1-(y+h)/13.65,w/15,h/13.65])
 def rows(f):
     with open(data/f) as h:return list(csv.DictReader(h))
-def section(letter,y,title):
-    label(.13,y,letter,19,True)
-    label(.62,y+.025,title,15,True)
 blue='#2866a0'
-section('A',.12,'Cell2Sentence · Pythia-160M')
+label(.13,.08,'A',19,True)
 fits=json.loads((data/'A_fits.json').read_text())
 for j,key in enumerate(['cell_number','umi']):
     values=[r for r in rows('mi_summary.csv') if r['curve']==key]
@@ -29,7 +26,7 @@ for j,key in enumerate(['cell_number','umi']):
     f=fits[key]
     def curve(n):return f['I_inf']-f['beta']*np.log1p(f['A']/n)
     assert np.isclose(np.sqrt(np.mean((y-curve(x))**2)),f['rmse_means'])
-    ax=axes(.95+j*7.25,.65,6.35,2.11)
+    ax=axes(.95+j*7.25,.22,6.35,2.11)
     gx=np.geomspace(x.min(),x.max(),500)
     ax.plot(gx,curve(gx),color=blue,lw=1.65)
     ax.errorbar(x,y,sd,fmt='o',ms=5,color=blue,elinewidth=1,capsize=3)
@@ -38,20 +35,19 @@ for j,key in enumerate(['cell_number','umi']):
     ax.set_xlabel(['Training cells','Median training RNA UMI'][j],fontsize=12)
     if j:ax.set_xticks([0,1000,2000,3000,4000],['0','1,000','2,000','3,000','4,000'])
     else:ax.set_xticks([0,125000,250000,375000,500000],['0','125k','250k','375k','500k'])
-section('B',3.52,'Cell2Sentence · Pythia-160M')
+label(.13,3.10,'B',19,True)
 ex=json.loads((data/'example.json').read_text())
 for x,key,title in [(.65,'target','Reference'),(7.95,'generated','Generated')]:
-    label(x,3.98,title,12,True)
-    label(x,4.29,textwrap.fill(ex[key],79,break_on_hyphens=False),11,linespacing=1.38)
-section('D',5.41,'scGPT + Mistral 7B · Confusion by pretraining size')
-label(.65,5.84,'Rows show reference labels. Columns use the same numbers for predictions. Values are row percentages pooled across three seeds.',10.5)
+    label(x,3.15,title,12,True)
+    label(x,3.46,textwrap.fill(ex[key],79,break_on_hyphens=False),11,linespacing=1.38)
+label(.13,4.44,'C',19,True)
 cmap=LinearSegmentedColormap.from_list('red',['#fffafa','#fdd5c4','#fc9272','#ec5039','#bc1527','#780015'])
 def norm(s):return ' '.join(re.sub(r'[^\w\s-]',' ',s.casefold()).split())
 short={'CD4-positive, alpha-beta T cell':'CD4+ αβ T cell','CD8-positive, alpha-beta T cell':'CD8+ αβ T cell','naive thymus-derived CD4-positive, alpha-beta T cell':'Naive CD4+ αβ T cell','systemic lupus erythematosus':'SLE','malignant ovarian serous tumor':'Malignant ovarian serous tumor'}
 records=rows('confusion.csv')
 for i,(task,title) in enumerate(zip(['cell','tissue','disease'],['Cell type','Tissue','Sample disease'])):
-    y0=6.72+2.88*i
-    label(.26,y0-.31,title,13,True)
+    y0=5.18+2.88*i
+    label(.65,y0-.31,title,13,True)
     for j,n in enumerate([2220,35520,1600000,12800000]):
         z=[r for r in records if r['task']==task and int(r['n'])==n]
         support=Counter()
@@ -80,8 +76,7 @@ for i,(task,title) in enumerate(zip(['cell','tissue','disease'],['Cell type','Ti
         for spine in ax.spines.values():spine.set_visible(False)
         for (r,c),v in np.ndenumerate(a):
             if v>=.5:ax.text(c,r,('<1' if v<1 else '>99' if 99.5<=v<100 else f'{v:.0f}'),ha='center',va='center',color='white' if v>=56 else '#301518',size=8.7)
-cb=fig.colorbar(im,cax=axes(14.49,6.72,.116,8.03),ticks=[0,25,50,75,100])
+cb=fig.colorbar(im,cax=axes(14.49,5.18,.116,8.03),ticks=[0,25,50,75,100])
 cb.ax.set_title('%',size=10);cb.outline.set_visible(False);cb.ax.tick_params(labelsize=8.5,length=2)
-label(.65,15.22,'Each task shows its eight most frequent reference labels. Other includes all remaining predictions. Values below 0.5% are unlabeled.',10)
 for ext in ['pdf','svg','png']:fig.savefig(out/('FigureS20.'+ext),dpi=250)
 fig.savefig(out/'FigureS20_review.png',dpi=85)
