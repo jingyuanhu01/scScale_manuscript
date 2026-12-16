@@ -2,6 +2,12 @@
 
 Figure 4 links the number of cells used to pretrain single-cell encoders to the information in generated descriptions and balanced prediction accuracy. Figure S19 combines both DOGMA-seq scaling experiments in one 32-panel figure. A varies pretraining cell count. B varies RNA depth at 222,000 cells.
 
+## Published results
+
+[Figure 4A](results/figures/Figure4A.pdf) · [4B](results/figures/Figure4B.pdf) · [4C](results/figures/Figure4C.pdf) · [4D–G](results/figures/Figure4DEFG.pdf) · [Figure S19](results/figures/FigureS19.pdf) · [Figure S20](../figure_S20/results/figures/FigureS20.pdf)
+
+[Start from raw counts and prepare splits](UPSTREAM.md#1-prepare-the-data-before-training) or [browse all Figure 4 and S19 files](results/figures/).
+
 ## Reproduce the plots
 
 Run from this directory with Python 3.10 or newer. The compact plotting path uses only the files in `data/`. It needs no network access, weights, GPU, or training environment.

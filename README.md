@@ -41,6 +41,8 @@ python figure_3_S2_S16_S18/scripts/verify.py
 
 ## Figure 4 and S19
 
+[Figure 4 panels](figure_4_S19/results/figures/) · [Figure S19](figure_4_S19/results/figures/FigureS19.pdf) · [Raw counts and data splits](figure_4_S19/UPSTREAM.md#1-prepare-the-data-before-training)
+
 [Cell-to-text pipeline](figure_4_S19/README.md) · [Pretraining, alignment and LoRA](figure_4_S19/UPSTREAM.md)
 
 ```sh
@@ -49,6 +51,8 @@ python figure_4_S19/verify.py
 ```
 
 ## Figure S20
+
+[Figure S20 PDF](figure_S20/results/figures/FigureS20.pdf) · [PNG](figure_S20/results/figures/FigureS20.png)
 
 [Cell2Sentence scaling and scGPT–Mistral confusion matrices](figure_S20/README.md)
 

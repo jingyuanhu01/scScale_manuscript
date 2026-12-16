@@ -10,7 +10,7 @@ def fetch(name,revision,dest):
     return {str(p.relative_to(dest)):sha(p) for p in sorted(dest.rglob('*'))
             if p.is_file() and '.cache' not in p.parts and p.name!='COMPLETE.json'}
 
-def encoders():
+def dictionaries():
     folder=ROOT/'foundation_panelB_gpu_transfer_bundle/Application/Layer 1A/models/geneformer_v1_10m/geneformer/gene_dictionaries_30m'
     folder.mkdir(parents=True,exist_ok=True)
     A.mkdir(parents=True,exist_ok=True)
@@ -30,6 +30,10 @@ def encoders():
     assert hashlib.sha256('\n'.join(pd.read_csv(panel,sep='\t').feature_id).encode()).hexdigest()==read(ROOT/'sampling.json')['panel']
     (A/'panel.tsv').write_bytes(panel.read_bytes())
     files[str(A/'panel.tsv')]=sha(panel)
+    return files
+
+def encoders():
+    files=dictionaries()
     meta=dict(status='PASS',files=files)
     for key,name,revision in [('biobert','dmis-lab/biobert-v1.1','551ca18efd7f052c8dfa0b01c94c2a8e68bc5488'),
                               ('minilm','sentence-transformers/all-MiniLM-L6-v2','1110a243fdf4706b3f48f1d95db1a4f5529b4d41')]:
@@ -71,4 +75,4 @@ def llama():
             assert path.samefile(src/name)
 
 if __name__=='__main__':
-    {'encoders':encoders,'chat':chat,'llama':llama}[sys.argv[1]]()
+    {'dictionaries':dictionaries,'encoders':encoders,'chat':chat,'llama':llama}[sys.argv[1]]()

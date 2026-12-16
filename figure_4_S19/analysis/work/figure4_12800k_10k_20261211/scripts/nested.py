@@ -38,6 +38,11 @@ def main(seed):
     order=ids[positions(ids,seed)]
     sizes=sorted({n for n,s in read(ROOT/'generation.json')['meta']['scgpt'] if s==seed})
     assert len(sizes)==14
+    manifests=PRE/'manifests/nested'
+    manifests.mkdir(parents=True,exist_ok=True)
+    # The first n entries define the membership and order of each nested size.
+    np.save(manifests/f'seed{seed}.npy',order)
+    write(manifests/f'seed{seed}.json',dict(seed=seed,sizes=sizes,ordered_ids_sha256=digest(order)))
     folder=raw(seed).parent
     parts=folder/'parts'
     parts.mkdir(parents=True,exist_ok=True)
@@ -90,7 +95,7 @@ def main(seed):
                 tmp.replace(out)
             with h5py.File(out) as h:
                 assert np.array_equal(h['obs/soma_joinid'][:],order[:n])
-                assert len(h['var/feature_id'])==19331
+                assert np.array_equal(h['var/feature_id'][:],gene_order)
             print('Validated',out,flush=True)
 
 if __name__=='__main__':

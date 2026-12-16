@@ -71,6 +71,7 @@ def load_cell_ontology() -> nx.MultiDiGraph:
 
         urllib.request.urlretrieve(ONTOLOGY_URL, ontology_path)
 
+    assert hashlib.sha256(ontology_path.read_bytes()).hexdigest()=='01f700e70c1b1ec26527c10fef7d373d4a52b75fdc8fb242b778106c18c91b34'
     graph = obonet.read_obo(ontology_path, ignore_obsolete=True)
     for source, target, key in list(graph.edges(keys=True)):
         if key != "is_a":

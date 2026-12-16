@@ -117,5 +117,11 @@
   ],
   "candidates": "e17fa5ac0a0f628279d97591855f9c0080aa0a20adb56a322a1446fe13d9e765",
   "cohort": "e7b456b55ee18f6ee3ebdde472c8bf2e1aa2bd25081d4bf46866ae033285efb0",
-  "panel": "6a26571ec551ed353f253aac4d9911509d24291eff06cb8d49e006c569acc3a3"
+  "panel": "6a26571ec551ed353f253aac4d9911509d24291eff06cb8d49e006c569acc3a3",
+  "splits": {
+    "test": "75dccf1ce20960c8eea698df175e7b02694839a81df16cf727fd3370c0ddc6b5",
+    "train": "7305ce5065b108475aa1b4a1a3cf1ed6f8ba0a4c975db4222c66ed45f0dc4b4f",
+    "validation": "cc226ac1e1ca04fc4ccd26f97ec75ca2e88acff31a7dac7e3ab4eb1efae1281c"
+  },
+  "genes": "a5fb29486771d403f5d817d8f4e028fd141bd9860476799dae141441744fd6f9"
 }

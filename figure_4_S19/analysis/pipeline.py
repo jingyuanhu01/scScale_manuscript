@@ -12,7 +12,7 @@ chat=f/'chat'
 inf=f/'inference3'
 encoders=['scgpt','scvi','geneformer']
 pairs=[m+'-'+e for e in encoders for m in ('mistral','qwen','gpt-oss','phi','llama2')]
-stages='counts panel assets pretrain depth dogma-score cohort build align chat-data modern geneformer-chat train freeze generate score'
+stages='prepare counts panel assets pretrain depth dogma-score cohort build align chat-data modern geneformer-chat train freeze generate score'
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('stage',choices=stages.split())
 parser.add_argument('name',nargs='?')
@@ -30,8 +30,10 @@ def call(script,*argv,**env):
     print('cd',script.parent,'&&',*(k+'='+v for k,v in env.items()),shlex.join(command),flush=True)
     if args.run:subprocess.run(command,cwd=script.parent,env={**os.environ,**env},check=True)
 
-if stage=='counts':call(prep/'nested.py',name)
-if stage=='panel':
+if stage in ('prepare','counts'):
+    for seed in (range(3) if stage=='prepare' else [name]):
+        call(prep/'nested.py',seed)
+if stage in ('prepare','panel'):
     for number in ('03','04'):call(next(pre.glob(number+'*.py')))
     for seed in range(3):call(pre/'17_build_pretraining_umi_matrices.py','--seed',seed)
 if stage=='assets':call(prep/'assets.py','encoders')
@@ -51,11 +53,13 @@ if stage=='depth':
 if stage=='dogma-score':
     call(ext/'14_scscale_heldout_pretraining.R')
     call(pre/'19_evaluate_pretraining_umi_scaling.R')
-if stage=='cohort':
-    for step in ('selftest','inventory','select','download'):call(prep/'prepare.py',step)
+if stage in ('prepare','cohort'):
+    call(prep/'assets.py','dictionaries')
+    for step in ('selftest','select','download'):call(prep/'prepare.py',step)
     for seed in range(3):call(prep/'prepare.py','audit','--seed',seed)
     call(prep/'prepare.py','finalize')
 if stage=='build':
+    call(prep/'prepare.py','inventory')
     call(prep/'setup_alignment.py','--build')
     call(prep/'setup_alignment.py')
 if stage=='align':

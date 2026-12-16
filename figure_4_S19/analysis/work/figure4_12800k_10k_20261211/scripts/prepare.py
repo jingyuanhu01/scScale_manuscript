@@ -82,7 +82,7 @@ def select():
         p=raw(seed)
         with h5py.File(p,'r') as f:
             ids=f['obs/soma_joinid'][:]; assert len(ids)==12800000 and digest(ids)==recipe['seeds'][seed]
-            g=decode(f['var/feature_id'][:]); assert len(g)==19331
+            g=decode(f['var/feature_id'][:]); assert len(g)==19331 and hashlib.sha256('\n'.join(g).encode()).hexdigest()==recipe['genes']
             if genes is None: genes=g
             else: assert np.array_equal(genes,g)
             excluded.append(ids)
@@ -175,6 +175,10 @@ def finalize():
     audits=[read(W/'audits'/f'profiles_seed{s}.json') for s in range(3)]
     assert all(z['status']=='PASS' and z['rows_scanned']==12800000 for z in audits)
     receipt=read(D/'DOWNLOAD_COMPLETE.json'); assert sha(D/'candidate_profiles.parquet')==receipt['profiles_sha256']
+    assert receipt['selection_sha256']==sha(D/'SELECTION.json')
+    for seed,z in enumerate(audits):
+        p=raw(seed)
+        assert z['seed']==seed and z['source']==dict(path=str(p),bytes=p.stat().st_size,mtime_ns=p.stat().st_mtime_ns)
     assert all(z['candidate_profiles_sha256']==receipt['profiles_sha256'] for z in audits)
     bad=set().union(*(set(z['overlapping_profiles']) for z in audits))
     candidates=pd.read_parquet(D/'candidate_profiles.parquet'); excluded=np.load(D/'excluded_ids.npy')
@@ -192,6 +196,8 @@ def finalize():
             if accepted[split]>=SPLITS[split]: continue
             i=int(row['block_row']); h=row['profile_sha256']; reason=None
             if h in seen: reason='pretraining_or_duplicate_profile'
+            elif int(obj.obs.soma_joinid.iloc[i])!=int(row['soma_joinid']) or canonical(x[i].indices,x[i].data)!=h:
+                raise ValueError('Candidate block changed after profile audit')
             elif x[i,panel_ix].nnz==0: reason='empty_geneformer_supported_panel'
             if reason: rejected.append({'soma_joinid':int(row['soma_joinid']),'split':split,'reason':reason}); continue
             seen.add(h); accepted[split]+=1; rows.append(row); matrices.append(x[i])
@@ -206,10 +212,16 @@ def finalize():
     def description(r):
         m={k:clean(r[k]) for k in ['cell_type','tissue','disease','development_stage','sex','assay']}
         return f"Cell type: {m['cell_type']}. Tissue: {m['tissue']}. Sample disease annotation: {m['disease']}. Donor developmental stage: {m['development_stage']}. Donor sex: {m['sex']}. Sequencing assay: {m['assay']}."
-    assert digest(cells.soma_joinid)==read(ROOT/'sampling.json')['cohort']
+    recipe=read(ROOT/'sampling.json')
+    assert digest(cells.soma_joinid)==recipe['cohort']
+    for split,n in SPLITS.items():
+        ids=cells.loc[cells.split==split,'soma_joinid']
+        assert len(ids)==n and digest(ids)==recipe['splits'][split],split
     cells['target']=[description(r) for r in cells.to_dict('records')]
     targets=sorted(cells.target.unique()); lookup={t:i for i,t in enumerate(targets)}; cells['target_id']=cells.target.map(lookup).astype(np.int32)
     out=D/'cohort'; out.mkdir(exist_ok=True)
+    # Positions in every downstream feature bank and conversation file.
+    write(out/'split_indices.json',{s:np.flatnonzero(cells.split==s).tolist() for s in SPLITS})
     counts=sparse.vstack(matrices,format='csr'); totals=np.asarray(counts.sum(1)).ravel().astype(np.float32); px=sparse.csr_matrix(counts[:,panel_ix],dtype=np.float32); seqs=[]
     for i in range(len(cells)):
         lo,hi=px.indptr[i:i+2]; ix=px.indices[lo:hi]; v=px.data[lo:hi]; score=v*(10000./max(float(totals[i]),1.))/med[ix]; order=np.argsort(-score,kind='stable')[:1200]; seqs.append(token_ids[ix[order]].astype(np.uint16))

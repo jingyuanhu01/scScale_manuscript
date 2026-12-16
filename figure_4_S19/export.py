@@ -19,7 +19,7 @@ data.mkdir(parents=True)
 shutil.copytree(here/'scripts',fig/'scripts')
 for file in ('render.py','refit.R','data/panelA_icons.png','data/panelFG.csv'):
     shutil.copyfile(here/file,fig/file)
-shutil.copytree(here.parent/s20.name,s20,ignore=shutil.ignore_patterns('final','confusion.csv'))
+shutil.copytree(here.parent/s20.name,s20,ignore=shutil.ignore_patterns('final','results','confusion.csv'))
 for src in [inf/'panelC_text12/scores.csv',inf/'accuracy_ceiling/accuracy.csv']:
     table=pd.read_csv(src)
     expected={(m+'-'+e,i,n,s) for e,levels in json.loads((root/'generation.json').read_text())['meta'].items()

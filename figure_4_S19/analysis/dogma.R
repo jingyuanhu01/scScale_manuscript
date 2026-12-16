@@ -11,7 +11,6 @@ suppressPackageStartupMessages({
 root <- "@ROOT@"
 pipeline <- file.path(root, "work/dogma_seq/pca_scaling_pipeline")
 data_dir <- file.path(root, "work/dogma_seq/data/processed")
-base_dir <- file.path(root, "work/dogma_seq/outputs/log_grid_n500_u25/base")
 output_dir <- file.path(pipeline, "outputs/04_task_targets")
 common_file <- file.path(pipeline, "outputs/03_umi_scaling/03_common_cells.txt")
 target_file <- file.path(output_dir, "04_task_targets.rds")
@@ -49,13 +48,9 @@ set.seed(20260811L)
 ids <- sample.int(length(common_cells))
 writeLines(common_cells[ids[1:5000]],file.path(split_dir,"06_evaluation_cells.txt"))
 writeLines(common_cells[ids[-(1:5000)]],file.path(split_dir,"06_training_pool_cells.txt"))
-metadata <- read.csv(
-  file.path(base_dir, "metadata.csv.gz"),
-  row.names = 1L,
-  check.names = FALSE
-)
-if (anyNA(match(common_cells, rownames(metadata)))) stop("Common cells are absent from metadata")
-metadata <- metadata[common_cells, , drop = FALSE]
+metadata <- read.csv(file.path(root, "dogma/cell_types.csv"))
+stopifnot(nrow(metadata)==length(common_cells), length(unique(metadata$cell_type))==9L)
+metadata$condition <- ifelse(startsWith(common_cells,"DIG_CTRL_"),"Control","Stimulated")
 if (anyNA(metadata$cell_type) || anyNA(metadata$condition)) stop("Missing task labels")
 
 sample_spec <- data.frame(

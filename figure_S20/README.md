@@ -1,5 +1,7 @@
 # Figure S20
 
+[PDF](results/figures/FigureS20.pdf) · [PNG](results/figures/FigureS20.png)
+
 Run `python figure_S20/render.py` from the manuscript repository with NumPy and Matplotlib. The script writes a PDF, SVG and PNG to `figure_S20/final/`.
 
 **A.** Cell2Sentence with Pythia-160M. Points and error bars show the original replicate means and standard deviations. The two archived logarithmic fits reach their parameter search boundaries. Use them as descriptive curves within the observed range.

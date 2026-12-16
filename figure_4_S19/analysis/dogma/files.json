@@ -1,0 +1,14 @@
+{
+  "GSM5065531_DIG_CTRL_GExp_ATAC_filtered_barcodes.tsv.gz": "0df10142697633b1dbeeef11d29b57919085be80c85e06e31b60a66d6a67073b",
+  "GSM5065531_DIG_CTRL_GExp_ATAC_filtered_features.tsv.gz": "68e186ae17a6473c89d6234fc320d760d2a0a8b016325f2eb2ca39c440986265",
+  "GSM5065531_DIG_CTRL_GExp_ATAC_filtered_matrix.mtx.gz": "a8e2f7bb2f18a35e7fca559a04b20dd99da7736653bfc7d2cb21bc654ecc9bf8",
+  "GSM5065532_DIG_ctrl_ADT_allCounts.barcodes.txt.gz": "799b85037180f40a9e754cd31633d96c9103c9be06eaa8afb78ea62346ab1768",
+  "GSM5065532_DIG_ctrl_ADT_allCounts.mtx.gz": "a8edf8b944fb8760a5af4057a2adfa3795e8121567b21e437f6477698304c0a4",
+  "GSM5065532_DIG_ctrl_ADT_allCounts.proteins.txt.gz": "fc1ab9623b5df8202c57e2a203059e1081838e52ba0b54756198c40403d04aea",
+  "GSM5065534_DIG_STIM_GExp_ATAC_filtered_barcodes.tsv.gz": "ebf5905634a50c68700d1e58f64ba6f9770a62fb7af499f64c9009b0be0e98e6",
+  "GSM5065534_DIG_STIM_GExp_ATAC_filtered_features.tsv.gz": "1ce8115bd547f9eb2f157eeddfe7a89c9c55684861820bc325ff85b792c8f90a",
+  "GSM5065534_DIG_STIM_GExp_ATAC_filtered_matrix.mtx.gz": "8b00a195b4c92f237bfdd7c9cbf5b3b23d533c67702bf87bbafaba7e3a253e35",
+  "GSM5065535_DIG_stim_ADT_allCounts.barcodes.txt.gz": "ae98d2a622e3c478a3a59bbd5551ab278590f99cc181f395fab065a06b1f572c",
+  "GSM5065535_DIG_stim_ADT_allCounts.mtx.gz": "696326c6bbe5e42bd4c8ce2d516dec35c64ef095b499352c78b37494f40818cb",
+  "GSM5065535_DIG_stim_ADT_allCounts.proteins.txt.gz": "437b090576d618151133d6de68208271f39933117595f2ebe892af5a523c27fe"
+}
