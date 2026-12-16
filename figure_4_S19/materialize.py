@@ -19,6 +19,9 @@ for path in sorted(src.rglob('*')):
     dest.write_text(text)
 import hashlib
 plan=root/'work/figure4_12800k_10k_20261211/PLAN.json'
+digest=hashlib.sha256(plan.read_bytes()).hexdigest()
+plan.with_suffix('.sha256').write_text(digest+chr(10))
+(plan.parent/'MANIFEST.json').write_text(json.dumps(dict(plan_sha256=digest,chat_events=[]))+chr(10))
 for file in (plan.parent/'chat').glob('*/*.json'):
     cfg=json.loads(file.read_text())
     cfg['plan_sha256']=hashlib.sha256(plan.read_bytes()).hexdigest()

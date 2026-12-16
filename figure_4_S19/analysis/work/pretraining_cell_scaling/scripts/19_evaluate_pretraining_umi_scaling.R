@@ -101,9 +101,9 @@ representation_directories <- function(method) {
     file.path(root, sprintf("outputs/pretraining_umi_scaling/dogma_%s_representations", method))
   }
   old_base <- if (method == "pca") {
-    file.path(root, "outputs/dogma_pca_projections")
+    file.path(root, "outputs/cell_extension_12800k/dogma_pca_projections")
   } else {
-    file.path(root, sprintf("outputs/dogma_%s_representations", method))
+    file.path(root, sprintf("outputs/cell_extension_12800k/dogma_%s_representations", method))
   }
   marker <- if (method == "pca") "scores.f32" else "embeddings.f32"
   new_dirs <- sort(list.dirs(new_base, recursive = FALSE, full.names = TRUE))

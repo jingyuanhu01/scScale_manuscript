@@ -1,63 +1,77 @@
-# Upstream source guide
+# Rebuilding Figure 4 and supplements
 
-The fast paths in [README](README.md) reproduce the plots and numerical fits. This directory also contains the research workers for building the underlying experiments. The workers require prepared data and run-specific manifests. Rebuilding the historical cohorts and training all weights from an empty directory has not been tested.
-
-## Directory setup
-
-From the figure directory, run `python materialize.py /absolute/path/to/new-run`. The destination must be new. This expands the path templates and validates Python syntax and JSON. It does not submit jobs. Set the following variables in a shell, substituting your chosen run directory.
+For a CPU replay of the published figures and fits, use [README](README.md). The following stages rebuild measurements in a **new** run directory. They never submit jobs. The driver prints commands unless you append `--run`. Use normal Python with assertions enabled. Keep the same absolute run path throughout.
 
 ```sh
-ROOT=/absolute/path/to/new-run
-PRE="$ROOT/work/pretraining_cell_scaling"
-F="$ROOT/work/figure4_12800k_10k_20261211"
-RUN="$ROOT/storage/figure4_12800k_10k_20261211"
+# From figure_4_S19 in a full manuscript checkout
+ROOT=/absolute/path/to/new_run
+python materialize.py "$ROOT"
+P="$ROOT/pipeline.py"
+python "$P" --help
+python "$P" train mistral-scgpt    # preview only
 ```
 
-The workers expect POSIX paths. Use dedicated environments for scGPT, scvi-tools and the Transformers-based language models. Dependencies by stage include NumPy, SciPy, pandas, PyArrow, AnnData, h5py, Scanpy, cellxgene-census, requests and scikit-learn for preparation, PyTorch and the corresponding model package for encoders, Transformers, PEFT, Accelerate, sentencepiece and model-specific quantization dependencies for chat, and umap-learn for mapping. The DOGMA evaluation uses R, Matrix and scScale. Model revisions and tokenizer settings are in the chat JSON files. Pin versions compatible with each model. The small requirements file installs only the plotting environment.
+## External inputs and environments
 
-### 1. Pretraining and DOGMA evaluation
+- Use Python 3.10 and separate environments. [Environment pins](environments.md) list key versions from the experiment. Activate the appropriate environment before each stage. The depth scripts invoke `python` from PATH.
+- Use the Figure 2 canonical DOGMA inputs. Under `$ROOT/work/dogma_seq/outputs/log_grid_n500_u25/base/` supply `counts_all_genes_by_cells.mtx.gz`, `features_all_genes.tsv.gz`, `barcodes.tsv.gz` and `metadata.csv.gz` with cell_type and condition. The original metadata file has SHA-256 `b153d9b839372925e7c1684881ba13f3cab56b0999d86e5b45c998fb24285994`. Place the processed [GSE166188](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166188) DIG_CTRL and DIG_STIM matrices, features, proteins and barcodes for GSM5065531, GSM5065532, GSM5065534 and GSM5065535 under `$ROOT/work/dogma_seq/data/processed/`. The processed RNA bank and annotations are external inputs. The GEO files alone do not supply the original cell annotations.
+- Use the scScale revision below for held-out evaluation. Later versions removed functions used here. The compact figure refit has its own bundled functions.
+- Allow access to Census 2023-05-15, GitHub and Hugging Face. Obtain model access including Llama and set HF_TOKEN privately if needed. The asset scripts use the original model revisions and verify the Geneformer 30M dictionaries by hash before use. Chat preparation checks Reactome against SHA-256 `8c1dbc8578431da5d2d5118262718c60b553a9be3398e93658daa069e4a9afd4`. If the current download has changed, supply that exact ReactomePathways.gmt.zip under `$ROOT/storage/figure4_12800k_10k_20261211/chat/assets/`.
 
-[Pretraining scripts](analysis/work/pretraining_cell_scaling/scripts/). Inputs include the 2023-05-15 Census, scTab selection and gene manifests, the historical nested sample prefixes and DOGMA reference matrices, splits and target bank. Supply local paths for those assets. The base scripts 00–04 probe, sample and download the counts and fix the 2,000-gene panel. Extension folders preserve prior samples as the bank grows. Some 3.2M and 6.4M preparation helpers were recovered from the code mirror. The direct-source builders and prefix manifests are external inputs.
-
-With input matrices and inventories present, use the expanded scripts for 14 sizes and three seeds. Example for one scGPT checkpoint in an already provisioned compute environment:
+## 1. Counts, pretraining and DOGMA
 
 ```sh
-cd "$PRE/scripts/cell_extension_12800k"
-python 08_train_scgpt.py --model-index 39
-python 09_embed_dogma_scgpt.py --model-index 39
+git clone https://github.com/ChesleaZ/scScale.git "$ROOT/packages/scScale"
+git -C "$ROOT/packages/scScale" checkout 599b6101be9807132b8ef5e1769ad8de7ec4b4aa
+python dogma.py "$ROOT"
+for seed in 0 1 2; do python "$P" counts "$seed" --run || exit 1; done
+python "$P" panel --run
+python "$P" assets --run
 ```
 
-Use `11_scvi_pipeline.py` or `12_geneformer_pipeline.py` with positional stage `train` followed by `embed` and the same index option. Run indices 0–41 for a full bank. The first 24 are seed-major over the first eight sizes. Indices 24–29 cover 444k and 888k. The last four sizes each occupy three consecutive indices. The PCA baseline uses scripts 05 and 06. The recovery variants in [retraining](analysis/storage/pretraining_rescue_20261211/retraining/) document the replacement encoder runs.
+The DOGMA builder uses the Figure 2 full-depth RNA loader and ordered 21,524 cells, regenerates the 5,000-cell evaluation split and builds the ATAC, cell type and stimulation targets. The R evaluators read the matched protein counts directly. Counts downloads are large. Keep the chunk cache until all 14 nested sizes are validated. The [sampling recipe](analysis/sampling.json) binds the eligible Census order, three 12.8M sequences, ordered gene panel, held-out pool and cohort by digest. The split string indexes sorted collection–donor groups in the remaining pool (0 train, 1 validation, 2 test, dash excluded). Exclusions and priority entries are zero-based positions in that pool before group filtering.
 
-For S19A, script 14 evaluates held-out DOGMA performance. For S19B, use scripts 17, 18 and 19 in the base scripts directory. Script 18 has a per-model shell entry point. The six thinning fractions plus the full-depth 222k bank give seven depths. Set PRETRAINING_UMI_SEED for each Geneformer seed. Use the cell and UMI fit routines under [scripts/r](scripts/r/) through refit.R for the supplied point tables. The historical fit scripts remain for provenance. The current UMI refit calls scscale_effective_mi directly to evaluate the fitted parameters.
-
-### 2. Projection, cell adapter and language model
-
-[Experiment source](analysis/work/figure4_12800k_10k_20261211/). Prepare the frozen 8,000/5,000/10,000 train/validation/test cohort with scripts/prepare.py stages inventory, select, download, audit for seeds 0–2, and finalize. Inputs include prior donor/collection split assignments, exclusions, full-profile audits, the encoder inventory and Census data. Preserve the split and ID checks. Model assets include BioBERT, Geneformer dictionaries, the aligned checkpoint inventories, Reactome gene sets and locally available language models. Check the asset paths in the templates, including assets/legacy. The repository excludes these large or access-controlled assets.
-
-Use scripts/setup_alignment.py --build, then setup_alignment.py, and scripts/geneformer_setup.py for Geneformer. The feature code is under encoders. The projection-head code is in each alignment/scripts/model.py and 03_train.py. The workers are scripts/alignment_worker.py and scripts/geneformer_worker.py. They require the prepared checkpoint bank and readiness receipts. A frozen encoder and frozen BioBERT provide the targets for training a cell projection. The chat stage uses 60 aligned arrays of shape 23,000 by 768, including the UMI conditions. Only the 42 cell-count conditions per pair enter Figure 4.
-
-[Shared training](analysis/work/figure4_12800k_10k_20261211/chat/scripts/chat60.py) inserts eight learned prefix tokens per cell. The first 200 of 2,000 full updates train the adapter alone. Subsequent updates also train attention LoRA parameters. Each encoder–language model pair shares weights across sizes. Selection uses validation answer loss.
-
-Prepare conversation files, asset inventories, checkpoint hashes, the run manifest and run directories before starting the workers. chat/scripts/prepare_chat.py, token_audit.py, chat/modern/prepare.py and chat/geneformer/prepare.py check these inputs. Historical hashes identify the original assets. Regenerate the corresponding metadata for an independent run. The two-device Llama worker expects a separate llama2 run directory with the matching identity, feature and conversation links.
+For each of `pca`, `scgpt`, `scvi` and `geneformer`, set M and run both stages in its environment. Use a high-memory host for large inputs. The 42 count conditions use the 12.8M extension workers for every size. Each encoder adds 18 depth conditions. Interrupted training must finish before embedding. Rerun the same stage after a segment ends.
 
 ```sh
-cd "$F"
-python chat/scripts/worker.py scgpt pilot
-python chat/scripts/worker.py scgpt shared
+M=scgpt
+python "$P" pretrain "$M" --run
+python "$P" depth "$M" --run
+# Once all four methods are complete
+python "$P" dogma-score --run
 ```
 
-For Qwen, GPT-OSS and Phi use chat/modern/worker.py with family, encoder, stage. Llama uses chat/llama2/worker.py for scVI, chat/llama2sg/worker.py for scGPT and chat/llama2gf/worker.py for Geneformer, with family argument llama. A pilot must pass before full training. A segmented run can write a checkpoint before completion. Check the training_complete field.
-
-### 3. Original-LoRA generation and scoring
-
-The generation design in [generation.json](analysis/generation.json) preserves the original prompt, seeds and evaluation grid. With all selected checkpoints and the prepared cohort, run `python "$ROOT/freeze_inputs.py"` once to create a new inputs.json. It checks test membership and binds local weights by hash. The historical worker uses SLURM_JOB_ID, checks device memory and validates a probe. After reviewing that probe, record the reviewed inputs.json SHA-256 in the design field of inference3/approved.json in the code tree. Keep the same design when resuming. Example within the allocated environment:
+## 2. Projection, adapter and LoRA
 
 ```sh
-cd "$F"
-python inference3/worker.py mistral-scgpt infer
+python "$P" cohort --run
+python "$P" build --run
+python "$P" align scgpt --run
+python "$P" align scvi --run
+python "$P" align geneformer --run
+python "$P" chat-data --run
+python "$P" modern --run
+python "$P" geneformer-chat --run
 ```
 
-Repeat for each pair listed in inputs.json. The worker writes 128-cell chunks with greedy complete responses. For each of panelD_accuracy and accuracy_ceiling, in that order, run collect.py then score.py from its directory under inference3. Use the supplied family mapping for the cohort. For description scores run panelC_text12/embed.py and measure.py from that directory, with all-MiniLM-L6-v2 at assets/minilm. For new projections run panelB_reference/maps.py then panelB_triptych/maps.py in their respective directories. These historical directory names predate the final lettering. Keep run-specific predictions and row identifiers outside the repository.
+The inventory hashes the 126 cell-count and 54 depth checkpoints. Selection excludes all pretraining IDs and audits exact expression profiles across all seeds. The frozen split is 8,000/5,000/10,000. Alignment trains projection heads and verifies 60 arrays per encoder. Geneformer reuses the scGPT branch's frozen text targets.
 
-For new experiments, validate and stage the aggregate scores.csv, accuracy.csv and DOGMA point tables in a separate copy of data before refitting. The included examples and anonymized plot coordinates refer to the manuscript cohort. Rebuild those inputs for a new cohort. Verification against the archived numerical values is intended for the original measurements.
+Run `python "$P" train PAIR --run` for every combination of mistral, qwen, gpt-oss, phi and llama2 with scgpt, scvi and geneformer. Use names such as `gpt-oss-scvi`. The historical llama2 key denotes the two-device **Llama 4 Scout** worker. A pilot grounding check gates shared training. Updates 1–200 train the eight-token adapter alone. The remaining 1,800 updates also train rank-8 attention LoRA. Resume incomplete segments with the same command. Selection uses validation loss.
+
+## 3. Generation, scoring and figures
+
+```sh
+python "$P" freeze --run
+python "$P" generate mistral-scgpt --run
+```
+
+Freeze once after all 15 pairs finish. Each inference process expects SLURM_JOB_ID and an existing allocation. It writes a validation probe to `$ROOT/storage/figure4_12800k_10k_20261211/inference3/PAIR/`. Inspect that probe before recording `{"design":"SHA256_OF_INPUTS_JSON"}` in `$ROOT/work/figure4_12800k_10k_20261211/inference3/approved.json`. Use the digest printed by freeze. The worker waits 12 minutes and can be resumed. Repeat generate for every pair. Each uses the same ordered 10,000 cells and 42 count conditions.
+
+```sh
+python "$P" score --run
+python export.py "$ROOT" "$ROOT/results"
+```
+
+Export builds new Figure 4, S19 and S20 directories, refits the curves and checks the S20 confusion counts against accuracy. It preserves the schematic artwork and historical S20 Cell2Sentence panels. Examples use the two original test positions and stop if a response cannot be parsed. No model predictions are substituted from the published tables.
+
+**Validation scope.** CPU checks used saved lab inputs for sampling, cohort assembly, conversations, scoring and export. The public download and full training sequence have not been rerun end to end. Newly trained weights can differ from the historical mixture of original and recovered checkpoints. Use a fresh run for changed inputs.

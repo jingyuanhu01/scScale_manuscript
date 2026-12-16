@@ -4,7 +4,6 @@ import json,hashlib,os,sys,py_compile
 B=Path('@ROOT@/work/figure4_12800k_10k_20261211')
 W=Path('@ROOT@/storage/figure4_12800k_10k_20261211')
 J=B.parent
-OLD=Path('@ROOT@/assets/legacy/foundation_model_pipeline_extension/extension_1600k_v2')
 def read(p):return json.loads(Path(p).read_text())
 def sha(p):
  h=hashlib.sha256()
@@ -20,37 +19,33 @@ def link(p,s):
 def build():
  inv=read(W/'ENCODER_INVENTORY.json')
  for family in ['scgpt','scvi']:
-  base=B/'encoders'/family; align=base/'alignment'; old=OLD/'encoders'/family
+  base=B/'encoders'/family; align=base/'alignment'
   for sub in ['scripts','alignment/scripts','data']: (base/sub).mkdir(parents=True,exist_ok=True)
   for sub in ['outputs','alignment/outputs','alignment/runs']:
    dest=W/'encoders'/family/sub;dest.mkdir(parents=True,exist_ok=True);link(base/sub,dest)
   link(align/'data/cohort_v1',W/'data/cohort')
-  original={r['model_id']:r for r in read(old/'alignment/checkpoints.json')}; rows=[]
+  rows=[]
   cells=sorted([r for r in inv['cell_checkpoints'] if r['encoder']==family],key=lambda r:(r['n_cells'],r['seed']))
   assert len(cells)==42 and all(r['status']=='VERIFIED' for r in cells)
   paths=[(Path(r['resolved_path']),r['current_sha256'],r['n_cells'],r['seed'],1.,r['origin']) for r in cells]
   for r in inv['umi_checkpoints']:
    if r['relative_path'].startswith(family+'_checkpoints/'):
-    p=Path(r['resolved_path']);mid=p.parent.parent.name if family=='scvi' else p.parent.name;o=original[mid]
-    paths.append((p,r['sha256'],o['n_cells'],o['sampling_seed'],o['retention_rate'],'rescued_original'))
+    p=Path(r['resolved_path'])
+    paths.append((p,r['sha256'],r['n_cells'],r['sampling_seed'],r['retention_rate'],'pretraining'))
   assert len(paths)==60
   for p,h,n,seed,rate,origin in paths:
    assert sha(p)==h
    folder=p.parent.parent if family=='scvi' else p.parent;mid=folder.name
-   r=dict(original.get(mid,{}));r.update(index=len(rows),model_id=mid,path=str(p),sha256=h,n_cells=n,sampling_seed=seed,pretraining_seed=seed,retention_rate=rate,origin=origin)
+   r={};r.update(index=len(rows),model_id=mid,path=str(p),sha256=h,n_cells=n,sampling_seed=seed,pretraining_seed=seed,retention_rate=rate,origin=origin)
    if family=='scgpt':
     r.update(config_path=str(folder/'config.json'),vocab_path=str(folder/'vocab.json'));assert Path(r['config_path']).exists() and Path(r['vocab_path']).exists()
    else:r.update(saved_model_dir=str(p.parent))
    rows.append(r)
   write(align/'checkpoints.json',rows);write(align/'head_runs.json',[dict(index=i,checkpoint_index=i,model_id=r['model_id'],head_seed=2026092501,run_id=r['model_id']+'_head0') for i,r in enumerate(rows)])
-  common=(old/'alignment/scripts/common.py').read_text().replace("'test':5000","'test':10000")
-  (align/'scripts/common.py').write_text(common)
-  (align/'scripts/model.py').write_text((old/'alignment/scripts/model.py').read_text())
-  trainer=(J/'geneformer_pretraining_alignment/scripts/03_train.py').read_text().replace('526592','461056').replace('Linear256x512','Linear128x512').replace("map_location='cpu')","map_location='cpu',weights_only=False)")
-  (align/'scripts/03_train.py').write_text(trainer)
-  (align/'scripts/text_features.py').write_text((J/'geneformer_pretraining_alignment/scripts/02_features.py').read_text())
-  source=(old/'scripts/features.py').read_text().replace('18000','23000')
-  (base/'scripts/features.py').write_text(source)
+  # Keep the packaged sources with their materialized paths.
+  for name in ('common.py','model.py','03_train.py','text_features.py'):
+   assert (align/'scripts'/name).is_file(),name
+  assert (base/'scripts/features.py').is_file()
   files={str(p.relative_to(align)):sha(p) for p in (align/'scripts').glob('*.py')}
   native=J/'pretraining_cell_scaling/scripts/09_embed_dogma_scgpt.py'
   write(align/'scripts_manifest.json',{'files':files,'external':{str(base/'scripts/features.py'):sha(base/'scripts/features.py'),str(native):sha(native)}})

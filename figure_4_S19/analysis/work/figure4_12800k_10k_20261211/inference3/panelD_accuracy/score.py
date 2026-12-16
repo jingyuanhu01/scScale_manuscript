@@ -6,7 +6,9 @@ W=Path('@ROOT@/storage/figure4_12800k_10k_20261211')
 O=W/'panelD_accuracy'
 with open('mapping.csv') as handle:
  historical={r['label']:r['historical'] for r in csv.DictReader(handle)}
-def family(t):return historical[t]
+def family(t):
+ if t=='Unrecognized answer':return 'Other specified'
+ return historical[t]
 def save(file,rows):
  with open(file,'w') as f:
   w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)

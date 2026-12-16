@@ -13,8 +13,8 @@ def get(i):
   x=json.loads((V/pair/f'cp{cp:02d}/{j:05d}.json').read_bytes())
   assert x['design']==sha(p) and x['pair']==pair and x['best']==d['pairs'][pair] and x['n_seed']==[n,0] and x['cp']==cp and x['ids']==d['ids'][j:j+128]
   s=x['pred'][x['ids'].index(i)]
-  v=s.removeprefix('The annotated cell type is ').removesuffix('.').replace(', the annotated tissue is ','|').replace(', and the sample disease annotation is ','|').split('|')
-  if len(v)!=3 or phrase(v)!=s:return
+  v=s.rstrip('.').removeprefix('The annotated cell type is ').removesuffix('.').replace(', the annotated tissue is ','|').replace(', and the sample disease annotation is ','|').split('|')
+  if len(v)!=3 or phrase(v).rstrip('.')!=s.rstrip('.'):return
   out.append(v)
  return out
 if __name__=='__main__':

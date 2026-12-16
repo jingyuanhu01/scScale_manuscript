@@ -18,6 +18,7 @@ def main():
  if (out/'COMPLETE.json').exists():return
  a=ad.read_h5ad(ALIGN/'data/cohort/counts.h5ad');cells=pd.read_parquet(ALIGN/'data/cohort/cells.parquet');assert np.array_equal(a.obs.soma_joinid,cells.soma_joinid)
  zip_path=BASE/'assets/ReactomePathways.gmt.zip';url='https://reactome.org/download/current/ReactomePathways.gmt.zip'
+ zip_path.parent.mkdir(exist_ok=True,parents=True)
  if not zip_path.exists():
   tmp=zip_path.with_suffix('.tmp')
   request=urllib.request.Request(url,headers={'User-Agent':'scaling-law-research/1.0'})
@@ -26,7 +27,9 @@ def main():
   tmp.write_bytes(payload)
   with zipfile.ZipFile(tmp) as archive:
    assert archive.testzip() is None and any(n.endswith('.gmt') for n in archive.namelist()), 'Invalid Reactome archive'
+  assert sha(tmp)=='8c1dbc8578431da5d2d5118262718c60b553a9be3398e93658daa069e4a9afd4','Provide the pinned Reactome archive'
   tmp.replace(zip_path)
+ assert sha(zip_path)=='8c1dbc8578431da5d2d5118262718c60b553a9be3398e93658daa069e4a9afd4'
  write(BASE/'assets/reactome_source.json',dict(url=url,copied_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),sha256=sha(zip_path),note='Archived locally; do not redownload for this experiment.'))
  with zipfile.ZipFile(zip_path) as z:
   files=[n for n in z.namelist() if n.endswith('.gmt')];assert len(files)==1;lines=z.read(files[0]).decode().splitlines()

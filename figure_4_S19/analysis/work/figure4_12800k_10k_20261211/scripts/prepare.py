@@ -1,6 +1,6 @@
 """Figure 4: immutable CPU preparation for the approved 12.8M/10k update."""
 from pathlib import Path
-import argparse, csv, fcntl, hashlib, importlib.util, json, os, pickle, time
+import argparse, fcntl, hashlib, json, pickle, time
 import numpy as np
 import pandas as pd
 import h5py
@@ -8,10 +8,9 @@ from scipy import sparse
 
 B = Path('@ROOT@/work/figure4_12800k_10k_20261211')
 W = Path('@ROOT@/storage/figure4_12800k_10k_20261211')
-R = Path('@ROOT@/storage/pretraining_rescue_20261211')
 J = B.parent
-OLD = Path('@ROOT@/assets/legacy')
-COHORT = OLD/'geneformer_shared_chat_reuse/alignment/data/cohort_v1'
+ROOT = B.parents[1]
+PRE = J/'pretraining_cell_scaling'
 A = J/'geneformer_pretraining_alignment/assets'
 D = W/'data'
 SPLITS = {'train':8000, 'validation':5000, 'test':10000}
@@ -29,7 +28,9 @@ def sha(p):
 def progress(stage, **kw):
     z={'stage':stage,'unix_time':time.time(),**kw}; print(json.dumps(z),flush=True)
     write(W/'status'/f'{stage}.json',z)
-def raw(seed): return R/f'data/nested_raw/seed_{seed}/sctab_seed{seed}_n12800000_raw.h5ad'
+def raw(seed): return PRE/f'data/nested_raw/seed_{seed}/sctab_seed{seed}_n12800000_raw.h5ad'
+def digest(x): return hashlib.sha256(np.asarray(x,dtype='<i8').tobytes()).hexdigest()
+
 def clean(x):
     return 'not reported' if pd.isna(x) or str(x).strip().lower() in {'','unknown','na','nan','none','not reported'} else str(x).strip()
 def decode(x): return np.array([v.decode() if isinstance(v,bytes) else str(v) for v in x])
@@ -43,36 +44,31 @@ def canonical(ix,v):
     return hashlib.sha256(ix[nz].astype('<i4').tobytes()+v[nz].astype('<i8').tobytes()).hexdigest()
 
 def inventory():
-    expected=read(R/'all_checkpoint_verification.json'); rows=[]
-    for r in read(R/'missing_checkpoints.json'):
-        expected.append({**r,'destination':str(R/'unrestored_originals'/f"{r['encoder']}_{r['n_cells']}_{r['seed']}.pt")})
-    assert len(expected)==126
-    for r in expected:
-        p=Path(r['destination']); origin='rescued_original'; wanted=r.get('sha256')
-        if not p.exists():
-            model=r['encoder']; n=r['n_cells']; seed=r['seed']
-            folder=R/f'retraining/outputs/n{n}/{model}_checkpoints/sctab_seed{seed}_n{n}_{model}'
-            p=folder/('model/model.pt' if model=='scvi' else 'model.pt')
-            origin='fresh_missing_checkpoint_retraining'; wanted=None
-            if not (folder/'_SUCCESS').exists():
-                rows.append({**r,'resolved_path':str(p),'status':'WAITING_FOR_ENCODER_RECOVERY','origin':origin}); continue
-        assert p.exists(),str(p)
-        digest=sha(p)
-        if wanted: assert digest==wanted,('checkpoint hash mismatch',str(p))
-        rows.append({**r,'resolved_path':str(p),'status':'VERIFIED','current_sha256':digest,'origin':origin})
-        progress('inventory',checked=len(rows),total=len(expected))
-    umi=[]
-    for r in read(R/'umi_checkpoint_verification.json'):
-        p=R/'outputs/pretraining_umi_scaling'/r['relative_path']
-        if not p.exists():
-            matches=list((R/'outputs').glob('**/'+r['relative_path']))
-            assert len(matches)==1,(str(p),len(matches)); p=matches[0]
-        assert sha(p)==r['sha256']
-        umi.append({**r,'resolved_path':str(p)})
-    for p in (OLD/'foundation_model_pipeline_extension').glob('*/configs/*.json'):
-        if p.parent.parent.name in {'extension_1600k_v2','llama_1600k_integration_v2','phi4_1600k_integration_v1'}:
-            dest=W/'provenance/configs'/p.parent.parent.name/p.name
-            dest.parent.mkdir(parents=True,exist_ok=True); dest.write_bytes(p.read_bytes())
+    rows=[]; umi=[]
+    for enc,levels in read(ROOT/'generation.json')['meta'].items():
+        for n,seed in levels:
+            mid=f'sctab_seed{seed}_n{n}_{enc}'
+            folder=PRE/f'outputs/cell_extension_12800k/{enc}_checkpoints'/mid
+            p=folder/('model/model.pt' if enc=='scvi' else 'model.pt')
+            assert (folder/'_SUCCESS').is_file() and p.stat().st_size, str(folder)
+            h=sha(p)
+            if enc!='scvi': assert (folder/'_SUCCESS').read_text().strip()==h,p
+            rows.append(dict(encoder=enc,n_cells=n,seed=seed,resolved_path=str(p),status='VERIFIED',
+                             current_sha256=h,origin='pretraining'))
+        for seed in range(3):
+            for rho in (250,500,1000,2000,4000,7000):
+                mid=f'sctab_seed{seed}_n222000_rho{rho:04d}_{enc}'
+                folder=Path(f'{enc}_checkpoints')/mid
+                rel=folder/('model/model.pt' if enc=='scvi' else 'model.pt')
+                p=PRE/'outputs/pretraining_umi_scaling'/rel
+                assert (PRE/'outputs/pretraining_umi_scaling'/folder/'_SUCCESS').is_file() and p.stat().st_size, str(folder)
+                h=sha(p)
+                if enc!='scvi':assert (p.parent/'_SUCCESS').read_text().strip()==h,p
+                umi.append(dict(relative_path=str(rel),resolved_path=str(p),sha256=h,
+                                model_id=mid,n_cells=222000,sampling_seed=seed,pretraining_seed=seed,
+                                retention_rate=rho/10000))
+    assert len(rows)==126 and len(umi)==54
+    assert len({r['resolved_path'] for r in rows+umi})==180
     write(W/'ENCODER_INVENTORY.json',{'cell_checkpoints':rows,'umi_checkpoints':umi,'verified':sum(r['status']=='VERIFIED' for r in rows),'waiting':sum(r['status']!='VERIFIED' for r in rows),'timestamp':time.time()})
     progress('inventory',status='COMPLETE',verified=sum(r['status']=='VERIFIED' for r in rows),waiting=sum(r['status']!='VERIFIED' for r in rows),umi=len(umi))
 
@@ -80,11 +76,12 @@ def select():
     D.mkdir(parents=True,exist_ok=True)
     if (D/'SELECTION.json').exists():
         z=read(D/'SELECTION.json'); assert sha(D/'candidates.parquet')==z['candidates_sha256']; return
+    recipe=read(ROOT/'sampling.json')
     excluded=[]; genes=None; sources=[]
     for seed in range(3):
         p=raw(seed)
         with h5py.File(p,'r') as f:
-            ids=f['obs/soma_joinid'][:]; assert len(ids)==12800000
+            ids=f['obs/soma_joinid'][:]; assert len(ids)==12800000 and digest(ids)==recipe['seeds'][seed]
             g=decode(f['var/feature_id'][:]); assert len(g)==19331
             if genes is None: genes=g
             else: assert np.array_equal(genes,g)
@@ -92,38 +89,22 @@ def select():
         sources.append({'path':str(p),'bytes':p.stat().st_size,'mtime_ns':p.stat().st_mtime_ns})
     excluded=np.unique(np.concatenate(excluded)); np.save(D/'excluded_ids.npy',excluded)
     write(D/'genes.json',genes.tolist()); progress('select',pretraining_union=len(excluded))
-    cache=D/'eligible_sctab_obs.parquet'
-    source=J/'pretraining_cell_scaling/manifests/all_sctab/eligible_sctab_obs.parquet'
-    if source.exists():
-        obs=pd.read_parquet(source); metadata_source=str(source)
-    elif cache.exists():
-        obs=pd.read_parquet(cache); metadata_source='cached_Census_2023-05-15'
-    else:
-        path=J/'pretraining_cell_scaling/scripts/01_build_sampling_manifests.py'
-        spec=importlib.util.spec_from_file_location('sampling',path); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-        m.ONTOLOGY_DIR=R/'data/ontology'
-        progress('select',status='FETCHING_PINNED_CENSUS_METADATA')
-        obs,summary=m.eligible_sctab_obs(); assert len(obs)==22190622
-        obs.to_parquet(cache,index=False); write(D/'census_source.json',summary)
-        metadata_source='Census_2023-05-15_rebuilt_using_original_sctab_filters'
-    assert len(obs)==22190622
+    source=PRE/'manifests/all_sctab/eligible_sctab_obs.parquet'
+    obs=pd.read_parquet(source)
+    assert digest(obs.soma_joinid)==recipe['universe']
     obs=obs[~obs.soma_joinid.isin(excluded)].copy()
+    assert digest(obs.soma_joinid)==recipe['pool']
     catalogue=J/'c2s_description_pipeline/census_datasets_2023-05-15.parquet'
     mapping=pd.read_parquet(catalogue).set_index('dataset_id').collection_id.to_dict()
     obs['collection_id']=obs.dataset_id.astype(str).map(mapping); assert obs.collection_id.notna().all()
     obs['group']=obs.collection_id.astype(str)+'::'+obs.donor_id.astype(str).map(clean)
-    original=pd.read_parquet(COHORT/'candidate_order.parquet',columns=['group','split'])
-    assert original.groupby('group',observed=True).split.nunique().max()==1
-    groupmap=original.drop_duplicates('group').set_index('group').split.to_dict()
+    groups=sorted(obs.group.unique())
+    assert len(groups)==len(recipe['groups'])
+    groupmap={g:list(SPLITS)[int(k)] for g,k in zip(groups,recipe['groups']) if k!='-'}
     obs['split']=obs.group.map(groupmap)
-    unknown=int(obs.split.isna().sum()); obs=obs[obs.split.notna()].copy()
-    # Preserve the historic split assignments; do not repurpose training/validation groups.
-    pilot=read(OLD/'geneformer_shared_chat_reuse/data/conversations/evaluation_subsets.json')['test']
-    oldcells=pd.read_parquet(COHORT/'cells.parquet')
-    pilot_ids=set(oldcells.iloc[pilot].soma_joinid)
-    obs=obs[~obs.soma_joinid.isin(pilot_ids)]
-    old_exam=pd.read_csv(OLD/'foundation_model_pipeline_extension/extension_1600k_v2/data/exam/test_cells.csv')
-    old_test=set(old_exam.soma_joinid)
+    pilot_ids=set(obs.iloc[recipe['exclude']].soma_joinid)
+    old_test=set(obs.iloc[recipe['priority']].soma_joinid)
+    obs=obs[obs.split.notna() & ~obs.soma_joinid.isin(pilot_ids)]
     selected=[]; counts={}
     for j,(split,n) in enumerate(SPLITS.items()):
         pool=obs[obs.split==split].copy(); counts[split]=len(pool)
@@ -134,7 +115,10 @@ def select():
         pool=pool.iloc[:n*3].copy(); pool['candidate_rank']=np.arange(len(pool)); selected.append(pool)
     candidates=pd.concat(selected,ignore_index=True); assert candidates.soma_joinid.is_unique
     candidates.to_parquet(D/'candidates.parquet',index=False)
-    write(D/'SELECTION.json',{'status':'PASS','seed':SEED,'target_splits':SPLITS,'candidate_splits':{k:v*3 for k,v in SPLITS.items()},'id_clean_pool_by_split':counts,'pretraining_union':len(excluded),'unknown_split_group_cells_excluded':unknown,'old_exam_sha256':sha(OLD/'foundation_model_pipeline_extension/extension_1600k_v2/data/exam/test_cells.csv'),'pretraining_sources':sources,'metadata_source':metadata_source,'candidates_sha256':sha(D/'candidates.parquet'),'group_policy':'Preserve original collection+donor group assignments; unknown groups excluded','previous_pilot_test_cells_excluded':len(pilot_ids)})
+    assert digest(candidates.soma_joinid)==recipe['candidates']
+    write(D/'SELECTION.json',dict(status='PASS',seed=SEED,target_splits=SPLITS,
+          recipe_sha256=sha(ROOT/'sampling.json'),pretraining_sources=sources,
+          candidates_sha256=sha(D/'candidates.parquet')))
     progress('select',status='COMPLETE',candidate_cells=len(candidates),id_clean_pool=counts)
 
 def download():
@@ -169,8 +153,6 @@ def download():
 def audit(seed):
     z=read(D/'DOWNLOAD_COMPLETE.json'); assert sha(D/'candidate_profiles.parquet')==z['profiles_sha256']
     target=set(pd.read_parquet(D/'candidate_profiles.parquet',columns=['profile_sha256']).profile_sha256)
-    # Include the previous adaptation/evaluation cohort to document its overlap explicitly.
-    old=pd.read_parquet(COHORT/'cells.parquet',columns=['profile_sha256']); target.update(old.profile_sha256)
     out=W/'audits'/f'profiles_seed{seed}.json'; p=raw(seed); state={'path':str(p),'bytes':p.stat().st_size,'mtime_ns':p.stat().st_mtime_ns}
     previous=read(out) if out.exists() else None
     if previous:
@@ -224,6 +206,7 @@ def finalize():
     def description(r):
         m={k:clean(r[k]) for k in ['cell_type','tissue','disease','development_stage','sex','assay']}
         return f"Cell type: {m['cell_type']}. Tissue: {m['tissue']}. Sample disease annotation: {m['disease']}. Donor developmental stage: {m['development_stage']}. Donor sex: {m['sex']}. Sequencing assay: {m['assay']}."
+    assert digest(cells.soma_joinid)==read(ROOT/'sampling.json')['cohort']
     cells['target']=[description(r) for r in cells.to_dict('records')]
     targets=sorted(cells.target.unique()); lookup={t:i for i,t in enumerate(targets)}; cells['target_id']=cells.target.map(lookup).astype(np.int32)
     out=D/'cohort'; out.mkdir(exist_ok=True)
@@ -236,11 +219,8 @@ def finalize():
     obs=cells.copy(); obs.index=pd.Index(cells.soma_joinid.astype(str),name='cell_id')
     ad.AnnData(counts,obs=obs,var=var).write_h5ad(out/'counts.h5ad',compression='gzip'); sparse.save_npz(out/'panel_counts.npz',px); np.save(out/'totals.npy',totals)
     pd.DataFrame(rejected).to_csv(out/'rejected.csv',index=False)
-    old=pd.read_parquet(COHORT/'cells.parquet'); overlap=old.assign(id_overlap=old.soma_joinid.isin(excluded),profile_overlap=old.profile_sha256.isin(bad)).groupby('split',observed=True)[['id_overlap','profile_overlap']].sum().astype(int).to_dict()
-    oldexam=pd.read_csv(OLD/'foundation_model_pipeline_extension/extension_1600k_v2/data/exam/test_cells.csv')
-    old_common=cells[(cells.split=='test')&cells.soma_joinid.isin(set(oldexam.soma_joinid))]; old_common.to_csv(out/'old_exam_common_subset.csv',index=False)
     coverage={s:{k:int(cells.loc[cells.split==s,k].nunique()) for k in ['cell_type','group','collection_id','tissue']} for s in SPLITS}
-    write(out/'COMPLETE.json',{'status':'PASS','splits':SPLITS,'coverage':coverage,'pretraining_cell_id_overlap':0,'pretraining_exact_profile_overlap':0,'downstream_group_overlap':0,'old_cohort_overlap':overlap,'old_exam_common_cells':len(old_common),'files':{p.name:sha(p) for p in out.iterdir() if p.is_file()},'pretraining_audits':[sha(W/'audits'/f'profiles_seed{s}.json') for s in range(3)],'interpretation':'Unseen cells; not an unseen-pretraining-study benchmark','requires_fresh_alignment_and_chat_training':True})
+    write(out/'COMPLETE.json',{'status':'PASS','splits':SPLITS,'coverage':coverage,'pretraining_cell_id_overlap':0,'pretraining_exact_profile_overlap':0,'downstream_group_overlap':0,'files':{p.name:sha(p) for p in out.iterdir() if p.is_file()},'pretraining_audits':[sha(W/'audits'/f'profiles_seed{s}.json') for s in range(3)],'interpretation':'Unseen cells; not an unseen-pretraining-study benchmark','requires_fresh_alignment_and_chat_training':True})
     progress('cohort',status='COMPLETE',splits=SPLITS,coverage=coverage)
 
 def selftest():

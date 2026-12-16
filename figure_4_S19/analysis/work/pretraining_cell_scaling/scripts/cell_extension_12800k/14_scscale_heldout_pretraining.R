@@ -152,7 +152,7 @@ for (method in methods) {
     for (target_name in target_order) {
       checkpoint <- file.path(checkpoint_dir, paste0(model_id, "__", target_name, ".rds"))
       previous <- file.path(previous_checkpoints, basename(checkpoint))
-      replay <- parsed$cells == 6400000L && parsed$seed == 0L
+      replay <- file.exists(previous) && parsed$cells == 6400000L && parsed$seed == 0L
       if (file.exists(checkpoint)) {
         result <- readRDS(checkpoint)
       } else if (file.exists(previous) && !replay) {
@@ -203,39 +203,3 @@ outer$x_rank <- method_ranks[outer$method]
 outer$target_rank <- NA_integer_; outer$cca_rank <- outer$x_rank
 outer$cca_training_cells <- 16524L; outer$evaluation_cells <- 5000L
 write.csv(outer, file.path(output_dir, "scscale_outer_pretraining_points.csv"), row.names = FALSE)
-
-legacy <- read.csv(file.path(root,
-  "outputs/pretraining_cell_scaling_fits/pretraining_cell_mi_points_all_methods.csv"))
-legacy$sampling_seed <- as.integer(legacy$sampling_seed)
-comparison <- merge(
-  outer[, c("method", "pretraining_seed", "pretraining_cells", "target", "I_heldout")],
-  legacy[, c("method", "sampling_seed", "pretraining_cells", "target", "I_heldout")],
-  by.x = c("method", "pretraining_seed", "pretraining_cells", "target"),
-  by.y = c("method", "sampling_seed", "pretraining_cells", "target"), suffixes = c("_scscale", "_legacy"))
-comparison$absolute_difference <- abs(comparison$I_heldout_scscale - comparison$I_heldout_legacy)
-if (nrow(comparison) != 384L) stop("Could not align legacy and scScale points")
-write.csv(comparison, file.path(output_dir, "scscale_vs_legacy_point_comparison.csv"), row.names = FALSE)
-
-metadata <- list(
-  package_source = package_dir,
-  package_source_md5 = as.list(tools::md5sum(sort(list.files(package_dir, pattern = "[.]R$", full.names = TRUE)))),
-  R_version = R.version.string,
-  function_name = "scscale_representation_heldout_mi_grid",
-  analysis_local_helper_fix = paste(
-    "right_singular_vectors rank cap changed from min(r,nrow-1,ncol-1)",
-    "to min(r,nrow,ncol-1); exact SVD used near full row rank"
-  ),
-  pretraining_cell_definition = "upstream scTab cells used to fit each frozen representation",
-  downstream_n_definition = "DOGMA training cells used to fit CCA directions",
-  evaluation_cells = 5000L, training_pool_cells = 16524L,
-  n_grid = sort(unique(grid$n)), cell_replicates = cell_replicates,
-  analysis_seed = analysis_seed,
-  sampling = "nested training subsets per replicate; one fixed evaluation set",
-  maximum_absolute_difference_from_legacy = max(comparison$absolute_difference),
-  mean_absolute_difference_from_legacy = mean(comparison$absolute_difference)
-)
-dput(metadata, file = file.path(output_dir, "metadata.R"))
-writeLines("scScale held-out representation grids complete", file.path(output_dir, "_SUCCESS"))
-write.csv(data.frame(check=names(replay_checks), max_absolute_difference=unlist(replay_checks)),
-  file.path(output_dir, 'historical_replay_checks.csv'), row.names=FALSE)
-print(metadata)
