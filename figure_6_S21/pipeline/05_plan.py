@@ -1,10 +1,10 @@
-"""Final four-start cumulative IMS optimization on the fixed manuscript menu."""
+"""Single-start cumulative IMS optimization on the fixed manuscript menu."""
 
 from pathlib import Path
 import hashlib, json
 import numpy as np
 import pandas as pd
-from optimizer import Problem, knapsack
+from optimizer import Problem
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -43,20 +43,16 @@ def run(work, parameters):
         p["theta_cell_per_1000"],
         p["theta_drug_per_1000"],
     )
-    starts = [problem.greedy(500, k, 0) for k in [1, 0, 0.5]]
-    _, plans = knapsack(problem.costs, problem.marginals(), 500)
-    candidate = plans[500]
-    starts.append(candidate if np.isfinite(problem.score(candidate)) else starts[0])
-    best = None
-    for i, start in enumerate(starts):
-        plan, score, accepted = problem.improve(
-            start, 500, 202611220 + i, iterations=30000
-        )
-        if best is None or score > best[1]:
-            best = (plan, score)
+    # Replay the selected Figure 6 search (see README for selection history).
+    search_seed = 202611223
+    iterations = 30_000
+    start = problem.greedy(500, power=1, seed=0)
+    plan, score, accepted = problem.improve(
+        start, 500, search_seed, iterations=iterations
+    )
     counts = initial.copy()
     rows = []
-    for action in best[0]:
+    for action in plan:
         delta = mat[action]
         lc = np.bincount(q.line_index, weights=counts, minlength=44)
         dc = np.bincount(q.drug_index, weights=counts, minlength=94)
@@ -81,7 +77,12 @@ def run(work, parameters):
             {
                 "prefix_cells": 0,
                 "selected_cells": 500000,
-                "optimizer": "four starts,30000 proposals each",
+                "optimizer": "greedy gain per cell followed by local search",
+                "greedy_seed": 0,
+                "search_seed": search_seed,
+                "iterations": iterations,
+                "accepted_changes": int(accepted),
+                "predicted_gain": float(score),
                 "fixed_menu": True,
                 "fixed_pilot_similarity_covariates": True,
                 "parameter_sha256": hashlib.sha256(
