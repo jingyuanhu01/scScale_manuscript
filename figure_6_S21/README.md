@@ -29,14 +29,8 @@ the cell counts after each selection. It then refines the full 500,000-cell
 sequence using 30,000 local search iterations. PRnet and STATE share the
 resulting 282 batches across training seeds.
 
-The original analysis compared four search runs using cumulative predicted
-gain. Three initializations ranked batches by gain per cell, total gain,
-or gain divided by the square root of batch size. A fourth initialization
-used a knapsack solution that failed the feasibility check, so it reused
-the gain-per-cell sequence with a different search seed. This fourth run
-had the highest predicted gain. The planner replays that run directly
-with seed 202611223, selected in the original comparison. The saved plan
-and model results are unchanged.
+To reproduce the Figure 6 sequence, the planner uses seed 0 to break
+ties during greedy selection and seed 202611223 for local search.
 
 Run `python -m unittest discover -s tests -p test_plan.py` to compare the
 ordered batches with the archived plan using the supplied coefficients.

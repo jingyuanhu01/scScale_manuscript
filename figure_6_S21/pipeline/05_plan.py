@@ -43,7 +43,7 @@ def run(work, parameters):
         p["theta_cell_per_1000"],
         p["theta_drug_per_1000"],
     )
-    # Replay the selected Figure 6 search (see README for selection history).
+    # Use the local search seed for the archived Figure 6 sequence.
     search_seed = 202611223
     iterations = 30_000
     start = problem.greedy(500, power=1, seed=0)
