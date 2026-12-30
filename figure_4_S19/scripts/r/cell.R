@@ -1,10 +1,6 @@
-output_dir <- "."; points <- read.csv("pretraining_cell_mi_points_all_methods.csv")
+points <- read.csv("pretraining_cell_mi_points_all_methods.csv")
 methods <- c("pca", "scgpt", "geneformer", "scvi")
-method_labels <- c(pca = "PCA", scgpt = "scGPT", geneformer = "Geneformer", scvi = "scVI")
-method_colors <- c(pca = "#3267A8", scgpt = "#B04A86", geneformer = "#D97706", scvi = "#4F6F52")
 target_order <- c("ADT", "ATAC", "CellType", "Stimulation")
-target_labels <- c(ADT = "Protein (ADT)", ATAC = "Chromatin accessibility (ATAC)",
-  CellType = "Cell type", Stimulation = "Stimulation")
 points$target[points$target == "Cell type"] <- "CellType"
 if (nrow(points) != 4L * 4L * 14L * 3L || any(!is.finite(points$I_heldout)) ||
     !setequal(unique(points$target), target_order)) stop("Invalid combined MI point bank")
@@ -15,86 +11,30 @@ expected_keys <- expand.grid(method=methods, target=target_order,
 key <- function(d) do.call(paste, c(d[,c("method","target","pretraining_cells","sampling_seed")], sep="|"))
 if (anyDuplicated(key(points)) || !setequal(key(points),key(expected_keys))) stop("Incomplete expanded point grid")
 
-summaries <- do.call(rbind, lapply(split(points,
-  interaction(points$method, points$target, points$pretraining_cells, drop = TRUE)),
-  function(block) data.frame(
-    method = unique(block$method), target = unique(block$target),
-    pretraining_cells = unique(block$pretraining_cells), n_seeds = nrow(block),
-    mean_I_heldout = mean(block$I_heldout), sd_I_heldout = sd(block$I_heldout),
-    se_I_heldout = sd(block$I_heldout) / sqrt(nrow(block))
-  )))
-summaries <- summaries[order(match(summaries$method, methods),
-  match(summaries$target, target_order), summaries$pretraining_cells), ]
-
-# I(N) = I_infinity - A (N/N_min)^(-alpha), A >= 0. The fit uses all
-# seed-level observations equally; seed variation is shown rather than hidden
-# in an inverse-variance weight estimated from only three seeds.
-fit_power_law <- function(block) {
-  n0 <- min(block$pretraining_cells)
-  x <- block$pretraining_cells / n0
-  y <- block$I_heldout
-  y_range <- max(diff(range(y)), 0.05)
-  lower <- c(I_infinity = max(y), A = 0, alpha = 0.01)
-  upper <- c(I_infinity = max(y) + 10 * y_range, A = 20 * y_range, alpha = 2)
-  objective <- function(par) sum((y - (par[[1L]] - par[[2L]] * x^(-par[[3L]])))^2)
-  starts <- expand.grid(
-    I_infinity = max(y) + y_range * c(0.02, 0.25, 1, 3),
-    A = y_range * c(0.05, 0.5, 2, 8), alpha = c(0.05, 0.15, 0.4, 1)
-  )
-  attempts <- lapply(seq_len(nrow(starts)), function(index) tryCatch(
-    optim(as.numeric(starts[index, ]), objective, method = "L-BFGS-B",
-      lower = lower, upper = upper, control = list(maxit = 20000)),
-    error = function(error) NULL))
-  attempts <- attempts[!vapply(attempts, is.null, logical(1L))]
-  attempts <- attempts[vapply(attempts, function(a) a$convergence == 0L && is.finite(a$value), logical(1L))]
-  if (!length(attempts)) stop("No scaling-law fit converged")
-  fit <- attempts[[which.min(vapply(attempts, `[[`, numeric(1L), "value"))]]
-  names(fit$par) <- names(lower)
-  fitted <- fit$par[["I_infinity"]] - fit$par[["A"]] * x^(-fit$par[["alpha"]])
-  sst <- sum((y - mean(y))^2)
-  r_squared <- if (sst > 0) 1 - sum((y - fitted)^2) / sst else NA_real_
-  log_fit <- lm(I_heldout ~ log2(pretraining_cells) + factor(sampling_seed), data = block)
-  coefficient <- summary(log_fit)$coefficients["log2(pretraining_cells)", ]
-  list(
-    coefficients = fit$par, convergence = fit$convergence,
-    rmse = sqrt(mean((y - fitted)^2)), r_squared = r_squared,
-    log2_slope = unname(coefficient[["Estimate"]]),
-    log2_slope_se = unname(coefficient[["Std. Error"]]),
-    log2_slope_p = unname(coefficient[["Pr(>|t|)"]]),
-    boundary = fit$par[["A"]] < 1e-6 * y_range ||
-      fit$par[["I_infinity"]] > upper[["I_infinity"]] * 0.999 ||
-      fit$par[["alpha"]] < 0.0101 || fit$par[["alpha"]] > 1.999,
-    n0 = n0
-  )
+# S19A. refit.R loads the bundled scScale source for offline reproduction.
+# Standalone use in a directory containing the input CSV uses installed scScale.
+if (!exists("scscale_empirical_fit", mode="function")) {
+  scscale_empirical_fit <- scScale::scscale_empirical_fit
 }
-
-fits <- list(); parameter_rows <- list(); curve_rows <- list(); index <- 0L
-for (method in methods) for (target in target_order) {
-  index <- index + 1L
-  block <- points[points$method == method & points$target == target, ]
-  fit <- fit_power_law(block)
-  key <- paste(method, target, sep = "::")
-  fits[[key]] <- fit
-  parameter_rows[[index]] <- data.frame(
-    method = method, target = target, n_observations = nrow(block),
-    n_sizes = length(unique(block$pretraining_cells)), n_seeds = length(unique(block$sampling_seed)),
-    I_infinity = fit$coefficients[["I_infinity"]], A = fit$coefficients[["A"]],
-    alpha = fit$coefficients[["alpha"]], N_reference = fit$n0,
-    rmse = fit$rmse, r_squared = fit$r_squared,
-    log2_slope = fit$log2_slope, log2_slope_se = fit$log2_slope_se,
-    log2_slope_p = fit$log2_slope_p, boundary_fit = fit$boundary,
-    convergence = fit$convergence
-  )
-  grid <- exp(seq(log(min(block$pretraining_cells)), log(max(block$pretraining_cells)), length.out = 400L))
-  curve_rows[[index]] <- data.frame(
-    method = method, target = target, pretraining_cells = grid,
-    I_fitted = fit$coefficients[["I_infinity"]] - fit$coefficients[["A"]] *
-      (grid / fit$n0)^(-fit$coefficients[["alpha"]])
-  )
+grid <- exp(seq(log(min(points$pretraining_cells)), log(max(points$pretraining_cells)), length.out=400L))
+fits <- list()
+for (m in methods) for (t in target_order) {
+  z <- points[points$method == m & points$target == t, ]
+  f <- scscale_empirical_fit(z, axis="cell", x_col="pretraining_cells", mi_col="I_heldout", weighting="equal")
+  cf <- coef(f)
+  y <- predict(f, grid)
+  stopifnot(f$diagnostics$convergence == 0, nrow(f$calibration)==14,
+            all(f$calibration$n_replicates==3), all(is.finite(y)), all(diff(y)>=0),
+            isTRUE(all.equal(y, unname(cf["I_infinity"] - cf["C"]*log1p(cf["B"]/grid)))))
+  fits[[paste(m,t)]] <- list(method=m, target=t, model=f, values=y)
 }
-parameters <- do.call(rbind, parameter_rows)
-curves <- do.call(rbind, curve_rows)
-write.csv(points, file.path(output_dir, "pretraining_cell_mi_points_all_methods.csv"), row.names = FALSE)
-write.csv(summaries, file.path(output_dir, "pretraining_cell_mi_summary_all_methods.csv"), row.names = FALSE)
-write.csv(parameters, file.path(output_dir, "pretraining_cell_scaling_parameters.csv"), row.names = FALSE)
-write.csv(curves, file.path(output_dir, "pretraining_cell_scaling_curves.csv"), row.names = FALSE)
+combine_cells <- function(fun) do.call(rbind, lapply(fits, function(o)
+  data.frame(method=o$method, target=o$target, fun(o))))
+parameters <- combine_cells(function(o) {
+  f <- o$model
+  data.frame(as.list(coef(f)), f$metrics, B_boundary=f$diagnostics$B_boundary, weighting=f$weighting)
+})
+curves <- combine_cells(function(o) data.frame(pretraining_cells=grid,I_fitted=o$values))
+write.csv(parameters, "pretraining_cell_scaling_parameters.csv", row.names=FALSE)
+write.csv(curves, "pretraining_cell_scaling_curves.csv", row.names=FALSE)
+write.csv(combine_cells(function(o) o$model$calibration), "pretraining_cell_mi_summary_all_methods.csv", row.names=FALSE)
